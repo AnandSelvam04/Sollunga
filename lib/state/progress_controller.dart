@@ -75,8 +75,11 @@ class ProgressController extends ChangeNotifier {
   }
 
   /// Records the result of a finished round and returns the XP earned.
+  ///
+  /// Pass [mode] for a single-mode game to track its best score; leave it null
+  /// for a mixed Daily Review round (XP and streak still apply).
   Future<int> recordRound({
-    required GameMode mode,
+    GameMode? mode,
     required int correct,
     required int total,
   }) async {
@@ -91,7 +94,7 @@ class ProgressController extends ChangeNotifier {
       _streak = 0;
     }
 
-    if (correct > bestScore(mode)) {
+    if (mode != null && correct > bestScore(mode)) {
       _bestScores[mode] = correct;
       await _prefs!.setInt('$_kBestPrefix${mode.name}', correct);
     }

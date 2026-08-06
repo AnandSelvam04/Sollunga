@@ -2,39 +2,50 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 
-import '../data/question_generator.dart';
 import '../models/game_mode.dart';
 import '../models/question.dart';
 import '../state/progress_controller.dart';
+import '../state/srs_controller.dart';
 import '../theme/app_theme.dart';
 import 'result_screen.dart';
 
-class GameScreen extends StatefulWidget {
-  const GameScreen({super.key, required this.mode});
+/// Produces a fresh list of questions each time it is called, so replaying a
+/// round re-reads the latest spaced-repetition schedule.
+typedef RoundBuilder = List<Question> Function();
 
-  final GameMode mode;
+class GameScreen extends StatefulWidget {
+  const GameScreen({
+    super.key,
+    required this.title,
+    required this.colors,
+    required this.buildQuestions,
+    this.scoringMode,
+  });
+
+  final String title;
+  final List<Color> colors;
+  final RoundBuilder buildQuestions;
+
+  /// Non-null for a single-mode game (tracks its best score); null for review.
+  final GameMode? scoringMode;
 
   @override
   State<GameScreen> createState() => _GameScreenState();
 }
 
 class _GameScreenState extends State<GameScreen> {
-  late final List<Question> _questions;
+  late List<Question> _questions;
   final TextEditingController _typed = TextEditingController();
 
   int _index = 0;
   int _correct = 0;
-  String? _selected; // chosen multiple-choice option
+  String? _selected;
   bool _answered = false;
 
   @override
   void initState() {
     super.initState();
-    final generator = QuestionGenerator();
-    final maxDifficulty =
-        context.read<ProgressController>().unlockedDifficulty;
-    _questions = generator.buildRound(widget.mode, maxDifficulty: maxDifficulty);
-    // Rebuild the bottom bar as the player types so "Check answer" enables.
+    _questions = widget.buildQuestions();
     _typed.addListener(() => setState(() {}));
   }
 
@@ -46,30 +57,34 @@ class _GameScreenState extends State<GameScreen> {
 
   Question get _question => _questions[_index];
   bool get _isTyped =>
-      widget.mode == GameMode.scramble || widget.mode == GameMode.spelling;
+      _question.mode == GameMode.scramble ||
+      _question.mode == GameMode.spelling;
 
-  void _submitChoice(String option) {
-    if (_answered) return;
-    final isRight = _question.isCorrect(option);
+  void _record(bool isRight) {
     HapticFeedback.selectionClick();
+    SystemSound.play(SystemSoundType.click);
+    context.read<SrsController>().recordResult(
+          _question.entry,
+          correct: isRight,
+        );
     setState(() {
-      _selected = option;
       _answered = true;
       if (isRight) _correct++;
     });
+  }
+
+  void _submitChoice(String option) {
+    if (_answered) return;
+    _selected = option;
+    _record(_question.isCorrect(option));
   }
 
   void _submitTyped() {
     if (_answered) return;
     final value = _typed.text.trim();
     if (value.isEmpty) return;
-    final isRight = _question.isCorrect(value);
-    HapticFeedback.selectionClick();
-    setState(() {
-      _selected = value;
-      _answered = true;
-      if (isRight) _correct++;
-    });
+    _selected = value;
+    _record(_question.isCorrect(value));
   }
 
   Future<void> _next() async {
@@ -82,21 +97,34 @@ class _GameScreenState extends State<GameScreen> {
       });
       return;
     }
-    // Round finished.
-    final controller = context.read<ProgressController>();
-    final earned = await controller.recordRound(
-      mode: widget.mode,
-      correct: _correct,
-      total: _questions.length,
-    );
+    final earned = await context.read<ProgressController>().recordRound(
+          mode: widget.scoringMode,
+          correct: _correct,
+          total: _questions.length,
+        );
     if (!mounted) return;
     Navigator.of(context).pushReplacement(
       MaterialPageRoute<void>(
         builder: (_) => ResultScreen(
-          mode: widget.mode,
+          title: widget.title,
+          colors: widget.colors,
           correct: _correct,
           total: _questions.length,
           earnedXp: earned,
+          onPlayAgain: _restart,
+        ),
+      ),
+    );
+  }
+
+  void _restart() {
+    Navigator.of(context).pushReplacement(
+      MaterialPageRoute<void>(
+        builder: (_) => GameScreen(
+          title: widget.title,
+          colors: widget.colors,
+          buildQuestions: widget.buildQuestions,
+          scoringMode: widget.scoringMode,
         ),
       ),
     );
@@ -104,10 +132,25 @@ class _GameScreenState extends State<GameScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final colors = widget.mode.gradient;
+    if (_questions.isEmpty) {
+      return Scaffold(
+        appBar: AppBar(title: Text(widget.title)),
+        body: const Center(
+          child: Padding(
+            padding: EdgeInsets.all(32),
+            child: Text(
+              'No words to practise here yet. Try another topic!',
+              textAlign: TextAlign.center,
+            ),
+          ),
+        ),
+      );
+    }
+
+    final colors = widget.colors;
     return Scaffold(
       appBar: AppBar(
-        title: Text(widget.mode.title),
+        title: Text(widget.title),
         leading: IconButton(
           icon: const Icon(Icons.close_rounded),
           onPressed: () => Navigator.of(context).maybePop(),
@@ -127,7 +170,24 @@ class _GameScreenState extends State<GameScreen> {
               const SizedBox(height: 20),
               Expanded(
                 child: SingleChildScrollView(
-                  child: _QuestionCard(question: _question, colors: colors),
+                  child: AnimatedSwitcher(
+                    duration: const Duration(milliseconds: 300),
+                    transitionBuilder: (child, animation) => FadeTransition(
+                      opacity: animation,
+                      child: SlideTransition(
+                        position: Tween<Offset>(
+                          begin: const Offset(0.15, 0),
+                          end: Offset.zero,
+                        ).animate(animation),
+                        child: child,
+                      ),
+                    ),
+                    child: _QuestionCard(
+                      key: ValueKey(_index),
+                      question: _question,
+                      colors: colors,
+                    ),
+                  ),
                 ),
               ),
               const SizedBox(height: 16),
@@ -182,11 +242,15 @@ class _ProgressRow extends StatelessWidget {
         Expanded(
           child: ClipRRect(
             borderRadius: BorderRadius.circular(10),
-            child: LinearProgressIndicator(
-              value: total == 0 ? 0 : (index) / total,
-              minHeight: 10,
-              backgroundColor: color.withOpacity(0.12),
-              valueColor: AlwaysStoppedAnimation<Color>(color),
+            child: TweenAnimationBuilder<double>(
+              tween: Tween(begin: 0, end: total == 0 ? 0 : index / total),
+              duration: const Duration(milliseconds: 350),
+              builder: (context, value, _) => LinearProgressIndicator(
+                value: value,
+                minHeight: 10,
+                backgroundColor: color.withOpacity(0.15),
+                valueColor: AlwaysStoppedAnimation<Color>(color),
+              ),
             ),
           ),
         ),
@@ -211,7 +275,11 @@ class _ProgressRow extends StatelessWidget {
 }
 
 class _QuestionCard extends StatelessWidget {
-  const _QuestionCard({required this.question, required this.colors});
+  const _QuestionCard({
+    super.key,
+    required this.question,
+    required this.colors,
+  });
 
   final Question question;
   final List<Color> colors;
@@ -221,8 +289,6 @@ class _QuestionCard extends StatelessWidget {
     final isScramble = question.mode == GameMode.scramble;
     final headline = switch (question.mode) {
       GameMode.scramble => question.scrambled.toUpperCase(),
-      GameMode.fillBlank => question.prompt,
-      GameMode.spelling => question.prompt,
       _ => question.prompt,
     };
 
@@ -247,13 +313,20 @@ class _QuestionCard extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(
-            _label(question.mode),
-            style: TextStyle(
-              color: Colors.white.withOpacity(0.85),
-              fontWeight: FontWeight.w600,
-              letterSpacing: 0.5,
-            ),
+          Row(
+            children: [
+              Icon(question.mode.icon,
+                  color: Colors.white.withOpacity(0.9), size: 18),
+              const SizedBox(width: 8),
+              Text(
+                _label(question.mode),
+                style: TextStyle(
+                  color: Colors.white.withOpacity(0.85),
+                  fontWeight: FontWeight.w600,
+                  letterSpacing: 0.5,
+                ),
+              ),
+            ],
           ),
           const SizedBox(height: 14),
           Text(
@@ -367,9 +440,10 @@ class _OptionButton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    Color border = Colors.black12;
-    Color bg = Colors.white;
-    Color fg = AppTheme.ink;
+    final onSurface = Theme.of(context).colorScheme.onSurface;
+    Color border = AppTheme.divider(context);
+    Color bg = AppTheme.card(context);
+    Color fg = onSurface;
     IconData? trailing;
 
     switch (state) {
@@ -377,44 +451,48 @@ class _OptionButton extends StatelessWidget {
         break;
       case _OptionState.correct:
         border = AppTheme.correct;
-        bg = AppTheme.correct.withOpacity(0.12);
-        fg = const Color(0xFF1E7E45);
+        bg = AppTheme.correct.withOpacity(0.15);
+        fg = AppTheme.correct;
         trailing = Icons.check_circle_rounded;
       case _OptionState.wrong:
         border = AppTheme.wrong;
-        bg = AppTheme.wrong.withOpacity(0.12);
-        fg = const Color(0xFFB03A2E);
+        bg = AppTheme.wrong.withOpacity(0.15);
+        fg = AppTheme.wrong;
         trailing = Icons.cancel_rounded;
       case _OptionState.dimmed:
-        fg = AppTheme.ink.withOpacity(0.4);
+        fg = onSurface.withOpacity(0.4);
     }
 
-    return Material(
-      color: Colors.transparent,
-      child: InkWell(
-        onTap: onTap,
+    return AnimatedContainer(
+      duration: const Duration(milliseconds: 200),
+      decoration: BoxDecoration(
+        color: bg,
         borderRadius: BorderRadius.circular(16),
-        child: Ink(
-          decoration: BoxDecoration(
-            color: bg,
-            borderRadius: BorderRadius.circular(16),
-            border: Border.all(color: border, width: 1.5),
-          ),
-          padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 16),
-          child: Row(
-            children: [
-              Expanded(
-                child: Text(
-                  text,
-                  style: TextStyle(
-                    color: fg,
-                    fontSize: 15.5,
-                    fontWeight: FontWeight.w600,
+        border: Border.all(color: border, width: 1.5),
+      ),
+      child: Material(
+        color: Colors.transparent,
+        child: InkWell(
+          onTap: onTap,
+          borderRadius: BorderRadius.circular(16),
+          child: Padding(
+            padding:
+                const EdgeInsets.symmetric(horizontal: 18, vertical: 16),
+            child: Row(
+              children: [
+                Expanded(
+                  child: Text(
+                    text,
+                    style: TextStyle(
+                      color: fg,
+                      fontSize: 15.5,
+                      fontWeight: FontWeight.w600,
+                    ),
                   ),
                 ),
-              ),
-              if (trailing != null) Icon(trailing, color: border),
-            ],
+                if (trailing != null) Icon(trailing, color: border),
+              ],
+            ),
           ),
         ),
       ),
@@ -438,7 +516,7 @@ class _TypedAnswer extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final isRight = answered && question.isCorrect(controller.text);
-    Color borderColor = Colors.black12;
+    Color borderColor = AppTheme.divider(context);
     if (answered) {
       borderColor = isRight ? AppTheme.correct : AppTheme.wrong;
     }
@@ -462,7 +540,7 @@ class _TypedAnswer extends StatelessWidget {
           decoration: InputDecoration(
             hintText: 'Type your answer',
             filled: true,
-            fillColor: Colors.white,
+            fillColor: AppTheme.card(context),
             enabledBorder: OutlineInputBorder(
               borderRadius: BorderRadius.circular(16),
               borderSide: BorderSide(color: borderColor, width: 1.5),
@@ -535,7 +613,6 @@ class _BottomBar extends StatelessWidget {
         label: Text(isLast ? 'See results' : 'Next question'),
       );
     }
-    // Multiple-choice, not yet answered: no button (tap an option).
     return const SizedBox(height: 56);
   }
 }

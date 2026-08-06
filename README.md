@@ -17,11 +17,18 @@ you sharpen your vocabulary, spelling, and word sense.
   | 🟧 **Word Scramble** | Unscramble jumbled letters |
   | 🟥 **Fill the Blank** | Complete the sentence with the right word |
   | 🟦 **Spell It** | Read the clue and type the word correctly |
+- **Spaced repetition (SM-2)** — a **Daily Review** brings back the words you
+  find trickiest, right when you're about to forget them. Missed words re-enter
+  the queue until you get them right; mastered words are spaced further out.
+- **80+ words across 8 topics** — Emotions, Describing People, Nature & Weather,
+  Actions, Thinking & Learning, Time & Amount, Places & Things, and People &
+  Society. Filter practice to any single topic.
 - **XP, levels & streaks** — earn 10 XP per correct answer plus a perfect-round
   bonus. Levels unlock progressively harder vocabulary.
-- **Progress that sticks** — XP, level, streak and per-mode best scores are
-  saved locally with `shared_preferences`.
-- **Delightful feedback** — instant right/wrong colours, haptics, a results
+- **Progress that sticks** — XP, level, streak, per-mode best scores, and the
+  full review schedule are saved locally with `shared_preferences`.
+- **Polished feel** — light **and** dark themes (follows the system), animated
+  question transitions and progress bars, haptics + click sounds, a results
   medal, and confetti for good rounds.
 - **100% offline** — no accounts, no network, no ads.
 
@@ -30,24 +37,28 @@ you sharpen your vocabulary, spelling, and word sense.
 ```
 lib/
 ├── main.dart                     # Entry point
-├── app.dart                      # Root MaterialApp + Provider
-├── theme/app_theme.dart          # Colours & ThemeData
+├── app.dart                      # Root MaterialApp + Providers + theming
+├── theme/app_theme.dart          # Light/dark ThemeData & colours
 ├── models/
-│   ├── word_entry.dart           # A vocabulary item
+│   ├── word_entry.dart           # A vocabulary item (+ topic, id)
+│   ├── topic.dart                # The 8 topics + their styling
 │   ├── game_mode.dart            # The 5 modes + their styling
-│   └── question.dart             # A single rendered challenge
+│   ├── question.dart             # A single rendered challenge
+│   └── word_memory.dart          # Spaced-repetition state (SM-2)
 ├── data/
-│   ├── word_bank.dart            # Offline vocabulary (easy → hard)
-│   └── question_generator.dart   # Builds shuffled rounds per mode
+│   ├── word_bank.dart            # Offline vocabulary by topic (easy → hard)
+│   └── question_generator.dart   # Builds single-mode & mixed review rounds
 ├── state/
-│   └── progress_controller.dart  # XP / level / streak (ChangeNotifier)
+│   ├── progress_controller.dart  # XP / level / streak (ChangeNotifier)
+│   └── srs_controller.dart       # Review scheduling & persistence
 ├── screens/
-│   ├── home_screen.dart          # Stats + mode picker
+│   ├── home_screen.dart          # Stats, Daily Review, topics, mode picker
 │   ├── game_screen.dart          # Gameplay for all modes
 │   └── result_screen.dart        # Score, XP, confetti
 └── widgets/                      # Reusable UI pieces
 test/
-└── game_logic_test.dart          # Unit tests for generator & progress
+├── game_logic_test.dart          # Unit tests: generator, SRS, progress
+└── app_smoke_test.dart           # Widget tests: boot & start a round
 ```
 
 ## 🚀 Getting started

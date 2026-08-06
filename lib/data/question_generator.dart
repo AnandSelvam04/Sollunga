@@ -5,7 +5,11 @@ import '../models/question.dart';
 import '../models/word_entry.dart';
 import 'word_bank.dart';
 
-/// Turns the [WordBank] into a shuffled list of [Question]s for a round.
+/// Turns [WordEntry]s into ready-to-render [Question]s for a round.
+///
+/// The caller supplies the word pool (e.g. from spaced repetition or a topic
+/// filter); decoy answers are still drawn from the whole [WordBank] for
+/// variety.
 class QuestionGenerator {
   QuestionGenerator({Random? random}) : _random = random ?? Random();
 
@@ -13,19 +17,44 @@ class QuestionGenerator {
 
   static const int questionsPerRound = 8;
 
-  /// Builds one round of questions for [mode], optionally limited to words at
-  /// or below [maxDifficulty] so early levels stay approachable.
-  List<Question> buildRound(GameMode mode, {int maxDifficulty = 3}) {
-    final pool = WordBank.words
-        .where((w) => w.difficulty <= maxDifficulty)
-        .toList()
-      ..shuffle(_random);
-
-    final count = min(questionsPerRound, pool.length);
-    return List.generate(count, (i) => _build(mode, pool[i]));
+  /// One round of a single [mode] built from [pool].
+  List<Question> buildRound(
+    GameMode mode, {
+    required List<WordEntry> pool,
+    int count = questionsPerRound,
+  }) {
+    final words = _take(pool, count);
+    return words.map((w) => buildQuestion(mode, w)).toList();
   }
 
-  Question _build(GameMode mode, WordEntry entry) {
+  /// A review round that mixes a random mode per word — used by Daily Review.
+  List<Question> buildMixedRound({
+    required List<WordEntry> pool,
+    int count = questionsPerRound,
+  }) {
+    final words = _take(pool, count);
+    return words.map((w) {
+      final mode = GameMode.values[_random.nextInt(GameMode.values.length)];
+      return buildQuestion(mode, w);
+    }).toList();
+  }
+
+  List<WordEntry> _take(List<WordEntry> pool, int count) {
+    if (pool.isEmpty) return const [];
+    final copy = List<WordEntry>.from(pool);
+    // Preserve caller ordering for review pools but avoid identical repeats;
+    // if the pool is short, allow wrap-around so a round always fills up.
+    if (copy.length >= count) return copy.take(count).toList();
+    final result = <WordEntry>[];
+    var i = 0;
+    while (result.length < count) {
+      result.add(copy[i % copy.length]);
+      i++;
+    }
+    return result;
+  }
+
+  Question buildQuestion(GameMode mode, WordEntry entry) {
     switch (mode) {
       case GameMode.meaning:
         return _meaningQuestion(entry);
@@ -59,10 +88,9 @@ class QuestionGenerator {
 
   Question _synonymQuestion(WordEntry entry) {
     final correct = entry.synonyms[_random.nextInt(entry.synonyms.length)];
-    // Decoys are words/synonyms from *other* entries.
     final otherWords = <String>[];
     for (final w in WordBank.words) {
-      if (w.word == entry.word) continue;
+      if (w.id == entry.id) continue;
       otherWords.add(w.word);
       otherWords.addAll(w.synonyms);
     }
@@ -124,7 +152,7 @@ class QuestionGenerator {
   String _scramble(String word) {
     if (word.length < 2) return word;
     final letters = word.split('');
-    String result = word;
+    var result = word;
     var attempts = 0;
     while (result == word && attempts < 10) {
       letters.shuffle(_random);

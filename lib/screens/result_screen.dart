@@ -2,24 +2,26 @@ import 'package:confetti/confetti.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
-import '../models/game_mode.dart';
 import '../state/progress_controller.dart';
 import '../theme/app_theme.dart';
-import 'game_screen.dart';
 
 class ResultScreen extends StatefulWidget {
   const ResultScreen({
     super.key,
-    required this.mode,
+    required this.title,
+    required this.colors,
     required this.correct,
     required this.total,
     required this.earnedXp,
+    required this.onPlayAgain,
   });
 
-  final GameMode mode;
+  final String title;
+  final List<Color> colors;
   final int correct;
   final int total;
   final int earnedXp;
+  final VoidCallback onPlayAgain;
 
   @override
   State<ResultScreen> createState() => _ResultScreenState();
@@ -34,7 +36,7 @@ class _ResultScreenState extends State<ResultScreen> {
   void initState() {
     super.initState();
     _confetti = ConfettiController(duration: const Duration(seconds: 2));
-    if (widget.correct >= (widget.total / 2).ceil()) {
+    if (widget.total > 0 && widget.correct >= (widget.total / 2).ceil()) {
       _confetti.play();
     }
   }
@@ -49,7 +51,7 @@ class _ResultScreenState extends State<ResultScreen> {
   Widget build(BuildContext context) {
     final progress = context.watch<ProgressController>();
     final pct = widget.total == 0 ? 0.0 : widget.correct / widget.total;
-    final colors = widget.mode.gradient;
+    final colors = widget.colors;
 
     return Scaffold(
       body: Stack(
@@ -73,10 +75,7 @@ class _ResultScreenState extends State<ResultScreen> {
                   Text(
                     _subtitle(pct),
                     textAlign: TextAlign.center,
-                    style: TextStyle(
-                      color: AppTheme.ink.withOpacity(0.6),
-                      fontSize: 15,
-                    ),
+                    style: TextStyle(color: AppTheme.muted(context), fontSize: 15),
                   ),
                   const SizedBox(height: 28),
                   Row(
@@ -111,13 +110,7 @@ class _ResultScreenState extends State<ResultScreen> {
                   ),
                   const Spacer(),
                   FilledButton.icon(
-                    onPressed: () {
-                      Navigator.of(context).pushReplacement(
-                        MaterialPageRoute<void>(
-                          builder: (_) => GameScreen(mode: widget.mode),
-                        ),
-                      );
-                    },
+                    onPressed: widget.onPlayAgain,
                     icon: const Icon(Icons.replay_rounded),
                     label: const Text('Play again'),
                   ),
@@ -143,7 +136,7 @@ class _ResultScreenState extends State<ResultScreen> {
             colors: const [
               AppTheme.primary,
               AppTheme.accent,
-              Color(0xFFFF8A3D),
+              AppTheme.streakColor,
               Color(0xFFEF5DA8),
             ],
           ),
@@ -200,12 +193,17 @@ class _Medal extends StatelessWidget {
             SizedBox(
               height: 116,
               width: 116,
-              child: CircularProgressIndicator(
-                value: pct,
-                strokeWidth: 8,
-                backgroundColor: Colors.white.withOpacity(0.25),
-                valueColor:
-                    const AlwaysStoppedAnimation<Color>(Colors.white),
+              child: TweenAnimationBuilder<double>(
+                tween: Tween(begin: 0, end: pct),
+                duration: const Duration(milliseconds: 700),
+                curve: Curves.easeOutCubic,
+                builder: (context, value, _) => CircularProgressIndicator(
+                  value: value,
+                  strokeWidth: 8,
+                  backgroundColor: Colors.white.withOpacity(0.25),
+                  valueColor:
+                      const AlwaysStoppedAnimation<Color>(Colors.white),
+                ),
               ),
             ),
             Icon(
@@ -240,7 +238,7 @@ class _ResultStat extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.symmetric(vertical: 16, horizontal: 8),
       decoration: BoxDecoration(
-        color: color.withOpacity(0.1),
+        color: color.withOpacity(0.12),
         borderRadius: BorderRadius.circular(18),
       ),
       child: Column(
@@ -258,10 +256,7 @@ class _ResultStat extends StatelessWidget {
           const SizedBox(height: 2),
           Text(
             label,
-            style: TextStyle(
-              fontSize: 11.5,
-              color: AppTheme.ink.withOpacity(0.6),
-            ),
+            style: TextStyle(fontSize: 11.5, color: AppTheme.muted(context)),
           ),
         ],
       ),
