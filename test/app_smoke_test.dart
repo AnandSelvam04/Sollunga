@@ -1,4 +1,3 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -25,7 +24,10 @@ void main() {
     await tester.pumpWidget(const SollungaApp());
     await tester.pumpAndSettle();
 
-    await tester.tap(find.text('Word Match'));
+    final card = find.text('Word Match');
+    await tester.ensureVisible(card);
+    await tester.pumpAndSettle();
+    await tester.tap(card);
     await tester.pumpAndSettle();
 
     // The gameplay screen shows a progress counter like "1/8".

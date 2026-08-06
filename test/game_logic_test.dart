@@ -6,6 +6,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:sollunga/data/question_generator.dart';
 import 'package:sollunga/data/word_bank.dart';
 import 'package:sollunga/models/game_mode.dart';
+import 'package:sollunga/models/word_entry.dart';
 import 'package:sollunga/models/word_memory.dart';
 import 'package:sollunga/state/progress_controller.dart';
 import 'package:sollunga/state/srs_controller.dart';
@@ -19,10 +20,29 @@ void main() {
           reason: 'word ids must be unique (they key spaced repetition)');
     });
 
-    test('every word has a fillable blank and at least one synonym', () {
+    test('every word has a fillable blank', () {
       for (final w in WordBank.words) {
         expect(w.example.contains('___'), isTrue, reason: w.word);
-        expect(w.synonyms, isNotEmpty, reason: w.word);
+      }
+    });
+
+    test('items that use the synonym mode actually have synonyms', () {
+      for (final w in WordBank.words) {
+        if (w.suitableModes.contains(GameMode.synonym)) {
+          expect(w.synonyms, isNotEmpty, reason: w.word);
+        }
+      }
+    });
+
+    test('collocations carry targeted distractors and a fill answer', () {
+      final collocations =
+          WordBank.words.where((w) => w.kind == WordKind.collocation);
+      expect(collocations, isNotEmpty);
+      for (final w in collocations) {
+        expect(w.fillAnswer, isNotNull, reason: w.word);
+        expect(w.distractors.length, greaterThanOrEqualTo(3), reason: w.word);
+        expect(w.completedExample.contains(w.blankAnswer), isTrue,
+            reason: w.word);
       }
     });
   });
@@ -61,6 +81,24 @@ void main() {
       final round =
           generator.buildRound(GameMode.meaning, pool: pool.take(3).toList());
       expect(round.length, QuestionGenerator.questionsPerRound);
+    });
+
+    test('scramble excludes multi-word items like idioms', () {
+      final round = generator.buildRound(GameMode.scramble, pool: pool);
+      for (final q in round) {
+        expect(q.entry.kind, WordKind.word, reason: q.entry.word);
+        expect(q.entry.word.contains(' '), isFalse);
+      }
+    });
+
+    test('collocation fill-in keeps its answer among the options', () {
+      final colls =
+          WordBank.words.where((w) => w.kind == WordKind.collocation).toList();
+      final round = generator.buildRound(GameMode.fillBlank, pool: colls);
+      for (final q in round) {
+        expect(q.options, contains(q.answer));
+        expect(q.answer, q.entry.blankAnswer);
+      }
     });
   });
 

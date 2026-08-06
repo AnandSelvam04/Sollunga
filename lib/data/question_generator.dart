@@ -17,24 +17,29 @@ class QuestionGenerator {
 
   static const int questionsPerRound = 8;
 
-  /// One round of a single [mode] built from [pool].
+  /// One round of a single [mode] built from [pool]. Words that don't suit the
+  /// mode (e.g. idioms in "Word Scramble") are skipped.
   List<Question> buildRound(
     GameMode mode, {
     required List<WordEntry> pool,
     int count = questionsPerRound,
   }) {
-    final words = _take(pool, count);
+    final suitable =
+        pool.where((w) => w.suitableModes.contains(mode)).toList();
+    final words = _take(suitable, count);
     return words.map((w) => buildQuestion(mode, w)).toList();
   }
 
-  /// A review round that mixes a random mode per word — used by Daily Review.
+  /// A review round that mixes a suitable random mode per word — used by
+  /// Daily Review.
   List<Question> buildMixedRound({
     required List<WordEntry> pool,
     int count = questionsPerRound,
   }) {
     final words = _take(pool, count);
     return words.map((w) {
-      final mode = GameMode.values[_random.nextInt(GameMode.values.length)];
+      final modes = w.suitableModes.toList();
+      final mode = modes[_random.nextInt(modes.length)];
       return buildQuestion(mode, w);
     }).toList();
   }
@@ -122,19 +127,44 @@ class QuestionGenerator {
   }
 
   Question _fillBlankQuestion(WordEntry entry) {
-    final decoys = _pickDistinct(
-      source: WordBank.words.map((w) => w.word).toList(),
-      exclude: {entry.word},
-      count: 3,
-    );
-    final options = [entry.word, ...decoys]..shuffle(_random);
+    final answer = entry.blankAnswer;
+    final decoys = <String>[];
+
+    // Prefer the item's own targeted distractors (used by collocations).
+    final targeted = entry.distractors.where((d) => d != answer).toList()
+      ..shuffle(_random);
+    decoys.addAll(targeted.take(3));
+
+    // Pad first with decoys of the same kind, then any word, so the options
+    // stay visually consistent (phrases with phrases, words with words).
+    if (decoys.length < 3) {
+      decoys.addAll(_pickDistinct(
+        source: WordBank.words
+            .where((w) => w.kind == entry.kind && w.id != entry.id)
+            .map((w) => w.blankAnswer)
+            .toList(),
+        exclude: {answer, ...decoys},
+        count: 3 - decoys.length,
+      ));
+    }
+    if (decoys.length < 3) {
+      decoys.addAll(_pickDistinct(
+        source: WordBank.words.map((w) => w.blankAnswer).toList(),
+        exclude: {answer, ...decoys},
+        count: 3 - decoys.length,
+      ));
+    }
+
+    final options = [answer, ...decoys]..shuffle(_random);
     return Question(
       mode: GameMode.fillBlank,
       entry: entry,
       prompt: entry.example,
-      answer: entry.word,
+      answer: answer,
       options: options,
-      hint: 'Choose the word that fits the sentence',
+      hint: entry.kind == WordKind.collocation
+          ? 'Which word goes with this one?'
+          : 'Choose the word that fits the sentence',
     );
   }
 

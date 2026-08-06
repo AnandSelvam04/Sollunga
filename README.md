@@ -20,9 +20,14 @@ you sharpen your vocabulary, spelling, and word sense.
 - **Spaced repetition (SM-2)** — a **Daily Review** brings back the words you
   find trickiest, right when you're about to forget them. Missed words re-enter
   the queue until you get them right; mastered words are spaced further out.
-- **80+ words across 8 topics** — Emotions, Describing People, Nature & Weather,
-  Actions, Thinking & Learning, Time & Amount, Places & Things, and People &
-  Society. Filter practice to any single topic.
+- **130+ items across 12 topics** — everyday sets (Emotions, Describing People,
+  Nature & Weather, Actions, Thinking & Learning, Time & Amount, Places &
+  Things, People & Society) **plus advanced packs for serious learners**:
+  Advanced (C1–C2) vocabulary, Idioms, Phrasal Verbs, and Collocations.
+  Multi-word items only appear in the game modes that suit them (e.g. idioms
+  are never scrambled letter-by-letter), and collocations quiz the exact
+  partner word (*make* a decision, not *do*). Filter practice to any topic —
+  picking a topic gives full access regardless of level.
 - **XP, levels & streaks** — earn 10 XP per correct answer plus a perfect-round
   bonus. Levels unlock progressively harder vocabulary.
 - **Progress that sticks** — XP, level, streak, per-mode best scores, and the

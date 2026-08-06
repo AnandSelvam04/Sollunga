@@ -10,6 +10,10 @@ enum Topic {
   time,
   places,
   society,
+  advanced,
+  idioms,
+  phrasal,
+  collocations,
 }
 
 extension TopicInfo on Topic {
@@ -31,6 +35,14 @@ extension TopicInfo on Topic {
         return 'Places & Things';
       case Topic.society:
         return 'People & Society';
+      case Topic.advanced:
+        return 'Advanced (C1–C2)';
+      case Topic.idioms:
+        return 'Idioms';
+      case Topic.phrasal:
+        return 'Phrasal Verbs';
+      case Topic.collocations:
+        return 'Collocations';
     }
   }
 
@@ -52,6 +64,14 @@ extension TopicInfo on Topic {
         return Icons.place_rounded;
       case Topic.society:
         return Icons.groups_rounded;
+      case Topic.advanced:
+        return Icons.workspace_premium_rounded;
+      case Topic.idioms:
+        return Icons.format_quote_rounded;
+      case Topic.phrasal:
+        return Icons.linear_scale_rounded;
+      case Topic.collocations:
+        return Icons.link_rounded;
     }
   }
 
@@ -73,6 +93,14 @@ extension TopicInfo on Topic {
         return const Color(0xFFE0A13C);
       case Topic.society:
         return const Color(0xFF2ECC71);
+      case Topic.advanced:
+        return const Color(0xFF8E44AD);
+      case Topic.idioms:
+        return const Color(0xFFD4356B);
+      case Topic.phrasal:
+        return const Color(0xFF1C7ED6);
+      case Topic.collocations:
+        return const Color(0xFF12A594);
     }
   }
 }

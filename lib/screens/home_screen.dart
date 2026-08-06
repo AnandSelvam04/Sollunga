@@ -93,9 +93,12 @@ class _HomeScreenState extends State<HomeScreen> {
 
   void _launchMode(GameMode mode) {
     final srs = context.read<SrsController>();
-    final maxDifficulty =
-        context.read<ProgressController>().unlockedDifficulty;
     final topic = _topic;
+    // Choosing a specific topic gives full access to its words; the "All"
+    // pool ramps difficulty up with the player's level.
+    final maxDifficulty = topic != null
+        ? 3
+        : context.read<ProgressController>().unlockedDifficulty;
 
     List<Question> build() => _generator.buildRound(
           mode,
@@ -116,9 +119,10 @@ class _HomeScreenState extends State<HomeScreen> {
 
   void _launchReview() {
     final srs = context.read<SrsController>();
-    final maxDifficulty =
-        context.read<ProgressController>().unlockedDifficulty;
     final topic = _topic;
+    final maxDifficulty = topic != null
+        ? 3
+        : context.read<ProgressController>().unlockedDifficulty;
 
     List<Question> build() => _generator.buildMixedRound(
           pool: srs.wordsForReview(
