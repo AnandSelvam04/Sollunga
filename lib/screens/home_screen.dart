@@ -1,0 +1,552 @@
+import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
+
+import '../data/question_generator.dart';
+import '../data/word_bank.dart';
+import '../models/game_mode.dart';
+import '../models/question.dart';
+import '../models/topic.dart';
+import '../state/progress_controller.dart';
+import '../state/srs_controller.dart';
+import '../theme/app_theme.dart';
+import '../widgets/game_mode_card.dart';
+import '../widgets/stat_pill.dart';
+import 'game_screen.dart';
+
+class HomeScreen extends StatefulWidget {
+  const HomeScreen({super.key});
+
+  @override
+  State<HomeScreen> createState() => _HomeScreenState();
+}
+
+class _HomeScreenState extends State<HomeScreen> {
+  final QuestionGenerator _generator = QuestionGenerator();
+  Topic? _topic; // null == all topics
+
+  @override
+  Widget build(BuildContext context) {
+    final progress = context.watch<ProgressController>();
+    final srs = context.watch<SrsController>();
+
+    if (!progress.isReady || !srs.isReady) {
+      return const Scaffold(
+        body: Center(child: CircularProgressIndicator()),
+      );
+    }
+
+    return Scaffold(
+      body: SafeArea(
+        child: ListView(
+          padding: const EdgeInsets.fromLTRB(20, 12, 20, 28),
+          children: [
+            _Header(progress: progress),
+            const SizedBox(height: 20),
+            _StatsRow(progress: progress),
+            const SizedBox(height: 14),
+            _LevelBar(progress: progress),
+            const SizedBox(height: 22),
+            _DailyReviewCard(
+              dueCount: srs.dueCount(),
+              learned: srs.learnedCount,
+              mastered: srs.masteredCount,
+              total: _totalWords,
+              onPlay: () => _launchReview(),
+            ),
+            const SizedBox(height: 24),
+            _SectionTitle(
+              title: 'Topics',
+              trailing: _topic == null ? null : 'Showing ${_topic!.title}',
+            ),
+            const SizedBox(height: 12),
+            _TopicChips(
+              selected: _topic,
+              onSelected: (t) => setState(() => _topic = t),
+            ),
+            const SizedBox(height: 24),
+            const _SectionTitle(title: 'Practice games'),
+            const SizedBox(height: 12),
+            GridView.count(
+              crossAxisCount: 2,
+              shrinkWrap: true,
+              physics: const NeverScrollableScrollPhysics(),
+              mainAxisSpacing: 16,
+              crossAxisSpacing: 16,
+              childAspectRatio: 0.92,
+              children: [
+                for (final mode in GameMode.values)
+                  GameModeCard(
+                    mode: mode,
+                    best: progress.bestScore(mode),
+                    locked: false,
+                    onTap: () => _launchMode(mode),
+                  ),
+              ],
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  int get _totalWords => WordBank.words.length;
+
+  void _launchMode(GameMode mode) {
+    final srs = context.read<SrsController>();
+    final topic = _topic;
+    // Choosing a specific topic gives full access to its words; the "All"
+    // pool ramps difficulty up with the player's level.
+    final maxDifficulty = topic != null
+        ? 3
+        : context.read<ProgressController>().unlockedDifficulty;
+
+    List<Question> build() => _generator.buildRound(
+          mode,
+          pool: srs.wordsForReview(
+            count: QuestionGenerator.questionsPerRound,
+            maxDifficulty: maxDifficulty,
+            topic: topic,
+          ),
+        );
+
+    _push(
+      title: topic == null ? mode.title : '${mode.title} · ${topic.title}',
+      colors: mode.gradient,
+      build: build,
+      scoringMode: mode,
+    );
+  }
+
+  void _launchReview() {
+    final srs = context.read<SrsController>();
+    final topic = _topic;
+    final maxDifficulty = topic != null
+        ? 3
+        : context.read<ProgressController>().unlockedDifficulty;
+
+    List<Question> build() => _generator.buildMixedRound(
+          pool: srs.wordsForReview(
+            count: QuestionGenerator.questionsPerRound,
+            maxDifficulty: maxDifficulty,
+            topic: topic,
+          ),
+        );
+
+    _push(
+      title: 'Daily Review',
+      colors: const [AppTheme.primary, AppTheme.accent],
+      build: build,
+      scoringMode: null,
+    );
+  }
+
+  void _push({
+    required String title,
+    required List<Color> colors,
+    required RoundBuilder build,
+    required GameMode? scoringMode,
+  }) {
+    Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => GameScreen(
+          title: title,
+          colors: colors,
+          buildQuestions: build,
+          scoringMode: scoringMode,
+        ),
+      ),
+    );
+  }
+}
+
+class _Header extends StatelessWidget {
+  const _Header({required this.progress});
+
+  final ProgressController progress;
+
+  @override
+  Widget build(BuildContext context) {
+    return Row(
+      children: [
+        Container(
+          height: 46,
+          width: 46,
+          decoration: BoxDecoration(
+            gradient: const LinearGradient(
+              colors: [AppTheme.primary, AppTheme.accent],
+            ),
+            borderRadius: BorderRadius.circular(14),
+          ),
+          child: const Icon(Icons.auto_awesome_rounded, color: Colors.white),
+        ),
+        const SizedBox(width: 12),
+        Expanded(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text('Sollunga',
+                  style: Theme.of(context).textTheme.headlineMedium),
+              Text(
+                'Play your way to better English',
+                style: TextStyle(color: AppTheme.muted(context), fontSize: 13),
+              ),
+            ],
+          ),
+        ),
+        IconButton(
+          tooltip: 'Reset progress',
+          onPressed: () => _confirmReset(context),
+          icon: const Icon(Icons.restart_alt_rounded),
+        ),
+      ],
+    );
+  }
+
+  Future<void> _confirmReset(BuildContext context) async {
+    final progressCtrl = context.read<ProgressController>();
+    final srs = context.read<SrsController>();
+    final confirmed = await showDialog<bool>(
+      context: context,
+      builder: (ctx) => AlertDialog(
+        title: const Text('Reset progress?'),
+        content: const Text(
+            'This clears your XP, level, streak, best scores and review history.'),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(ctx, false),
+            child: const Text('Cancel'),
+          ),
+          FilledButton(
+            onPressed: () => Navigator.pop(ctx, true),
+            child: const Text('Reset'),
+          ),
+        ],
+      ),
+    );
+    if (confirmed ?? false) {
+      await progressCtrl.resetAll();
+      await srs.resetAll();
+    }
+  }
+}
+
+class _StatsRow extends StatelessWidget {
+  const _StatsRow({required this.progress});
+
+  final ProgressController progress;
+
+  @override
+  Widget build(BuildContext context) {
+    return Row(
+      children: [
+        StatPill(
+          icon: Icons.military_tech_rounded,
+          label: 'Level',
+          value: '${progress.level}',
+          color: AppTheme.primary,
+        ),
+        const SizedBox(width: 10),
+        StatPill(
+          icon: Icons.bolt_rounded,
+          label: 'Total XP',
+          value: '${progress.xp}',
+          color: AppTheme.accent,
+        ),
+        const SizedBox(width: 10),
+        StatPill(
+          icon: Icons.local_fire_department_rounded,
+          label: 'Streak',
+          value: '${progress.streak}',
+          color: AppTheme.streakColor,
+        ),
+      ],
+    );
+  }
+}
+
+class _LevelBar extends StatelessWidget {
+  const _LevelBar({required this.progress});
+
+  final ProgressController progress;
+
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Row(
+          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          children: [
+            Text('Level ${progress.level}',
+                style: const TextStyle(fontWeight: FontWeight.w700)),
+            Text(
+              '${progress.xpIntoLevel} / ${progress.xpForNextLevel} XP',
+              style: TextStyle(color: AppTheme.muted(context), fontSize: 12.5),
+            ),
+          ],
+        ),
+        const SizedBox(height: 8),
+        ClipRRect(
+          borderRadius: BorderRadius.circular(10),
+          child: TweenAnimationBuilder<double>(
+            tween: Tween(begin: 0, end: progress.levelProgress),
+            duration: const Duration(milliseconds: 500),
+            builder: (context, value, _) => LinearProgressIndicator(
+              value: value,
+              minHeight: 12,
+              backgroundColor: AppTheme.primary.withOpacity(0.15),
+              valueColor:
+                  const AlwaysStoppedAnimation<Color>(AppTheme.primary),
+            ),
+          ),
+        ),
+      ],
+    );
+  }
+}
+
+class _DailyReviewCard extends StatelessWidget {
+  const _DailyReviewCard({
+    required this.dueCount,
+    required this.learned,
+    required this.mastered,
+    required this.total,
+    required this.onPlay,
+  });
+
+  final int dueCount;
+  final int learned;
+  final int mastered;
+  final int total;
+  final VoidCallback onPlay;
+
+  @override
+  Widget build(BuildContext context) {
+    return Material(
+      color: Colors.transparent,
+      child: InkWell(
+        onTap: onPlay,
+        borderRadius: BorderRadius.circular(24),
+        child: Ink(
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(24),
+            gradient: const LinearGradient(
+              colors: [AppTheme.primary, AppTheme.accent],
+              begin: Alignment.topLeft,
+              end: Alignment.bottomRight,
+            ),
+            boxShadow: [
+              BoxShadow(
+                color: AppTheme.primary.withOpacity(0.35),
+                blurRadius: 20,
+                offset: const Offset(0, 10),
+              ),
+            ],
+          ),
+          padding: const EdgeInsets.all(20),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Row(
+                children: [
+                  const Icon(Icons.psychology_rounded,
+                      color: Colors.white, size: 26),
+                  const SizedBox(width: 10),
+                  const Text(
+                    'Daily Review',
+                    style: TextStyle(
+                      color: Colors.white,
+                      fontWeight: FontWeight.w800,
+                      fontSize: 19,
+                    ),
+                  ),
+                  const Spacer(),
+                  Container(
+                    padding: const EdgeInsets.symmetric(
+                        horizontal: 12, vertical: 6),
+                    decoration: BoxDecoration(
+                      color: Colors.white.withOpacity(0.22),
+                      borderRadius: BorderRadius.circular(20),
+                    ),
+                    child: Text(
+                      '$dueCount due',
+                      style: const TextStyle(
+                        color: Colors.white,
+                        fontWeight: FontWeight.w700,
+                        fontSize: 12.5,
+                      ),
+                    ),
+                  ),
+                ],
+              ),
+              const SizedBox(height: 8),
+              Text(
+                'Smart practice that brings back the words you find '
+                'trickiest, right when you are about to forget them.',
+                style: TextStyle(
+                  color: Colors.white.withOpacity(0.92),
+                  fontSize: 13,
+                  height: 1.3,
+                ),
+              ),
+              const SizedBox(height: 16),
+              Row(
+                children: [
+                  _MiniStat(label: 'Learned', value: '$learned/$total'),
+                  const SizedBox(width: 20),
+                  _MiniStat(label: 'Mastered', value: '$mastered'),
+                  const Spacer(),
+                  const CircleAvatar(
+                    backgroundColor: Colors.white,
+                    radius: 22,
+                    child: Icon(Icons.play_arrow_rounded,
+                        color: AppTheme.primary, size: 28),
+                  ),
+                ],
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _MiniStat extends StatelessWidget {
+  const _MiniStat({required this.label, required this.value});
+
+  final String label;
+  final String value;
+
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Text(
+          value,
+          style: const TextStyle(
+            color: Colors.white,
+            fontWeight: FontWeight.w800,
+            fontSize: 16,
+          ),
+        ),
+        Text(
+          label,
+          style: TextStyle(
+            color: Colors.white.withOpacity(0.85),
+            fontSize: 11.5,
+          ),
+        ),
+      ],
+    );
+  }
+}
+
+class _TopicChips extends StatelessWidget {
+  const _TopicChips({required this.selected, required this.onSelected});
+
+  final Topic? selected;
+  final ValueChanged<Topic?> onSelected;
+
+  @override
+  Widget build(BuildContext context) {
+    return SizedBox(
+      height: 40,
+      child: ListView(
+        scrollDirection: Axis.horizontal,
+        children: [
+          _Chip(
+            label: 'All',
+            icon: Icons.grid_view_rounded,
+            color: AppTheme.primary,
+            selected: selected == null,
+            onTap: () => onSelected(null),
+          ),
+          for (final topic in Topic.values)
+            _Chip(
+              label: topic.title,
+              icon: topic.icon,
+              color: topic.color,
+              selected: selected == topic,
+              onTap: () => onSelected(topic),
+            ),
+        ],
+      ),
+    );
+  }
+}
+
+class _Chip extends StatelessWidget {
+  const _Chip({
+    required this.label,
+    required this.icon,
+    required this.color,
+    required this.selected,
+    required this.onTap,
+  });
+
+  final String label;
+  final IconData icon;
+  final Color color;
+  final bool selected;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: const EdgeInsets.only(right: 10),
+      child: Material(
+        color: Colors.transparent,
+        child: InkWell(
+          onTap: onTap,
+          borderRadius: BorderRadius.circular(20),
+          child: AnimatedContainer(
+            duration: const Duration(milliseconds: 200),
+            padding: const EdgeInsets.symmetric(horizontal: 14),
+            decoration: BoxDecoration(
+              color: selected ? color : color.withOpacity(0.12),
+              borderRadius: BorderRadius.circular(20),
+            ),
+            child: Row(
+              children: [
+                Icon(icon,
+                    size: 17,
+                    color: selected ? Colors.white : color),
+                const SizedBox(width: 6),
+                Text(
+                  label,
+                  style: TextStyle(
+                    color: selected ? Colors.white : color,
+                    fontWeight: FontWeight.w700,
+                    fontSize: 13,
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _SectionTitle extends StatelessWidget {
+  const _SectionTitle({required this.title, this.trailing});
+
+  final String title;
+  final String? trailing;
+
+  @override
+  Widget build(BuildContext context) {
+    return Row(
+      mainAxisAlignment: MainAxisAlignment.spaceBetween,
+      children: [
+        Text(title, style: Theme.of(context).textTheme.titleLarge),
+        if (trailing != null)
+          Text(trailing!,
+              style: TextStyle(color: AppTheme.muted(context), fontSize: 12.5)),
+      ],
+    );
+  }
+}

@@ -1,0 +1,106 @@
+import 'package:flutter/material.dart';
+
+/// Thematic groups that organise the word bank into browsable lessons.
+enum Topic {
+  emotions,
+  people,
+  nature,
+  actions,
+  mind,
+  time,
+  places,
+  society,
+  advanced,
+  idioms,
+  phrasal,
+  collocations,
+}
+
+extension TopicInfo on Topic {
+  String get title {
+    switch (this) {
+      case Topic.emotions:
+        return 'Emotions';
+      case Topic.people:
+        return 'Describing People';
+      case Topic.nature:
+        return 'Nature & Weather';
+      case Topic.actions:
+        return 'Actions';
+      case Topic.mind:
+        return 'Thinking & Learning';
+      case Topic.time:
+        return 'Time & Amount';
+      case Topic.places:
+        return 'Places & Things';
+      case Topic.society:
+        return 'People & Society';
+      case Topic.advanced:
+        return 'Advanced (C1–C2)';
+      case Topic.idioms:
+        return 'Idioms';
+      case Topic.phrasal:
+        return 'Phrasal Verbs';
+      case Topic.collocations:
+        return 'Collocations';
+    }
+  }
+
+  IconData get icon {
+    switch (this) {
+      case Topic.emotions:
+        return Icons.sentiment_satisfied_alt_rounded;
+      case Topic.people:
+        return Icons.face_rounded;
+      case Topic.nature:
+        return Icons.eco_rounded;
+      case Topic.actions:
+        return Icons.directions_run_rounded;
+      case Topic.mind:
+        return Icons.psychology_rounded;
+      case Topic.time:
+        return Icons.schedule_rounded;
+      case Topic.places:
+        return Icons.place_rounded;
+      case Topic.society:
+        return Icons.groups_rounded;
+      case Topic.advanced:
+        return Icons.workspace_premium_rounded;
+      case Topic.idioms:
+        return Icons.format_quote_rounded;
+      case Topic.phrasal:
+        return Icons.linear_scale_rounded;
+      case Topic.collocations:
+        return Icons.link_rounded;
+    }
+  }
+
+  Color get color {
+    switch (this) {
+      case Topic.emotions:
+        return const Color(0xFFEF5DA8);
+      case Topic.people:
+        return const Color(0xFF6D5EF6);
+      case Topic.nature:
+        return const Color(0xFF1FB6A6);
+      case Topic.actions:
+        return const Color(0xFFFF8A3D);
+      case Topic.mind:
+        return const Color(0xFF3D8BFF);
+      case Topic.time:
+        return const Color(0xFFB45EF6);
+      case Topic.places:
+        return const Color(0xFFE0A13C);
+      case Topic.society:
+        return const Color(0xFF2ECC71);
+      case Topic.advanced:
+        return const Color(0xFF8E44AD);
+      case Topic.idioms:
+        return const Color(0xFFD4356B);
+      case Topic.phrasal:
+        return const Color(0xFF1C7ED6);
+      case Topic.collocations:
+        return const Color(0xFF12A594);
+    }
+  }
+}
