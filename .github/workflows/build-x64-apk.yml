@@ -1,0 +1,48 @@
+name: Build x64 split APK
+
+# Builds the x86_64 (x64) ABI-split release APK and uploads it as a
+# workflow artifact. The Android module is configured (in
+# android/app/build.gradle) to emit an x86_64-only split, so
+# `--split-per-abi` produces a single app-x86_64-release.apk.
+
+on:
+  push:
+    branches:
+      - main
+      - claude/x64-spli-abi-build-tviqco
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build-x64-apk:
+    name: Build x86_64 release APK
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Fetch dependencies
+        run: flutter pub get
+
+      - name: Build x86_64 split APK
+        run: flutter build apk --release --split-per-abi --target-platform android-x64
+
+      - name: Upload x86_64 APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: sollunga-x86_64-release-apk
+          path: build/app/outputs/flutter-apk/app-x86_64-release.apk
+          if-no-files-found: error
