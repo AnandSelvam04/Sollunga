@@ -13,6 +13,7 @@ class Question {
     required this.answer,
     this.options = const [],
     this.scrambled = '',
+    this.tokens = const [],
     this.hint = '',
   });
 
@@ -30,6 +31,10 @@ class Question {
 
   /// Jumbled letters for the scramble mode.
   final String scrambled;
+
+  /// Shuffled words for the sentence-builder mode (a permutation of [answer]
+  /// split on spaces).
+  final List<String> tokens;
 
   /// An extra clue shown under the prompt.
   final String hint;

@@ -9,7 +9,7 @@ you sharpen your vocabulary, spelling, and word sense.
 
 ## ✨ Features
 
-- **5 game modes**, all generated from a single offline word bank:
+- **6 game modes**, all generated from a single offline word bank:
   | Mode | What you do |
   | --- | --- |
   | 🟪 **Word Match** | Pick the correct meaning of a word |
@@ -17,6 +17,7 @@ you sharpen your vocabulary, spelling, and word sense.
   | 🟧 **Word Scramble** | Unscramble jumbled letters |
   | 🟥 **Fill the Blank** | Complete the sentence with the right word |
   | 🟦 **Spell It** | Read the clue and type the word correctly |
+  | 🟣 **Sentence Builder** | Arrange scrambled words into a correct sentence — trains you to *form* sentences, not just recognise words |
 - **Spaced repetition (SM-2)** — a **Daily Review** brings back the words you
   find trickiest, right when you're about to forget them. Missed words re-enter
   the queue until you get them right; mastered words are spaced further out.

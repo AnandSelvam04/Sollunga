@@ -42,6 +42,10 @@ class _GameScreenState extends State<GameScreen> {
   String? _selected;
   bool _answered = false;
 
+  /// Indices into the current question's [tokens], in the order the player
+  /// placed them (sentence-builder mode).
+  final List<int> _sentenceOrder = [];
+
   @override
   void initState() {
     super.initState();
@@ -59,6 +63,10 @@ class _GameScreenState extends State<GameScreen> {
   bool get _isTyped =>
       _question.mode == GameMode.scramble ||
       _question.mode == GameMode.spelling;
+  bool get _isSentence => _question.mode == GameMode.sentence;
+
+  String get _builtSentence =>
+      _sentenceOrder.map((i) => _question.tokens[i]).join(' ');
 
   void _record(bool isRight) {
     HapticFeedback.selectionClick();
@@ -87,6 +95,22 @@ class _GameScreenState extends State<GameScreen> {
     _record(_question.isCorrect(value));
   }
 
+  void _submitSentence() {
+    if (_answered) return;
+    if (_sentenceOrder.length != _question.tokens.length) return;
+    _record(_question.isCorrect(_builtSentence));
+  }
+
+  void _addToken(int index) {
+    if (_answered) return;
+    setState(() => _sentenceOrder.add(index));
+  }
+
+  void _removeTokenAt(int position) {
+    if (_answered) return;
+    setState(() => _sentenceOrder.removeAt(position));
+  }
+
   Future<void> _next() async {
     if (_index < _questions.length - 1) {
       setState(() {
@@ -94,6 +118,7 @@ class _GameScreenState extends State<GameScreen> {
         _selected = null;
         _answered = false;
         _typed.clear();
+        _sentenceOrder.clear();
       });
       return;
     }
@@ -191,7 +216,16 @@ class _GameScreenState extends State<GameScreen> {
                 ),
               ),
               const SizedBox(height: 16),
-              if (_isTyped)
+              if (_isSentence)
+                _SentenceBuilder(
+                  question: _question,
+                  order: _sentenceOrder,
+                  answered: _answered,
+                  isCorrect: _answered && _question.isCorrect(_builtSentence),
+                  onAdd: _addToken,
+                  onRemoveAt: _removeTokenAt,
+                )
+              else if (_isTyped)
                 _TypedAnswer(
                   controller: _typed,
                   answered: _answered,
@@ -209,10 +243,12 @@ class _GameScreenState extends State<GameScreen> {
               _BottomBar(
                 answered: _answered,
                 isLast: _index == _questions.length - 1,
-                isTyped: _isTyped,
-                onSubmit: _submitTyped,
+                showCheck: (_isTyped || _isSentence) && !_answered,
+                canCheck: _isSentence
+                    ? _sentenceOrder.length == _question.tokens.length
+                    : _typed.text.trim().isNotEmpty,
+                onCheck: _isSentence ? _submitSentence : _submitTyped,
                 onNext: _next,
-                canSubmit: _typed.text.trim().isNotEmpty,
               ),
             ],
           ),
@@ -289,6 +325,8 @@ class _QuestionCard extends StatelessWidget {
     final isScramble = question.mode == GameMode.scramble;
     final headline = switch (question.mode) {
       GameMode.scramble => question.scrambled.toUpperCase(),
+      // Never show the target sentence itself — cue with the word instead.
+      GameMode.sentence => question.entry.word,
       _ => question.prompt,
     };
 
@@ -383,6 +421,8 @@ class _QuestionCard extends StatelessWidget {
         return 'FILL IN THE BLANK';
       case GameMode.spelling:
         return 'SPELL THE WORD';
+      case GameMode.sentence:
+        return 'BUILD A SENTENCE';
     }
   }
 }
@@ -582,28 +622,21 @@ class _BottomBar extends StatelessWidget {
   const _BottomBar({
     required this.answered,
     required this.isLast,
-    required this.isTyped,
-    required this.onSubmit,
+    required this.showCheck,
+    required this.canCheck,
+    required this.onCheck,
     required this.onNext,
-    required this.canSubmit,
   });
 
   final bool answered;
   final bool isLast;
-  final bool isTyped;
-  final VoidCallback onSubmit;
+  final bool showCheck;
+  final bool canCheck;
+  final VoidCallback onCheck;
   final VoidCallback onNext;
-  final bool canSubmit;
 
   @override
   Widget build(BuildContext context) {
-    if (isTyped && !answered) {
-      return FilledButton.icon(
-        onPressed: canSubmit ? onSubmit : null,
-        icon: const Icon(Icons.check_rounded),
-        label: const Text('Check answer'),
-      );
-    }
     if (answered) {
       return FilledButton.icon(
         onPressed: onNext,
@@ -613,6 +646,150 @@ class _BottomBar extends StatelessWidget {
         label: Text(isLast ? 'See results' : 'Next question'),
       );
     }
+    if (showCheck) {
+      return FilledButton.icon(
+        onPressed: canCheck ? onCheck : null,
+        icon: const Icon(Icons.check_rounded),
+        label: const Text('Check answer'),
+      );
+    }
+    // Multiple-choice, not yet answered: tap an option.
     return const SizedBox(height: 56);
+  }
+}
+
+/// The tap-to-arrange input for the sentence-builder mode. The player taps
+/// words from the bank to build a sentence in the answer tray, and taps words
+/// in the tray to send them back.
+class _SentenceBuilder extends StatelessWidget {
+  const _SentenceBuilder({
+    required this.question,
+    required this.order,
+    required this.answered,
+    required this.isCorrect,
+    required this.onAdd,
+    required this.onRemoveAt,
+  });
+
+  final Question question;
+  final List<int> order;
+  final bool answered;
+  final bool isCorrect;
+  final ValueChanged<int> onAdd;
+  final ValueChanged<int> onRemoveAt;
+
+  @override
+  Widget build(BuildContext context) {
+    final tokens = question.tokens;
+    final used = order.toSet();
+
+    Color trayBorder = AppTheme.divider(context);
+    if (answered) trayBorder = isCorrect ? AppTheme.correct : AppTheme.wrong;
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        // Answer tray.
+        AnimatedContainer(
+          duration: const Duration(milliseconds: 200),
+          width: double.infinity,
+          constraints: const BoxConstraints(minHeight: 72),
+          padding: const EdgeInsets.all(12),
+          decoration: BoxDecoration(
+            color: AppTheme.card(context),
+            borderRadius: BorderRadius.circular(16),
+            border: Border.all(color: trayBorder, width: 1.5),
+          ),
+          child: order.isEmpty
+              ? Text(
+                  'Tap the words below to build a sentence',
+                  style: TextStyle(color: AppTheme.muted(context)),
+                )
+              : Wrap(
+                  spacing: 8,
+                  runSpacing: 8,
+                  children: [
+                    for (var pos = 0; pos < order.length; pos++)
+                      _WordChip(
+                        label: tokens[order[pos]],
+                        filled: true,
+                        onTap: answered ? null : () => onRemoveAt(pos),
+                      ),
+                  ],
+                ),
+        ),
+        if (answered && !isCorrect) ...[
+          const SizedBox(height: 10),
+          Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              const Icon(Icons.info_outline_rounded,
+                  color: AppTheme.wrong, size: 18),
+              const SizedBox(width: 6),
+              Expanded(
+                child: Text(
+                  'Correct: ${question.answer}',
+                  style: const TextStyle(
+                    color: AppTheme.wrong,
+                    fontWeight: FontWeight.w600,
+                  ),
+                ),
+              ),
+            ],
+          ),
+        ],
+        const SizedBox(height: 14),
+        // Word bank.
+        Wrap(
+          spacing: 8,
+          runSpacing: 8,
+          children: [
+            for (var i = 0; i < tokens.length; i++)
+              if (!used.contains(i))
+                _WordChip(
+                  label: tokens[i],
+                  filled: false,
+                  onTap: answered ? null : () => onAdd(i),
+                ),
+          ],
+        ),
+      ],
+    );
+  }
+}
+
+class _WordChip extends StatelessWidget {
+  const _WordChip({
+    required this.label,
+    required this.filled,
+    required this.onTap,
+  });
+
+  final String label;
+  final bool filled;
+  final VoidCallback? onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    return Material(
+      color: filled ? AppTheme.primary : scheme.surfaceContainerHighest,
+      borderRadius: BorderRadius.circular(12),
+      child: InkWell(
+        onTap: onTap,
+        borderRadius: BorderRadius.circular(12),
+        child: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
+          child: Text(
+            label,
+            style: TextStyle(
+              color: filled ? Colors.white : scheme.onSurface,
+              fontWeight: FontWeight.w600,
+              fontSize: 15.5,
+            ),
+          ),
+        ),
+      ),
+    );
   }
 }

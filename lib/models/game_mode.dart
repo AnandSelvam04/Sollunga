@@ -8,6 +8,7 @@ enum GameMode {
   scramble,
   fillBlank,
   spelling,
+  sentence,
 }
 
 extension GameModeInfo on GameMode {
@@ -23,6 +24,8 @@ extension GameModeInfo on GameMode {
         return 'Fill the Blank';
       case GameMode.spelling:
         return 'Spell It';
+      case GameMode.sentence:
+        return 'Sentence Builder';
     }
   }
 
@@ -38,6 +41,8 @@ extension GameModeInfo on GameMode {
         return 'Complete the sentence';
       case GameMode.spelling:
         return 'Listen to the hint and spell it right';
+      case GameMode.sentence:
+        return 'Arrange the words into a correct sentence';
     }
   }
 
@@ -53,6 +58,8 @@ extension GameModeInfo on GameMode {
         return Icons.edit_note_rounded;
       case GameMode.spelling:
         return Icons.spellcheck_rounded;
+      case GameMode.sentence:
+        return Icons.reorder_rounded;
     }
   }
 
@@ -68,6 +75,8 @@ extension GameModeInfo on GameMode {
         return const [Color(0xFFEF5DA8), Color(0xFFF89ECB)];
       case GameMode.spelling:
         return const [Color(0xFF3D8BFF), Color(0xFF6BB6FF)];
+      case GameMode.sentence:
+        return const [Color(0xFF8E44AD), Color(0xFFB57BE0)];
     }
   }
 }

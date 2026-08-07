@@ -16,6 +16,7 @@ extension WordKindInfo on WordKind {
           GameMode.scramble,
           GameMode.fillBlank,
           GameMode.spelling,
+          GameMode.sentence,
         };
       case WordKind.idiom:
       case WordKind.phrasalVerb:
@@ -23,9 +24,14 @@ extension WordKindInfo on WordKind {
           GameMode.meaning,
           GameMode.synonym,
           GameMode.fillBlank,
+          GameMode.sentence,
         };
       case WordKind.collocation:
-        return const {GameMode.meaning, GameMode.fillBlank};
+        return const {
+          GameMode.meaning,
+          GameMode.fillBlank,
+          GameMode.sentence,
+        };
     }
   }
 

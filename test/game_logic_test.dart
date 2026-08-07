@@ -91,6 +91,20 @@ void main() {
       }
     });
 
+    test('sentence builder shuffles the exact words of the answer', () {
+      final round = generator.buildRound(GameMode.sentence, pool: pool);
+      expect(round, isNotEmpty);
+      for (final q in round) {
+        expect(q.answer.contains(' '), isTrue, reason: q.answer);
+        // Tokens are a permutation of the answer split on spaces.
+        final tokensSorted = [...q.tokens]..sort();
+        final answerSorted = q.answer.split(' ')..sort();
+        expect(tokensSorted, answerSorted, reason: q.answer);
+        // Reassembling in the right order matches the answer.
+        expect(q.isCorrect(q.answer), isTrue);
+      }
+    });
+
     test('collocation fill-in keeps its answer among the options', () {
       final colls =
           WordBank.words.where((w) => w.kind == WordKind.collocation).toList();

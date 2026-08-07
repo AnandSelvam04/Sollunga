@@ -71,6 +71,8 @@ class QuestionGenerator {
         return _fillBlankQuestion(entry);
       case GameMode.spelling:
         return _spellingQuestion(entry);
+      case GameMode.sentence:
+        return _sentenceQuestion(entry);
     }
   }
 
@@ -176,6 +178,35 @@ class QuestionGenerator {
       answer: entry.word,
       hint: '${entry.word.length} letters, starts with "${entry.word[0]}"',
     );
+  }
+
+  Question _sentenceQuestion(WordEntry entry) {
+    final sentence = entry.completedExample;
+    final words = sentence.split(' ');
+    final shuffled = List<String>.from(words);
+    if (words.length > 1) {
+      var attempts = 0;
+      while (_listEquals(shuffled, words) && attempts < 12) {
+        shuffled.shuffle(_random);
+        attempts++;
+      }
+    }
+    return Question(
+      mode: GameMode.sentence,
+      entry: entry,
+      prompt: sentence,
+      answer: sentence,
+      tokens: shuffled,
+      hint: 'Meaning: ${entry.meaning}',
+    );
+  }
+
+  bool _listEquals(List<String> a, List<String> b) {
+    if (a.length != b.length) return false;
+    for (var i = 0; i < a.length; i++) {
+      if (a[i] != b[i]) return false;
+    }
+    return true;
   }
 
   /// Scrambles [word], guaranteeing the result differs from the original.
