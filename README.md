@@ -72,15 +72,14 @@ test/
 You'll need the [Flutter SDK](https://docs.flutter.dev/get-started/install)
 (3.3 or newer).
 
+The Android, iOS and web platform folders are already included, so there's no
+`flutter create` step.
+
 ```bash
 # 1. Fetch dependencies
 flutter pub get
 
-# 2. Generate the native platform folders (android/ios/desktop)
-#    web/ is already included, so you can skip this to run on the web.
-flutter create .
-
-# 3. Run it
+# 2. Run it
 flutter run            # on a connected device / emulator
 flutter run -d chrome  # in the browser
 ```
@@ -97,6 +96,16 @@ flutter test
 flutter build apk       # Android
 flutter build web       # Web
 flutter build ios       # iOS (on macOS)
+```
+
+### App icon & splash screen
+
+The launcher icon and native splash are generated from the source art in
+`assets/` (a purple→teal sparkle mark). To regenerate after changing the art:
+
+```bash
+dart run flutter_launcher_icons        # app icons (Android/iOS/web)
+dart run flutter_native_splash:create  # native splash screens
 ```
 
 ## 🧩 Adding your own words
