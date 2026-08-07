@@ -39,6 +39,23 @@ android {
     }
 }
 
+// Give each per-ABI APK a distinct, correctly-ordered versionCode so the split
+// outputs of `flutter build apk --split-per-abi` can be uploaded together to
+// the Play Store (arm64-v8a must outrank x86_64 must outrank armeabi-v7a).
+// Universal / non-split builds are unaffected.
+def abiVersionCodes = ["armeabi-v7a": 1, "x86_64": 2, "arm64-v8a": 3]
+
+android.applicationVariants.all { variant ->
+    variant.outputs.each { output ->
+        def abiName = output.getFilter(com.android.build.OutputFile.ABI)
+        def abiCode = abiVersionCodes.get(abiName)
+        if (abiCode != null) {
+            output.versionCodeOverride =
+                abiCode * 100000 + variant.versionCode
+        }
+    }
+}
+
 flutter {
     source = "../.."
 }

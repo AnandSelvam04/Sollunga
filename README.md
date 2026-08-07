@@ -93,10 +93,36 @@ flutter test
 ### Build a release
 
 ```bash
-flutter build apk       # Android
+flutter build apk       # Android (one universal APK)
 flutter build web       # Web
 flutter build ios       # iOS (on macOS)
 ```
+
+#### Split-per-ABI APKs (smaller downloads)
+
+Produce a separate, smaller APK per CPU architecture instead of one fat
+universal APK:
+
+```bash
+flutter build apk --split-per-abi --release
+```
+
+Outputs land in `build/app/outputs/flutter-apk/`:
+
+| File | Install on |
+| --- | --- |
+| `app-arm64-v8a-release.apk` | modern 64-bit phones (most devices) |
+| `app-armeabi-v7a-release.apk` | older 32-bit phones |
+| `app-x86_64-release.apk` | emulators / x86 devices |
+
+`android/app/build.gradle` assigns each ABI a distinct, correctly-ordered
+`versionCode`, so all three can be uploaded together to the Play Store.
+
+> **Build requirements:** the Android SDK plus **Java 17** (this project's
+> Gradle 7.6.3 wrapper doesn't support Java 21). Don't have a local Android
+> toolchain? Push the branch and run the **"Build split APKs"** GitHub Action
+> (`.github/workflows/build-apk.yml`) — it builds all three APKs on CI and
+> uploads them as downloadable artifacts.
 
 ### App icon & splash screen
 
