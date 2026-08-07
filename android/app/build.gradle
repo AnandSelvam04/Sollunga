@@ -37,6 +37,16 @@ android {
             signingConfig = signingConfigs.debug
         }
     }
+
+    // Build a per-ABI (split) APK for x86_64 (x64) only.
+    splits {
+        abi {
+            enable = true
+            reset()
+            include "x86_64"
+            universalApk = false
+        }
+    }
 }
 
 flutter {
