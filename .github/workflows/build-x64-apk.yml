@@ -32,6 +32,10 @@ jobs:
         uses: subosito/flutter-action@v2
         with:
           channel: stable
+          # Pin a version whose bundled Kotlin toolchain still accepts the
+          # older plugins (e.g. confetti). Flutter 3.44+ ships Kotlin 2.x,
+          # which rejects language version 1.4 and breaks the build.
+          flutter-version: "3.24.5"
           cache: true
 
       - name: Fetch dependencies
