@@ -98,13 +98,13 @@ flutter build web       # Web
 flutter build ios       # iOS (on macOS)
 ```
 
-The Android module is configured to emit an ABI-split APK for **x86_64 (x64)
-only** — handy for x86_64 emulators. A split build produces one APK per
-included ABI:
+The Android module is configured to emit an ABI-split APK for **64-bit ARM
+(arm64-v8a) only** — the architecture used by modern physical devices. A
+split build produces one APK per included ABI:
 
 ```bash
 flutter build apk --split-per-abi
-# → build/app/outputs/flutter-apk/app-x86_64-release.apk
+# → build/app/outputs/flutter-apk/app-arm64-v8a-release.apk
 ```
 
 ### App icon & splash screen

@@ -1,9 +1,9 @@
-name: Build x64 split APK
+name: Build arm64 split APK
 
-# Builds the x86_64 (x64) ABI-split release APK and uploads it as a
-# workflow artifact. The Android module is configured (in
-# android/app/build.gradle) to emit an x86_64-only split, so
-# `--split-per-abi` produces a single app-x86_64-release.apk.
+# Builds the 64-bit ARM (arm64-v8a) ABI-split release APK and uploads it
+# as a workflow artifact. The Android module is configured (in
+# android/app/build.gradle) to emit an arm64-v8a-only split, so
+# `--split-per-abi` produces a single app-arm64-v8a-release.apk.
 
 on:
   push:
@@ -14,8 +14,8 @@ on:
   workflow_dispatch:
 
 jobs:
-  build-x64-apk:
-    name: Build x86_64 release APK
+  build-arm64-apk:
+    name: Build arm64-v8a release APK
     runs-on: ubuntu-latest
 
     steps:
@@ -41,12 +41,12 @@ jobs:
       - name: Fetch dependencies
         run: flutter pub get
 
-      - name: Build x86_64 split APK
-        run: flutter build apk --release --split-per-abi --target-platform android-x64
+      - name: Build arm64-v8a split APK
+        run: flutter build apk --release --split-per-abi --target-platform android-arm64
 
-      - name: Upload x86_64 APK
+      - name: Upload arm64-v8a APK
         uses: actions/upload-artifact@v4
         with:
-          name: sollunga-x86_64-release-apk
-          path: build/app/outputs/flutter-apk/app-x86_64-release.apk
+          name: sollunga-arm64-v8a-release-apk
+          path: build/app/outputs/flutter-apk/app-arm64-v8a-release.apk
           if-no-files-found: error

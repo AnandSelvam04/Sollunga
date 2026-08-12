@@ -38,12 +38,12 @@ android {
         }
     }
 
-    // Build a per-ABI (split) APK for x86_64 (x64) only.
+    // Build a per-ABI (split) APK for 64-bit ARM (arm64-v8a) only.
     splits {
         abi {
             enable = true
             reset()
-            include "x86_64"
+            include "arm64-v8a"
             universalApk = false
         }
     }
