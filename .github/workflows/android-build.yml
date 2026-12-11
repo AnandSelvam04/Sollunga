@@ -1,0 +1,43 @@
+name: Android build
+
+# Builds an installable Android APK and keeps it as a download on the run's
+# page. The release build is still signed with the debug key (see
+# android/app/build.gradle), so it is for testing, not for the Play Store.
+on:
+  push:
+    branches: [main, feature/learning-upgrades]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.24.5
+          cache: true
+
+      - name: Install packages
+        run: flutter pub get
+
+      - name: Build APK
+        run: flutter build apk --release
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: sollunga-apk
+          path: build/app/outputs/flutter-apk/app-release.apk
+          retention-days: 30
