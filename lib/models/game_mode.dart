@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-/// The five ways to play. Each one turns the shared word bank into a
+/// The six ways to play. Each one turns the shared word bank into a
 /// different kind of challenge.
 enum GameMode {
   meaning,
@@ -40,11 +40,31 @@ extension GameModeInfo on GameMode {
       case GameMode.fillBlank:
         return 'Complete the sentence';
       case GameMode.spelling:
-        return 'Listen to the hint and spell it right';
+        return 'Listen to the word and spell it right';
       case GameMode.sentence:
         return 'Arrange the words into a correct sentence';
     }
   }
+
+  /// The player level at which this mode opens up. Recognition modes come
+  /// first; modes where you produce the word yourself unlock as you level up,
+  /// the same easy-to-hard path good courses follow.
+  int get unlockLevel {
+    switch (this) {
+      case GameMode.meaning:
+      case GameMode.fillBlank:
+        return 1;
+      case GameMode.synonym:
+      case GameMode.scramble:
+        return 2;
+      case GameMode.sentence:
+        return 3;
+      case GameMode.spelling:
+        return 4;
+    }
+  }
+
+  bool isUnlockedAt(int level) => level >= unlockLevel;
 
   IconData get icon {
     switch (this) {

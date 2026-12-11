@@ -1,8 +1,9 @@
 # Sollunga 🎮📚
 
 **Sollunga** is a fun, fast-paced mobile game for learning English — built with
-Flutter. Play short rounds, earn XP, level up, and keep your streak alive while
-you sharpen your vocabulary, spelling, and word sense.
+Flutter. Play short rounds, hear every word spoken, earn XP, level up, and keep
+your daily streak alive while you sharpen your vocabulary, spelling, and word
+sense.
 
 > *"Sollunga"* means *"say it / tell me"* in Tamil — because the best way to
 > learn a language is to play with it.
@@ -16,12 +17,21 @@ you sharpen your vocabulary, spelling, and word sense.
   | 🟩 **Synonyms** | Choose a word that means the same |
   | 🟧 **Word Scramble** | Unscramble jumbled letters |
   | 🟥 **Fill the Blank** | Complete the sentence with the right word |
-  | 🟦 **Spell It** | Read the clue and type the word correctly |
+  | 🟦 **Spell It** | Listen to the word (normal or slow) and type it — a dictation |
   | 🟣 **Sentence Builder** | Arrange scrambled words into a correct sentence — trains you to *form* sentences, not just recognise words |
+- **Hear every word** — tap the speaker to hear a word or its example
+  sentence, read by the phone's own offline text-to-speech voice
+  ([flutter_tts](https://pub.dev/packages/flutter_tts)). No network needed.
+- **Learn from every answer** — after each question, right or wrong, a card
+  shows the word, its meaning and the full example sentence.
+- **A path from easy to hard** — Word Match and Fill the Blank are open from
+  the start; Synonyms and Word Scramble unlock at level 2, Sentence Builder at
+  level 3 and Spell It at level 4. Daily Review only mixes in games you have
+  unlocked.
 - **Spaced repetition (SM-2)** — a **Daily Review** brings back the words you
   find trickiest, right when you're about to forget them. Missed words re-enter
   the queue until you get them right; mastered words are spaced further out.
-- **130+ items across 12 topics** — everyday sets (Emotions, Describing People,
+- **180 items across 12 topics** — everyday sets (Emotions, Describing People,
   Nature & Weather, Actions, Thinking & Learning, Time & Amount, Places &
   Things, People & Society) **plus advanced packs for serious learners**:
   Advanced (C1–C2) vocabulary, Idioms, Phrasal Verbs, and Collocations.
@@ -29,10 +39,13 @@ you sharpen your vocabulary, spelling, and word sense.
   are never scrambled letter-by-letter), and collocations quiz the exact
   partner word (*make* a decision, not *do*). Filter practice to any topic —
   picking a topic gives full access regardless of level.
-- **XP, levels & streaks** — earn 10 XP per correct answer plus a perfect-round
-  bonus. Levels unlock progressively harder vocabulary.
-- **Progress that sticks** — XP, level, streak, per-mode best scores, and the
-  full review schedule are saved locally with `shared_preferences`.
+- **XP, levels, daily streak & daily goal** — earn 10 XP per correct answer
+  plus a perfect-round bonus. Play at least one round a day to grow your day
+  streak, and earn 50 XP a day to meet your daily goal. Levels unlock harder
+  vocabulary and new games. Rounds never repeat a word.
+- **Progress that sticks** — XP, level, streaks, daily goal, per-mode best
+  scores, and the full review schedule are saved locally with
+  `shared_preferences`.
 - **Polished feel** — light **and** dark themes (follows the system), animated
   question transitions and progress bars, haptics + click sounds, a results
   medal, and confetti for good rounds.
@@ -47,15 +60,17 @@ lib/
 ├── theme/app_theme.dart          # Light/dark ThemeData & colours
 ├── models/
 │   ├── word_entry.dart           # A vocabulary item (+ topic, id)
-│   ├── topic.dart                # The 8 topics + their styling
-│   ├── game_mode.dart            # The 5 modes + their styling
+│   ├── topic.dart                # The 12 topics + their styling
+│   ├── game_mode.dart            # The 6 modes, styling + unlock levels
 │   ├── question.dart             # A single rendered challenge
 │   └── word_memory.dart          # Spaced-repetition state (SM-2)
 ├── data/
 │   ├── word_bank.dart            # Offline vocabulary by topic (easy → hard)
 │   └── question_generator.dart   # Builds single-mode & mixed review rounds
+├── services/
+│   └── speaker.dart              # Offline text-to-speech (swappable in tests)
 ├── state/
-│   ├── progress_controller.dart  # XP / level / streak (ChangeNotifier)
+│   ├── progress_controller.dart  # XP / level / day streak / daily goal
 │   └── srs_controller.dart       # Review scheduling & persistence
 ├── screens/
 │   ├── home_screen.dart          # Stats, Daily Review, topics, mode picker
@@ -63,14 +78,15 @@ lib/
 │   └── result_screen.dart        # Score, XP, confetti
 └── widgets/                      # Reusable UI pieces
 test/
-├── game_logic_test.dart          # Unit tests: generator, SRS, progress
-└── app_smoke_test.dart           # Widget tests: boot & start a round
+├── game_logic_test.dart          # Unit tests: word bank, generator, SRS, progress
+├── app_smoke_test.dart           # Widget tests: home, locks, rounds, audio
+└── fake_speaker.dart             # Records speech in tests instead of playing it
 ```
 
 ## 🚀 Getting started
 
 You'll need the [Flutter SDK](https://docs.flutter.dev/get-started/install)
-(3.3 or newer).
+(3.24 or newer; CI uses 3.24.5).
 
 The Android, iOS and web platform folders are already included, so there's no
 `flutter create` step.
@@ -89,6 +105,9 @@ flutter run -d chrome  # in the browser
 ```bash
 flutter test
 ```
+
+GitHub Actions runs `flutter analyze` and `flutter test` on every pull request
+and on pushes to `main` (`.github/workflows/flutter.yml`).
 
 ### Build a release
 
@@ -132,6 +151,8 @@ example becomes a fill-in-the-blank.
 - **provider** for state management
 - **shared_preferences** for persistence
 - **confetti** for celebrations
+- **flutter_tts** for offline pronunciation (pinned to 4.2.3, the last release
+  that fits this project's Android Gradle setup)
 
 ## 📄 License
 

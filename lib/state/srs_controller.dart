@@ -4,6 +4,7 @@ import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../data/word_bank.dart';
+import '../models/game_mode.dart';
 import '../models/topic.dart';
 import '../models/word_entry.dart';
 import '../models/word_memory.dart';
@@ -40,24 +41,28 @@ class SrsController extends ChangeNotifier {
   }
 
   /// How many distinct words the learner has answered at least once.
-  int get learnedCount => _memories.values
-      .where((m) => m.correct > 0 || m.wrong > 0)
-      .length;
+  int get learnedCount =>
+      _memories.values.where((m) => m.correct > 0 || m.wrong > 0).length;
 
   int get masteredCount =>
       _memories.values.where((m) => m.repetitions >= 3).length;
 
   /// Builds the pool for a review session: overdue words first (weakest at the
   /// front), then brand-new words, padded with the least-recently-seen words.
+  ///
+  /// Pass [mode] to keep only items that suit that game, so a single-mode
+  /// round gets [count] distinct, playable words.
   List<WordEntry> wordsForReview({
     int count = 8,
     int maxDifficulty = 3,
     Topic? topic,
+    GameMode? mode,
   }) {
     final now = DateTime.now();
     final pool = WordBank.words
         .where((w) => w.difficulty <= maxDifficulty)
         .where((w) => topic == null || w.topic == topic)
+        .where((w) => mode == null || w.suitableModes.contains(mode))
         .toList();
 
     final due = <WordEntry>[];
@@ -108,8 +113,7 @@ class SrsController extends ChangeNotifier {
       try {
         final decoded = jsonDecode(raw) as Map<String, dynamic>;
         decoded.forEach((key, value) {
-          _memories[key] =
-              WordMemory.fromJson(value as Map<String, dynamic>);
+          _memories[key] = WordMemory.fromJson(value as Map<String, dynamic>);
         });
       } catch (_) {
         // Corrupt data — start fresh rather than crash.

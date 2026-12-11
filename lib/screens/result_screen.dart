@@ -2,6 +2,7 @@ import 'package:confetti/confetti.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import '../models/game_mode.dart';
 import '../state/progress_controller.dart';
 import '../theme/app_theme.dart';
 
@@ -14,6 +15,7 @@ class ResultScreen extends StatefulWidget {
     required this.total,
     required this.earnedXp,
     required this.onPlayAgain,
+    this.newlyUnlocked = const [],
   });
 
   final String title;
@@ -22,6 +24,9 @@ class ResultScreen extends StatefulWidget {
   final int total;
   final int earnedXp;
   final VoidCallback onPlayAgain;
+
+  /// Game modes this round's XP just unlocked.
+  final List<GameMode> newlyUnlocked;
 
   @override
   State<ResultScreen> createState() => _ResultScreenState();
@@ -75,7 +80,8 @@ class _ResultScreenState extends State<ResultScreen> {
                   Text(
                     _subtitle(pct),
                     textAlign: TextAlign.center,
-                    style: TextStyle(color: AppTheme.muted(context), fontSize: 15),
+                    style:
+                        TextStyle(color: AppTheme.muted(context), fontSize: 15),
                   ),
                   const SizedBox(height: 28),
                   Row(
@@ -108,6 +114,16 @@ class _ResultScreenState extends State<ResultScreen> {
                       ),
                     ],
                   ),
+                  const SizedBox(height: 18),
+                  _DayLine(
+                    dayStreak: progress.dayStreak,
+                    goalMet: progress.dailyGoalMet,
+                    todayXp: progress.todayXp,
+                  ),
+                  for (final mode in widget.newlyUnlocked) ...[
+                    const SizedBox(height: 10),
+                    _UnlockBanner(mode: mode),
+                  ],
                   const Spacer(),
                   FilledButton.icon(
                     onPressed: widget.onPlayAgain,
@@ -153,7 +169,7 @@ class _ResultScreenState extends State<ResultScreen> {
   }
 
   String _subtitle(double pct) {
-    if (_perfect) return 'Flawless round — your streak keeps climbing.';
+    if (_perfect) return 'Flawless round. Every answer was right.';
     if (pct >= 0.7) return 'You are getting the hang of this.';
     if (pct >= 0.4) return 'A little more practice and you will nail it.';
     return 'Every expert was once a beginner. Try again!';
@@ -201,15 +217,12 @@ class _Medal extends StatelessWidget {
                   value: value,
                   strokeWidth: 8,
                   backgroundColor: Colors.white.withOpacity(0.25),
-                  valueColor:
-                      const AlwaysStoppedAnimation<Color>(Colors.white),
+                  valueColor: const AlwaysStoppedAnimation<Color>(Colors.white),
                 ),
               ),
             ),
             Icon(
-              pct >= 0.7
-                  ? Icons.emoji_events_rounded
-                  : Icons.school_rounded,
+              pct >= 0.7 ? Icons.emoji_events_rounded : Icons.school_rounded,
               color: Colors.white,
               size: 52,
             ),
@@ -257,6 +270,77 @@ class _ResultStat extends StatelessWidget {
           Text(
             label,
             style: TextStyle(fontSize: 11.5, color: AppTheme.muted(context)),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _DayLine extends StatelessWidget {
+  const _DayLine({
+    required this.dayStreak,
+    required this.goalMet,
+    required this.todayXp,
+  });
+
+  final int dayStreak;
+  final bool goalMet;
+  final int todayXp;
+
+  @override
+  Widget build(BuildContext context) {
+    final goal = goalMet
+        ? 'Daily goal met'
+        : '$todayXp / ${ProgressController.dailyGoalXp} XP today';
+    return Row(
+      mainAxisAlignment: MainAxisAlignment.center,
+      children: [
+        const Icon(Icons.local_fire_department_rounded,
+            color: AppTheme.streakColor, size: 20),
+        const SizedBox(width: 4),
+        Text(
+          dayStreak == 1 ? '1-day streak' : '$dayStreak-day streak',
+          style: const TextStyle(fontWeight: FontWeight.w700),
+        ),
+        const SizedBox(width: 14),
+        Icon(
+          goalMet ? Icons.check_circle_rounded : Icons.flag_rounded,
+          color: goalMet ? AppTheme.correct : AppTheme.muted(context),
+          size: 18,
+        ),
+        const SizedBox(width: 4),
+        Text(goal, style: TextStyle(color: AppTheme.muted(context))),
+      ],
+    );
+  }
+}
+
+class _UnlockBanner extends StatelessWidget {
+  const _UnlockBanner({required this.mode});
+
+  final GameMode mode;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
+      decoration: BoxDecoration(
+        gradient: LinearGradient(colors: mode.gradient),
+        borderRadius: BorderRadius.circular(14),
+      ),
+      child: Row(
+        children: [
+          const Icon(Icons.lock_open_rounded, color: Colors.white, size: 20),
+          const SizedBox(width: 8),
+          Expanded(
+            child: Text(
+              'New game unlocked: ${mode.title}',
+              style: const TextStyle(
+                color: Colors.white,
+                fontWeight: FontWeight.w700,
+              ),
+            ),
           ),
         ],
       ),

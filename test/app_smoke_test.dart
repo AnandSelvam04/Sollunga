@@ -1,36 +1,106 @@
+import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:sollunga/app.dart';
 
+import 'fake_speaker.dart';
+
+Future<FakeSpeaker> _boot(WidgetTester tester,
+    {Map<String, Object> prefs = const {}}) async {
+  SharedPreferences.setMockInitialValues(prefs);
+  // A tall screen so the whole home page is built without scrolling.
+  tester.view.physicalSize = const Size(800, 2400);
+  tester.view.devicePixelRatio = 1;
+  addTearDown(tester.view.reset);
+  final speaker = FakeSpeaker();
+  await tester.pumpWidget(SollungaApp(speaker: speaker));
+  await tester.pumpAndSettle();
+  return speaker;
+}
+
+Future<void> _tapText(WidgetTester tester, String text) async {
+  final target = find.text(text);
+  await tester.ensureVisible(target);
+  await tester.pumpAndSettle();
+  await tester.tap(target);
+  await tester.pumpAndSettle();
+}
+
 void main() {
   testWidgets('app boots and shows the home dashboard', (tester) async {
-    SharedPreferences.setMockInitialValues({});
-    await tester.pumpWidget(const SollungaApp());
-    await tester.pumpAndSettle();
+    await _boot(tester);
 
     // Header and the key sections should be present.
     expect(find.text('Sollunga'), findsOneWidget);
     expect(find.text('Daily Review'), findsOneWidget);
+    expect(find.text('Daily goal'), findsOneWidget);
+    expect(find.text('Day streak'), findsOneWidget);
     expect(find.text('Practice games'), findsOneWidget);
 
-    // All five game-mode cards render.
+    // Game-mode cards render.
     expect(find.text('Word Match'), findsOneWidget);
     expect(find.text('Spell It'), findsOneWidget);
   });
 
   testWidgets('tapping a game mode opens a round', (tester) async {
-    SharedPreferences.setMockInitialValues({});
-    await tester.pumpWidget(const SollungaApp());
-    await tester.pumpAndSettle();
-
-    final card = find.text('Word Match');
-    await tester.ensureVisible(card);
-    await tester.pumpAndSettle();
-    await tester.tap(card);
-    await tester.pumpAndSettle();
+    await _boot(tester);
+    await _tapText(tester, 'Word Match');
 
     // The gameplay screen shows a progress counter like "1/8".
     expect(find.textContaining('/8'), findsOneWidget);
+  });
+
+  testWidgets('locked modes explain how to unlock them', (tester) async {
+    await _boot(tester);
+
+    expect(find.text('Unlocks at level 4'), findsOneWidget); // Spell It
+    await _tapText(tester, 'Spell It');
+
+    // Still on the home screen, with a hint instead of a round.
+    expect(find.textContaining('/8'), findsNothing);
+    expect(find.textContaining('unlocks at level 4'), findsOneWidget);
+  });
+
+  testWidgets('enough XP unlocks every mode', (tester) async {
+    await _boot(tester, prefs: {'xp': 450}); // level 4
+    expect(find.textContaining('Unlocks at level'), findsNothing);
+  });
+
+  testWidgets('answering shows the meaning and example, read aloud on tap',
+      (tester) async {
+    final speaker = await _boot(tester);
+    await _tapText(tester, 'Word Match');
+
+    // Listen to the word before answering.
+    await tester.tap(find.byIcon(Icons.volume_up_rounded).first);
+    await tester.pump();
+    expect(speaker.spoken, isNotEmpty);
+
+    // Answer with the first option.
+    final firstOption = find.byType(InkWell).at(1);
+    await tester.tap(firstOption);
+    await tester.pumpAndSettle();
+
+    expect(find.byIcon(Icons.record_voice_over_rounded), findsOneWidget);
+    await tester.tap(find.byIcon(Icons.record_voice_over_rounded));
+    await tester.pump();
+    // The example sentence is spoken with its blank filled in.
+    expect(speaker.spoken.last.contains('___'), isFalse);
+    expect(speaker.spoken.last.split(' ').length, greaterThan(2));
+  });
+
+  testWidgets('Spell It reads the word aloud as soon as it appears',
+      (tester) async {
+    final speaker = await _boot(tester, prefs: {'xp': 450});
+    await _tapText(tester, 'Spell It');
+
+    expect(find.text('LISTEN AND SPELL'), findsOneWidget);
+    expect(speaker.spoken, hasLength(1));
+
+    await tester.tap(find.text('Slowly'));
+    await tester.pump();
+    expect(speaker.slow.last, isTrue);
+    expect(speaker.spoken.last, speaker.spoken.first);
   });
 }

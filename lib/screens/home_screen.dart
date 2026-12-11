@@ -45,6 +45,8 @@ class _HomeScreenState extends State<HomeScreen> {
             _StatsRow(progress: progress),
             const SizedBox(height: 14),
             _LevelBar(progress: progress),
+            const SizedBox(height: 14),
+            _DailyGoalBar(progress: progress),
             const SizedBox(height: 22),
             _DailyReviewCard(
               dueCount: srs.dueCount(),
@@ -78,8 +80,9 @@ class _HomeScreenState extends State<HomeScreen> {
                   GameModeCard(
                     mode: mode,
                     best: progress.bestScore(mode),
-                    locked: false,
-                    onTap: () => _launchMode(mode),
+                    locked: _lockReason(progress, mode) != null,
+                    lockedLabel: _lockReason(progress, mode) ?? '',
+                    onTap: () => _onModeTap(progress, mode),
                   ),
               ],
             ),
@@ -90,6 +93,35 @@ class _HomeScreenState extends State<HomeScreen> {
   }
 
   int get _totalWords => WordBank.words.length;
+
+  /// Why [mode] can't be played right now, or null when it can.
+  String? _lockReason(ProgressController progress, GameMode mode) {
+    if (!progress.isModeUnlocked(mode)) {
+      return 'Unlocks at level ${mode.unlockLevel}';
+    }
+    final topic = _topic;
+    if (topic != null &&
+        !WordBank.words
+            .any((w) => w.topic == topic && w.suitableModes.contains(mode))) {
+      return 'Not for this topic';
+    }
+    return null;
+  }
+
+  void _onModeTap(ProgressController progress, GameMode mode) {
+    final reason = _lockReason(progress, mode);
+    if (reason == null) {
+      _launchMode(mode);
+      return;
+    }
+    final message = progress.isModeUnlocked(mode)
+        ? '${mode.title} doesn\'t suit ${_topic!.title}. Try another topic.'
+        : '${mode.title} unlocks at level ${mode.unlockLevel}. '
+            'Keep playing to earn XP!';
+    ScaffoldMessenger.of(context)
+      ..hideCurrentSnackBar()
+      ..showSnackBar(SnackBar(content: Text(message)));
+  }
 
   void _launchMode(GameMode mode) {
     final srs = context.read<SrsController>();
@@ -106,6 +138,7 @@ class _HomeScreenState extends State<HomeScreen> {
             count: QuestionGenerator.questionsPerRound,
             maxDifficulty: maxDifficulty,
             topic: topic,
+            mode: mode,
           ),
         );
 
@@ -119,10 +152,9 @@ class _HomeScreenState extends State<HomeScreen> {
 
   void _launchReview() {
     final srs = context.read<SrsController>();
+    final progress = context.read<ProgressController>();
     final topic = _topic;
-    final maxDifficulty = topic != null
-        ? 3
-        : context.read<ProgressController>().unlockedDifficulty;
+    final maxDifficulty = topic != null ? 3 : progress.unlockedDifficulty;
 
     List<Question> build() => _generator.buildMixedRound(
           pool: srs.wordsForReview(
@@ -130,6 +162,7 @@ class _HomeScreenState extends State<HomeScreen> {
             maxDifficulty: maxDifficulty,
             topic: topic,
           ),
+          allowedModes: progress.unlockedModes,
         );
 
     _push(
@@ -210,7 +243,8 @@ class _Header extends StatelessWidget {
       builder: (ctx) => AlertDialog(
         title: const Text('Reset progress?'),
         content: const Text(
-            'This clears your XP, level, streak, best scores and review history.'),
+            'This clears your XP, level, streaks, daily goal, best scores and '
+            'review history.'),
         actions: [
           TextButton(
             onPressed: () => Navigator.pop(ctx, false),
@@ -239,25 +273,31 @@ class _StatsRow extends StatelessWidget {
   Widget build(BuildContext context) {
     return Row(
       children: [
-        StatPill(
-          icon: Icons.military_tech_rounded,
-          label: 'Level',
-          value: '${progress.level}',
-          color: AppTheme.primary,
+        Expanded(
+          child: StatPill(
+            icon: Icons.military_tech_rounded,
+            label: 'Level',
+            value: '${progress.level}',
+            color: AppTheme.primary,
+          ),
         ),
         const SizedBox(width: 10),
-        StatPill(
-          icon: Icons.bolt_rounded,
-          label: 'Total XP',
-          value: '${progress.xp}',
-          color: AppTheme.accent,
+        Expanded(
+          child: StatPill(
+            icon: Icons.bolt_rounded,
+            label: 'Total XP',
+            value: '${progress.xp}',
+            color: AppTheme.accent,
+          ),
         ),
         const SizedBox(width: 10),
-        StatPill(
-          icon: Icons.local_fire_department_rounded,
-          label: 'Streak',
-          value: '${progress.streak}',
-          color: AppTheme.streakColor,
+        Expanded(
+          child: StatPill(
+            icon: Icons.local_fire_department_rounded,
+            label: 'Day streak',
+            value: '${progress.dayStreak}',
+            color: AppTheme.streakColor,
+          ),
         ),
       ],
     );
@@ -295,10 +335,73 @@ class _LevelBar extends StatelessWidget {
               value: value,
               minHeight: 12,
               backgroundColor: AppTheme.primary.withOpacity(0.15),
-              valueColor:
-                  const AlwaysStoppedAnimation<Color>(AppTheme.primary),
+              valueColor: const AlwaysStoppedAnimation<Color>(AppTheme.primary),
             ),
           ),
+        ),
+      ],
+    );
+  }
+}
+
+class _DailyGoalBar extends StatelessWidget {
+  const _DailyGoalBar({required this.progress});
+
+  final ProgressController progress;
+
+  @override
+  Widget build(BuildContext context) {
+    final met = progress.dailyGoalMet;
+    final streak = progress.dayStreak;
+    final String note;
+    if (met) {
+      note = 'Goal met! Come back tomorrow to keep your streak.';
+    } else if (!progress.playedToday && streak > 0) {
+      note = 'Play a round today to keep your $streak-day streak.';
+    } else {
+      note = 'Earn ${ProgressController.dailyGoalXp} XP a day to build '
+          'the habit.';
+    }
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Row(
+          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          children: [
+            Row(
+              children: [
+                Icon(
+                  met ? Icons.check_circle_rounded : Icons.flag_rounded,
+                  size: 18,
+                  color: met ? AppTheme.correct : AppTheme.streakColor,
+                ),
+                const SizedBox(width: 6),
+                const Text('Daily goal',
+                    style: TextStyle(fontWeight: FontWeight.w700)),
+              ],
+            ),
+            Text(
+              '${progress.todayXp} / ${ProgressController.dailyGoalXp} XP',
+              style: TextStyle(color: AppTheme.muted(context), fontSize: 12.5),
+            ),
+          ],
+        ),
+        const SizedBox(height: 8),
+        ClipRRect(
+          borderRadius: BorderRadius.circular(10),
+          child: LinearProgressIndicator(
+            value: progress.dailyGoalProgress,
+            minHeight: 8,
+            backgroundColor: AppTheme.streakColor.withOpacity(0.15),
+            valueColor: AlwaysStoppedAnimation<Color>(
+                met ? AppTheme.correct : AppTheme.streakColor),
+            semanticsLabel: 'Daily goal',
+          ),
+        ),
+        const SizedBox(height: 6),
+        Text(
+          note,
+          style: TextStyle(color: AppTheme.muted(context), fontSize: 12.5),
         ),
       ],
     );
@@ -362,8 +465,8 @@ class _DailyReviewCard extends StatelessWidget {
                   ),
                   const Spacer(),
                   Container(
-                    padding: const EdgeInsets.symmetric(
-                        horizontal: 12, vertical: 6),
+                    padding:
+                        const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
                     decoration: BoxDecoration(
                       color: Colors.white.withOpacity(0.22),
                       borderRadius: BorderRadius.circular(20),
@@ -510,9 +613,7 @@ class _Chip extends StatelessWidget {
             ),
             child: Row(
               children: [
-                Icon(icon,
-                    size: 17,
-                    color: selected ? Colors.white : color),
+                Icon(icon, size: 17, color: selected ? Colors.white : color),
                 const SizedBox(width: 6),
                 Text(
                   label,
