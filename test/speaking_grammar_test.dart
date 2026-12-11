@@ -64,10 +64,21 @@ void main() {
   });
 
   group('More words', () {
-    test('the bank has at least 500 items, with the new speaking topics', () {
-      expect(WordBank.words.length, greaterThanOrEqualTo(500));
+    test('the bank has about 1,000 items, with the everyday topics', () {
+      expect(WordBank.words.length, greaterThanOrEqualTo(1000));
+      for (final t in [Topic.food, Topic.travel, Topic.work, Topic.health]) {
+        expect(WordBank.byTopic(t).length, greaterThanOrEqualTo(30),
+            reason: t.name);
+      }
       expect(WordBank.byTopic(Topic.everyday).length, greaterThanOrEqualTo(50));
       expect(WordBank.byTopic(Topic.phrases).length, greaterThanOrEqualTo(40));
+    });
+
+    test('every item has a unique word and id', () {
+      final words = WordBank.words.map((w) => w.word.toLowerCase()).toList();
+      expect(words.toSet().length, words.length);
+      final ids = WordBank.words.map((w) => w.id).toList();
+      expect(ids.toSet().length, ids.length);
     });
 
     test('every completed example starts with a capital letter', () {

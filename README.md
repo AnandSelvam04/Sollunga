@@ -41,10 +41,11 @@ sense.
 - **Spaced repetition (SM-2)** — a **Daily Review** brings back the words you
   find trickiest, right when you're about to forget them. Missed words re-enter
   the queue until you get them right; mastered words are spaced further out.
-- **502 items across 14 topics, each marked Beginner, Intermediate or
+- **1,013 items across 18 topics, each marked Beginner, Intermediate or
   Advanced** — two speaking sets (**Everyday Talk**: words people use every
   day, and **Spoken Phrases**: *no worries*, *it depends*, *I'm looking
-  forward to it*), everyday sets (Emotions, Describing People,
+  forward to it*), real-life sets (Food & Home, Travel, Work & Money,
+  Health & Body), everyday sets (Emotions, Describing People,
   Nature & Weather, Actions, Thinking & Learning, Time & Amount, Places &
   Things, People & Society) **plus advanced packs for serious learners**:
   Advanced (C1–C2) vocabulary, Idioms, Phrasal Verbs, and Collocations.
@@ -75,7 +76,7 @@ lib/
 ├── theme/app_theme.dart          # Light/dark ThemeData & colours
 ├── models/
 │   ├── word_entry.dart           # A vocabulary item (+ topic, id)
-│   ├── topic.dart                # The 14 topics + their styling
+│   ├── topic.dart                # The 18 topics + their styling
 │   ├── grammar_lesson.dart       # A grammar lesson and its questions
 │   ├── game_mode.dart            # The 6 modes, styling + unlock levels
 │   ├── question.dart             # A single rendered challenge
