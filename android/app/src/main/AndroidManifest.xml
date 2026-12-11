@@ -1,4 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Speaking practice listens to the learner through the microphone. -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
     <application
         android:label="sollunga"
         android:name="${applicationName}"
@@ -45,6 +47,11 @@
              Android 11+ (package visibility), so words can be read aloud. -->
         <intent>
             <action android:name="android.intent.action.TTS_SERVICE"/>
+        </intent>
+        <!-- Lets speech_to_text find the phone's speech recognition service
+             on Android 11+, for speaking practice. -->
+        <intent>
+            <action android:name="android.speech.RecognitionService"/>
         </intent>
     </queries>
 </manifest>

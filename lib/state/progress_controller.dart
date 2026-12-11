@@ -27,6 +27,7 @@ class ProgressController extends ChangeNotifier {
   static const _kTodayXp = 'today_xp';
   static const _kTodayXpDay = 'today_xp_day';
   static const _kBestPrefix = 'best_';
+  static const _kGrammarPrefix = 'grammar_best_';
 
   /// XP to earn each day to meet the daily goal (about one good round).
   static const int dailyGoalXp = 50;
@@ -39,6 +40,7 @@ class ProgressController extends ChangeNotifier {
   int _todayXp = 0;
   String? _todayXpDay;
   final Map<GameMode, int> _bestScores = {};
+  final Map<String, int> _grammarBest = {};
   bool _ready = false;
 
   bool get isReady => _ready;
@@ -124,6 +126,9 @@ class ProgressController extends ChangeNotifier {
 
   int bestScore(GameMode mode) => _bestScores[mode] ?? 0;
 
+  /// Best number of right answers in the grammar lesson with [lessonId].
+  int grammarBest(String lessonId) => _grammarBest[lessonId] ?? 0;
+
   Future<void> _load() async {
     _prefs ??= await SharedPreferences.getInstance();
     final p = _prefs!;
@@ -136,6 +141,12 @@ class ProgressController extends ChangeNotifier {
     _todayXpDay = p.getString(_kTodayXpDay);
     for (final mode in GameMode.values) {
       _bestScores[mode] = p.getInt('$_kBestPrefix${mode.name}') ?? 0;
+    }
+    for (final key in p.getKeys()) {
+      if (key.startsWith(_kGrammarPrefix)) {
+        _grammarBest[key.substring(_kGrammarPrefix.length)] =
+            p.getInt(key) ?? 0;
+      }
     }
     _ready = true;
     notifyListeners();
@@ -192,6 +203,21 @@ class ProgressController extends ChangeNotifier {
     return earned;
   }
 
+  /// Records a finished grammar practice round: keeps the lesson's best
+  /// score and gives XP like any other round. Returns the XP earned.
+  Future<int> recordGrammar(
+    String lessonId, {
+    required int correct,
+    required int total,
+  }) async {
+    _prefs ??= await SharedPreferences.getInstance();
+    if (correct > grammarBest(lessonId)) {
+      _grammarBest[lessonId] = correct;
+      await _prefs!.setInt('$_kGrammarPrefix$lessonId', correct);
+    }
+    return recordRound(correct: correct, total: total);
+  }
+
   Future<void> resetAll() async {
     _prefs ??= await SharedPreferences.getInstance();
     final p = _prefs!;
@@ -205,6 +231,10 @@ class ProgressController extends ChangeNotifier {
     for (final mode in GameMode.values) {
       _bestScores[mode] = 0;
       await p.remove('$_kBestPrefix${mode.name}');
+    }
+    _grammarBest.clear();
+    for (final key in p.getKeys().toList()) {
+      if (key.startsWith(_kGrammarPrefix)) await p.remove(key);
     }
     for (final key in [
       _kXp,

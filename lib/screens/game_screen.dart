@@ -930,7 +930,7 @@ class _LearnPanel extends StatelessWidget {
                         ),
                       ),
                       TextSpan(
-                        text: '  ${entry.kind.label}',
+                        text: '  ${entry.kind.label} · ${entry.levelLabel}',
                         style: TextStyle(color: muted, fontSize: 13),
                       ),
                     ],

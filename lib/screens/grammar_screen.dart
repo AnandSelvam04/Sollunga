@@ -1,0 +1,292 @@
+import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
+
+import '../data/grammar_lessons.dart';
+import '../models/game_mode.dart';
+import '../models/grammar_lesson.dart';
+import '../services/speaker.dart';
+import '../state/progress_controller.dart';
+import '../theme/app_theme.dart';
+import 'result_screen.dart';
+
+const List<Color> _grammarColors = [Color(0xFF3D8BFF), Color(0xFF6D5EF6)];
+
+/// The list of grammar lessons, from beginner to advanced.
+class GrammarScreen extends StatelessWidget {
+  const GrammarScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final progress = context.watch<ProgressController>();
+    return Scaffold(
+      appBar: AppBar(title: const Text('Grammar')),
+      body: ListView.separated(
+        padding: const EdgeInsets.fromLTRB(20, 8, 20, 28),
+        itemCount: GrammarLessons.all.length,
+        separatorBuilder: (_, __) => const SizedBox(height: 12),
+        itemBuilder: (context, i) {
+          final lesson = GrammarLessons.all[i];
+          final best = progress.grammarBest(lesson.id);
+          final total = lesson.questions.length;
+          return Material(
+            color: AppTheme.card(context),
+            borderRadius: BorderRadius.circular(18),
+            child: ListTile(
+              shape: RoundedRectangleBorder(
+                  borderRadius: BorderRadius.circular(18)),
+              contentPadding:
+                  const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
+              leading: CircleAvatar(
+                backgroundColor: _grammarColors.first.withOpacity(0.15),
+                child: Text('${i + 1}',
+                    style: TextStyle(
+                        color: _grammarColors.first,
+                        fontWeight: FontWeight.w800)),
+              ),
+              title: Text(lesson.title,
+                  style: const TextStyle(fontWeight: FontWeight.w700)),
+              subtitle: Text('${lesson.levelLabel} · ${lesson.summary}'),
+              trailing: best == 0
+                  ? const Icon(Icons.chevron_right_rounded)
+                  : Text('$best/$total',
+                      style: TextStyle(
+                          color: best == total
+                              ? AppTheme.correct
+                              : AppTheme.muted(context),
+                          fontWeight: FontWeight.w700)),
+              onTap: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(
+                  builder: (_) => GrammarLessonScreen(lesson: lesson),
+                ),
+              ),
+            ),
+          );
+        },
+      ),
+    );
+  }
+}
+
+/// One lesson: the rule and examples first, then a practice round.
+class GrammarLessonScreen extends StatefulWidget {
+  const GrammarLessonScreen({super.key, required this.lesson});
+
+  final GrammarLesson lesson;
+
+  @override
+  State<GrammarLessonScreen> createState() => _GrammarLessonScreenState();
+}
+
+class _GrammarLessonScreenState extends State<GrammarLessonScreen> {
+  bool _practising = false;
+  int _index = 0;
+  String? _chosen;
+  int _correct = 0;
+  late List<GrammarQuestion> _questions;
+
+  @override
+  void initState() {
+    super.initState();
+    _questions = List.of(widget.lesson.questions)..shuffle();
+  }
+
+  GrammarQuestion get _q => _questions[_index];
+
+  void _choose(String option) {
+    if (_chosen != null) return;
+    setState(() {
+      _chosen = option;
+      if (option == _q.answer) _correct++;
+    });
+  }
+
+  Future<void> _next() async {
+    if (_index < _questions.length - 1) {
+      setState(() {
+        _index++;
+        _chosen = null;
+      });
+      return;
+    }
+    final progress = context.read<ProgressController>();
+    final before = progress.unlockedModes;
+    final earned = await progress.recordGrammar(
+      widget.lesson.id,
+      correct: _correct,
+      total: _questions.length,
+    );
+    final unlocked = GameMode.values
+        .where((m) => progress.unlockedModes.contains(m) && !before.contains(m))
+        .toList();
+    if (!mounted) return;
+    Navigator.of(context).pushReplacement(
+      MaterialPageRoute<void>(
+        builder: (_) => ResultScreen(
+          title: widget.lesson.title,
+          colors: _grammarColors,
+          correct: _correct,
+          total: _questions.length,
+          earnedXp: earned,
+          newlyUnlocked: unlocked,
+          onPlayAgain: () => Navigator.of(context).pushReplacement(
+            MaterialPageRoute<void>(
+              builder: (_) => GrammarLessonScreen(lesson: widget.lesson),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: Text(widget.lesson.title)),
+      body: SafeArea(
+        child: _practising ? _practice(context) : _learn(context),
+      ),
+    );
+  }
+
+  Widget _learn(BuildContext context) {
+    final speaker = context.read<Speaker>();
+    final lesson = widget.lesson;
+    return ListView(
+      padding: const EdgeInsets.fromLTRB(20, 8, 20, 28),
+      children: [
+        Text('${lesson.levelLabel} · ${lesson.summary}',
+            style: TextStyle(color: AppTheme.muted(context))),
+        const SizedBox(height: 16),
+        for (final rule in lesson.rules)
+          Padding(
+            padding: const EdgeInsets.only(bottom: 10),
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Icon(Icons.check_rounded,
+                    size: 20, color: _grammarColors.first),
+                const SizedBox(width: 10),
+                Expanded(
+                    child: Text(rule, style: const TextStyle(fontSize: 15.5))),
+              ],
+            ),
+          ),
+        const SizedBox(height: 12),
+        Text('EXAMPLES',
+            style: TextStyle(
+                color: AppTheme.muted(context),
+                fontWeight: FontWeight.w700,
+                letterSpacing: 0.8,
+                fontSize: 12)),
+        const SizedBox(height: 6),
+        for (final example in lesson.examples)
+          Row(
+            children: [
+              Expanded(
+                child: Text(example,
+                    style: const TextStyle(
+                        fontStyle: FontStyle.italic, fontSize: 15)),
+              ),
+              IconButton(
+                tooltip: 'Listen to "$example"',
+                onPressed: () => speaker.speak(example),
+                icon: const Icon(Icons.volume_up_rounded),
+                color: _grammarColors.first,
+              ),
+            ],
+          ),
+        const SizedBox(height: 20),
+        FilledButton(
+          onPressed: () => setState(() => _practising = true),
+          child: Text('Practise (${lesson.questions.length} questions)'),
+        ),
+      ],
+    );
+  }
+
+  Widget _practice(BuildContext context) {
+    final q = _q;
+    final answered = _chosen != null;
+    return ListView(
+      padding: const EdgeInsets.fromLTRB(20, 8, 20, 28),
+      children: [
+        Text('Question ${_index + 1} of ${_questions.length}',
+            style: TextStyle(color: AppTheme.muted(context))),
+        const SizedBox(height: 14),
+        Text(answered ? q.completed : q.prompt,
+            style: const TextStyle(fontSize: 21, fontWeight: FontWeight.w700)),
+        const SizedBox(height: 18),
+        for (final option in q.options)
+          Padding(
+            padding: const EdgeInsets.only(bottom: 10),
+            child: _OptionTile(
+              label: option,
+              state: !answered
+                  ? _OptionState.idle
+                  : option == q.answer
+                      ? _OptionState.right
+                      : option == _chosen
+                          ? _OptionState.wrong
+                          : _OptionState.idle,
+              onTap: () => _choose(option),
+            ),
+          ),
+        if (answered) ...[
+          const SizedBox(height: 6),
+          Text(
+            '${_chosen == q.answer ? 'Correct!' : 'Not quite.'} ${q.why}',
+            key: const Key('grammar-why'),
+            style: const TextStyle(fontSize: 15),
+          ),
+          const SizedBox(height: 16),
+          FilledButton(
+            onPressed: _next,
+            child: Text(_index < _questions.length - 1 ? 'Next' : 'Finish'),
+          ),
+        ],
+      ],
+    );
+  }
+}
+
+enum _OptionState { idle, right, wrong }
+
+class _OptionTile extends StatelessWidget {
+  const _OptionTile({
+    required this.label,
+    required this.state,
+    required this.onTap,
+  });
+
+  final String label;
+  final _OptionState state;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final color = switch (state) {
+      _OptionState.right => AppTheme.correct,
+      _OptionState.wrong => AppTheme.wrong,
+      _OptionState.idle => AppTheme.divider(context),
+    };
+    return Material(
+      color: state == _OptionState.idle
+          ? AppTheme.card(context)
+          : color.withOpacity(0.14),
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(14),
+        side: BorderSide(color: color, width: 1.5),
+      ),
+      child: InkWell(
+        borderRadius: BorderRadius.circular(14),
+        onTap: onTap,
+        child: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
+          child: Text(label,
+              style:
+                  const TextStyle(fontSize: 16, fontWeight: FontWeight.w600)),
+        ),
+      ),
+    );
+  }
+}

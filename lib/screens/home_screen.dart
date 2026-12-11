@@ -12,6 +12,8 @@ import '../theme/app_theme.dart';
 import '../widgets/game_mode_card.dart';
 import '../widgets/stat_pill.dart';
 import 'game_screen.dart';
+import 'grammar_screen.dart';
+import 'speak_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -64,6 +66,30 @@ class _HomeScreenState extends State<HomeScreen> {
             _TopicChips(
               selected: _topic,
               onSelected: (t) => setState(() => _topic = t),
+            ),
+            const SizedBox(height: 24),
+            const _SectionTitle(title: 'Speak and learn'),
+            const SizedBox(height: 12),
+            _WideTile(
+              key: const Key('home-speak'),
+              icon: Icons.mic_rounded,
+              title: 'Speak It',
+              subtitle: _topic == null
+                  ? 'Say new words out loud and use them in your own sentences'
+                  : 'Speak with words from ${_topic!.title}',
+              colors: SpeakScreen.colors,
+              onTap: _launchSpeak,
+            ),
+            const SizedBox(height: 12),
+            _WideTile(
+              key: const Key('home-grammar'),
+              icon: Icons.menu_book_rounded,
+              title: 'Grammar',
+              subtitle: 'Short lessons with a practice round each',
+              colors: const [Color(0xFF3D8BFF), Color(0xFF6D5EF6)],
+              onTap: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(builder: (_) => const GrammarScreen()),
+              ),
             ),
             const SizedBox(height: 24),
             const _SectionTitle(title: 'Practice games'),
@@ -147,6 +173,26 @@ class _HomeScreenState extends State<HomeScreen> {
       colors: mode.gradient,
       build: build,
       scoringMode: mode,
+    );
+  }
+
+  void _launchSpeak() {
+    final srs = context.read<SrsController>();
+    final topic = _topic;
+    final maxDifficulty = topic != null
+        ? 3
+        : context.read<ProgressController>().unlockedDifficulty;
+    Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => SpeakScreen(
+          title: topic == null ? 'Speak It' : 'Speak It · ${topic.title}',
+          buildWords: () => srs.wordsForReview(
+            count: SpeakScreen.wordsPerRound,
+            maxDifficulty: maxDifficulty,
+            topic: topic,
+          ),
+        ),
+      ),
     );
   }
 
@@ -648,6 +694,68 @@ class _SectionTitle extends StatelessWidget {
           Text(trailing!,
               style: TextStyle(color: AppTheme.muted(context), fontSize: 12.5)),
       ],
+    );
+  }
+}
+
+class _WideTile extends StatelessWidget {
+  const _WideTile({
+    super.key,
+    required this.icon,
+    required this.title,
+    required this.subtitle,
+    required this.colors,
+    required this.onTap,
+  });
+
+  final IconData icon;
+  final String title;
+  final String subtitle;
+  final List<Color> colors;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    return Semantics(
+      button: true,
+      label: '$title. $subtitle',
+      excludeSemantics: true,
+      child: Material(
+        borderRadius: BorderRadius.circular(20),
+        clipBehavior: Clip.antiAlias,
+        child: Ink(
+          decoration: BoxDecoration(gradient: LinearGradient(colors: colors)),
+          child: InkWell(
+            onTap: onTap,
+            child: Padding(
+              padding: const EdgeInsets.all(16),
+              child: Row(
+                children: [
+                  Icon(icon, color: Colors.white, size: 32),
+                  const SizedBox(width: 14),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(title,
+                            style: const TextStyle(
+                                color: Colors.white,
+                                fontSize: 17,
+                                fontWeight: FontWeight.w800)),
+                        const SizedBox(height: 2),
+                        Text(subtitle,
+                            style: const TextStyle(
+                                color: Colors.white, fontSize: 13)),
+                      ],
+                    ),
+                  ),
+                  const Icon(Icons.chevron_right_rounded, color: Colors.white),
+                ],
+              ),
+            ),
+          ),
+        ),
+      ),
     );
   }
 }

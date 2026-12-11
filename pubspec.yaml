@@ -16,6 +16,9 @@ dependencies:
   # Pinned: 4.2.4+ needs Android Gradle Plugin 8.13 / Kotlin 2.2 / minSdk 24,
   # newer than this project's Android setup. 4.2.3 needs Kotlin 1.9.10.
   flutter_tts: 4.2.3
+  # On-device speech recognition for speaking practice. 7.4.0 is the newest
+  # release that still supports Flutter 3.24 (7.5 needs Flutter 3.44).
+  speech_to_text: 7.4.0
 
 dev_dependencies:
   flutter_test:

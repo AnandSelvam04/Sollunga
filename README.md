@@ -19,6 +19,16 @@ sense.
   | 🟥 **Fill the Blank** | Complete the sentence with the right word |
   | 🟦 **Spell It** | Listen to the word (normal or slow) and type it — a dictation |
   | 🟣 **Sentence Builder** | Arrange scrambled words into a correct sentence — trains you to *form* sentences, not just recognise words |
+- **Speak It: speaking practice** — for each word you first read its example
+  sentence aloud and get a score out of 100, with missed words shown in red.
+  Then you make up a sentence of your own that uses the word, so new words
+  become words you actually say. Uses the phone's speech recognition
+  ([speech_to_text](https://pub.dev/packages/speech_to_text)); other forms
+  count too (*made* a mistake, *looks* after).
+- **Grammar lessons** — 12 short lessons from beginner to advanced (present
+  simple, articles, in/on/at, comparatives, will and going to, present
+  perfect, if sentences and more), each with a plain explanation, examples
+  you can listen to, and a 6-question practice round with feedback.
 - **Hear every word** — tap the speaker to hear a word or its example
   sentence, read by the phone's own offline text-to-speech voice
   ([flutter_tts](https://pub.dev/packages/flutter_tts)). No network needed.
@@ -31,7 +41,10 @@ sense.
 - **Spaced repetition (SM-2)** — a **Daily Review** brings back the words you
   find trickiest, right when you're about to forget them. Missed words re-enter
   the queue until you get them right; mastered words are spaced further out.
-- **180 items across 12 topics** — everyday sets (Emotions, Describing People,
+- **502 items across 14 topics, each marked Beginner, Intermediate or
+  Advanced** — two speaking sets (**Everyday Talk**: words people use every
+  day, and **Spoken Phrases**: *no worries*, *it depends*, *I'm looking
+  forward to it*), everyday sets (Emotions, Describing People,
   Nature & Weather, Actions, Thinking & Learning, Time & Amount, Places &
   Things, People & Society) **plus advanced packs for serious learners**:
   Advanced (C1–C2) vocabulary, Idioms, Phrasal Verbs, and Collocations.
@@ -49,7 +62,9 @@ sense.
 - **Polished feel** — light **and** dark themes (follows the system), animated
   question transitions and progress bars, haptics + click sounds, a results
   medal, and confetti for good rounds.
-- **100% offline** — no accounts, no network, no ads.
+- **Offline first** — no accounts and no ads. Everything works offline
+  except speaking practice, which may use the phone's online speech service
+  if no offline English voice pack is installed.
 
 ## 🏗️ Project structure
 
@@ -60,27 +75,35 @@ lib/
 ├── theme/app_theme.dart          # Light/dark ThemeData & colours
 ├── models/
 │   ├── word_entry.dart           # A vocabulary item (+ topic, id)
-│   ├── topic.dart                # The 12 topics + their styling
+│   ├── topic.dart                # The 14 topics + their styling
+│   ├── grammar_lesson.dart       # A grammar lesson and its questions
 │   ├── game_mode.dart            # The 6 modes, styling + unlock levels
 │   ├── question.dart             # A single rendered challenge
 │   └── word_memory.dart          # Spaced-repetition state (SM-2)
 ├── data/
 │   ├── word_bank.dart            # Offline vocabulary by topic (easy → hard)
-│   └── question_generator.dart   # Builds single-mode & mixed review rounds
+│   ├── question_generator.dart   # Builds single-mode & mixed review rounds
+│   ├── grammar_lessons.dart      # The 12 grammar lessons
+│   └── speech_check.dart         # Scores reading aloud; checks own sentences
 ├── services/
-│   └── speaker.dart              # Offline text-to-speech (swappable in tests)
+│   ├── speaker.dart              # Offline text-to-speech (swappable in tests)
+│   └── listener.dart             # Speech recognition (swappable in tests)
 ├── state/
 │   ├── progress_controller.dart  # XP / level / day streak / daily goal
 │   └── srs_controller.dart       # Review scheduling & persistence
 ├── screens/
 │   ├── home_screen.dart          # Stats, Daily Review, topics, mode picker
 │   ├── game_screen.dart          # Gameplay for all modes
+│   ├── speak_screen.dart         # Speak It: read aloud, then your own sentence
+│   ├── grammar_screen.dart       # Grammar lesson list, lesson and practice
 │   └── result_screen.dart        # Score, XP, confetti
 └── widgets/                      # Reusable UI pieces
 test/
 ├── game_logic_test.dart          # Unit tests: word bank, generator, SRS, progress
-├── app_smoke_test.dart           # Widget tests: home, locks, rounds, audio
-└── fake_speaker.dart             # Records speech in tests instead of playing it
+├── speaking_grammar_test.dart    # Unit tests: speech scoring, words, grammar
+├── app_smoke_test.dart           # Widget tests: home, rounds, audio, speaking
+├── fake_speaker.dart             # Records speech in tests instead of playing it
+└── fake_listener.dart            # Pretends to hear speech in tests
 ```
 
 ## 🚀 Getting started
@@ -153,6 +176,8 @@ example becomes a fill-in-the-blank.
 - **confetti** for celebrations
 - **flutter_tts** for offline pronunciation (pinned to 4.2.3, the last release
   that fits this project's Android Gradle setup)
+- **speech_to_text** for speaking practice (pinned to 7.4.0, the last release
+  that supports Flutter 3.24)
 
 ## 📄 License
 

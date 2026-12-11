@@ -98,9 +98,14 @@ class QuestionGenerator {
 
   Question _synonymQuestion(WordEntry entry) {
     final correct = entry.synonyms[_random.nextInt(entry.synonyms.length)];
+    // Leave out any item that shares a meaning with this one (it lists this
+    // word or one of its synonyms), so no decoy is secretly also correct.
+    final own = {entry.word.toLowerCase(), ...entry.synonyms.map(_lower)};
     final otherWords = <String>[];
     for (final w in WordBank.words) {
       if (w.id == entry.id) continue;
+      final theirs = {w.word.toLowerCase(), ...w.synonyms.map(_lower)};
+      if (theirs.intersection(own).isNotEmpty) continue;
       otherWords.add(w.word);
       otherWords.addAll(w.synonyms);
     }
@@ -203,6 +208,8 @@ class QuestionGenerator {
       hint: 'Meaning: ${entry.meaning}',
     );
   }
+
+  static String _lower(String s) => s.toLowerCase();
 
   bool _listEquals(List<String> a, List<String> b) {
     if (a.length != b.length) return false;

@@ -4,17 +4,19 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:sollunga/app.dart';
 
+import 'fake_listener.dart';
 import 'fake_speaker.dart';
 
 Future<FakeSpeaker> _boot(WidgetTester tester,
-    {Map<String, Object> prefs = const {}}) async {
+    {Map<String, Object> prefs = const {}, FakeListener? listener}) async {
   SharedPreferences.setMockInitialValues(prefs);
   // A tall screen so the whole home page is built without scrolling.
   tester.view.physicalSize = const Size(800, 2400);
   tester.view.devicePixelRatio = 1;
   addTearDown(tester.view.reset);
   final speaker = FakeSpeaker();
-  await tester.pumpWidget(SollungaApp(speaker: speaker));
+  await tester.pumpWidget(
+      SollungaApp(speaker: speaker, listener: listener ?? FakeListener()));
   await tester.pumpAndSettle();
   return speaker;
 }
@@ -102,5 +104,69 @@ void main() {
     await tester.pump();
     expect(speaker.slow.last, isTrue);
     expect(speaker.spoken.last, speaker.spoken.first);
+  });
+
+  testWidgets('Speak It scores reading aloud and checks your own sentence',
+      (tester) async {
+    final listener = FakeListener();
+    await _boot(tester, listener: listener);
+    await tester.ensureVisible(find.byKey(const Key('home-speak')));
+    await tester.tap(find.byKey(const Key('home-speak')));
+    await tester.pumpAndSettle();
+
+    // Step 1: read the example sentence aloud, exactly.
+    final target =
+        tester.widget<Text>(find.byKey(const Key('speak-target'))).data!;
+    listener.reply = () => target;
+    await tester.tap(find.byKey(const Key('speak-mic')));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('Great reading'), findsOneWidget);
+
+    // Step 2: a sentence of your own that uses the word.
+    await tester.tap(find.byKey(const Key('speak-next')));
+    await tester.pumpAndSettle();
+    final word = tester.widget<Text>(find.byKey(const Key('speak-word'))).data!;
+    expect(find.text('NOW SAY YOUR OWN SENTENCE'), findsOneWidget);
+    listener.reply = () => 'today at home I said $word to my friend';
+    await tester.tap(find.byKey(const Key('speak-mic')));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('Well done'), findsOneWidget);
+
+    // Saying something without the word doesn't count.
+    await tester.tap(find.text('Try again'));
+    await tester.pumpAndSettle();
+    listener.reply = () => 'the weather is nice';
+    await tester.tap(find.byKey(const Key('speak-mic')));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('Try a full sentence'), findsOneWidget);
+  });
+
+  testWidgets('Speak It explains when the phone cannot listen', (tester) async {
+    await _boot(tester, listener: FakeListener(available: false));
+    await tester.ensureVisible(find.byKey(const Key('home-speak')));
+    await tester.tap(find.byKey(const Key('home-speak')));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('needs the microphone'), findsOneWidget);
+  });
+
+  testWidgets('a grammar lesson teaches, then practises with feedback',
+      (tester) async {
+    await _boot(tester);
+    await tester.ensureVisible(find.byKey(const Key('home-grammar')));
+    await tester.tap(find.byKey(const Key('home-grammar')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Present simple'));
+    await tester.pumpAndSettle();
+    expect(find.text('EXAMPLES'), findsOneWidget);
+
+    await tester.tap(find.textContaining('Practise'));
+    await tester.pumpAndSettle();
+    expect(find.text('Question 1 of 6'), findsOneWidget);
+    // Tap the first option; either way an explanation appears.
+    final option =
+        find.descendant(of: find.byType(InkWell), matching: find.byType(Text));
+    await tester.tap(option.first);
+    await tester.pumpAndSettle();
+    expect(find.byKey(const Key('grammar-why')), findsOneWidget);
   });
 }
