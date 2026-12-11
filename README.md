@@ -98,6 +98,10 @@ flutter build web       # Web
 flutter build ios       # iOS (on macOS)
 ```
 
+Android release builds are signed with your own upload key, so set one up
+first: see [docs/android-release-signing.md](docs/android-release-signing.md).
+Without a key, `flutter build apk` stops with a message saying what's missing.
+
 ### App icon & splash screen
 
 The launcher icon and native splash are generated from the source art in
