@@ -5,6 +5,58 @@ plugins {
     id "dev.flutter.flutter-gradle-plugin"
 }
 
+// ---------------------------------------------------------------------------
+// Release signing
+//
+// Release builds are signed with your own upload key. The key details are read
+// from android/key.properties (kept out of git), or from environment variables
+// when that file is missing a value (handy for CI):
+//
+//   key.properties   environment variable
+//   --------------   ------------------------------
+//   storeFile        SOLLUNGA_KEYSTORE_PATH
+//   storePassword    SOLLUNGA_KEYSTORE_PASSWORD
+//   keyAlias         SOLLUNGA_KEY_ALIAS
+//   keyPassword      SOLLUNGA_KEY_PASSWORD
+//
+// If no key is configured, release builds stop with a clear error instead of
+// quietly using the debug key. To test a release build on your own device
+// without a key, set SOLLUNGA_ALLOW_DEBUG_SIGNING=true. Never publish an app
+// signed that way.
+//
+// See docs/android-release-signing.md for how to create the key.
+// ---------------------------------------------------------------------------
+def keystoreProperties = new Properties()
+def keystorePropertiesFile = rootProject.file("key.properties")
+if (keystorePropertiesFile.exists()) {
+    keystorePropertiesFile.withReader("UTF-8") { reader ->
+        keystoreProperties.load(reader)
+    }
+}
+
+def signingValue = { String propertyName, String envName ->
+    def value = keystoreProperties.getProperty(propertyName) ?: System.getenv(envName)
+    return value?.trim() ? value.trim() : null
+}
+
+def releaseStoreFile = signingValue("storeFile", "SOLLUNGA_KEYSTORE_PATH")
+def releaseStorePassword = signingValue("storePassword", "SOLLUNGA_KEYSTORE_PASSWORD")
+def releaseKeyAlias = signingValue("keyAlias", "SOLLUNGA_KEY_ALIAS")
+def releaseKeyPassword = signingValue("keyPassword", "SOLLUNGA_KEY_PASSWORD")
+
+def missingSigningValues = [
+    "storeFile"    : releaseStoreFile,
+    "storePassword": releaseStorePassword,
+    "keyAlias"     : releaseKeyAlias,
+    "keyPassword"  : releaseKeyPassword,
+].findAll { name, value -> value == null }.keySet() as List
+
+def hasReleaseKey = missingSigningValues.isEmpty()
+def allowDebugSigning = (System.getenv("SOLLUNGA_ALLOW_DEBUG_SIGNING") ?: "").trim().toLowerCase() == "true"
+
+// Relative storeFile paths are resolved from the android/app folder.
+def releaseKeystoreMissing = hasReleaseKey && !file(releaseStoreFile).exists()
+
 android {
     namespace = "com.sollunga.sollunga"
     compileSdk = flutter.compileSdkVersion
@@ -30,12 +82,60 @@ android {
         versionName = flutter.versionName
     }
 
+    signingConfigs {
+        if (hasReleaseKey) {
+            release {
+                storeFile = file(releaseStoreFile)
+                storePassword = releaseStorePassword
+                keyAlias = releaseKeyAlias
+                keyPassword = releaseKeyPassword
+            }
+        }
+    }
+
     buildTypes {
         release {
-            // TODO: Add your own signing config for the release build.
-            // Signing with the debug keys for now, so `flutter run --release` works.
-            signingConfig = signingConfigs.debug
+            if (hasReleaseKey) {
+                signingConfig = signingConfigs.release
+            } else if (allowDebugSigning) {
+                logger.warn("WARNING: SOLLUNGA_ALLOW_DEBUG_SIGNING is set, so this release build " +
+                        "is signed with the DEBUG key. Do not publish it.")
+                signingConfig = signingConfigs.debug
+            }
+            // Otherwise no signing config is set, and the check below stops
+            // the release build with a clear message.
         }
+    }
+}
+
+// Stop release packaging early, with instructions, when no key is configured.
+// Debug and profile builds are not affected.
+gradle.taskGraph.whenReady { graph ->
+    def releasePackagingTasks = ["packageRelease", "packageReleaseBundle", "signReleaseBundle"]
+    def wantsRelease = graph.allTasks.any { task ->
+        task.project == project && releasePackagingTasks.contains(task.name)
+    }
+    if (!wantsRelease) {
+        return
+    }
+    if (releaseKeystoreMissing) {
+        throw new GradleException(
+            "Release signing: the keystore file '${releaseStoreFile}' was not found " +
+            "(looked at ${file(releaseStoreFile).absolutePath}).\n" +
+            "Check storeFile in android/key.properties or SOLLUNGA_KEYSTORE_PATH. " +
+            "Relative paths start from the android/app folder, so an absolute path is safest."
+        )
+    }
+    if (!hasReleaseKey && !allowDebugSigning) {
+        throw new GradleException(
+            "Release signing is not set up, so this release build was stopped " +
+            "instead of being signed with the debug key.\n" +
+            "Missing: ${missingSigningValues.join(', ')}.\n" +
+            "Create android/key.properties (see android/key.properties.example) or set the " +
+            "SOLLUNGA_* environment variables. Full steps: docs/android-release-signing.md\n" +
+            "To test a release build on your own device without a key, set " +
+            "SOLLUNGA_ALLOW_DEBUG_SIGNING=true (never publish that build)."
+        )
     }
 }
 
