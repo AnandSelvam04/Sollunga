@@ -69,16 +69,23 @@ class GrammarScreen extends StatelessWidget {
 
 /// One lesson: the rule and examples first, then a practice round.
 class GrammarLessonScreen extends StatefulWidget {
-  const GrammarLessonScreen({super.key, required this.lesson});
+  const GrammarLessonScreen({
+    super.key,
+    required this.lesson,
+    this.practiseNow = false,
+  });
 
   final GrammarLesson lesson;
+
+  /// Skip the rules and go straight to the questions, for mixed quizzes.
+  final bool practiseNow;
 
   @override
   State<GrammarLessonScreen> createState() => _GrammarLessonScreenState();
 }
 
 class _GrammarLessonScreenState extends State<GrammarLessonScreen> {
-  bool _practising = false;
+  late bool _practising = widget.practiseNow;
   int _index = 0;
   String? _chosen;
   int _correct = 0;
@@ -130,7 +137,8 @@ class _GrammarLessonScreenState extends State<GrammarLessonScreen> {
           newlyUnlocked: unlocked,
           onPlayAgain: () => Navigator.of(context).pushReplacement(
             MaterialPageRoute<void>(
-              builder: (_) => GrammarLessonScreen(lesson: widget.lesson),
+              builder: (_) => GrammarLessonScreen(
+                  lesson: widget.lesson, practiseNow: widget.practiseNow),
             ),
           ),
         ),

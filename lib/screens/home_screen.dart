@@ -17,6 +17,7 @@ import 'listen_screen.dart';
 import 'patterns_screen.dart';
 import 'quick_reply_screen.dart';
 import 'speak_screen.dart';
+import 'verbs_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -127,6 +128,17 @@ class _HomeScreenState extends State<HomeScreen> {
               colors: const [Color(0xFF3D8BFF), Color(0xFF6D5EF6)],
               onTap: () => Navigator.of(context).push(
                 MaterialPageRoute<void>(builder: (_) => const GrammarScreen()),
+              ),
+            ),
+            const SizedBox(height: 12),
+            _WideTile(
+              key: const Key('home-verbs'),
+              icon: Icons.swap_horiz_rounded,
+              title: 'Verbs',
+              subtitle: 'Is or was, have or had, has been, make or do',
+              colors: VerbsScreen.colors,
+              onTap: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(builder: (_) => const VerbsScreen()),
               ),
             ),
             const SizedBox(height: 24),

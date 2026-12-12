@@ -308,4 +308,38 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.textContaining("Time's up"), findsOneWidget);
   });
+
+  testWidgets('verb lessons open, with a chart and a mixed quiz',
+      (tester) async {
+    final speaker = await _boot(tester);
+    await tester.ensureVisible(find.byKey(const Key('home-verbs')));
+    await tester.tap(find.byKey(const Key('home-verbs')));
+    await tester.pumpAndSettle();
+    expect(find.text('Am, is, are, was, were'), findsOneWidget);
+
+    await tester.tap(find.byKey(const Key('verbs-chart')));
+    await tester.pumpAndSettle();
+    expect(
+        find.text('Present perfect continuous'.toUpperCase()), findsOneWidget);
+    await tester.tap(find.byTooltip('Listen').first);
+    await tester.pump();
+    expect(speaker.spoken.last, 'She is a nurse.');
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.byKey(const Key('verbs-quiz')));
+    await tester.pumpAndSettle();
+    expect(find.text('Question 1 of 10'), findsOneWidget);
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+
+    final item = find.byKey(const Key('verb-item-verb-has-been-have-been'));
+    await tester.ensureVisible(item);
+    await tester.tap(item);
+    await tester.pumpAndSettle();
+    expect(find.text('EXAMPLES'), findsOneWidget);
+    await tester.tap(find.textContaining('Practise'));
+    await tester.pumpAndSettle();
+    expect(find.text('Question 1 of 6'), findsOneWidget);
+  });
 }

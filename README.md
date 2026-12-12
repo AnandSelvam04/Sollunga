@@ -41,6 +41,16 @@ sense.
   at the doctor, a job interview, a team meeting) read aloud in two voices.
   Answer questions about what you heard, then type lines from what you hear;
   missed words are shown in red.
+- **Verbs: which one to use** — 25 lessons with a 6-question practice
+  round each, in three groups. Helping verbs: *am, is, are, was, were*,
+  *have, has, had*, *has been, have been*, *had been, had done*, *there is,
+  there were*. Which tense: the big picture, *I work* or *I'm working*,
+  *I went* or *I have gone*, *did you go* not *did you went*, *go, went,
+  gone*, *-ing* or *to*. Verbs people mix up: *make* or *do*, *say* or
+  *tell*, *see, look* or *watch*, *bring* or *take*, *borrow* or *lend*,
+  *remember* or *remind* and more. A verb chart shows every form of *be* and
+  *have* and all the tenses side by side, and a mixed quiz draws 10
+  questions from every lesson.
 - **Grammar lessons** — 12 short lessons from beginner to advanced (present
   simple, articles, in/on/at, comparatives, will and going to, present
   perfect, if sentences and more), each with a plain explanation, examples
@@ -107,6 +117,7 @@ lib/
 │   ├── sentence_patterns.dart    # The 32 sentence patterns
 │   ├── quick_replies.dart        # The 39 quick-reply prompts
 │   ├── reply_check.dart          # Checks pattern sentences and quick replies
+│   ├── verb_lessons.dart         # The 25 verb lessons
 │   └── speech_check.dart         # Scores reading aloud; checks own sentences
 ├── services/
 │   ├── speaker.dart              # Offline text-to-speech (swappable in tests)
@@ -122,6 +133,7 @@ lib/
 │   ├── listen_screen.dart        # Listen: conversation list, questions, typing
 │   ├── patterns_screen.dart      # Sentence patterns: learn, hear, say your own
 │   ├── quick_reply_screen.dart   # Quick replies: hear it, answer before the timer
+│   ├── verbs_screen.dart         # Verbs: lessons, verb chart and mixed quiz
 │   └── result_screen.dart        # Score, XP, confetti
 └── widgets/                      # Reusable UI pieces
 test/
