@@ -169,4 +169,56 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.byKey(const Key('grammar-why')), findsOneWidget);
   });
+
+  testWidgets('listening plays a conversation, asks questions, checks typing',
+      (tester) async {
+    final speaker = await _boot(tester);
+    await tester.ensureVisible(find.byKey(const Key('home-listen')));
+    await tester.tap(find.byKey(const Key('home-listen')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const Key('listen-item-tea-shop')));
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.byKey(const Key('listen-play')));
+    await tester.pump();
+    expect(speaker.conversations.single.first,
+        'Good morning! What would you like?');
+
+    expect(find.textContaining('Not too sweet'), findsNothing);
+    await tester.tap(find.byKey(const Key('listen-show')));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('Not too sweet', findRichText: true),
+        findsOneWidget);
+
+    await tester.tap(find.byKey(const Key('listen-start')));
+    await tester.pumpAndSettle();
+    for (final answer in ['Tea', 'Not too sweet', 'Thirty rupees']) {
+      await _tapText(tester, answer);
+      expect(find.text('Correct!'), findsOneWidget);
+      await tester.tap(find.byKey(const Key('listen-next')));
+      await tester.pumpAndSettle();
+    }
+
+    // First line to type is read aloud straight away.
+    expect(speaker.spoken.last, 'One cup of tea, please. Not too sweet.');
+    await tester.enterText(find.byKey(const Key('listen-input')),
+        'one cup of tea please not too sweet');
+    await tester.tap(find.byKey(const Key('listen-check')));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('Well done'), findsOneWidget);
+    await tester.tap(find.byKey(const Key('listen-type-next')));
+    await tester.pumpAndSettle();
+
+    await tester.enterText(
+        find.byKey(const Key('listen-input')), 'That is 13 rupees');
+    await tester.tap(find.byKey(const Key('listen-check')));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('Good try'), findsOneWidget);
+    expect(find.byKey(const Key('listen-answer')), findsOneWidget);
+    await tester.tap(find.byKey(const Key('listen-type-next')));
+    await tester.pumpAndSettle();
+
+    final prefs = await SharedPreferences.getInstance();
+    expect(prefs.getInt('listen_best_tea-shop'), 4);
+  });
 }

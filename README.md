@@ -25,6 +25,10 @@ sense.
   become words you actually say. Uses the phone's speech recognition
   ([speech_to_text](https://pub.dev/packages/speech_to_text)); other forms
   count too (*made* a mistake, *looks* after).
+- **Listen: everyday conversations** — 20 short dialogues (at the tea shop,
+  at the doctor, a job interview, a team meeting) read aloud in two voices.
+  Answer questions about what you heard, then type lines from what you hear;
+  missed words are shown in red.
 - **Grammar lessons** — 12 short lessons from beginner to advanced (present
   simple, articles, in/on/at, comparatives, will and going to, present
   perfect, if sentences and more), each with a plain explanation, examples
@@ -78,6 +82,7 @@ lib/
 │   ├── word_entry.dart           # A vocabulary item (+ topic, id)
 │   ├── topic.dart                # The 18 topics + their styling
 │   ├── grammar_lesson.dart       # A grammar lesson and its questions
+│   ├── dialogue.dart             # A conversation, its questions and lines to type
 │   ├── game_mode.dart            # The 6 modes, styling + unlock levels
 │   ├── question.dart             # A single rendered challenge
 │   └── word_memory.dart          # Spaced-repetition state (SM-2)
@@ -85,6 +90,8 @@ lib/
 │   ├── word_bank.dart            # Offline vocabulary by topic (easy → hard)
 │   ├── question_generator.dart   # Builds single-mode & mixed review rounds
 │   ├── grammar_lessons.dart      # The 12 grammar lessons
+│   ├── dialogues.dart            # The 20 listening conversations
+│   ├── listen_check.dart         # Checks typed lines, numbers as digits or words
 │   └── speech_check.dart         # Scores reading aloud; checks own sentences
 ├── services/
 │   ├── speaker.dart              # Offline text-to-speech (swappable in tests)
@@ -97,11 +104,13 @@ lib/
 │   ├── game_screen.dart          # Gameplay for all modes
 │   ├── speak_screen.dart         # Speak It: read aloud, then your own sentence
 │   ├── grammar_screen.dart       # Grammar lesson list, lesson and practice
+│   ├── listen_screen.dart        # Listen: conversation list, questions, typing
 │   └── result_screen.dart        # Score, XP, confetti
 └── widgets/                      # Reusable UI pieces
 test/
 ├── game_logic_test.dart          # Unit tests: word bank, generator, SRS, progress
 ├── speaking_grammar_test.dart    # Unit tests: speech scoring, words, grammar
+├── listening_test.dart          # Unit tests: conversations and typing check
 ├── app_smoke_test.dart           # Widget tests: home, rounds, audio, speaking
 ├── fake_speaker.dart             # Records speech in tests instead of playing it
 └── fake_listener.dart            # Pretends to hear speech in tests

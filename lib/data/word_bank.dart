@@ -1576,7 +1576,11 @@ class WordBank {
     WordEntry(
       word: 'long time no see',
       meaning: 'it\'s been a long time since we met',
-      synonyms: ['it\'s been ages', 'good to see you again', 'haven\'t seen you in ages'],
+      synonyms: [
+        'it\'s been ages',
+        'good to see you again',
+        'haven\'t seen you in ages'
+      ],
       example: '___! How have you been?',
       topic: Topic.phrases,
       kind: WordKind.phrase,
@@ -1585,7 +1589,11 @@ class WordBank {
     WordEntry(
       word: 'how was your day',
       meaning: 'a friendly question about someone\'s day',
-      synonyms: ['how did your day go', 'how did today go', 'did you have a good day'],
+      synonyms: [
+        'how did your day go',
+        'how did today go',
+        'did you have a good day'
+      ],
       example: 'You look happy. ___?',
       topic: Topic.phrases,
       kind: WordKind.phrase,
@@ -1711,7 +1719,11 @@ class WordBank {
     WordEntry(
       word: 'what time is it',
       meaning: 'asking the time',
-      synonyms: ['do you have the time', 'what\'s the time', 'what time do you make it'],
+      synonyms: [
+        'do you have the time',
+        'what\'s the time',
+        'what time do you make it'
+      ],
       example: 'Excuse me, ___?',
       topic: Topic.phrases,
       kind: WordKind.phrase,
@@ -2044,7 +2056,11 @@ class WordBank {
     WordEntry(
       word: 'it\'s on the tip of my tongue',
       meaning: 'I almost remember it',
-      synonyms: ['I almost have it', 'I can\'t quite remember', 'it\'ll come to me'],
+      synonyms: [
+        'I almost have it',
+        'I can\'t quite remember',
+        'it\'ll come to me'
+      ],
       example: 'His name is... ___!',
       topic: Topic.phrases,
       kind: WordKind.phrase,
@@ -2293,7 +2309,8 @@ class WordBank {
     ),
     WordEntry(
       word: 'rent',
-      meaning: 'money you pay regularly to live in a house that someone else owns',
+      meaning:
+          'money you pay regularly to live in a house that someone else owns',
       synonyms: ['lease', 'hire charge', 'payment'],
       example: 'The ___ for our flat goes up every year.',
       topic: Topic.food,
@@ -2574,7 +2591,8 @@ class WordBank {
     ),
     WordEntry(
       word: 'platform',
-      meaning: 'the raised area next to the railway track where you get on a train',
+      meaning:
+          'the raised area next to the railway track where you get on a train',
       synonyms: ['track', 'stand', 'bay'],
       example: 'The train to Delhi leaves from ___ four.',
       topic: Topic.travel,
@@ -6986,7 +7004,11 @@ class WordBank {
     WordEntry(
       word: 'better late than never',
       meaning: 'it\'s better to do something late than not at all',
-      synonyms: ['late is better than never', 'at least you did it', 'good that it happened'],
+      synonyms: [
+        'late is better than never',
+        'at least you did it',
+        'good that it happened'
+      ],
       example: 'You finally finished the course? ___!',
       topic: Topic.idioms,
       kind: WordKind.idiom,
@@ -7121,7 +7143,11 @@ class WordBank {
     WordEntry(
       word: 'in the same boat',
       meaning: 'in the same difficult situation',
-      synonyms: ['in the same situation', 'facing the same problem', 'in it together'],
+      synonyms: [
+        'in the same situation',
+        'facing the same problem',
+        'in it together'
+      ],
       example: 'Don\'t worry, we\'re all ___.',
       topic: Topic.idioms,
       kind: WordKind.idiom,
@@ -7175,7 +7201,11 @@ class WordBank {
     WordEntry(
       word: 'a storm in a teacup',
       meaning: 'a lot of anger about something unimportant',
-      synonyms: ['a fuss over nothing', 'much ado about nothing', 'overreaction'],
+      synonyms: [
+        'a fuss over nothing',
+        'much ado about nothing',
+        'overreaction'
+      ],
       example: 'Their argument was just ___.',
       topic: Topic.idioms,
       kind: WordKind.idiom,
@@ -8530,7 +8560,8 @@ class WordBank {
       word: 'take for granted',
       meaning: 'not value something because it\'s always there',
       synonyms: [],
-      example: 'Things we ___ for granted, like clean water, are rare in some places.',
+      example:
+          'Things we ___ for granted, like clean water, are rare in some places.',
       topic: Topic.collocations,
       kind: WordKind.collocation,
       difficulty: 3,

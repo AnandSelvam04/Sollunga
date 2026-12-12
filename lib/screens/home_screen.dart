@@ -13,6 +13,7 @@ import '../widgets/game_mode_card.dart';
 import '../widgets/stat_pill.dart';
 import 'game_screen.dart';
 import 'grammar_screen.dart';
+import 'listen_screen.dart';
 import 'speak_screen.dart';
 
 class HomeScreen extends StatefulWidget {
@@ -68,7 +69,7 @@ class _HomeScreenState extends State<HomeScreen> {
               onSelected: (t) => setState(() => _topic = t),
             ),
             const SizedBox(height: 24),
-            const _SectionTitle(title: 'Speak and learn'),
+            const _SectionTitle(title: 'Speak, listen and learn'),
             const SizedBox(height: 12),
             _WideTile(
               key: const Key('home-speak'),
@@ -79,6 +80,17 @@ class _HomeScreenState extends State<HomeScreen> {
                   : 'Speak with words from ${_topic!.title}',
               colors: SpeakScreen.colors,
               onTap: _launchSpeak,
+            ),
+            const SizedBox(height: 12),
+            _WideTile(
+              key: const Key('home-listen'),
+              icon: Icons.headphones_rounded,
+              title: 'Listen',
+              subtitle: 'Everyday conversations: hear, answer and type',
+              colors: ListenScreen.colors,
+              onTap: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(builder: (_) => const ListenScreen()),
+              ),
             ),
             const SizedBox(height: 12),
             _WideTile(

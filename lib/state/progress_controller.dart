@@ -28,6 +28,7 @@ class ProgressController extends ChangeNotifier {
   static const _kTodayXpDay = 'today_xp_day';
   static const _kBestPrefix = 'best_';
   static const _kGrammarPrefix = 'grammar_best_';
+  static const _kListenPrefix = 'listen_best_';
 
   /// XP to earn each day to meet the daily goal (about one good round).
   static const int dailyGoalXp = 50;
@@ -41,6 +42,7 @@ class ProgressController extends ChangeNotifier {
   String? _todayXpDay;
   final Map<GameMode, int> _bestScores = {};
   final Map<String, int> _grammarBest = {};
+  final Map<String, int> _listenBest = {};
   bool _ready = false;
 
   bool get isReady => _ready;
@@ -129,6 +131,9 @@ class ProgressController extends ChangeNotifier {
   /// Best number of right answers in the grammar lesson with [lessonId].
   int grammarBest(String lessonId) => _grammarBest[lessonId] ?? 0;
 
+  /// Best number of right answers in the conversation with [dialogueId].
+  int listenBest(String dialogueId) => _listenBest[dialogueId] ?? 0;
+
   Future<void> _load() async {
     _prefs ??= await SharedPreferences.getInstance();
     final p = _prefs!;
@@ -146,6 +151,8 @@ class ProgressController extends ChangeNotifier {
       if (key.startsWith(_kGrammarPrefix)) {
         _grammarBest[key.substring(_kGrammarPrefix.length)] =
             p.getInt(key) ?? 0;
+      } else if (key.startsWith(_kListenPrefix)) {
+        _listenBest[key.substring(_kListenPrefix.length)] = p.getInt(key) ?? 0;
       }
     }
     _ready = true;
@@ -218,6 +225,21 @@ class ProgressController extends ChangeNotifier {
     return recordRound(correct: correct, total: total);
   }
 
+  /// Records a finished listening practice: keeps the conversation's best
+  /// score and gives XP like any other round. Returns the XP earned.
+  Future<int> recordListening(
+    String dialogueId, {
+    required int correct,
+    required int total,
+  }) async {
+    _prefs ??= await SharedPreferences.getInstance();
+    if (correct > listenBest(dialogueId)) {
+      _listenBest[dialogueId] = correct;
+      await _prefs!.setInt('$_kListenPrefix$dialogueId', correct);
+    }
+    return recordRound(correct: correct, total: total);
+  }
+
   Future<void> resetAll() async {
     _prefs ??= await SharedPreferences.getInstance();
     final p = _prefs!;
@@ -233,8 +255,11 @@ class ProgressController extends ChangeNotifier {
       await p.remove('$_kBestPrefix${mode.name}');
     }
     _grammarBest.clear();
+    _listenBest.clear();
     for (final key in p.getKeys().toList()) {
-      if (key.startsWith(_kGrammarPrefix)) await p.remove(key);
+      if (key.startsWith(_kGrammarPrefix) || key.startsWith(_kListenPrefix)) {
+        await p.remove(key);
+      }
     }
     for (final key in [
       _kXp,

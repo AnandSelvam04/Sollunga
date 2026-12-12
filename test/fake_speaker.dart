@@ -11,6 +11,18 @@ class FakeSpeaker implements Speaker {
     this.slow.add(slow);
   }
 
+  /// Each conversation that was played, as its list of lines.
+  final List<List<String>> conversations = [];
+
+  @override
+  Future<void> speakConversation(
+    List<String> lines, {
+    List<int> speakerOf = const [],
+    bool slow = false,
+  }) async {
+    conversations.add(lines);
+  }
+
   @override
   Future<void> stop() async {}
 }

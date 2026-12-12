@@ -10,6 +10,15 @@ abstract class Speaker {
   /// Speaks [text]. Never throws: speech is a nice-to-have, not a crash.
   Future<void> speak(String text, {bool slow = false});
 
+  /// Reads a conversation aloud, one line after another, giving each
+  /// speaker a slightly different voice. [speakerOf] gives the index of the
+  /// person saying each line. Calling [stop] ends it early.
+  Future<void> speakConversation(
+    List<String> lines, {
+    List<int> speakerOf = const [],
+    bool slow = false,
+  });
+
   Future<void> stop();
 }
 
@@ -20,6 +29,13 @@ class DeviceSpeaker implements Speaker {
 
   FlutterTts? _tts;
   bool _configured = false;
+
+  /// Goes up on every [stop] or new [speak], so a conversation that is
+  /// playing knows to stop.
+  int _generation = 0;
+
+  /// Voice pitches for the people in a conversation.
+  static const List<double> voicePitches = [1.0, 1.35, 0.8];
 
   static const double normalRate = 0.45;
   static const double slowRate = 0.25;
@@ -43,9 +59,11 @@ class DeviceSpeaker implements Speaker {
   Future<void> speak(String text, {bool slow = false}) async {
     final clean = text.replaceAll('___', '').trim();
     if (clean.isEmpty) return;
+    _generation++;
     try {
       final tts = await _engine();
       await tts.stop();
+      await tts.setPitch(1.0);
       await tts.setSpeechRate(slow ? slowRate : normalRate);
       await tts.speak(clean);
     } catch (e) {
@@ -54,7 +72,40 @@ class DeviceSpeaker implements Speaker {
   }
 
   @override
+  Future<void> speakConversation(
+    List<String> lines, {
+    List<int> speakerOf = const [],
+    bool slow = false,
+  }) async {
+    final generation = ++_generation;
+    FlutterTts? tts;
+    try {
+      tts = await _engine();
+      await tts.stop();
+      await tts.setSpeechRate(slow ? slowRate : normalRate);
+      await tts.awaitSpeakCompletion(true);
+      for (var i = 0; i < lines.length; i++) {
+        if (generation != _generation) break;
+        final who = i < speakerOf.length ? speakerOf[i] : i % 2;
+        await tts.setPitch(voicePitches[who % voicePitches.length]);
+        await tts.speak(lines[i]);
+        await Future<void>.delayed(const Duration(milliseconds: 350));
+      }
+    } catch (e) {
+      debugPrint('Text-to-speech failed: $e');
+    } finally {
+      try {
+        await tts?.awaitSpeakCompletion(false);
+        await tts?.setPitch(1.0);
+      } catch (_) {
+        // Leave the engine as it is.
+      }
+    }
+  }
+
+  @override
   Future<void> stop() async {
+    _generation++;
     try {
       await _tts?.stop();
     } catch (_) {
