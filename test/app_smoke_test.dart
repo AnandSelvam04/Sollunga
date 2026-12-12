@@ -221,4 +221,91 @@ void main() {
     final prefs = await SharedPreferences.getInstance();
     expect(prefs.getInt('listen_best_tea-shop'), 4);
   });
+
+  testWidgets('a sentence pattern teaches, then checks your own sentences',
+      (tester) async {
+    final listener = FakeListener();
+    final speaker = await _boot(tester, listener: listener);
+    await tester.ensureVisible(find.byKey(const Key('home-patterns')));
+    await tester.tap(find.byKey(const Key('home-patterns')));
+    await tester.pumpAndSettle();
+
+    final item = find.byKey(const Key('pattern-item-planning-to'));
+    await tester.ensureVisible(item);
+    await tester.tap(item);
+    await tester.pumpAndSettle();
+    expect(find.text('EXAMPLES'), findsOneWidget);
+    await tester.tap(find.byKey(const Key('pattern-example-0')));
+    await tester.pump();
+    expect(speaker.spoken.last, contains('planning to'));
+
+    await tester.tap(find.byKey(const Key('pattern-start')));
+    await tester.pumpAndSettle();
+
+    // Without the pattern it doesn't count.
+    listener.reply = () => 'I will go to the beach on Sunday';
+    await tester.tap(find.byKey(const Key('pattern-mic')));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('Try a full sentence'), findsOneWidget);
+    await tester.tap(find.text('Try again'));
+    await tester.pumpAndSettle();
+
+    listener.reply = () => "I'm planning to go to the beach on Sunday";
+    for (var i = 0; i < 3; i++) {
+      await tester.tap(find.byKey(const Key('pattern-mic')));
+      await tester.pumpAndSettle();
+      expect(find.textContaining('Well done'), findsOneWidget);
+      await tester.ensureVisible(find.byKey(const Key('pattern-next')));
+      await tester.tap(find.byKey(const Key('pattern-next')));
+      await tester.pumpAndSettle();
+    }
+    final prefs = await SharedPreferences.getInstance();
+    expect(prefs.getInt('pattern_best_planning-to'), 3);
+  });
+
+  testWidgets('quick replies play a line and time your answer', (tester) async {
+    final listener = FakeListener();
+    final speaker = await _boot(tester, listener: listener);
+    await tester.ensureVisible(find.byKey(const Key('home-quick')));
+    await tester.tap(find.byKey(const Key('home-quick')));
+    await tester.pumpAndSettle();
+
+    // A one-word answer is quick but not full.
+    listener.reply = () => 'Yes';
+    await tester.tap(find.byKey(const Key('quick-play')));
+    await tester.pumpAndSettle();
+    expect(speaker.conversations, hasLength(1));
+    expect(find.byKey(const Key('quick-say')), findsOneWidget);
+    expect(find.textContaining('full answer'), findsOneWidget);
+    expect(find.byKey(const Key('quick-answer-0')), findsOneWidget);
+
+    await tester.tap(find.byKey(const Key('quick-retry')));
+    await tester.pumpAndSettle();
+    listener.reply = () => 'Yes I am free after seven';
+    for (var i = 0; i < 6; i++) {
+      await tester.tap(find.byKey(const Key('quick-play')));
+      await tester.pumpAndSettle();
+      expect(find.textContaining('Well done'), findsOneWidget);
+      await tester.ensureVisible(find.byKey(const Key('quick-next')));
+      await tester.tap(find.byKey(const Key('quick-next')));
+      await tester.pumpAndSettle();
+    }
+    expect(find.textContaining('6'), findsWidgets);
+  });
+
+  testWidgets('quick replies say when time runs out', (tester) async {
+    final listener = FakeListener(finishes: false);
+    await _boot(tester, listener: listener);
+    await tester.ensureVisible(find.byKey(const Key('home-quick')));
+    await tester.tap(find.byKey(const Key('home-quick')));
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.byKey(const Key('quick-play')));
+    await tester.pump();
+    await tester.pump();
+    expect(find.textContaining('Answer now'), findsOneWidget);
+    await tester.pump(const Duration(seconds: 9));
+    await tester.pumpAndSettle();
+    expect(find.textContaining("Time's up"), findsOneWidget);
+  });
 }

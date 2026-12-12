@@ -25,6 +25,18 @@ sense.
   become words you actually say. Uses the phone's speech recognition
   ([speech_to_text](https://pub.dev/packages/speech_to_text)); other forms
   count too (*made* a mistake, *looks* after).
+- **Sentence patterns: stop translating word by word** — 32 ready-made
+  sentence starts in 7 groups (plans, asking politely, opinions, feelings,
+  explaining, past experiences, suggestions), like *I'm planning to…*,
+  *Do you mind if I…?* and *I'm not sure whether…*. Each has when to use it
+  and examples to hear, then three situations you answer out loud with your
+  own sentence using the pattern. A mixed round practises six at once.
+- **Quick replies: answer without thinking in your mother tongue** — the app
+  says something everyday (*Are you free tonight?*, *Can I help you?*,
+  *Tell me about yourself.*) and you start answering out loud within 8
+  seconds, with a full answer of at least three words. Then you see and hear
+  three good ways to answer. 39 prompts from friends, shops, work and
+  interviews.
 - **Listen: everyday conversations** — 20 short dialogues (at the tea shop,
   at the doctor, a job interview, a team meeting) read aloud in two voices.
   Answer questions about what you heard, then type lines from what you hear;
@@ -92,6 +104,9 @@ lib/
 │   ├── grammar_lessons.dart      # The 12 grammar lessons
 │   ├── dialogues.dart            # The 20 listening conversations
 │   ├── listen_check.dart         # Checks typed lines, numbers as digits or words
+│   ├── sentence_patterns.dart    # The 32 sentence patterns
+│   ├── quick_replies.dart        # The 39 quick-reply prompts
+│   ├── reply_check.dart          # Checks pattern sentences and quick replies
 │   └── speech_check.dart         # Scores reading aloud; checks own sentences
 ├── services/
 │   ├── speaker.dart              # Offline text-to-speech (swappable in tests)
@@ -105,6 +120,8 @@ lib/
 │   ├── speak_screen.dart         # Speak It: read aloud, then your own sentence
 │   ├── grammar_screen.dart       # Grammar lesson list, lesson and practice
 │   ├── listen_screen.dart        # Listen: conversation list, questions, typing
+│   ├── patterns_screen.dart      # Sentence patterns: learn, hear, say your own
+│   ├── quick_reply_screen.dart   # Quick replies: hear it, answer before the timer
 │   └── result_screen.dart        # Score, XP, confetti
 └── widgets/                      # Reusable UI pieces
 test/

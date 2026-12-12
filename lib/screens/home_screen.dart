@@ -14,6 +14,8 @@ import '../widgets/stat_pill.dart';
 import 'game_screen.dart';
 import 'grammar_screen.dart';
 import 'listen_screen.dart';
+import 'patterns_screen.dart';
+import 'quick_reply_screen.dart';
 import 'speak_screen.dart';
 
 class HomeScreen extends StatefulWidget {
@@ -80,6 +82,30 @@ class _HomeScreenState extends State<HomeScreen> {
                   : 'Speak with words from ${_topic!.title}',
               colors: SpeakScreen.colors,
               onTap: _launchSpeak,
+            ),
+            const SizedBox(height: 12),
+            _WideTile(
+              key: const Key('home-patterns'),
+              icon: Icons.format_quote_rounded,
+              title: 'Sentence patterns',
+              subtitle:
+                  'Ready-made sentence starts to build your own sentences',
+              colors: PatternsScreen.colors,
+              onTap: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(builder: (_) => const PatternsScreen()),
+              ),
+            ),
+            const SizedBox(height: 12),
+            _WideTile(
+              key: const Key('home-quick'),
+              icon: Icons.bolt_rounded,
+              title: 'Quick replies',
+              subtitle: 'Answer out loud in a few seconds, without translating',
+              colors: QuickReplyScreen.colors,
+              onTap: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(
+                    builder: (_) => const QuickReplyScreen()),
+              ),
             ),
             const SizedBox(height: 12),
             _WideTile(
