@@ -41,3 +41,15 @@ jobs:
           name: sollunga-apk
           path: build/app/outputs/flutter-apk/app-release.apk
           retention-days: 30
+
+      # A smaller APK for phones with 64-bit ARM chips (arm64-v8a), which
+      # is nearly every Android phone from the last few years.
+      - name: Build arm64-v8a APK
+        run: flutter build apk --release --split-per-abi --target-platform android-arm64
+
+      - name: Upload arm64-v8a APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: sollunga-arm64-v8a-apk
+          path: build/app/outputs/flutter-apk/app-arm64-v8a-release.apk
+          retention-days: 30
