@@ -3,8 +3,10 @@ import 'dart:math';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:sollunga/data/grammar_lessons.dart';
+import 'package:sollunga/data/linking_lessons.dart';
 import 'package:sollunga/data/mistake_lessons.dart';
 import 'package:sollunga/data/verb_lessons.dart';
+import 'package:sollunga/screens/linking_screen.dart';
 import 'package:sollunga/screens/mistakes_screen.dart';
 import 'package:sollunga/screens/verbs_screen.dart';
 
@@ -21,7 +23,11 @@ void main() {
 
   test('every verb lesson is well formed', () {
     final ids = <String>{for (final l in GrammarLessons.all) l.id};
-    for (final l in [...VerbLessons.all, ...MistakeLessons.all]) {
+    for (final l in [
+      ...VerbLessons.all,
+      ...MistakeLessons.all,
+      ...LinkingLessons.all,
+    ]) {
       expect(ids.add(l.id), isTrue, reason: 'duplicate id ${l.id}');
       expect(l.rules.length, greaterThanOrEqualTo(3));
       expect(l.examples.length, greaterThanOrEqualTo(3));
@@ -54,5 +60,20 @@ void main() {
     expect(shown.length, MistakeLessons.all.length);
     expect(MistakesScreen.mixedQuiz(Random(2)).questions,
         hasLength(MistakesScreen.quizSize));
+  });
+
+  test('connecting-word lessons are all shown, in groups', () {
+    expect(LinkingLessons.all.length, greaterThanOrEqualTo(12));
+    final titles =
+        LinkingLessons.all.map((l) => l.title).join(' ').toLowerCase();
+    for (final word in ['although', 'since', 'unless', 'however']) {
+      expect(titles, contains(word));
+    }
+    final shown = [
+      for (final s in LinkingScreen.sections()) ...s.lessons.map((l) => l.id),
+    ];
+    expect(shown.toSet(), LinkingLessons.all.map((l) => l.id).toSet());
+    expect(shown.length, LinkingLessons.all.length);
+    expect(LinkingScreen.mixedQuiz().questions.length, LinkingScreen.quizSize);
   });
 }

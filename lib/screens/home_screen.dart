@@ -13,6 +13,7 @@ import '../widgets/game_mode_card.dart';
 import '../widgets/stat_pill.dart';
 import 'game_screen.dart';
 import 'grammar_screen.dart';
+import 'linking_screen.dart';
 import 'listen_screen.dart';
 import 'mistakes_screen.dart';
 import 'patterns_screen.dart';
@@ -151,6 +152,17 @@ class _HomeScreenState extends State<HomeScreen> {
               colors: MistakesScreen.colors,
               onTap: () => Navigator.of(context).push(
                 MaterialPageRoute<void>(builder: (_) => const MistakesScreen()),
+              ),
+            ),
+            const SizedBox(height: 12),
+            _WideTile(
+              key: const Key('home-linking'),
+              icon: Icons.link_rounded,
+              title: 'Connecting words',
+              subtitle: 'Because, although, unless, however and more',
+              colors: LinkingScreen.colors,
+              onTap: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(builder: (_) => const LinkingScreen()),
               ),
             ),
             const SizedBox(height: 24),

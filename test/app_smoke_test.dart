@@ -379,4 +379,22 @@ void main() {
     expect(find.text('Common mistakes'), findsNothing);
     expect(find.text('Question 6 of 6'), findsNothing);
   });
+
+  testWidgets('connecting words open a lesson and a quiz', (tester) async {
+    await _boot(tester);
+    await tester.ensureVisible(find.byKey(const Key('home-linking')));
+    await tester.tap(find.byKey(const Key('home-linking')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const Key('linking-quiz')));
+    await tester.pumpAndSettle();
+    expect(find.text('Question 1 of 10'), findsOneWidget);
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+
+    final item = find.byKey(const Key('lesson-item-link-although-though'));
+    await tester.ensureVisible(item);
+    await tester.tap(item);
+    await tester.pumpAndSettle();
+    expect(find.text('EXAMPLES'), findsOneWidget);
+  });
 }

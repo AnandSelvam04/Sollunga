@@ -102,13 +102,20 @@ class QuestionGenerator {
     // word or one of its synonyms), so no decoy is secretly also correct.
     final own = {entry.word.toLowerCase(), ...entry.synonyms.map(_lower)};
     final otherWords = <String>[];
+    // Words of items that share a meaning with this one. Another item may
+    // still list one of them as its own synonym, so they are left out too.
+    final blocked = <String>{...own};
     for (final w in WordBank.words) {
       if (w.id == entry.id) continue;
       final theirs = {w.word.toLowerCase(), ...w.synonyms.map(_lower)};
-      if (theirs.intersection(own).isNotEmpty) continue;
+      if (theirs.intersection(own).isNotEmpty) {
+        blocked.addAll(theirs);
+        continue;
+      }
       otherWords.add(w.word);
       otherWords.addAll(w.synonyms);
     }
+    otherWords.removeWhere((x) => blocked.contains(x.toLowerCase()));
     final decoys = _pickDistinct(
       source: otherWords,
       exclude: {correct, entry.word, ...entry.synonyms},
