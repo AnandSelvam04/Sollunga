@@ -5,6 +5,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:sollunga/app.dart';
 
 import 'fake_listener.dart';
+import 'fake_reminders.dart';
 import 'fake_speaker.dart';
 
 Future<FakeSpeaker> _boot(WidgetTester tester,
@@ -15,8 +16,10 @@ Future<FakeSpeaker> _boot(WidgetTester tester,
   tester.view.devicePixelRatio = 1;
   addTearDown(tester.view.reset);
   final speaker = FakeSpeaker();
-  await tester.pumpWidget(
-      SollungaApp(speaker: speaker, listener: listener ?? FakeListener()));
+  await tester.pumpWidget(SollungaApp(
+      speaker: speaker,
+      listener: listener ?? FakeListener(),
+      reminders: FakeReminders()));
   await tester.pumpAndSettle();
   return speaker;
 }
@@ -447,5 +450,35 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.byKey(const Key('tamil-hint')), findsOneWidget);
     expect(find.textContaining('திட்டமிட்டுள்ளேன்'), findsOneWidget);
+  });
+
+  testWidgets("today's plan shows progress and the reminder", (tester) async {
+    await _boot(tester);
+    expect(find.text("Today's plan"), findsOneWidget);
+    expect(find.text('0/4'), findsOneWidget);
+
+    await tester.tap(find.byKey(const Key('home-plan')));
+    await tester.pumpAndSettle();
+    expect(find.text('0 of 4 done'), findsOneWidget);
+    expect(find.byKey(const Key('plan-step-lesson')), findsOneWidget);
+    expect(find.byKey(const Key('plan-step-reply')), findsOneWidget);
+
+    // Open the sound, come back, and it counts as done.
+    await tester.tap(find.byKey(const Key('plan-step-sound')));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const Key('sound-listen')), findsWidgets);
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    expect(find.text('1 of 4 done'), findsOneWidget);
+
+    // Turn the daily reminder on.
+    await tester.ensureVisible(find.byKey(const Key('reminder-switch')));
+    await tester.tap(find.byKey(const Key('reminder-switch')));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('Reminder set for'), findsOneWidget);
+
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    expect(find.text('1/4'), findsOneWidget);
   });
 }

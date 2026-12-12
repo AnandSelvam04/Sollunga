@@ -1,7 +1,7 @@
 name: sollunga
 description: "Sollunga — a fun, fast-paced gaming app to learn English vocabulary, spelling, synonyms and grammar."
 publish_to: "none"
-version: 1.0.0+1
+version: 1.1.0+2
 
 environment:
   sdk: ">=3.3.0 <4.0.0"
@@ -20,6 +20,8 @@ dependencies:
   # release whose Android build works with Flutter 3.24 (7.2+ reads
   # flutter.compileSdkVersion in its Gradle file, which 3.24 does not provide).
   speech_to_text: 7.1.0
+  flutter_local_notifications: ^17.2.4
+  timezone: ^0.9.4
 
 dev_dependencies:
   flutter_test:
