@@ -2,11 +2,13 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 import '../data/grammar_lessons.dart';
+import '../data/tamil.dart';
 import '../models/game_mode.dart';
 import '../models/grammar_lesson.dart';
 import '../services/speaker.dart';
 import '../state/progress_controller.dart';
 import '../theme/app_theme.dart';
+import '../widgets/tamil_hint.dart';
 import 'result_screen.dart';
 
 const List<Color> _grammarColors = [Color(0xFF3D8BFF), Color(0xFF6D5EF6)];
@@ -179,6 +181,7 @@ class _GrammarLessonScreenState extends State<GrammarLessonScreen> {
               ],
             ),
           ),
+        TamilHint(Tamil.lesson(lesson.id), fontSize: 14.5),
         const SizedBox(height: 12),
         Text('EXAMPLES',
             style: TextStyle(

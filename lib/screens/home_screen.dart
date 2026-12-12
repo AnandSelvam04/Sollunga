@@ -18,6 +18,7 @@ import 'listen_screen.dart';
 import 'mistakes_screen.dart';
 import 'patterns_screen.dart';
 import 'quick_reply_screen.dart';
+import 'sounds_screen.dart';
 import 'speak_screen.dart';
 import 'verbs_screen.dart';
 
@@ -163,6 +164,17 @@ class _HomeScreenState extends State<HomeScreen> {
               colors: LinkingScreen.colors,
               onTap: () => Navigator.of(context).push(
                 MaterialPageRoute<void>(builder: (_) => const LinkingScreen()),
+              ),
+            ),
+            const SizedBox(height: 12),
+            _WideTile(
+              key: const Key('home-sounds'),
+              icon: Icons.graphic_eq_rounded,
+              title: 'Sounds',
+              subtitle: 'V and W, Z, TH, F and word stress',
+              colors: SoundsScreen.colors,
+              onTap: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(builder: (_) => const SoundsScreen()),
               ),
             ),
             const SizedBox(height: 24),

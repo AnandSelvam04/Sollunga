@@ -59,6 +59,13 @@ sense.
   ways to ask. A mixed quiz draws 10 questions from every lesson.
 - **Connecting words** — 13 lessons on joining ideas with and, because,
   since, although, though, however, unless and more, with a mixed quiz.
+- **Sounds** — 12 lessons on the English sounds Tamil speakers find hardest:
+  v and w, f and p, z, both th sounds, s and sh, ship and sheep, man and men,
+  school (not ischool), -ed endings, word stress and silent letters. Hear
+  word pairs side by side, pick the word you heard, then say it and the
+  phone checks it heard the right word.
+- **Tamil meanings** — every word, lesson and sentence pattern has a short
+  Tamil meaning, shown after you answer and on each lesson.
 - **Grammar lessons** — 12 short lessons from beginner to advanced (present
   simple, articles, in/on/at, comparatives, will and going to, present
   perfect, if sentences and more), each with a plain explanation, examples
@@ -127,6 +134,8 @@ lib/
 │   ├── reply_check.dart          # Checks pattern sentences and quick replies
 │   ├── verb_lessons.dart         # The 25 verb lessons
 │   ├── linking_lessons.dart      # The 13 connecting-word lessons
+│   ├── sound_lessons.dart        # The 12 sound lessons
+│   ├── tamil.dart                # Tamil meanings for words and lessons
 │   ├── mistake_lessons.dart      # The 14 common-mistake lessons
 │   └── speech_check.dart         # Scores reading aloud; checks own sentences
 ├── services/
@@ -145,6 +154,7 @@ lib/
 │   ├── quick_reply_screen.dart   # Quick replies: hear it, answer before the timer
 │   ├── verbs_screen.dart         # Verbs: lessons, verb chart and mixed quiz
 │   ├── linking_screen.dart       # Connecting words: lessons and mixed quiz
+│   ├── sounds_screen.dart        # Sounds: hear pairs, listening test, say it
 │   ├── mistakes_screen.dart      # Common mistakes: lessons and mixed quiz
 │   └── result_screen.dart        # Score, XP, confetti
 └── widgets/                      # Reusable UI pieces

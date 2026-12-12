@@ -85,6 +85,8 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.byIcon(Icons.record_voice_over_rounded), findsOneWidget);
+    // The word's Tamil meaning is shown too.
+    expect(find.byKey(const Key('tamil-hint')), findsOneWidget);
     await tester.tap(find.byIcon(Icons.record_voice_over_rounded));
     await tester.pump();
     // The example sentence is spoken with its blank filled in.
@@ -396,5 +398,54 @@ void main() {
     await tester.tap(item);
     await tester.pumpAndSettle();
     expect(find.text('EXAMPLES'), findsOneWidget);
+  });
+
+  testWidgets('sounds: hear the difference, pick the word, say it',
+      (tester) async {
+    final listener = FakeListener();
+    final speaker = await _boot(tester, listener: listener);
+    await tester.ensureVisible(find.byKey(const Key('home-sounds')));
+    await tester.tap(find.byKey(const Key('home-sounds')));
+    await tester.pumpAndSettle();
+
+    final item = find.byKey(const Key('sound-item-sound-th-t'));
+    await tester.ensureVisible(item);
+    await tester.tap(item);
+    await tester.pumpAndSettle();
+    expect(find.byKey(const Key('tamil-hint')), findsOneWidget);
+
+    await tester.ensureVisible(find.byKey(const Key('sound-listen')));
+    await tester.tap(find.byKey(const Key('sound-listen')));
+    await tester.pumpAndSettle();
+    expect(find.text('Which one did you hear?'), findsOneWidget);
+    expect(speaker.spoken, isNotEmpty);
+    // Pick the word the phone said.
+    await tester.tap(find.text(speaker.spoken.last).last);
+    await tester.pumpAndSettle();
+    expect(find.textContaining('Correct!'), findsOneWidget);
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+
+    await tester.ensureVisible(find.byKey(const Key('sound-say')));
+    await tester.tap(find.byKey(const Key('sound-say')));
+    await tester.pumpAndSettle();
+    final word = tester.widget<Text>(find.byKey(const Key('sound-word'))).data!;
+    listener.reply = () => word;
+    await tester.tap(find.byKey(const Key('sound-mic')));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('Well done'), findsOneWidget);
+  });
+
+  testWidgets('patterns and lessons show their Tamil meaning', (tester) async {
+    await _boot(tester);
+    await tester.ensureVisible(find.byKey(const Key('home-patterns')));
+    await tester.tap(find.byKey(const Key('home-patterns')));
+    await tester.pumpAndSettle();
+    final item = find.byKey(const Key('pattern-item-planning-to'));
+    await tester.ensureVisible(item);
+    await tester.tap(item);
+    await tester.pumpAndSettle();
+    expect(find.byKey(const Key('tamil-hint')), findsOneWidget);
+    expect(find.textContaining('திட்டமிட்டுள்ளேன்'), findsOneWidget);
   });
 }

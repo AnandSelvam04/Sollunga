@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 
+import '../data/tamil.dart';
 import '../models/game_mode.dart';
 import '../models/question.dart';
 import '../models/word_entry.dart';
@@ -9,6 +10,7 @@ import '../services/speaker.dart';
 import '../state/progress_controller.dart';
 import '../state/srs_controller.dart';
 import '../theme/app_theme.dart';
+import '../widgets/tamil_hint.dart';
 import 'result_screen.dart';
 
 /// Produces a fresh list of questions each time it is called, so replaying a
@@ -949,6 +951,7 @@ class _LearnPanel extends StatelessWidget {
             padding: const EdgeInsets.only(right: 10),
             child: Text(entry.meaning, style: const TextStyle(fontSize: 14.5)),
           ),
+          TamilHint(Tamil.word(entry.word)),
           const SizedBox(height: 8),
           Row(
             crossAxisAlignment: CrossAxisAlignment.start,

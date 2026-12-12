@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 import '../data/speech_check.dart';
+import '../data/tamil.dart';
 import '../models/game_mode.dart';
 import '../models/word_entry.dart';
 import '../services/listener.dart';
@@ -9,6 +10,7 @@ import '../services/speaker.dart';
 import '../state/progress_controller.dart';
 import '../state/srs_controller.dart';
 import '../theme/app_theme.dart';
+import '../widgets/tamil_hint.dart';
 import 'result_screen.dart';
 
 /// Builds the words for one speaking round.
@@ -390,6 +392,7 @@ class _WordCard extends StatelessWidget {
               style: TextStyle(color: AppTheme.muted(context), fontSize: 12.5)),
           const SizedBox(height: 6),
           Text(entry.meaning, style: const TextStyle(fontSize: 15)),
+          TamilHint(Tamil.word(entry.word)),
         ],
       ),
     );

@@ -5,6 +5,7 @@ import 'package:provider/provider.dart';
 
 import '../data/reply_check.dart';
 import '../data/sentence_patterns.dart';
+import '../data/tamil.dart';
 import '../models/game_mode.dart';
 import '../models/sentence_pattern.dart';
 import '../services/listener.dart';
@@ -12,6 +13,7 @@ import '../services/speaker.dart';
 import '../state/progress_controller.dart';
 import '../theme/app_theme.dart';
 import '../widgets/mic_button.dart';
+import '../widgets/tamil_hint.dart';
 import 'result_screen.dart';
 
 /// One thing to say in pattern practice: a situation and the pattern to
@@ -230,6 +232,7 @@ class _PatternCard extends StatelessWidget {
               style: TextStyle(color: AppTheme.muted(context), fontSize: 12.5)),
           const SizedBox(height: 8),
           Text(pattern.use, style: const TextStyle(fontSize: 15)),
+          TamilHint(Tamil.lesson(pattern.id)),
         ],
       ),
     );
