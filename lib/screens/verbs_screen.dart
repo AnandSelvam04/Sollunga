@@ -6,8 +6,8 @@ import 'package:provider/provider.dart';
 import '../data/verb_lessons.dart';
 import '../models/grammar_lesson.dart';
 import '../services/speaker.dart';
-import '../state/progress_controller.dart';
 import '../theme/app_theme.dart';
+import '../widgets/lesson_book.dart';
 import 'grammar_screen.dart';
 
 /// Verb lessons: helping verbs (is, was, have, has been…), which tense to
@@ -21,134 +21,44 @@ class VerbsScreen extends StatelessWidget {
   static const int quizSize = 10;
 
   /// A quiz of [quizSize] questions drawn from all the verb lessons.
-  static GrammarLesson mixedQuiz([Random? random]) {
-    final rnd = random ?? Random();
-    final pool = [
-      for (final l in VerbLessons.all) ...l.questions,
-    ]..shuffle(rnd);
-    return GrammarLesson(
-      id: 'verb-mixed-quiz',
-      title: 'Mixed verb quiz',
-      level: 2,
-      summary: 'Questions from every verb lesson',
-      rules: const [],
-      examples: const [],
-      questions: pool.take(quizSize).toList(),
-    );
-  }
+  static GrammarLesson mixedQuiz([Random? random]) => LessonBook.quiz(
+        id: 'verb-mixed-quiz',
+        title: 'Mixed verb quiz',
+        lessons: VerbLessons.all,
+        size: quizSize,
+        random: random,
+      );
 
   @override
   Widget build(BuildContext context) {
-    final progress = context.watch<ProgressController>();
-    final muted = AppTheme.muted(context);
-
-    Widget header(String text) => Padding(
-          padding: const EdgeInsets.only(top: 22, bottom: 8),
-          child: Text(text.toUpperCase(),
-              style: TextStyle(
-                  color: muted,
-                  fontWeight: FontWeight.w700,
-                  letterSpacing: 0.8,
-                  fontSize: 12)),
-        );
-
-    Widget lessonTile(GrammarLesson lesson) {
-      final best = progress.grammarBest(lesson.id);
-      final total = lesson.questions.length;
-      return Padding(
-        padding: const EdgeInsets.only(bottom: 8),
-        child: Material(
-          color: AppTheme.card(context),
-          borderRadius: BorderRadius.circular(16),
-          child: ListTile(
-            key: Key('verb-item-${lesson.id}'),
-            shape:
-                RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
-            title: Text(lesson.title,
-                style: const TextStyle(fontWeight: FontWeight.w700)),
-            subtitle: Text('${lesson.levelLabel} · ${lesson.summary}'),
-            trailing: best == 0
-                ? const Icon(Icons.chevron_right_rounded)
-                : Text('$best/$total',
-                    style: TextStyle(
-                        color: best == total ? AppTheme.correct : muted,
-                        fontWeight: FontWeight.w700)),
-            onTap: () => Navigator.of(context).push(
-              MaterialPageRoute<void>(
-                builder: (_) => GrammarLessonScreen(lesson: lesson),
-              ),
-            ),
-          ),
+    return LessonBook(
+      title: 'Verbs',
+      intro: 'Is or was? Have or had? Make or do? Learn which verb fits, '
+          'then practise.',
+      colors: colors,
+      extras: [
+        LessonBookAction(
+          key: const Key('verbs-chart'),
+          icon: Icons.table_chart_rounded,
+          title: 'Verb chart',
+          subtitle: 'Every form of be and have, and all the tenses',
+          builder: (_) => const VerbChartScreen(),
         ),
-      );
-    }
-
-    Widget actionTile({
-      required Key key,
-      required IconData icon,
-      required String title,
-      required String subtitle,
-      required VoidCallback onTap,
-    }) =>
-        Padding(
-          padding: const EdgeInsets.only(bottom: 8),
-          child: Material(
-            color: colors.first.withOpacity(0.12),
-            borderRadius: BorderRadius.circular(16),
-            child: ListTile(
-              key: key,
-              shape: RoundedRectangleBorder(
-                  borderRadius: BorderRadius.circular(16)),
-              leading: Icon(icon, color: colors.first),
-              title: Text(title,
-                  style: const TextStyle(fontWeight: FontWeight.w700)),
-              subtitle: Text(subtitle),
-              trailing: const Icon(Icons.chevron_right_rounded),
-              onTap: onTap,
-            ),
-          ),
-        );
-
-    return Scaffold(
-      appBar: AppBar(title: const Text('Verbs')),
-      body: ListView(
-        padding: const EdgeInsets.fromLTRB(20, 8, 20, 28),
-        children: [
-          Text(
-            'Is or was? Have or had? Make or do? Learn which verb fits, '
-            'then practise.',
-            style: TextStyle(color: muted),
-          ),
-          const SizedBox(height: 14),
-          actionTile(
-            key: const Key('verbs-chart'),
-            icon: Icons.table_chart_rounded,
-            title: 'Verb chart',
-            subtitle: 'Every form of be and have, and all the tenses',
-            onTap: () => Navigator.of(context).push(
-              MaterialPageRoute<void>(builder: (_) => const VerbChartScreen()),
-            ),
-          ),
-          actionTile(
-            key: const Key('verbs-quiz'),
-            icon: Icons.shuffle_rounded,
-            title: 'Mixed verb quiz',
-            subtitle: '$quizSize questions from every verb lesson',
-            onTap: () => Navigator.of(context).push(
-              MaterialPageRoute<void>(
-                builder: (_) => GrammarLessonScreen(
-                    lesson: VerbsScreen.mixedQuiz(), practiseNow: true),
-              ),
-            ),
-          ),
-          header('Helping verbs: is, was, have, been'),
-          for (final l in VerbLessons.helpers) lessonTile(l),
-          header('Which tense?'),
-          for (final l in VerbLessons.tenses) lessonTile(l),
-          header('Verbs people mix up'),
-          for (final l in VerbLessons.pairs) lessonTile(l),
-        ],
-      ),
+        LessonBookAction(
+          key: const Key('verbs-quiz'),
+          icon: Icons.shuffle_rounded,
+          title: 'Mixed verb quiz',
+          subtitle: '$quizSize questions from every verb lesson',
+          builder: (_) => GrammarLessonScreen(
+              lesson: VerbsScreen.mixedQuiz(), practiseNow: true),
+        ),
+      ],
+      sections: const [
+        LessonBookSection(
+            'Helping verbs: is, was, have, been', VerbLessons.helpers),
+        LessonBookSection('Which tense?', VerbLessons.tenses),
+        LessonBookSection('Verbs people mix up', VerbLessons.pairs),
+      ],
     );
   }
 }

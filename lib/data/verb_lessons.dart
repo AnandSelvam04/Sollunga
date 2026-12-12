@@ -602,7 +602,7 @@ class VerbLessons {
           why: "After can, use the base verb.",
         ),
         GrammarQuestion(
-          prompt: "I ___ to office by train every day.",
+          prompt: "I ___ to work by train every day.",
           options: ["am go", "go", "am going"],
           answer: "go",
           why: "A habit uses the simple verb with no am.",

@@ -51,6 +51,12 @@ sense.
   *remember* or *remind* and more. A verb chart shows every form of *be* and
   *have* and all the tenses side by side, and a mixed quiz draws 10
   questions from every lesson.
+- **Common mistakes** — 14 lessons on the small mistakes learners make
+  most, each with what to say instead and a 6-question round: *discuss
+  about*, *return back*, *today morning*, *I am having a car*,
+  *informations*, *Where you are going?*, *Myself Arun*, *more better*,
+  *he don't*, *I am boring*, *married with*, *on next Monday*, and polite
+  ways to ask. A mixed quiz draws 10 questions from every lesson.
 - **Grammar lessons** — 12 short lessons from beginner to advanced (present
   simple, articles, in/on/at, comparatives, will and going to, present
   perfect, if sentences and more), each with a plain explanation, examples
@@ -118,6 +124,7 @@ lib/
 │   ├── quick_replies.dart        # The 39 quick-reply prompts
 │   ├── reply_check.dart          # Checks pattern sentences and quick replies
 │   ├── verb_lessons.dart         # The 25 verb lessons
+│   ├── mistake_lessons.dart      # The 14 common-mistake lessons
 │   └── speech_check.dart         # Scores reading aloud; checks own sentences
 ├── services/
 │   ├── speaker.dart              # Offline text-to-speech (swappable in tests)
@@ -134,6 +141,7 @@ lib/
 │   ├── patterns_screen.dart      # Sentence patterns: learn, hear, say your own
 │   ├── quick_reply_screen.dart   # Quick replies: hear it, answer before the timer
 │   ├── verbs_screen.dart         # Verbs: lessons, verb chart and mixed quiz
+│   ├── mistakes_screen.dart      # Common mistakes: lessons and mixed quiz
 │   └── result_screen.dart        # Score, XP, confetti
 └── widgets/                      # Reusable UI pieces
 test/

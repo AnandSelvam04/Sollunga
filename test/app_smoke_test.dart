@@ -333,7 +333,7 @@ void main() {
     await tester.pageBack();
     await tester.pumpAndSettle();
 
-    final item = find.byKey(const Key('verb-item-verb-has-been-have-been'));
+    final item = find.byKey(const Key('lesson-item-verb-has-been-have-been'));
     await tester.ensureVisible(item);
     await tester.tap(item);
     await tester.pumpAndSettle();
@@ -341,5 +341,42 @@ void main() {
     await tester.tap(find.textContaining('Practise'));
     await tester.pumpAndSettle();
     expect(find.text('Question 1 of 6'), findsOneWidget);
+  });
+
+  testWidgets('common mistakes open a lesson and a mixed quiz', (tester) async {
+    await _boot(tester);
+    await tester.ensureVisible(find.byKey(const Key('home-mistakes')));
+    await tester.tap(find.byKey(const Key('home-mistakes')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const Key('mistakes-quiz')));
+    await tester.pumpAndSettle();
+    expect(find.text('Question 1 of 10'), findsOneWidget);
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+
+    final item = find.byKey(const Key('lesson-item-mistake-extra-words'));
+    await tester.ensureVisible(item);
+    await tester.tap(item);
+    await tester.pumpAndSettle();
+    expect(find.textContaining('discuss about'), findsOneWidget);
+    await tester.tap(find.textContaining('Practise'));
+    await tester.pumpAndSettle();
+    // Answer every question with its right option and finish the round.
+    for (var i = 0; i < 6; i++) {
+      final question = tester
+          .widgetList<Text>(find.byType(Text))
+          .map((t) => t.data ?? '')
+          .firstWhere((t) => t.startsWith('Question '));
+      expect(question, 'Question ${i + 1} of 6');
+      await tester.tap(find
+          .descendant(of: find.byType(InkWell), matching: find.byType(Text))
+          .first);
+      await tester.pumpAndSettle();
+      expect(find.byKey(const Key('grammar-why')), findsOneWidget);
+      await tester.tap(find.text(i < 5 ? 'Next' : 'Finish'));
+      await tester.pumpAndSettle();
+    }
+    expect(find.text('Common mistakes'), findsNothing);
+    expect(find.text('Question 6 of 6'), findsNothing);
   });
 }

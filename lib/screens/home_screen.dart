@@ -14,6 +14,7 @@ import '../widgets/stat_pill.dart';
 import 'game_screen.dart';
 import 'grammar_screen.dart';
 import 'listen_screen.dart';
+import 'mistakes_screen.dart';
 import 'patterns_screen.dart';
 import 'quick_reply_screen.dart';
 import 'speak_screen.dart';
@@ -139,6 +140,17 @@ class _HomeScreenState extends State<HomeScreen> {
               colors: VerbsScreen.colors,
               onTap: () => Navigator.of(context).push(
                 MaterialPageRoute<void>(builder: (_) => const VerbsScreen()),
+              ),
+            ),
+            const SizedBox(height: 12),
+            _WideTile(
+              key: const Key('home-mistakes'),
+              icon: Icons.spellcheck_rounded,
+              title: 'Common mistakes',
+              subtitle: 'Discuss about, return back, I am having: say it right',
+              colors: MistakesScreen.colors,
+              onTap: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(builder: (_) => const MistakesScreen()),
               ),
             ),
             const SizedBox(height: 24),
