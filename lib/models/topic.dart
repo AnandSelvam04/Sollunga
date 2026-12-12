@@ -4,6 +4,8 @@ import 'package:flutter/material.dart';
 enum Topic {
   everyday,
   phrases,
+  daily,
+  situations,
   food,
   travel,
   work,
@@ -29,6 +31,10 @@ extension TopicInfo on Topic {
         return 'Everyday Talk';
       case Topic.phrases:
         return 'Spoken Phrases';
+      case Topic.daily:
+        return 'Daily Life';
+      case Topic.situations:
+        return 'Real-life Talk';
       case Topic.food:
         return 'Food & Home';
       case Topic.travel:
@@ -70,6 +76,10 @@ extension TopicInfo on Topic {
         return Icons.chat_bubble_rounded;
       case Topic.phrases:
         return Icons.record_voice_over_rounded;
+      case Topic.daily:
+        return Icons.home_rounded;
+      case Topic.situations:
+        return Icons.forum_rounded;
       case Topic.food:
         return Icons.restaurant_rounded;
       case Topic.travel:
@@ -111,6 +121,10 @@ extension TopicInfo on Topic {
         return const Color(0xFF0EA5E9);
       case Topic.phrases:
         return const Color(0xFFF97316);
+      case Topic.daily:
+        return const Color(0xFF0D9488);
+      case Topic.situations:
+        return const Color(0xFF7C3AED);
       case Topic.food:
         return const Color(0xFFE11D48);
       case Topic.travel:

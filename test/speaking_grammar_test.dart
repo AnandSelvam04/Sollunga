@@ -72,6 +72,10 @@ void main() {
       }
       expect(WordBank.byTopic(Topic.everyday).length, greaterThanOrEqualTo(50));
       expect(WordBank.byTopic(Topic.phrases).length, greaterThanOrEqualTo(40));
+      // Words and phrases for everyday conversation.
+      expect(WordBank.byTopic(Topic.daily).length, greaterThanOrEqualTo(90));
+      expect(
+          WordBank.byTopic(Topic.situations).length, greaterThanOrEqualTo(60));
     });
 
     test('every item has a unique word and id', () {

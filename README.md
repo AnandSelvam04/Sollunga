@@ -64,6 +64,13 @@ sense.
   school (not ischool), -ed endings, word stress and silent letters. Hear
   word pairs side by side, pick the word you heard, then say it and the
   phone checks it heard the right word.
+- **Today's plan** — a 5-minute daily mix: one lesson and one sound you
+  haven't passed yet, a word review and quick replies, with progress on the
+  home screen.
+- **Daily reminder** — a phone notification once a day at the time you pick.
+- **Everyday conversation words** — a Daily Life topic (home, family,
+  shopping, travel, phone) and a Real-life Talk topic with phrases for shops,
+  phone calls, guests, directions, restaurants and work.
 - **Tamil meanings** — every word, lesson and sentence pattern has a short
   Tamil meaning, shown after you answer and on each lesson.
 - **Grammar lessons** — 12 short lessons from beginner to advanced (present
