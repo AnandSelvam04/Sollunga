@@ -1,8 +1,9 @@
 # Sollunga 🎮📚
 
 **Sollunga** is a fun, fast-paced mobile game for learning English — built with
-Flutter. Play short rounds, earn XP, level up, and keep your streak alive while
-you sharpen your vocabulary, spelling, and word sense.
+Flutter. Play short rounds, hear every word spoken, earn XP, level up, and keep
+your daily streak alive while you sharpen your vocabulary, spelling, and word
+sense.
 
 > *"Sollunga"* means *"say it / tell me"* in Tamil — because the best way to
 > learn a language is to play with it.
@@ -16,12 +17,76 @@ you sharpen your vocabulary, spelling, and word sense.
   | 🟩 **Synonyms** | Choose a word that means the same |
   | 🟧 **Word Scramble** | Unscramble jumbled letters |
   | 🟥 **Fill the Blank** | Complete the sentence with the right word |
-  | 🟦 **Spell It** | Read the clue and type the word correctly |
+  | 🟦 **Spell It** | Listen to the word (normal or slow) and type it — a dictation |
   | 🟣 **Sentence Builder** | Arrange scrambled words into a correct sentence — trains you to *form* sentences, not just recognise words |
+- **Speak It: speaking practice** — for each word you first read its example
+  sentence aloud and get a score out of 100, with missed words shown in red.
+  Then you make up a sentence of your own that uses the word, so new words
+  become words you actually say. Uses the phone's speech recognition
+  ([speech_to_text](https://pub.dev/packages/speech_to_text)); other forms
+  count too (*made* a mistake, *looks* after).
+- **Sentence patterns: stop translating word by word** — 32 ready-made
+  sentence starts in 7 groups (plans, asking politely, opinions, feelings,
+  explaining, past experiences, suggestions), like *I'm planning to…*,
+  *Do you mind if I…?* and *I'm not sure whether…*. Each has when to use it
+  and examples to hear, then three situations you answer out loud with your
+  own sentence using the pattern. A mixed round practises six at once.
+- **Quick replies: answer without thinking in your mother tongue** — the app
+  says something everyday (*Are you free tonight?*, *Can I help you?*,
+  *Tell me about yourself.*) and you start answering out loud within 8
+  seconds, with a full answer of at least three words. Then you see and hear
+  three good ways to answer. 39 prompts from friends, shops, work and
+  interviews.
+- **Listen: everyday conversations** — 20 short dialogues (at the tea shop,
+  at the doctor, a job interview, a team meeting) read aloud in two voices.
+  Answer questions about what you heard, then type lines from what you hear;
+  missed words are shown in red.
+- **Verbs: which one to use** — 25 lessons with a 6-question practice
+  round each, in three groups. Helping verbs: *am, is, are, was, were*,
+  *have, has, had*, *has been, have been*, *had been, had done*, *there is,
+  there were*. Which tense: the big picture, *I work* or *I'm working*,
+  *I went* or *I have gone*, *did you go* not *did you went*, *go, went,
+  gone*, *-ing* or *to*. Verbs people mix up: *make* or *do*, *say* or
+  *tell*, *see, look* or *watch*, *bring* or *take*, *borrow* or *lend*,
+  *remember* or *remind* and more. A verb chart shows every form of *be* and
+  *have* and all the tenses side by side, and a mixed quiz draws 10
+  questions from every lesson.
+- **Common mistakes** — 14 lessons on the small mistakes learners make
+  most, each with what to say instead and a 6-question round: *discuss
+  about*, *return back*, *today morning*, *I am having a car*,
+  *informations*, *Where you are going?*, *Myself Arun*, *more better*,
+  *he don't*, *I am boring*, *married with*, *on next Monday*, and polite
+  ways to ask. A mixed quiz draws 10 questions from every lesson.
+- **Connecting words** — 13 lessons on joining ideas with and, because,
+  since, although, though, however, unless and more, with a mixed quiz.
+- **Sounds** — 12 lessons on the English sounds Tamil speakers find hardest:
+  v and w, f and p, z, both th sounds, s and sh, ship and sheep, man and men,
+  school (not ischool), -ed endings, word stress and silent letters. Hear
+  word pairs side by side, pick the word you heard, then say it and the
+  phone checks it heard the right word.
+- **Tamil meanings** — every word, lesson and sentence pattern has a short
+  Tamil meaning, shown after you answer and on each lesson.
+- **Grammar lessons** — 12 short lessons from beginner to advanced (present
+  simple, articles, in/on/at, comparatives, will and going to, present
+  perfect, if sentences and more), each with a plain explanation, examples
+  you can listen to, and a 6-question practice round with feedback.
+- **Hear every word** — tap the speaker to hear a word or its example
+  sentence, read by the phone's own offline text-to-speech voice
+  ([flutter_tts](https://pub.dev/packages/flutter_tts)). No network needed.
+- **Learn from every answer** — after each question, right or wrong, a card
+  shows the word, its meaning and the full example sentence.
+- **A path from easy to hard** — Word Match and Fill the Blank are open from
+  the start; Synonyms and Word Scramble unlock at level 2, Sentence Builder at
+  level 3 and Spell It at level 4. Daily Review only mixes in games you have
+  unlocked.
 - **Spaced repetition (SM-2)** — a **Daily Review** brings back the words you
   find trickiest, right when you're about to forget them. Missed words re-enter
   the queue until you get them right; mastered words are spaced further out.
-- **130+ items across 12 topics** — everyday sets (Emotions, Describing People,
+- **1,013 items across 18 topics, each marked Beginner, Intermediate or
+  Advanced** — two speaking sets (**Everyday Talk**: words people use every
+  day, and **Spoken Phrases**: *no worries*, *it depends*, *I'm looking
+  forward to it*), real-life sets (Food & Home, Travel, Work & Money,
+  Health & Body), everyday sets (Emotions, Describing People,
   Nature & Weather, Actions, Thinking & Learning, Time & Amount, Places &
   Things, People & Society) **plus advanced packs for serious learners**:
   Advanced (C1–C2) vocabulary, Idioms, Phrasal Verbs, and Collocations.
@@ -29,14 +94,19 @@ you sharpen your vocabulary, spelling, and word sense.
   are never scrambled letter-by-letter), and collocations quiz the exact
   partner word (*make* a decision, not *do*). Filter practice to any topic —
   picking a topic gives full access regardless of level.
-- **XP, levels & streaks** — earn 10 XP per correct answer plus a perfect-round
-  bonus. Levels unlock progressively harder vocabulary.
-- **Progress that sticks** — XP, level, streak, per-mode best scores, and the
-  full review schedule are saved locally with `shared_preferences`.
+- **XP, levels, daily streak & daily goal** — earn 10 XP per correct answer
+  plus a perfect-round bonus. Play at least one round a day to grow your day
+  streak, and earn 50 XP a day to meet your daily goal. Levels unlock harder
+  vocabulary and new games. Rounds never repeat a word.
+- **Progress that sticks** — XP, level, streaks, daily goal, per-mode best
+  scores, and the full review schedule are saved locally with
+  `shared_preferences`.
 - **Polished feel** — light **and** dark themes (follows the system), animated
   question transitions and progress bars, haptics + click sounds, a results
   medal, and confetti for good rounds.
-- **100% offline** — no accounts, no network, no ads.
+- **Offline first** — no accounts and no ads. Everything works offline
+  except speaking practice, which may use the phone's online speech service
+  if no offline English voice pack is installed.
 
 ## 🏗️ Project structure
 
@@ -47,30 +117,60 @@ lib/
 ├── theme/app_theme.dart          # Light/dark ThemeData & colours
 ├── models/
 │   ├── word_entry.dart           # A vocabulary item (+ topic, id)
-│   ├── topic.dart                # The 8 topics + their styling
-│   ├── game_mode.dart            # The 5 modes + their styling
+│   ├── topic.dart                # The 18 topics + their styling
+│   ├── grammar_lesson.dart       # A grammar lesson and its questions
+│   ├── dialogue.dart             # A conversation, its questions and lines to type
+│   ├── game_mode.dart            # The 6 modes, styling + unlock levels
 │   ├── question.dart             # A single rendered challenge
 │   └── word_memory.dart          # Spaced-repetition state (SM-2)
 ├── data/
 │   ├── word_bank.dart            # Offline vocabulary by topic (easy → hard)
-│   └── question_generator.dart   # Builds single-mode & mixed review rounds
+│   ├── question_generator.dart   # Builds single-mode & mixed review rounds
+│   ├── grammar_lessons.dart      # The 12 grammar lessons
+│   ├── dialogues.dart            # The 20 listening conversations
+│   ├── listen_check.dart         # Checks typed lines, numbers as digits or words
+│   ├── sentence_patterns.dart    # The 32 sentence patterns
+│   ├── quick_replies.dart        # The 39 quick-reply prompts
+│   ├── reply_check.dart          # Checks pattern sentences and quick replies
+│   ├── verb_lessons.dart         # The 25 verb lessons
+│   ├── linking_lessons.dart      # The 13 connecting-word lessons
+│   ├── sound_lessons.dart        # The 12 sound lessons
+│   ├── tamil.dart                # Tamil meanings for words and lessons
+│   ├── mistake_lessons.dart      # The 14 common-mistake lessons
+│   └── speech_check.dart         # Scores reading aloud; checks own sentences
+├── services/
+│   ├── speaker.dart              # Offline text-to-speech (swappable in tests)
+│   └── listener.dart             # Speech recognition (swappable in tests)
 ├── state/
-│   ├── progress_controller.dart  # XP / level / streak (ChangeNotifier)
+│   ├── progress_controller.dart  # XP / level / day streak / daily goal
 │   └── srs_controller.dart       # Review scheduling & persistence
 ├── screens/
 │   ├── home_screen.dart          # Stats, Daily Review, topics, mode picker
 │   ├── game_screen.dart          # Gameplay for all modes
+│   ├── speak_screen.dart         # Speak It: read aloud, then your own sentence
+│   ├── grammar_screen.dart       # Grammar lesson list, lesson and practice
+│   ├── listen_screen.dart        # Listen: conversation list, questions, typing
+│   ├── patterns_screen.dart      # Sentence patterns: learn, hear, say your own
+│   ├── quick_reply_screen.dart   # Quick replies: hear it, answer before the timer
+│   ├── verbs_screen.dart         # Verbs: lessons, verb chart and mixed quiz
+│   ├── linking_screen.dart       # Connecting words: lessons and mixed quiz
+│   ├── sounds_screen.dart        # Sounds: hear pairs, listening test, say it
+│   ├── mistakes_screen.dart      # Common mistakes: lessons and mixed quiz
 │   └── result_screen.dart        # Score, XP, confetti
 └── widgets/                      # Reusable UI pieces
 test/
-├── game_logic_test.dart          # Unit tests: generator, SRS, progress
-└── app_smoke_test.dart           # Widget tests: boot & start a round
+├── game_logic_test.dart          # Unit tests: word bank, generator, SRS, progress
+├── speaking_grammar_test.dart    # Unit tests: speech scoring, words, grammar
+├── listening_test.dart          # Unit tests: conversations and typing check
+├── app_smoke_test.dart           # Widget tests: home, rounds, audio, speaking
+├── fake_speaker.dart             # Records speech in tests instead of playing it
+└── fake_listener.dart            # Pretends to hear speech in tests
 ```
 
 ## 🚀 Getting started
 
 You'll need the [Flutter SDK](https://docs.flutter.dev/get-started/install)
-(3.3 or newer).
+(3.24 or newer; CI uses 3.24.5).
 
 The Android, iOS and web platform folders are already included, so there's no
 `flutter create` step.
@@ -89,6 +189,9 @@ flutter run -d chrome  # in the browser
 ```bash
 flutter test
 ```
+
+GitHub Actions runs `flutter analyze` and `flutter test` on every pull request
+and on pushes to `main` (`.github/workflows/flutter.yml`).
 
 ### Build a release
 
@@ -132,6 +235,10 @@ example becomes a fill-in-the-blank.
 - **provider** for state management
 - **shared_preferences** for persistence
 - **confetti** for celebrations
+- **flutter_tts** for offline pronunciation (pinned to 4.2.3, the last release
+  that fits this project's Android Gradle setup)
+- **speech_to_text** for speaking practice (pinned to 7.4.0, the last release
+  that supports Flutter 3.24)
 
 ## 📄 License
 

@@ -4,7 +4,7 @@ import 'topic.dart';
 /// What sort of lexical item this is. Multi-word items (idioms, phrasal verbs,
 /// collocations) don't suit letter-level games, so each kind declares which
 /// [GameMode]s make sense for it.
-enum WordKind { word, idiom, phrasalVerb, collocation }
+enum WordKind { word, phrase, idiom, phrasalVerb, collocation }
 
 extension WordKindInfo on WordKind {
   Set<GameMode> get suitableModes {
@@ -18,6 +18,7 @@ extension WordKindInfo on WordKind {
           GameMode.spelling,
           GameMode.sentence,
         };
+      case WordKind.phrase:
       case WordKind.idiom:
       case WordKind.phrasalVerb:
         return const {
@@ -39,6 +40,8 @@ extension WordKindInfo on WordKind {
     switch (this) {
       case WordKind.word:
         return 'word';
+      case WordKind.phrase:
+        return 'phrase';
       case WordKind.idiom:
         return 'idiom';
       case WordKind.phrasalVerb:
@@ -101,6 +104,30 @@ class WordEntry {
   /// Game modes appropriate for this item.
   Set<GameMode> get suitableModes => kind.suitableModes;
 
-  /// The example sentence with the blank filled back in.
-  String get completedExample => example.replaceAll('___', blankAnswer);
+  /// The example sentence with the blank filled back in. When the blank
+  /// starts a sentence (or a quoted line), the answer gets a capital letter.
+  String get completedExample {
+    final at = example.indexOf('___');
+    if (at < 0) return example;
+    final before = example.substring(0, at);
+    final startsSentence =
+        before.trim().isEmpty || RegExp(r'([.!?]\s+|"\s*)$').hasMatch(before);
+    final answer = blankAnswer;
+    final filled = startsSentence && answer.isNotEmpty
+        ? answer[0].toUpperCase() + answer.substring(1)
+        : answer;
+    return example.replaceFirst('___', filled);
+  }
+
+  /// A learner-friendly level name for [difficulty].
+  String get levelLabel {
+    switch (difficulty) {
+      case 1:
+        return 'Beginner (A1–A2)';
+      case 2:
+        return 'Intermediate (B1–B2)';
+      default:
+        return 'Advanced (C1–C2)';
+    }
+  }
 }

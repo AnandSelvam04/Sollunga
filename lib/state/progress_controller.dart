@@ -3,27 +3,86 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/game_mode.dart';
 
-/// Holds the player's persistent progress — XP, level, streak and per-mode
-/// best scores — and saves it with [SharedPreferences].
+/// Holds the player's persistent progress — XP, level, the daily streak and
+/// goal, perfect-round combo and per-mode best scores — and saves it with
+/// [SharedPreferences].
 class ProgressController extends ChangeNotifier {
-  ProgressController({SharedPreferences? prefs}) : _prefs = prefs {
+  ProgressController({
+    SharedPreferences? prefs,
+    DateTime Function()? clock,
+  })  : _prefs = prefs,
+        _clock = clock ?? DateTime.now {
     _load();
   }
 
   SharedPreferences? _prefs;
+  final DateTime Function() _clock;
 
   static const _kXp = 'xp';
-  static const _kStreak = 'streak';
+  // Kept as 'streak' so existing installs keep their perfect-round count.
+  static const _kPerfectStreak = 'streak';
+  static const _kDayStreak = 'day_streak';
+  static const _kBestDayStreak = 'best_day_streak';
+  static const _kLastActiveDay = 'last_active_day';
+  static const _kTodayXp = 'today_xp';
+  static const _kTodayXpDay = 'today_xp_day';
   static const _kBestPrefix = 'best_';
+  static const _kGrammarPrefix = 'grammar_best_';
+  static const _kListenPrefix = 'listen_best_';
+  static const _kPatternPrefix = 'pattern_best_';
+
+  /// XP to earn each day to meet the daily goal (about one good round).
+  static const int dailyGoalXp = 50;
 
   int _xp = 0;
-  int _streak = 0;
+  int _perfectStreak = 0;
+  int _dayStreak = 0;
+  int _bestDayStreak = 0;
+  String? _lastActiveDay;
+  int _todayXp = 0;
+  String? _todayXpDay;
   final Map<GameMode, int> _bestScores = {};
+  final Map<String, int> _grammarBest = {};
+  final Map<String, int> _listenBest = {};
+  final Map<String, int> _patternBest = {};
   bool _ready = false;
 
   bool get isReady => _ready;
   int get xp => _xp;
-  int get streak => _streak;
+
+  /// Perfect rounds in a row; one mistake resets it.
+  int get perfectStreak => _perfectStreak;
+
+  /// Days in a row with at least one finished round. It still shows
+  /// yesterday's count today (you have until midnight to keep it going) and
+  /// drops to 0 once a whole day is missed.
+  int get dayStreak {
+    final last = _lastActiveDay;
+    if (last == null) return 0;
+    final today = _clock();
+    if (last == dayKey(today) ||
+        last == dayKey(today.subtract(const Duration(days: 1)))) {
+      return _dayStreak;
+    }
+    return 0;
+  }
+
+  int get bestDayStreak => _bestDayStreak;
+
+  /// True once a round has been finished today.
+  bool get playedToday => _lastActiveDay == dayKey(_clock());
+
+  /// XP earned today (resets at local midnight).
+  int get todayXp => _todayXpDay == dayKey(_clock()) ? _todayXp : 0;
+
+  double get dailyGoalProgress => (todayXp / dailyGoalXp).clamp(0.0, 1.0);
+
+  bool get dailyGoalMet => todayXp >= dailyGoalXp;
+
+  /// A calendar-day key in local time, e.g. "2026-12-11".
+  static String dayKey(DateTime t) => '${t.year.toString().padLeft(4, '0')}-'
+      '${t.month.toString().padLeft(2, '0')}-'
+      '${t.day.toString().padLeft(2, '0')}';
 
   /// XP needed for each additional level grows a little each time.
   static int xpForLevel(int level) => 100 + (level - 1) * 50;
@@ -54,21 +113,55 @@ class ProgressController extends ChangeNotifier {
   double get levelProgress =>
       xpForNextLevel == 0 ? 0 : xpIntoLevel / xpForNextLevel;
 
-  /// How many words the player can face — unlocks harder words with level.
+  /// How hard the words in the "All topics" pool can be — unlocks harder
+  /// words with level.
   int get unlockedDifficulty {
     if (level >= 6) return 3;
     if (level >= 3) return 2;
     return 1;
   }
 
+  /// Whether [mode] is open at the player's current level.
+  bool isModeUnlocked(GameMode mode) => mode.isUnlockedAt(level);
+
+  /// Every mode open at the current level.
+  Set<GameMode> get unlockedModes =>
+      GameMode.values.where(isModeUnlocked).toSet();
+
   int bestScore(GameMode mode) => _bestScores[mode] ?? 0;
+
+  /// Best number of right answers in the grammar lesson with [lessonId].
+  int grammarBest(String lessonId) => _grammarBest[lessonId] ?? 0;
+
+  /// Best number of right answers in the conversation with [dialogueId].
+  int listenBest(String dialogueId) => _listenBest[dialogueId] ?? 0;
+
+  /// Best number of own sentences said with a sentence pattern.
+  int patternBest(String patternId) => _patternBest[patternId] ?? 0;
 
   Future<void> _load() async {
     _prefs ??= await SharedPreferences.getInstance();
-    _xp = _prefs!.getInt(_kXp) ?? 0;
-    _streak = _prefs!.getInt(_kStreak) ?? 0;
+    final p = _prefs!;
+    _xp = p.getInt(_kXp) ?? 0;
+    _perfectStreak = p.getInt(_kPerfectStreak) ?? 0;
+    _dayStreak = p.getInt(_kDayStreak) ?? 0;
+    _bestDayStreak = p.getInt(_kBestDayStreak) ?? 0;
+    _lastActiveDay = p.getString(_kLastActiveDay);
+    _todayXp = p.getInt(_kTodayXp) ?? 0;
+    _todayXpDay = p.getString(_kTodayXpDay);
     for (final mode in GameMode.values) {
-      _bestScores[mode] = _prefs!.getInt('$_kBestPrefix${mode.name}') ?? 0;
+      _bestScores[mode] = p.getInt('$_kBestPrefix${mode.name}') ?? 0;
+    }
+    for (final key in p.getKeys()) {
+      if (key.startsWith(_kGrammarPrefix)) {
+        _grammarBest[key.substring(_kGrammarPrefix.length)] =
+            p.getInt(key) ?? 0;
+      } else if (key.startsWith(_kListenPrefix)) {
+        _listenBest[key.substring(_kListenPrefix.length)] = p.getInt(key) ?? 0;
+      } else if (key.startsWith(_kPatternPrefix)) {
+        _patternBest[key.substring(_kPatternPrefix.length)] =
+            p.getInt(key) ?? 0;
+      }
     }
     _ready = true;
     notifyListeners();
@@ -77,44 +170,134 @@ class ProgressController extends ChangeNotifier {
   /// Records the result of a finished round and returns the XP earned.
   ///
   /// Pass [mode] for a single-mode game to track its best score; leave it null
-  /// for a mixed Daily Review round (XP and streak still apply).
+  /// for a mixed Daily Review round (XP and streaks still apply).
   Future<int> recordRound({
     GameMode? mode,
     required int correct,
     required int total,
   }) async {
     _prefs ??= await SharedPreferences.getInstance();
+    final p = _prefs!;
+    final now = _clock();
+    final today = dayKey(now);
 
-    final earned = correct * 10 + (correct == total ? 25 : 0);
+    final perfect = correct == total && total > 0;
+    final earned = correct * 10 + (perfect ? 25 : 0);
     _xp += earned;
 
-    if (correct == total && total > 0) {
-      _streak += 1;
-    } else {
-      _streak = 0;
+    _perfectStreak = perfect ? _perfectStreak + 1 : 0;
+
+    // Daily streak: any finished round counts for the day.
+    if (_lastActiveDay != today) {
+      final yesterday = dayKey(now.subtract(const Duration(days: 1)));
+      _dayStreak = _lastActiveDay == yesterday ? _dayStreak + 1 : 1;
+      _lastActiveDay = today;
+      if (_dayStreak > _bestDayStreak) _bestDayStreak = _dayStreak;
     }
+
+    // Daily goal.
+    if (_todayXpDay != today) {
+      _todayXpDay = today;
+      _todayXp = 0;
+    }
+    _todayXp += earned;
 
     if (mode != null && correct > bestScore(mode)) {
       _bestScores[mode] = correct;
-      await _prefs!.setInt('$_kBestPrefix${mode.name}', correct);
+      await p.setInt('$_kBestPrefix${mode.name}', correct);
     }
 
-    await _prefs!.setInt(_kXp, _xp);
-    await _prefs!.setInt(_kStreak, _streak);
+    await p.setInt(_kXp, _xp);
+    await p.setInt(_kPerfectStreak, _perfectStreak);
+    await p.setInt(_kDayStreak, _dayStreak);
+    await p.setInt(_kBestDayStreak, _bestDayStreak);
+    await p.setString(_kLastActiveDay, today);
+    await p.setInt(_kTodayXp, _todayXp);
+    await p.setString(_kTodayXpDay, today);
     notifyListeners();
     return earned;
   }
 
+  /// Records a finished grammar practice round: keeps the lesson's best
+  /// score and gives XP like any other round. Returns the XP earned.
+  Future<int> recordGrammar(
+    String lessonId, {
+    required int correct,
+    required int total,
+  }) async {
+    _prefs ??= await SharedPreferences.getInstance();
+    if (correct > grammarBest(lessonId)) {
+      _grammarBest[lessonId] = correct;
+      await _prefs!.setInt('$_kGrammarPrefix$lessonId', correct);
+    }
+    return recordRound(correct: correct, total: total);
+  }
+
+  /// Records a finished listening practice: keeps the conversation's best
+  /// score and gives XP like any other round. Returns the XP earned.
+  Future<int> recordListening(
+    String dialogueId, {
+    required int correct,
+    required int total,
+  }) async {
+    _prefs ??= await SharedPreferences.getInstance();
+    if (correct > listenBest(dialogueId)) {
+      _listenBest[dialogueId] = correct;
+      await _prefs!.setInt('$_kListenPrefix$dialogueId', correct);
+    }
+    return recordRound(correct: correct, total: total);
+  }
+
+  /// Records a finished sentence-pattern practice: keeps the pattern's
+  /// best score and gives XP like any other round. Returns the XP earned.
+  Future<int> recordPattern(
+    String patternId, {
+    required int correct,
+    required int total,
+  }) async {
+    _prefs ??= await SharedPreferences.getInstance();
+    if (correct > patternBest(patternId)) {
+      _patternBest[patternId] = correct;
+      await _prefs!.setInt('$_kPatternPrefix$patternId', correct);
+    }
+    return recordRound(correct: correct, total: total);
+  }
+
   Future<void> resetAll() async {
     _prefs ??= await SharedPreferences.getInstance();
+    final p = _prefs!;
     _xp = 0;
-    _streak = 0;
+    _perfectStreak = 0;
+    _dayStreak = 0;
+    _bestDayStreak = 0;
+    _lastActiveDay = null;
+    _todayXp = 0;
+    _todayXpDay = null;
     for (final mode in GameMode.values) {
       _bestScores[mode] = 0;
-      await _prefs!.remove('$_kBestPrefix${mode.name}');
+      await p.remove('$_kBestPrefix${mode.name}');
     }
-    await _prefs!.remove(_kXp);
-    await _prefs!.remove(_kStreak);
+    _grammarBest.clear();
+    _listenBest.clear();
+    _patternBest.clear();
+    for (final key in p.getKeys().toList()) {
+      if (key.startsWith(_kGrammarPrefix) ||
+          key.startsWith(_kListenPrefix) ||
+          key.startsWith(_kPatternPrefix)) {
+        await p.remove(key);
+      }
+    }
+    for (final key in [
+      _kXp,
+      _kPerfectStreak,
+      _kDayStreak,
+      _kBestDayStreak,
+      _kLastActiveDay,
+      _kTodayXp,
+      _kTodayXpDay,
+    ]) {
+      await p.remove(key);
+    }
     notifyListeners();
   }
 }

@@ -2,11 +2,15 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 
+import '../data/tamil.dart';
 import '../models/game_mode.dart';
 import '../models/question.dart';
+import '../models/word_entry.dart';
+import '../services/speaker.dart';
 import '../state/progress_controller.dart';
 import '../state/srs_controller.dart';
 import '../theme/app_theme.dart';
+import '../widgets/tamil_hint.dart';
 import 'result_screen.dart';
 
 /// Produces a fresh list of questions each time it is called, so replaying a
@@ -46,17 +50,31 @@ class _GameScreenState extends State<GameScreen> {
   /// placed them (sentence-builder mode).
   final List<int> _sentenceOrder = [];
 
+  late final Speaker _speaker;
+
   @override
   void initState() {
     super.initState();
+    _speaker = context.read<Speaker>();
     _questions = widget.buildQuestions();
     _typed.addListener(() => setState(() {}));
+    _autoSpeak();
   }
 
   @override
   void dispose() {
+    _speaker.stop();
     _typed.dispose();
     super.dispose();
+  }
+
+  void _speak(String text, {bool slow = false}) =>
+      _speaker.speak(text, slow: slow);
+
+  /// "Spell It" is a dictation: the word is read aloud as soon as it appears.
+  void _autoSpeak() {
+    if (_questions.isEmpty) return;
+    if (_question.mode == GameMode.spelling) _speak(_question.entry.word);
   }
 
   Question get _question => _questions[_index];
@@ -120,13 +138,20 @@ class _GameScreenState extends State<GameScreen> {
         _typed.clear();
         _sentenceOrder.clear();
       });
+      _autoSpeak();
       return;
     }
-    final earned = await context.read<ProgressController>().recordRound(
-          mode: widget.scoringMode,
-          correct: _correct,
-          total: _questions.length,
-        );
+    final progress = context.read<ProgressController>();
+    final unlockedBefore = progress.unlockedModes;
+    final earned = await progress.recordRound(
+      mode: widget.scoringMode,
+      correct: _correct,
+      total: _questions.length,
+    );
+    final newlyUnlocked = GameMode.values
+        .where((m) =>
+            progress.unlockedModes.contains(m) && !unlockedBefore.contains(m))
+        .toList();
     if (!mounted) return;
     Navigator.of(context).pushReplacement(
       MaterialPageRoute<void>(
@@ -137,6 +162,7 @@ class _GameScreenState extends State<GameScreen> {
           total: _questions.length,
           earnedXp: earned,
           onPlayAgain: _restart,
+          newlyUnlocked: newlyUnlocked,
         ),
       ),
     );
@@ -207,10 +233,19 @@ class _GameScreenState extends State<GameScreen> {
                         child: child,
                       ),
                     ),
-                    child: _QuestionCard(
+                    child: Column(
                       key: ValueKey(_index),
-                      question: _question,
-                      colors: colors,
+                      children: [
+                        _QuestionCard(
+                          question: _question,
+                          colors: colors,
+                          onListen: _speak,
+                        ),
+                        if (_answered) ...[
+                          const SizedBox(height: 14),
+                          _LearnPanel(entry: _question.entry, onListen: _speak),
+                        ],
+                      ],
                     ),
                   ),
                 ),
@@ -310,15 +345,30 @@ class _ProgressRow extends StatelessWidget {
   }
 }
 
+typedef ListenCallback = void Function(String text, {bool slow});
+
 class _QuestionCard extends StatelessWidget {
   const _QuestionCard({
-    super.key,
     required this.question,
     required this.colors,
+    required this.onListen,
   });
 
   final Question question;
   final List<Color> colors;
+  final ListenCallback onListen;
+
+  /// Modes where hearing the word helps without giving the answer away.
+  /// (Scramble and fill-in would be solved by listening, so they stay quiet
+  /// until the learner has answered.)
+  bool get _canListen => switch (question.mode) {
+        GameMode.meaning ||
+        GameMode.synonym ||
+        GameMode.sentence ||
+        GameMode.spelling =>
+          true,
+        GameMode.scramble || GameMode.fillBlank => false,
+      };
 
   @override
   Widget build(BuildContext context) {
@@ -356,17 +406,45 @@ class _QuestionCard extends StatelessWidget {
               Icon(question.mode.icon,
                   color: Colors.white.withOpacity(0.9), size: 18),
               const SizedBox(width: 8),
-              Text(
-                _label(question.mode),
-                style: TextStyle(
-                  color: Colors.white.withOpacity(0.85),
-                  fontWeight: FontWeight.w600,
-                  letterSpacing: 0.5,
+              Expanded(
+                child: Text(
+                  _label(question.mode),
+                  style: TextStyle(
+                    color: Colors.white.withOpacity(0.85),
+                    fontWeight: FontWeight.w600,
+                    letterSpacing: 0.5,
+                  ),
                 ),
               ),
+              if (_canListen && question.mode != GameMode.spelling)
+                IconButton(
+                  tooltip: 'Listen to "${question.entry.word}"',
+                  visualDensity: VisualDensity.compact,
+                  onPressed: () => onListen(question.entry.word),
+                  icon:
+                      const Icon(Icons.volume_up_rounded, color: Colors.white),
+                ),
             ],
           ),
           const SizedBox(height: 14),
+          if (question.mode == GameMode.spelling) ...[
+            Row(
+              children: [
+                _ListenButton(
+                  label: 'Listen',
+                  icon: Icons.volume_up_rounded,
+                  onPressed: () => onListen(question.entry.word),
+                ),
+                const SizedBox(width: 10),
+                _ListenButton(
+                  label: 'Slowly',
+                  icon: Icons.slow_motion_video_rounded,
+                  onPressed: () => onListen(question.entry.word, slow: true),
+                ),
+              ],
+            ),
+            const SizedBox(height: 14),
+          ],
           Text(
             headline,
             style: TextStyle(
@@ -380,8 +458,7 @@ class _QuestionCard extends StatelessWidget {
           if (question.hint.isNotEmpty) ...[
             const SizedBox(height: 16),
             Container(
-              padding:
-                  const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
               decoration: BoxDecoration(
                 color: Colors.white.withOpacity(0.2),
                 borderRadius: BorderRadius.circular(12),
@@ -420,7 +497,7 @@ class _QuestionCard extends StatelessWidget {
       case GameMode.fillBlank:
         return 'FILL IN THE BLANK';
       case GameMode.spelling:
-        return 'SPELL THE WORD';
+        return 'LISTEN AND SPELL';
       case GameMode.sentence:
         return 'BUILD A SENTENCE';
     }
@@ -516,8 +593,7 @@ class _OptionButton extends StatelessWidget {
           onTap: onTap,
           borderRadius: BorderRadius.circular(16),
           child: Padding(
-            padding:
-                const EdgeInsets.symmetric(horizontal: 18, vertical: 16),
+            padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 16),
             child: Row(
               children: [
                 Expanded(
@@ -587,8 +663,7 @@ class _TypedAnswer extends StatelessWidget {
             ),
             focusedBorder: OutlineInputBorder(
               borderRadius: BorderRadius.circular(16),
-              borderSide:
-                  const BorderSide(color: AppTheme.primary, width: 2),
+              borderSide: const BorderSide(color: AppTheme.primary, width: 2),
             ),
             disabledBorder: OutlineInputBorder(
               borderRadius: BorderRadius.circular(16),
@@ -640,9 +715,8 @@ class _BottomBar extends StatelessWidget {
     if (answered) {
       return FilledButton.icon(
         onPressed: onNext,
-        icon: Icon(isLast
-            ? Icons.emoji_events_rounded
-            : Icons.arrow_forward_rounded),
+        icon: Icon(
+            isLast ? Icons.emoji_events_rounded : Icons.arrow_forward_rounded),
         label: Text(isLast ? 'See results' : 'Next question'),
       );
     }
@@ -789,6 +863,121 @@ class _WordChip extends StatelessWidget {
             ),
           ),
         ),
+      ),
+    );
+  }
+}
+
+class _ListenButton extends StatelessWidget {
+  const _ListenButton({
+    required this.label,
+    required this.icon,
+    required this.onPressed,
+  });
+
+  final String label;
+  final IconData icon;
+  final VoidCallback onPressed;
+
+  @override
+  Widget build(BuildContext context) {
+    return FilledButton.tonalIcon(
+      onPressed: onPressed,
+      style: FilledButton.styleFrom(
+        // The app theme makes filled buttons full width; these sit in a row.
+        minimumSize: const Size(0, 44),
+        backgroundColor: Colors.white.withOpacity(0.22),
+        foregroundColor: Colors.white,
+      ),
+      icon: Icon(icon),
+      label: Text(label),
+    );
+  }
+}
+
+/// Shown after every answer, right or wrong: the word, what it means and the
+/// full example sentence, each one tap away from being read aloud. This is
+/// the "learning moment" — a quiz alone only tests, this teaches.
+class _LearnPanel extends StatelessWidget {
+  const _LearnPanel({required this.entry, required this.onListen});
+
+  final WordEntry entry;
+  final ListenCallback onListen;
+
+  @override
+  Widget build(BuildContext context) {
+    final muted = AppTheme.muted(context);
+    return Container(
+      width: double.infinity,
+      padding: const EdgeInsets.fromLTRB(18, 12, 8, 14),
+      decoration: BoxDecoration(
+        color: AppTheme.card(context),
+        borderRadius: BorderRadius.circular(18),
+        border: Border.all(color: AppTheme.divider(context)),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              Expanded(
+                child: Text.rich(
+                  TextSpan(
+                    children: [
+                      TextSpan(
+                        text: entry.word,
+                        style: const TextStyle(
+                          fontWeight: FontWeight.w800,
+                          fontSize: 18,
+                        ),
+                      ),
+                      TextSpan(
+                        text: '  ${entry.kind.label} · ${entry.levelLabel}',
+                        style: TextStyle(color: muted, fontSize: 13),
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+              IconButton(
+                tooltip: 'Listen to "${entry.word}"',
+                onPressed: () => onListen(entry.word),
+                icon: const Icon(Icons.volume_up_rounded),
+                color: AppTheme.primary,
+              ),
+            ],
+          ),
+          Padding(
+            padding: const EdgeInsets.only(right: 10),
+            child: Text(entry.meaning, style: const TextStyle(fontSize: 14.5)),
+          ),
+          TamilHint(Tamil.word(entry.word)),
+          const SizedBox(height: 8),
+          Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Expanded(
+                child: Padding(
+                  padding: const EdgeInsets.only(top: 10),
+                  child: Text(
+                    entry.completedExample,
+                    style: TextStyle(
+                      color: muted,
+                      fontStyle: FontStyle.italic,
+                      fontSize: 14,
+                    ),
+                  ),
+                ),
+              ),
+              IconButton(
+                tooltip: 'Listen to the example sentence',
+                onPressed: () => onListen(entry.completedExample),
+                icon: const Icon(Icons.record_voice_over_rounded),
+                color: AppTheme.primary,
+              ),
+            ],
+          ),
+        ],
       ),
     );
   }

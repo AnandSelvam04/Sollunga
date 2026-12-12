@@ -1,0 +1,62 @@
+/// One multiple-choice practice question in a grammar lesson.
+class GrammarQuestion {
+  const GrammarQuestion({
+    required this.prompt,
+    required this.options,
+    required this.answer,
+    required this.why,
+  });
+
+  /// A sentence with `___` where the answer goes.
+  final String prompt;
+
+  /// The choices shown, including [answer].
+  final List<String> options;
+
+  final String answer;
+
+  /// A one-line reason shown after answering.
+  final String why;
+
+  /// The prompt with the right answer filled in.
+  String get completed => prompt.replaceFirst('___', answer);
+}
+
+/// A short grammar lesson: a plain explanation, a few examples and a
+/// practice round.
+class GrammarLesson {
+  const GrammarLesson({
+    required this.id,
+    required this.title,
+    required this.level,
+    required this.summary,
+    required this.rules,
+    required this.examples,
+    required this.questions,
+  });
+
+  /// Stable key used to save the best score.
+  final String id;
+  final String title;
+
+  /// 1 = beginner, 2 = intermediate, 3 = advanced.
+  final int level;
+
+  /// One line shown in the lesson list.
+  final String summary;
+
+  /// The rule, in a few short points.
+  final List<String> rules;
+
+  /// Example sentences that follow the rule.
+  final List<String> examples;
+
+  final List<GrammarQuestion> questions;
+
+  String get levelLabel =>
+      const {
+        1: 'Beginner',
+        2: 'Intermediate',
+      }[level] ??
+      'Advanced';
+}

@@ -18,43 +18,46 @@ class QuestionGenerator {
   static const int questionsPerRound = 8;
 
   /// One round of a single [mode] built from [pool]. Words that don't suit the
-  /// mode (e.g. idioms in "Word Scramble") are skipped.
+  /// mode (e.g. idioms in "Word Scramble") are skipped, and no word appears
+  /// twice: a small pool makes a shorter round rather than a repetitive one.
   List<Question> buildRound(
     GameMode mode, {
     required List<WordEntry> pool,
     int count = questionsPerRound,
   }) {
-    final suitable =
-        pool.where((w) => w.suitableModes.contains(mode)).toList();
+    final suitable = pool.where((w) => w.suitableModes.contains(mode)).toList();
     final words = _take(suitable, count);
     return words.map((w) => buildQuestion(mode, w)).toList();
   }
 
   /// A review round that mixes a suitable random mode per word — used by
-  /// Daily Review.
+  /// Daily Review. Only modes in [allowedModes] are used (e.g. the ones the
+  /// player has unlocked); a word with no allowed mode falls back to
+  /// "Word Match", which suits every item.
   List<Question> buildMixedRound({
     required List<WordEntry> pool,
     int count = questionsPerRound,
+    Set<GameMode>? allowedModes,
   }) {
     final words = _take(pool, count);
     return words.map((w) {
-      final modes = w.suitableModes.toList();
+      var modes = w.suitableModes
+          .where((m) => allowedModes == null || allowedModes.contains(m))
+          .toList();
+      if (modes.isEmpty) modes = [GameMode.meaning];
       final mode = modes[_random.nextInt(modes.length)];
       return buildQuestion(mode, w);
     }).toList();
   }
 
+  /// The first [count] distinct words of [pool], keeping the caller's order
+  /// (review pools put the weakest words first).
   List<WordEntry> _take(List<WordEntry> pool, int count) {
-    if (pool.isEmpty) return const [];
-    final copy = List<WordEntry>.from(pool);
-    // Preserve caller ordering for review pools but avoid identical repeats;
-    // if the pool is short, allow wrap-around so a round always fills up.
-    if (copy.length >= count) return copy.take(count).toList();
+    final seen = <String>{};
     final result = <WordEntry>[];
-    var i = 0;
-    while (result.length < count) {
-      result.add(copy[i % copy.length]);
-      i++;
+    for (final w in pool) {
+      if (result.length >= count) break;
+      if (seen.add(w.id)) result.add(w);
     }
     return result;
   }
@@ -95,12 +98,24 @@ class QuestionGenerator {
 
   Question _synonymQuestion(WordEntry entry) {
     final correct = entry.synonyms[_random.nextInt(entry.synonyms.length)];
+    // Leave out any item that shares a meaning with this one (it lists this
+    // word or one of its synonyms), so no decoy is secretly also correct.
+    final own = {entry.word.toLowerCase(), ...entry.synonyms.map(_lower)};
     final otherWords = <String>[];
+    // Words of items that share a meaning with this one. Another item may
+    // still list one of them as its own synonym, so they are left out too.
+    final blocked = <String>{...own};
     for (final w in WordBank.words) {
       if (w.id == entry.id) continue;
+      final theirs = {w.word.toLowerCase(), ...w.synonyms.map(_lower)};
+      if (theirs.intersection(own).isNotEmpty) {
+        blocked.addAll(theirs);
+        continue;
+      }
       otherWords.add(w.word);
       otherWords.addAll(w.synonyms);
     }
+    otherWords.removeWhere((x) => blocked.contains(x.toLowerCase()));
     final decoys = _pickDistinct(
       source: otherWords,
       exclude: {correct, entry.word, ...entry.synonyms},
@@ -201,6 +216,8 @@ class QuestionGenerator {
     );
   }
 
+  static String _lower(String s) => s.toLowerCase();
+
   bool _listEquals(List<String> a, List<String> b) {
     if (a.length != b.length) return false;
     for (var i = 0; i < a.length; i++) {
@@ -228,10 +245,7 @@ class QuestionGenerator {
     required Set<String> exclude,
     required int count,
   }) {
-    final pool = source
-        .where((s) => !exclude.contains(s))
-        .toSet()
-        .toList()
+    final pool = source.where((s) => !exclude.contains(s)).toSet().toList()
       ..shuffle(_random);
     return pool.take(count).toList();
   }

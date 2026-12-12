@@ -2,6 +2,12 @@ import 'package:flutter/material.dart';
 
 /// Thematic groups that organise the word bank into browsable lessons.
 enum Topic {
+  everyday,
+  phrases,
+  food,
+  travel,
+  work,
+  health,
   emotions,
   people,
   nature,
@@ -19,6 +25,18 @@ enum Topic {
 extension TopicInfo on Topic {
   String get title {
     switch (this) {
+      case Topic.everyday:
+        return 'Everyday Talk';
+      case Topic.phrases:
+        return 'Spoken Phrases';
+      case Topic.food:
+        return 'Food & Home';
+      case Topic.travel:
+        return 'Travel';
+      case Topic.work:
+        return 'Work & Money';
+      case Topic.health:
+        return 'Health & Body';
       case Topic.emotions:
         return 'Emotions';
       case Topic.people:
@@ -48,6 +66,18 @@ extension TopicInfo on Topic {
 
   IconData get icon {
     switch (this) {
+      case Topic.everyday:
+        return Icons.chat_bubble_rounded;
+      case Topic.phrases:
+        return Icons.record_voice_over_rounded;
+      case Topic.food:
+        return Icons.restaurant_rounded;
+      case Topic.travel:
+        return Icons.flight_takeoff_rounded;
+      case Topic.work:
+        return Icons.work_rounded;
+      case Topic.health:
+        return Icons.favorite_rounded;
       case Topic.emotions:
         return Icons.sentiment_satisfied_alt_rounded;
       case Topic.people:
@@ -77,6 +107,18 @@ extension TopicInfo on Topic {
 
   Color get color {
     switch (this) {
+      case Topic.everyday:
+        return const Color(0xFF0EA5E9);
+      case Topic.phrases:
+        return const Color(0xFFF97316);
+      case Topic.food:
+        return const Color(0xFFE11D48);
+      case Topic.travel:
+        return const Color(0xFF0891B2);
+      case Topic.work:
+        return const Color(0xFF65A30D);
+      case Topic.health:
+        return const Color(0xFFDB2777);
       case Topic.emotions:
         return const Color(0xFFEF5DA8);
       case Topic.people:

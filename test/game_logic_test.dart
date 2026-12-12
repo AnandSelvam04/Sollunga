@@ -6,6 +6,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:sollunga/data/question_generator.dart';
 import 'package:sollunga/data/word_bank.dart';
 import 'package:sollunga/models/game_mode.dart';
+import 'package:sollunga/models/topic.dart';
 import 'package:sollunga/models/word_entry.dart';
 import 'package:sollunga/models/word_memory.dart';
 import 'package:sollunga/state/progress_controller.dart';
@@ -20,9 +21,23 @@ void main() {
           reason: 'word ids must be unique (they key spaced repetition)');
     });
 
-    test('every word has a fillable blank', () {
+    test('every word has exactly one fillable blank', () {
       for (final w in WordBank.words) {
-        expect(w.example.contains('___'), isTrue, reason: w.word);
+        expect('___'.allMatches(w.example).length, 1, reason: w.word);
+      }
+    });
+
+    test('every topic has enough items for a full round', () {
+      for (final topic in Topic.values) {
+        expect(WordBank.byTopic(topic).length,
+            greaterThanOrEqualTo(QuestionGenerator.questionsPerRound),
+            reason: topic.name);
+      }
+    });
+
+    test('single words are spellable: lowercase letters only', () {
+      for (final w in WordBank.words.where((w) => w.kind == WordKind.word)) {
+        expect(RegExp(r'^[a-z]+$').hasMatch(w.word), isTrue, reason: w.word);
       }
     });
 
@@ -77,10 +92,33 @@ void main() {
       expect(modes.length, greaterThan(1));
     });
 
-    test('a short pool still fills the round via wrap-around', () {
+    test('a short pool makes a shorter round instead of repeating words', () {
       final round =
           generator.buildRound(GameMode.meaning, pool: pool.take(3).toList());
-      expect(round.length, QuestionGenerator.questionsPerRound);
+      expect(round.length, 3);
+      expect(round.map((q) => q.entry.id).toSet().length, 3);
+    });
+
+    test('no game mode ever repeats a word within a round', () {
+      for (final mode in GameMode.values) {
+        final round = generator.buildRound(mode, pool: pool);
+        final ids = round.map((q) => q.entry.id).toList();
+        expect(ids.toSet().length, ids.length, reason: mode.name);
+      }
+      // Duplicates in the pool itself are dropped too.
+      final doubled = [...pool.take(4), ...pool.take(4)];
+      final round = generator.buildMixedRound(pool: doubled);
+      expect(round.length, 4);
+    });
+
+    test('mixed review only uses the modes it is allowed', () {
+      const allowed = {GameMode.meaning, GameMode.fillBlank};
+      final round = generator.buildMixedRound(
+          pool: pool, count: 8, allowedModes: allowed);
+      expect(round.length, 8);
+      for (final q in round) {
+        expect(allowed, contains(q.mode));
+      }
     });
 
     test('scramble excludes multi-word items like idioms', () {
@@ -160,6 +198,28 @@ void main() {
           reason: 'the weak, overdue word should lead the review');
     });
 
+    test('a mode-filtered review pool gives 8 distinct playable words',
+        () async {
+      SharedPreferences.setMockInitialValues({});
+      final prefs = await SharedPreferences.getInstance();
+      final srs = SrsController(prefs: prefs);
+      await Future<void>.delayed(const Duration(milliseconds: 10));
+
+      // Before the fix, Word Scramble at level 1 could repeat words because
+      // the 8-word pool was picked before idioms etc. were filtered out.
+      for (final mode in GameMode.values) {
+        final pool = srs.wordsForReview(count: 8, maxDifficulty: 3, mode: mode);
+        expect(pool.length, 8, reason: mode.name);
+        expect(pool.every((w) => w.suitableModes.contains(mode)), isTrue,
+            reason: mode.name);
+        final round =
+            QuestionGenerator(random: Random(1)).buildRound(mode, pool: pool);
+        expect(round.length, 8, reason: mode.name);
+        expect(round.map((q) => q.entry.id).toSet().length, 8,
+            reason: mode.name);
+      }
+    });
+
     test('dueCount shrinks after a word is answered correctly', () async {
       SharedPreferences.setMockInitialValues({});
       final prefs = await SharedPreferences.getInstance();
@@ -184,19 +244,105 @@ void main() {
           mode: GameMode.meaning, correct: 8, total: 8);
       expect(controller.xp, 105); // 8*10 + 25 perfect bonus
       expect(controller.level, 2);
-      expect(controller.streak, 1);
+      expect(controller.perfectStreak, 1);
 
       await controller.recordRound(
           mode: GameMode.meaning, correct: 5, total: 8);
-      expect(controller.streak, 0);
+      expect(controller.perfectStreak, 0);
+    });
+
+    test('day streak grows on consecutive days and breaks after a gap',
+        () async {
+      SharedPreferences.setMockInitialValues({});
+      final prefs = await SharedPreferences.getInstance();
+      var now = DateTime(2026, 12, 1, 20);
+      final c = ProgressController(prefs: prefs, clock: () => now);
+      await Future<void>.delayed(Duration.zero);
+
+      expect(c.dayStreak, 0);
+      await c.recordRound(correct: 3, total: 8);
+      expect(c.dayStreak, 1);
+
+      // Two rounds on one day still count once.
+      await c.recordRound(correct: 3, total: 8);
+      expect(c.dayStreak, 1);
+
+      now = DateTime(2026, 12, 2, 7);
+      // Not played yet today, but the streak is still alive until midnight.
+      expect(c.dayStreak, 1);
+      expect(c.playedToday, isFalse);
+      await c.recordRound(correct: 3, total: 8);
+      expect(c.dayStreak, 2);
+      expect(c.bestDayStreak, 2);
+
+      // Skipping a whole day breaks it.
+      now = DateTime(2026, 12, 4, 9);
+      expect(c.dayStreak, 0);
+      await c.recordRound(correct: 3, total: 8);
+      expect(c.dayStreak, 1);
+      expect(c.bestDayStreak, 2);
+    });
+
+    test('daily goal fills with today\'s XP and resets the next day', () async {
+      SharedPreferences.setMockInitialValues({});
+      final prefs = await SharedPreferences.getInstance();
+      var now = DateTime(2026, 12, 1, 10);
+      final c = ProgressController(prefs: prefs, clock: () => now);
+      await Future<void>.delayed(Duration.zero);
+
+      await c.recordRound(correct: 3, total: 8); // 30 XP
+      expect(c.todayXp, 30);
+      expect(c.dailyGoalMet, isFalse);
+      await c.recordRound(correct: 2, total: 8); // 20 XP
+      expect(c.dailyGoalMet, isTrue);
+
+      now = DateTime(2026, 12, 2, 10);
+      expect(c.todayXp, 0);
+      expect(c.dailyGoalMet, isFalse);
+    });
+
+    test('streak and goal survive an app restart', () async {
+      SharedPreferences.setMockInitialValues({});
+      final prefs = await SharedPreferences.getInstance();
+      final now = DateTime(2026, 12, 1, 10);
+      final first = ProgressController(prefs: prefs, clock: () => now);
+      await Future<void>.delayed(Duration.zero);
+      await first.recordRound(correct: 8, total: 8);
+
+      final second = ProgressController(prefs: prefs, clock: () => now);
+      await Future<void>.delayed(Duration.zero);
+      expect(second.dayStreak, 1);
+      expect(second.todayXp, 105);
+      expect(second.perfectStreak, 1);
+    });
+
+    test('game modes unlock as the player levels up', () async {
+      SharedPreferences.setMockInitialValues({});
+      final prefs = await SharedPreferences.getInstance();
+      final c = ProgressController(prefs: prefs);
+      await Future<void>.delayed(Duration.zero);
+
+      expect(c.level, 1);
+      expect(c.unlockedModes, {GameMode.meaning, GameMode.fillBlank});
+      expect(c.isModeUnlocked(GameMode.spelling), isFalse);
+
+      // 105 XP -> level 2.
+      await c.recordRound(correct: 8, total: 8);
+      expect(c.isModeUnlocked(GameMode.synonym), isTrue);
+      expect(c.isModeUnlocked(GameMode.scramble), isTrue);
+      expect(c.isModeUnlocked(GameMode.sentence), isFalse);
+
+      // Every mode opens by level 4.
+      for (final mode in GameMode.values) {
+        expect(mode.isUnlockedAt(4), isTrue, reason: mode.name);
+      }
     });
 
     test('a review round (null mode) still awards XP', () async {
       SharedPreferences.setMockInitialValues({});
       final prefs = await SharedPreferences.getInstance();
       final controller = ProgressController(prefs: prefs);
-      final earned =
-          await controller.recordRound(correct: 6, total: 8);
+      final earned = await controller.recordRound(correct: 6, total: 8);
       expect(earned, 60);
       expect(controller.xp, 60);
     });
