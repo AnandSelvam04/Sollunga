@@ -27,6 +27,8 @@ class ProgressBackup {
     'last_active_day',
     'today_xp',
     'today_xp_day',
+    'streak_freeze_week',
+    'streak_frozen_day',
     'srs_memories_v1',
     'plan_day',
     'plan_done',

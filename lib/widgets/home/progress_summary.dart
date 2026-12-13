@@ -102,6 +102,9 @@ class DailyGoalBar extends StatelessWidget {
     final String note;
     if (met) {
       note = 'Goal met! Come back tomorrow to keep your streak.';
+    } else if (!progress.playedToday && progress.freezeSavedYesterday) {
+      note = 'A streak freeze saved your $streak-day streak yesterday. '
+          'Play a round today to keep it going.';
     } else if (!progress.playedToday && streak > 0) {
       note = 'Play a round today to keep your $streak-day streak.';
     } else {

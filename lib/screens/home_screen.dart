@@ -18,6 +18,7 @@ import '../widgets/home/practice_tiles.dart';
 import '../widgets/home/progress_summary.dart';
 import '../widgets/home/progress_tab.dart';
 import '../widgets/home/section_title.dart';
+import '../widgets/home/streak_widgets.dart';
 import '../widgets/home/today_plan_card.dart';
 import '../widgets/home/topic_chips.dart';
 import '../widgets/home/version_footer.dart';
@@ -108,7 +109,9 @@ class _HomeScreenState extends State<HomeScreen> {
         LevelBar(progress: progress),
         const SizedBox(height: 16),
         DailyGoalBar(progress: progress),
-        const SizedBox(height: 24),
+        const SizedBox(height: 8),
+        MarkTodayDone(progress: progress),
+        const SizedBox(height: 16),
         TodayPlanCard(
           done: plan.doneCount,
           total: plan.stepCount,

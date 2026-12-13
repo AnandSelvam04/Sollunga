@@ -9,6 +9,7 @@ import '../../state/srs_controller.dart';
 import '../../theme/app_theme.dart';
 import 'progress_summary.dart';
 import 'section_title.dart';
+import 'streak_widgets.dart';
 
 /// The Progress tab: the learner's numbers and best scores, backing up or
 /// resetting progress, and the app's version.
@@ -35,6 +36,8 @@ class ProgressTab extends StatelessWidget {
           ('Words mastered', '${srs.masteredCount}'),
           ("Today's XP", '${progress.todayXp}'),
         ]),
+        const SizedBox(height: 12),
+        StreakFreezeCard(progress: progress),
         const SizedBox(height: 24),
         const SectionTitle(title: 'Best scores'),
         const SizedBox(height: 10),

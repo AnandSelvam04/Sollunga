@@ -212,6 +212,53 @@ void main() {
       expect(find.text('Progress reset.'), findsOneWidget);
     });
 
+    testWidgets('today can be marked as done after asking', (tester) async {
+      final yesterday = ProgressController.dayKey(
+          DateTime.now().subtract(const Duration(days: 1)));
+      final host = await _host(tester, const HomeScreen(), prefs: {
+        'xp': 120,
+        'day_streak': 2,
+        'last_active_day': yesterday,
+      });
+      expect(find.byKey(const Key('today-done')), findsNothing);
+
+      await tester.tap(find.byKey(const Key('today-mark-done')));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Cancel'));
+      await tester.pumpAndSettle();
+      expect(host.progress.playedToday, isFalse);
+
+      await tester.tap(find.byKey(const Key('today-mark-done')));
+      await tester.pumpAndSettle();
+      await tester.tap(find.byKey(const Key('mark-done-confirm')));
+      await tester.pumpAndSettle();
+      expect(host.progress.playedToday, isTrue);
+      expect(host.progress.dayStreak, 3);
+      expect(host.progress.xp, 120);
+      expect(
+          find.text('Today is done. Your streak is 3 days.'), findsOneWidget);
+      expect(find.byKey(const Key('today-mark-done')), findsNothing);
+      expect(find.byKey(const Key('today-done')), findsOneWidget);
+    });
+
+    testWidgets('progress tab shows the streak freeze', (tester) async {
+      await _host(tester, const HomeScreen());
+      await _openTab(tester, 'progress');
+      expect(find.text('Streak freeze: 1 left this week'), findsOneWidget);
+    });
+
+    testWidgets('a missed day uses the streak freeze', (tester) async {
+      String day(int back) => ProgressController.dayKey(
+          DateTime.now().subtract(Duration(days: back)));
+      final host = await _host(tester, const HomeScreen(),
+          prefs: {'day_streak': 4, 'last_active_day': day(2)});
+      expect(find.textContaining('A streak freeze saved your 4-day streak'),
+          findsOneWidget);
+      await _openTab(tester, 'progress');
+      expect(host.progress.freezesLeft, 0);
+      expect(find.text('Streak freeze: used this week'), findsOneWidget);
+    });
+
     for (final dark in [false, true]) {
       testWidgets(
           'every tab fits with large text${dark ? ' in dark mode' : ''}',

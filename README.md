@@ -106,6 +106,10 @@ sense.
   plus a perfect-round bonus. Play at least one round a day to grow your day
   streak, and earn 50 XP a day to meet your daily goal. Levels unlock harder
   vocabulary and new games. Rounds never repeat a word.
+- **Streak freeze & "Mark today as done"** — if you miss one day, a streak
+  freeze keeps your day streak (one a week, used by itself; the Progress tab
+  shows if it's left). On a day you practised English another way, tap
+  **Mark today as done** on the Today tab to count the day without earning XP.
 - **Progress that sticks** — XP, level, streaks, daily goal, per-mode best
   scores, and the full review schedule are saved locally with
   `shared_preferences`.

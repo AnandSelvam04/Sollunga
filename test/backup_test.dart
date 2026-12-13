@@ -131,4 +131,31 @@ void main() {
     expect(prefs.getInt('xp'), 12);
     expect(prefs.containsKey('reminder_on'), isFalse);
   });
+
+  test('a backup carries the streak freeze', () async {
+    final source = await _prefs({
+      'day_streak': 6,
+      'last_active_day': '2026-12-09',
+      'streak_freeze_week': '2026-12-07',
+      'streak_frozen_day': '2026-12-09',
+    });
+    final text = ProgressBackup.export(source);
+    final data = (jsonDecode(text) as Map<String, dynamic>)['data'] as Map;
+    expect(data['streak_freeze_week'], '2026-12-07');
+    expect(data['streak_frozen_day'], '2026-12-09');
+
+    final target = await _prefs({'day_streak': 1});
+    final progress = ProgressController(
+        prefs: target, clock: () => DateTime(2026, 12, 10, 9));
+    await Future<void>.delayed(Duration.zero);
+    expect(progress.freezesLeft, 1);
+
+    await ProgressBackup.restore(target, text);
+    await progress.reload();
+
+    expect(target.getString('streak_freeze_week'), '2026-12-07');
+    expect(progress.freezesLeft, 0);
+    expect(progress.frozenDay, '2026-12-09');
+    expect(progress.dayStreak, 6);
+  });
 }
