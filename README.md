@@ -79,7 +79,8 @@ sense.
   you can listen to, and a 6-question practice round with feedback.
 - **Hear every word** — tap the speaker to hear a word or its example
   sentence, read by the phone's own offline text-to-speech voice
-  ([flutter_tts](https://pub.dev/packages/flutter_tts)). No network needed.
+  ([flutter_tts](https://pub.dev/packages/flutter_tts)), in Indian English
+  when the phone has it. No network needed.
 - **Learn from every answer** — after each question, right or wrong, a card
   shows the word, its meaning and the full example sentence.
 - **A path from easy to hard** — Word Match and Fill the Blank are open from
@@ -108,6 +109,12 @@ sense.
 - **Progress that sticks** — XP, level, streaks, daily goal, per-mode best
   scores, and the full review schedule are saved locally with
   `shared_preferences`.
+- **Back up your progress** — on the Progress tab, copy your progress as
+  text and keep it in a note or a message to yourself; paste it back later,
+  even on a new phone.
+- **Three simple tabs** — Today (your plan and daily review), Practice
+  (topics, speaking, listening and games) and Progress (your numbers,
+  backup, and the app's version under About).
 - **Polished feel** — light **and** dark themes (follows the system), animated
   question transitions and progress bars, haptics + click sounds, a results
   medal, and confetti for good rounds.
@@ -119,8 +126,9 @@ sense.
 
 ```
 lib/
-├── main.dart                     # Entry point
+├── main.dart                     # Entry point (loads the lesson files first)
 ├── app.dart                      # Root MaterialApp + Providers + theming
+├── app_version.dart              # The version shown in the app (matches pubspec)
 ├── theme/app_theme.dart          # Light/dark ThemeData & colours
 ├── models/
 │   ├── word_entry.dart           # A vocabulary item (+ topic, id)
@@ -148,13 +156,15 @@ lib/
 │   └── speech_check.dart         # Scores reading aloud; checks own sentences
 ├── services/
 │   ├── speaker.dart              # Offline text-to-speech (swappable in tests)
+│   ├── progress_backup.dart      # Copies progress as text and restores it
 │   └── listener.dart             # Speech recognition (swappable in tests)
 ├── state/
 │   ├── progress_controller.dart  # XP / level / day streak / daily goal
 │   └── srs_controller.dart       # Review scheduling & persistence
 ├── screens/
-│   ├── home_screen.dart          # Stats, Daily Review, topics, mode picker
+│   ├── home_screen.dart          # The Today, Practice and Progress tabs
 │   ├── game_screen.dart          # Gameplay for all modes
+│   ├── backup_screen.dart        # Copy and restore progress
 │   ├── speak_screen.dart         # Speak It: read aloud, then your own sentence
 │   ├── grammar_screen.dart       # Grammar lesson list, lesson and practice
 │   ├── listen_screen.dart        # Listen: conversation list, questions, typing
@@ -165,12 +175,17 @@ lib/
 │   ├── sounds_screen.dart        # Sounds: hear pairs, listening test, say it
 │   ├── mistakes_screen.dart      # Common mistakes: lessons and mixed quiz
 │   └── result_screen.dart        # Score, XP, confetti
-└── widgets/                      # Reusable UI pieces
+└── widgets/                      # Reusable UI pieces (home/ and game/ hold
+                                  # the parts of the home and game screens)
+assets/data/                      # Words and lessons as JSON (see below)
 test/
 ├── game_logic_test.dart          # Unit tests: word bank, generator, SRS, progress
 ├── speaking_grammar_test.dart    # Unit tests: speech scoring, words, grammar
 ├── listening_test.dart          # Unit tests: conversations and typing check
 ├── app_smoke_test.dart           # Widget tests: home, rounds, audio, speaking
+├── screens_test.dart             # Widget tests: tabs, game, plan, backup, large text
+├── backup_test.dart              # Unit tests: progress backup
+├── content_test.dart             # Checks every lesson file loads
 ├── fake_speaker.dart             # Records speech in tests instead of playing it
 └── fake_listener.dart            # Pretends to hear speech in tests
 ```
@@ -208,6 +223,10 @@ flutter build apk       # Android
 flutter build web       # Web
 flutter build ios       # iOS (on macOS)
 ```
+
+Before a release, raise `version:` in `pubspec.yaml` and the same numbers in
+`lib/app_version.dart` (the app shows that version on the Today tab and under
+About). A test fails if the two differ.
 
 ### App icon & splash screen
 
