@@ -51,15 +51,17 @@ class DailyReviewCard extends StatelessWidget {
                   const Icon(Icons.psychology_rounded,
                       color: Colors.white, size: 26),
                   const SizedBox(width: 10),
-                  const Text(
-                    'Daily Review',
-                    style: TextStyle(
-                      color: Colors.white,
-                      fontWeight: FontWeight.w800,
-                      fontSize: 19,
+                  const Expanded(
+                    child: Text(
+                      'Daily Review',
+                      style: TextStyle(
+                        color: Colors.white,
+                        fontWeight: FontWeight.w800,
+                        fontSize: 19,
+                      ),
                     ),
                   ),
-                  const Spacer(),
+                  const SizedBox(width: 8),
                   Container(
                     padding:
                         const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
@@ -91,10 +93,17 @@ class DailyReviewCard extends StatelessWidget {
               const SizedBox(height: 16),
               Row(
                 children: [
-                  MiniStat(label: 'Learned', value: '$learned/$total'),
-                  const SizedBox(width: 20),
-                  MiniStat(label: 'Mastered', value: '$mastered'),
-                  const Spacer(),
+                  Expanded(
+                    child: Wrap(
+                      spacing: 20,
+                      runSpacing: 8,
+                      children: [
+                        MiniStat(label: 'Learned', value: '$learned/$total'),
+                        MiniStat(label: 'Mastered', value: '$mastered'),
+                      ],
+                    ),
+                  ),
+                  const SizedBox(width: 8),
                   const CircleAvatar(
                     backgroundColor: Colors.white,
                     radius: 22,

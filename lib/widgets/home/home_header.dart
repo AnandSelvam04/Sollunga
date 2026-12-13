@@ -1,31 +1,38 @@
 import 'package:flutter/material.dart';
-import 'package:provider/provider.dart';
 
-import '../../screens/backup_screen.dart';
-import '../../state/progress_controller.dart';
-import '../../state/srs_controller.dart';
 import '../../theme/app_theme.dart';
 
-/// The top of the home page: the app name and the backup and reset buttons.
+/// The top of the Today tab: the app's mark and name, and a greeting for
+/// the time of day.
 class HomeHeader extends StatelessWidget {
-  const HomeHeader({super.key, required this.progress});
+  const HomeHeader({super.key, this.now});
 
-  final ProgressController progress;
+  /// The time used for the greeting; the current time when null.
+  final DateTime? now;
+
+  /// "Good morning", "Good afternoon" or "Good evening" for [time].
+  static String greetingFor(DateTime time) {
+    if (time.hour < 12) return 'Good morning';
+    if (time.hour < 17) return 'Good afternoon';
+    return 'Good evening';
+  }
 
   @override
   Widget build(BuildContext context) {
     return Row(
       children: [
-        Container(
-          height: 46,
-          width: 46,
-          decoration: BoxDecoration(
-            gradient: const LinearGradient(
-              colors: [AppTheme.primary, AppTheme.accent],
+        ExcludeSemantics(
+          child: Container(
+            height: 48,
+            width: 48,
+            decoration: BoxDecoration(
+              gradient: const LinearGradient(
+                colors: [AppTheme.primary, AppTheme.accent],
+              ),
+              borderRadius: BorderRadius.circular(14),
             ),
-            borderRadius: BorderRadius.circular(14),
+            child: const Icon(Icons.auto_awesome_rounded, color: Colors.white),
           ),
-          child: const Icon(Icons.auto_awesome_rounded, color: Colors.white),
         ),
         const SizedBox(width: 12),
         Expanded(
@@ -35,54 +42,14 @@ class HomeHeader extends StatelessWidget {
               Text('Sollunga',
                   style: Theme.of(context).textTheme.headlineMedium),
               Text(
-                'Play your way to better English',
-                style: TextStyle(color: AppTheme.muted(context), fontSize: 13),
+                '${greetingFor(now ?? DateTime.now())}! Play your way to '
+                'better English.',
+                style: TextStyle(color: AppTheme.muted(context), fontSize: 14),
               ),
             ],
           ),
         ),
-        IconButton(
-          key: const Key('home-backup'),
-          tooltip: 'Back up progress',
-          onPressed: () => Navigator.of(context).push(
-            MaterialPageRoute(builder: (_) => const BackupScreen()),
-          ),
-          icon: const Icon(Icons.cloud_upload_outlined),
-        ),
-        IconButton(
-          tooltip: 'Reset progress',
-          onPressed: () => _confirmReset(context),
-          icon: const Icon(Icons.restart_alt_rounded),
-        ),
       ],
     );
-  }
-
-  Future<void> _confirmReset(BuildContext context) async {
-    final progressCtrl = context.read<ProgressController>();
-    final srs = context.read<SrsController>();
-    final confirmed = await showDialog<bool>(
-      context: context,
-      builder: (ctx) => AlertDialog(
-        title: const Text('Reset progress?'),
-        content: const Text(
-            'This clears your XP, level, streaks, daily goal, best scores and '
-            'review history.'),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.pop(ctx, false),
-            child: const Text('Cancel'),
-          ),
-          FilledButton(
-            onPressed: () => Navigator.pop(ctx, true),
-            child: const Text('Reset'),
-          ),
-        ],
-      ),
-    );
-    if (confirmed ?? false) {
-      await progressCtrl.resetAll();
-      await srs.resetAll();
-    }
   }
 }

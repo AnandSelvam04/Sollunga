@@ -14,10 +14,15 @@ class SectionTitle extends StatelessWidget {
     return Row(
       mainAxisAlignment: MainAxisAlignment.spaceBetween,
       children: [
-        Text(title, style: Theme.of(context).textTheme.titleLarge),
+        Expanded(
+          child: Text(title, style: Theme.of(context).textTheme.titleLarge),
+        ),
         if (trailing != null)
-          Text(trailing!,
-              style: TextStyle(color: AppTheme.muted(context), fontSize: 12.5)),
+          Flexible(
+            child: Text(trailing!,
+                textAlign: TextAlign.end,
+                style: TextStyle(color: AppTheme.muted(context), fontSize: 13)),
+          ),
       ],
     );
   }

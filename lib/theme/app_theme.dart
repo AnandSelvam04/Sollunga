@@ -14,9 +14,21 @@ class AppTheme {
   static const Color _darkSurface = Color(0xFF15151F);
   static const Color _darkCard = Color(0xFF20202E);
 
-  /// Muted secondary text colour that adapts to the current theme.
+  /// Muted secondary text colour that adapts to the current theme. Dark
+  /// enough to read comfortably on the page background.
   static Color muted(BuildContext context) =>
-      Theme.of(context).colorScheme.onSurface.withOpacity(0.6);
+      Theme.of(context).colorScheme.onSurface.withOpacity(0.68);
+
+  /// [color] as text on a pale tint of itself: a little darker in light mode
+  /// and a little lighter in dark mode, so labels stay easy to read.
+  static Color readable(BuildContext context, Color color) {
+    final hsl = HSLColor.fromColor(color);
+    final dark = Theme.of(context).brightness == Brightness.dark;
+    final lightness = dark
+        ? (hsl.lightness + 0.12).clamp(0.0, 0.85)
+        : (hsl.lightness - 0.14).clamp(0.2, 1.0);
+    return hsl.withLightness(lightness).toColor();
+  }
 
   /// A card / tile surface colour that adapts to the current theme.
   static Color card(BuildContext context) =>
@@ -50,6 +62,30 @@ class AppTheme {
         backgroundColor: Colors.transparent,
         elevation: 0,
         centerTitle: true,
+      ),
+      navigationBarTheme: NavigationBarThemeData(
+        backgroundColor: isDark ? _darkCard : Colors.white,
+        indicatorColor: primary.withOpacity(isDark ? 0.35 : 0.16),
+        elevation: 3,
+        labelTextStyle: WidgetStateProperty.resolveWith(
+          (states) => TextStyle(
+            fontSize: 12.5,
+            fontWeight: states.contains(WidgetState.selected)
+                ? FontWeight.w700
+                : FontWeight.w500,
+          ),
+        ),
+      ),
+      snackBarTheme: SnackBarThemeData(
+        behavior: SnackBarBehavior.floating,
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+      ),
+      cardTheme: CardThemeData(
+        color: isDark ? _darkCard : Colors.white,
+        elevation: 0,
+        margin: EdgeInsets.zero,
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+        clipBehavior: Clip.antiAlias,
       ),
       filledButtonTheme: FilledButtonThemeData(
         style: FilledButton.styleFrom(

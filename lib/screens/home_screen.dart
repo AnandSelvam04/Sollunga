@@ -10,20 +10,24 @@ import '../state/plan_controller.dart';
 import '../state/progress_controller.dart';
 import '../state/srs_controller.dart';
 import '../theme/app_theme.dart';
+import '../widgets/app_loading.dart';
 import '../widgets/game_mode_card.dart';
 import '../widgets/home/daily_review_card.dart';
 import '../widgets/home/home_header.dart';
 import '../widgets/home/practice_tiles.dart';
 import '../widgets/home/progress_summary.dart';
+import '../widgets/home/progress_tab.dart';
 import '../widgets/home/section_title.dart';
 import '../widgets/home/today_plan_card.dart';
 import '../widgets/home/topic_chips.dart';
+import '../widgets/home/version_footer.dart';
 import 'game_screen.dart';
 import 'speak_screen.dart';
 import 'today_plan_screen.dart';
 
-/// The home page: progress, today's plan, the daily review, topics, and
-/// every kind of practice.
+/// The home page, in three tabs: Today (progress, today's plan and the
+/// daily review), Practice (topics, speaking and listening, and the word
+/// games) and Progress (numbers, backup and the app's version).
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
 
@@ -34,6 +38,7 @@ class HomeScreen extends StatefulWidget {
 class _HomeScreenState extends State<HomeScreen> {
   final QuestionGenerator _generator = QuestionGenerator();
   Topic? _topic; // null == all topics
+  int _tab = 0;
 
   @override
   Widget build(BuildContext context) {
@@ -42,78 +47,172 @@ class _HomeScreenState extends State<HomeScreen> {
     final plan = context.watch<PlanController>();
 
     if (!progress.isReady || !srs.isReady || !plan.isReady) {
-      return const Scaffold(
-        body: Center(child: CircularProgressIndicator()),
-      );
+      return const AppLoading();
     }
 
-    return Scaffold(
-      body: SafeArea(
-        child: ListView(
-          padding: const EdgeInsets.fromLTRB(20, 12, 20, 28),
-          children: [
-            HomeHeader(progress: progress),
-            const SizedBox(height: 20),
-            HomeStatsRow(progress: progress),
-            const SizedBox(height: 14),
-            LevelBar(progress: progress),
-            const SizedBox(height: 14),
-            DailyGoalBar(progress: progress),
-            const SizedBox(height: 22),
-            TodayPlanCard(
-              done: plan.doneCount,
-              total: plan.stepCount,
-              onTap: () => Navigator.of(context).push(
-                MaterialPageRoute<void>(
-                    builder: (_) => const TodayPlanScreen()),
-              ),
+    return PopScope(
+      // Back from another tab goes to Today first, then leaves the app.
+      canPop: _tab == 0,
+      onPopInvokedWithResult: (didPop, _) {
+        if (!didPop) setState(() => _tab = 0);
+      },
+      child: Scaffold(
+        body: SafeArea(
+          child: IndexedStack(
+            index: _tab,
+            children: [
+              _todayTab(progress, srs, plan),
+              _practiceTab(progress),
+              const ProgressTab(),
+            ],
+          ),
+        ),
+        bottomNavigationBar: NavigationBar(
+          selectedIndex: _tab,
+          onDestinationSelected: (i) => setState(() => _tab = i),
+          destinations: const [
+            NavigationDestination(
+              key: Key('nav-today'),
+              icon: Icon(Icons.wb_sunny_outlined),
+              selectedIcon: Icon(Icons.wb_sunny_rounded),
+              label: 'Today',
             ),
-            const SizedBox(height: 16),
-            DailyReviewCard(
-              dueCount: srs.dueCount(),
-              learned: srs.learnedCount,
-              mastered: srs.masteredCount,
-              total: _totalWords,
-              onPlay: () => _launchReview(),
+            NavigationDestination(
+              key: Key('nav-practice'),
+              icon: Icon(Icons.school_outlined),
+              selectedIcon: Icon(Icons.school_rounded),
+              label: 'Practice',
             ),
-            const SizedBox(height: 24),
-            SectionTitle(
-              title: 'Topics',
-              trailing: _topic == null ? null : 'Showing ${_topic!.title}',
-            ),
-            const SizedBox(height: 12),
-            TopicChips(
-              selected: _topic,
-              onSelected: (t) => setState(() => _topic = t),
-            ),
-            const SizedBox(height: 24),
-            const SectionTitle(title: 'Speak, listen and learn'),
-            const SizedBox(height: 12),
-            PracticeTiles(topic: _topic, onSpeak: _launchSpeak),
-            const SizedBox(height: 24),
-            const SectionTitle(title: 'Practice games'),
-            const SizedBox(height: 12),
-            GridView.count(
-              crossAxisCount: 2,
-              shrinkWrap: true,
-              physics: const NeverScrollableScrollPhysics(),
-              mainAxisSpacing: 16,
-              crossAxisSpacing: 16,
-              childAspectRatio: 0.92,
-              children: [
-                for (final mode in GameMode.values)
-                  GameModeCard(
-                    mode: mode,
-                    best: progress.bestScore(mode),
-                    locked: _lockReason(progress, mode) != null,
-                    lockedLabel: _lockReason(progress, mode) ?? '',
-                    onTap: () => _onModeTap(progress, mode),
-                  ),
-              ],
+            NavigationDestination(
+              key: Key('nav-progress'),
+              icon: Icon(Icons.insights_outlined),
+              selectedIcon: Icon(Icons.insights_rounded),
+              label: 'Progress',
             ),
           ],
         ),
       ),
+    );
+  }
+
+  Widget _todayTab(
+      ProgressController progress, SrsController srs, PlanController plan) {
+    return ListView(
+      key: const PageStorageKey('today'),
+      padding: const EdgeInsets.fromLTRB(20, 12, 20, 24),
+      children: [
+        const HomeHeader(),
+        const SizedBox(height: 20),
+        HomeStatsRow(progress: progress),
+        const SizedBox(height: 16),
+        LevelBar(progress: progress),
+        const SizedBox(height: 16),
+        DailyGoalBar(progress: progress),
+        const SizedBox(height: 24),
+        TodayPlanCard(
+          done: plan.doneCount,
+          total: plan.stepCount,
+          onTap: () => Navigator.of(context).push(
+            MaterialPageRoute<void>(builder: (_) => const TodayPlanScreen()),
+          ),
+        ),
+        const SizedBox(height: 16),
+        DailyReviewCard(
+          dueCount: srs.dueCount(),
+          learned: srs.learnedCount,
+          mastered: srs.masteredCount,
+          total: _totalWords,
+          onPlay: () => _launchReview(),
+        ),
+        const SizedBox(height: 16),
+        OutlinedButton.icon(
+          key: const Key('today-more'),
+          style: OutlinedButton.styleFrom(
+            minimumSize: const Size.fromHeight(52),
+            shape:
+                RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+          ),
+          onPressed: () => setState(() => _tab = 1),
+          icon: const Icon(Icons.school_rounded),
+          label: const Text('More practice: speaking, listening and games'),
+        ),
+        const VersionFooter(),
+      ],
+    );
+  }
+
+  Widget _practiceTab(ProgressController progress) {
+    return ListView(
+      key: const PageStorageKey('practice'),
+      padding: const EdgeInsets.fromLTRB(20, 16, 20, 28),
+      children: [
+        Text('Practice', style: Theme.of(context).textTheme.headlineMedium),
+        const SizedBox(height: 4),
+        Text(
+          'Pick a topic, then any activity. Each one takes a few minutes.',
+          style: TextStyle(color: AppTheme.muted(context), fontSize: 14),
+        ),
+        const SizedBox(height: 20),
+        SectionTitle(
+          title: 'Topics',
+          trailing: _topic == null ? null : 'Showing ${_topic!.title}',
+        ),
+        const SizedBox(height: 12),
+        TopicChips(
+          selected: _topic,
+          onSelected: (t) => setState(() => _topic = t),
+        ),
+        const SizedBox(height: 24),
+        const SectionTitle(title: 'Speak, listen and learn'),
+        const SizedBox(height: 12),
+        PracticeTiles(topic: _topic, onSpeak: _launchSpeak),
+        const SizedBox(height: 24),
+        const SectionTitle(title: 'Practice games'),
+        const SizedBox(height: 12),
+        LayoutBuilder(
+          builder: (context, constraints) {
+            final perRow = constraints.maxWidth > 600 ? 3 : 2;
+            final cards = [
+              for (final mode in GameMode.values)
+                GameModeCard(
+                  mode: mode,
+                  best: progress.bestScore(mode),
+                  locked: _lockReason(progress, mode) != null,
+                  lockedLabel: _lockReason(progress, mode) ?? '',
+                  onTap: () => _onModeTap(progress, mode),
+                ),
+            ];
+            // Rows of cards that grow with their text, so large text never
+            // gets cut off.
+            return Column(
+              children: [
+                for (var i = 0; i < cards.length; i += perRow) ...[
+                  if (i > 0) const SizedBox(height: 16),
+                  IntrinsicHeight(
+                    child: Row(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        for (var j = i; j < i + perRow; j++) ...[
+                          if (j > i) const SizedBox(width: 16),
+                          Expanded(
+                            child: j < cards.length
+                                ? ConstrainedBox(
+                                    constraints:
+                                        const BoxConstraints(minHeight: 176),
+                                    child: cards[j],
+                                  )
+                                : const SizedBox.shrink(),
+                          ),
+                        ],
+                      ],
+                    ),
+                  ),
+                ],
+              ],
+            );
+          },
+        ),
+      ],
     );
   }
 

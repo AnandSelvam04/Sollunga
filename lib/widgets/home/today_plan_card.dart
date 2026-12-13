@@ -47,15 +47,17 @@ class TodayPlanCard extends StatelessWidget {
                       size: 26,
                     ),
                     const SizedBox(width: 10),
-                    const Text(
-                      "Today's plan",
-                      style: TextStyle(
-                        color: Colors.white,
-                        fontWeight: FontWeight.w800,
-                        fontSize: 19,
+                    const Expanded(
+                      child: Text(
+                        "Today's plan",
+                        style: TextStyle(
+                          color: Colors.white,
+                          fontWeight: FontWeight.w800,
+                          fontSize: 19,
+                        ),
                       ),
                     ),
-                    const Spacer(),
+                    const SizedBox(width: 8),
                     Text(
                       '$done/$total',
                       key: const Key('home-plan-count'),

@@ -6,6 +6,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'package:sollunga/app_version.dart';
 import 'package:sollunga/data/word_bank.dart';
 import 'package:sollunga/models/game_mode.dart';
 import 'package:sollunga/models/question.dart';
@@ -19,6 +20,7 @@ import 'package:sollunga/services/speaker.dart';
 import 'package:sollunga/state/plan_controller.dart';
 import 'package:sollunga/state/progress_controller.dart';
 import 'package:sollunga/state/srs_controller.dart';
+import 'package:sollunga/theme/app_theme.dart';
 
 import 'fake_listener.dart';
 import 'fake_reminders.dart';
@@ -68,6 +70,12 @@ Future<_Host> _host(
   return host;
 }
 
+/// Switches to one of the home page's tabs: today, practice or progress.
+Future<void> _openTab(WidgetTester tester, String tab) async {
+  await tester.tap(find.byKey(Key('nav-$tab')));
+  await tester.pumpAndSettle();
+}
+
 Question _meaning(int i) {
   final entry = WordBank.words[i];
   return Question(
@@ -97,16 +105,149 @@ void main() {
         (tester) async {
       await _host(tester, const HomeScreen());
       expect(find.text('Level 1'), findsOneWidget);
+      await _openTab(tester, 'practice');
       expect(find.textContaining('Unlocks at level'), findsWidgets);
     });
 
     testWidgets('the backup button opens the backup page', (tester) async {
       await _host(tester, const HomeScreen());
+      await _openTab(tester, 'progress');
       await tester.tap(find.byKey(const Key('home-backup')));
       await tester.pumpAndSettle();
       expect(find.text('Back up progress'), findsOneWidget);
       expect(find.byKey(const Key('backup-copy')), findsOneWidget);
     });
+
+    testWidgets('shows a friendly message while progress loads',
+        (tester) async {
+      SharedPreferences.setMockInitialValues({});
+      await tester.pumpWidget(MultiProvider(
+        providers: [
+          ChangeNotifierProvider(create: (_) => ProgressController()),
+          ChangeNotifierProvider(create: (_) => SrsController()),
+          ChangeNotifierProvider(
+              create: (_) => PlanController(reminders: FakeReminders())),
+          Provider<Speaker>.value(value: FakeSpeaker()),
+        ],
+        child: const MaterialApp(home: HomeScreen()),
+      ));
+      expect(find.text('Getting your lessons ready'), findsOneWidget);
+      await tester.pumpAndSettle();
+      expect(find.text('Getting your lessons ready'), findsNothing);
+      expect(find.text('Sollunga'), findsOneWidget);
+    });
+
+    testWidgets('the tabs split today, practice and progress', (tester) async {
+      await _host(tester, const HomeScreen());
+      // Today: plan and review, not the games.
+      expect(find.byKey(const Key('home-plan')), findsOneWidget);
+      expect(find.text('Daily Review'), findsOneWidget);
+      expect(find.text('Practice games'), findsNothing);
+
+      // The button under the review opens Practice.
+      await tester.ensureVisible(find.byKey(const Key('today-more')));
+      await tester.tap(find.byKey(const Key('today-more')));
+      await tester.pumpAndSettle();
+      expect(find.text('Practice games'), findsOneWidget);
+      expect(find.byKey(const Key('home-speak')), findsOneWidget);
+      expect(find.byKey(const Key('home-plan')), findsNothing);
+
+      await _openTab(tester, 'progress');
+      expect(find.text('Your progress'), findsOneWidget);
+      expect(find.text('Best scores'), findsOneWidget);
+
+      // Back goes to Today rather than leaving the app.
+      await tester.binding.handlePopRoute();
+      await tester.pumpAndSettle();
+      expect(find.byKey(const Key('home-plan')), findsOneWidget);
+    });
+
+    testWidgets('the topic choice is kept when switching tabs', (tester) async {
+      await _host(tester, const HomeScreen());
+      await _openTab(tester, 'practice');
+      await tester.tap(find.text('Everyday Talk'));
+      await tester.pumpAndSettle();
+      expect(find.text('Showing Everyday Talk'), findsOneWidget);
+      await _openTab(tester, 'today');
+      await _openTab(tester, 'practice');
+      expect(find.text('Showing Everyday Talk'), findsOneWidget);
+    });
+
+    testWidgets('shows the app version on Today and under About',
+        (tester) async {
+      await _host(tester, const HomeScreen());
+      await tester.ensureVisible(find.byKey(const Key('home-version')));
+      expect(find.text('Sollunga version ${AppVersion.name}'), findsOneWidget);
+
+      await _openTab(tester, 'progress');
+      await tester.ensureVisible(find.byKey(const Key('about-version')));
+      expect(
+          find.text('Version ${AppVersion.name} (build ${AppVersion.build})'),
+          findsOneWidget);
+      await tester.tap(find.byKey(const Key('about-version')));
+      await tester.pumpAndSettle();
+      expect(find.text('Version ${AppVersion.name}'), findsWidgets);
+    });
+
+    testWidgets('progress tab lists stats and resets after asking',
+        (tester) async {
+      final host = await _host(tester, const HomeScreen(),
+          prefs: {'xp': 450, 'best_day_streak': 6, 'best_meaning': 7});
+      await _openTab(tester, 'progress');
+      expect(find.text('6 days'), findsOneWidget);
+      expect(find.text('7'), findsWidgets);
+
+      await tester.ensureVisible(find.byKey(const Key('progress-reset')));
+      await tester.tap(find.byKey(const Key('progress-reset')));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Cancel'));
+      await tester.pumpAndSettle();
+      expect(host.progress.xp, 450);
+
+      await tester.tap(find.byKey(const Key('progress-reset')));
+      await tester.pumpAndSettle();
+      await tester.tap(find.byKey(const Key('reset-confirm')));
+      await tester.pumpAndSettle();
+      expect(host.progress.xp, 0);
+      expect(find.text('Progress reset.'), findsOneWidget);
+    });
+
+    for (final dark in [false, true]) {
+      testWidgets(
+          'every tab fits with large text${dark ? ' in dark mode' : ''}',
+          (tester) async {
+        SharedPreferences.setMockInitialValues({'xp': 450});
+        tester.view.physicalSize = const Size(360, 780);
+        tester.view.devicePixelRatio = 1;
+        tester.platformDispatcher.textScaleFactorTestValue = 1.4;
+        addTearDown(tester.view.reset);
+        addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
+        await tester.pumpWidget(MultiProvider(
+          providers: [
+            ChangeNotifierProvider(create: (_) => ProgressController()),
+            ChangeNotifierProvider(create: (_) => SrsController()),
+            ChangeNotifierProvider(
+                create: (_) => PlanController(reminders: FakeReminders())),
+            Provider<Speaker>.value(value: FakeSpeaker()),
+          ],
+          child: MaterialApp(
+            theme: AppTheme.light(),
+            darkTheme: AppTheme.dark(),
+            themeMode: dark ? ThemeMode.dark : ThemeMode.light,
+            home: const HomeScreen(),
+          ),
+        ));
+        await tester.pumpAndSettle();
+        // Scroll each tab to the end; an overflow fails the test.
+        for (final tab in ['today', 'practice', 'progress']) {
+          await _openTab(tester, tab);
+          await tester.fling(
+              find.byType(Scrollable).first, const Offset(0, -6000), 3000);
+          await tester.pumpAndSettle();
+        }
+        expect(tester.takeException(), isNull);
+      });
+    }
   });
 
   group('game round', () {

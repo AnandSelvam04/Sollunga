@@ -59,11 +59,14 @@ class LevelBar extends StatelessWidget {
         Row(
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: [
-            Text('Level ${progress.level}',
-                style: const TextStyle(fontWeight: FontWeight.w700)),
+            Flexible(
+              child: Text('Level ${progress.level}',
+                  style: const TextStyle(fontWeight: FontWeight.w700)),
+            ),
+            const SizedBox(width: 8),
             Text(
               '${progress.xpIntoLevel} / ${progress.xpForNextLevel} XP',
-              style: TextStyle(color: AppTheme.muted(context), fontSize: 12.5),
+              style: TextStyle(color: AppTheme.muted(context), fontSize: 13),
             ),
           ],
         ),
@@ -111,21 +114,26 @@ class DailyGoalBar extends StatelessWidget {
         Row(
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: [
-            Row(
-              children: [
-                Icon(
-                  met ? Icons.check_circle_rounded : Icons.flag_rounded,
-                  size: 18,
-                  color: met ? AppTheme.correct : AppTheme.streakColor,
-                ),
-                const SizedBox(width: 6),
-                const Text('Daily goal',
-                    style: TextStyle(fontWeight: FontWeight.w700)),
-              ],
+            Flexible(
+              child: Row(
+                children: [
+                  Icon(
+                    met ? Icons.check_circle_rounded : Icons.flag_rounded,
+                    size: 18,
+                    color: met ? AppTheme.correct : AppTheme.streakColor,
+                  ),
+                  const SizedBox(width: 6),
+                  const Flexible(
+                    child: Text('Daily goal',
+                        style: TextStyle(fontWeight: FontWeight.w700)),
+                  ),
+                ],
+              ),
             ),
+            const SizedBox(width: 8),
             Text(
               '${progress.todayXp} / ${ProgressController.dailyGoalXp} XP',
-              style: TextStyle(color: AppTheme.muted(context), fontSize: 12.5),
+              style: TextStyle(color: AppTheme.muted(context), fontSize: 13),
             ),
           ],
         ),
@@ -144,7 +152,7 @@ class DailyGoalBar extends StatelessWidget {
         const SizedBox(height: 6),
         Text(
           note,
-          style: TextStyle(color: AppTheme.muted(context), fontSize: 12.5),
+          style: TextStyle(color: AppTheme.muted(context), fontSize: 13),
         ),
       ],
     );
