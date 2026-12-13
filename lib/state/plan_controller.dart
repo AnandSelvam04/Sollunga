@@ -107,6 +107,16 @@ class PlanController extends ChangeNotifier {
         .inDays;
   }
 
+  /// Reads today's saved plan again, for example after a backup was
+  /// restored.
+  Future<void> reload() async {
+    _day = null;
+    _lessonId = null;
+    _soundId = null;
+    _done.clear();
+    await _load();
+  }
+
   Future<void> _load() async {
     _prefs ??= await SharedPreferences.getInstance();
     final p = _prefs!;

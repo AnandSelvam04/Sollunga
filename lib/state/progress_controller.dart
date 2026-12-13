@@ -139,6 +139,16 @@ class ProgressController extends ChangeNotifier {
   /// Best number of own sentences said with a sentence pattern.
   int patternBest(String patternId) => _patternBest[patternId] ?? 0;
 
+  /// Reads the saved progress again, for example after a backup was
+  /// restored.
+  Future<void> reload() async {
+    _bestScores.clear();
+    _grammarBest.clear();
+    _listenBest.clear();
+    _patternBest.clear();
+    await _load();
+  }
+
   Future<void> _load() async {
     _prefs ??= await SharedPreferences.getInstance();
     final p = _prefs!;

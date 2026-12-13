@@ -106,6 +106,13 @@ class SrsController extends ChangeNotifier {
     notifyListeners();
   }
 
+  /// Reads the saved review history again, for example after a backup was
+  /// restored.
+  Future<void> reload() async {
+    _memories.clear();
+    await _load();
+  }
+
   Future<void> _load() async {
     _prefs ??= await SharedPreferences.getInstance();
     final raw = _prefs!.getString(_kKey);

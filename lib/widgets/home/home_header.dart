@@ -1,11 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import '../../screens/backup_screen.dart';
 import '../../state/progress_controller.dart';
 import '../../state/srs_controller.dart';
 import '../../theme/app_theme.dart';
 
-/// The top of the home page: the app name and the reset button.
+/// The top of the home page: the app name and the backup and reset buttons.
 class HomeHeader extends StatelessWidget {
   const HomeHeader({super.key, required this.progress});
 
@@ -39,6 +40,14 @@ class HomeHeader extends StatelessWidget {
               ),
             ],
           ),
+        ),
+        IconButton(
+          key: const Key('home-backup'),
+          tooltip: 'Back up progress',
+          onPressed: () => Navigator.of(context).push(
+            MaterialPageRoute(builder: (_) => const BackupScreen()),
+          ),
+          icon: const Icon(Icons.cloud_upload_outlined),
         ),
         IconButton(
           tooltip: 'Reset progress',
