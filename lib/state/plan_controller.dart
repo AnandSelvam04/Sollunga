@@ -151,7 +151,7 @@ class PlanController extends ChangeNotifier {
       (l) => progress.grammarBest(l.id) < l.questions.length,
       orElse: () => lessons[day % lessons.length],
     );
-    const sounds = SoundLessons.all;
+    final sounds = SoundLessons.all;
     final sound = sounds.firstWhere(
       (s) => s.hasListening && progress.grammarBest(s.id) < s.listenCount,
       orElse: () => sounds[day % sounds.length],

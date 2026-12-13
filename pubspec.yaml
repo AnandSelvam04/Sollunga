@@ -32,6 +32,10 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+  assets:
+    # The word bank, lessons, conversations and Tamil help, read once when
+    # the app starts (see lib/data/content.dart).
+    - assets/data/
 
 # App launcher icon — run: dart run flutter_launcher_icons
 flutter_launcher_icons:

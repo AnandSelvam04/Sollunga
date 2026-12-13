@@ -53,7 +53,7 @@ class VerbsScreen extends StatelessWidget {
               lesson: VerbsScreen.mixedQuiz(), practiseNow: true),
         ),
       ],
-      sections: const [
+      sections: [
         LessonBookSection(
             'Helping verbs: is, was, have, been', VerbLessons.helpers),
         LessonBookSection('Which tense?', VerbLessons.tenses),

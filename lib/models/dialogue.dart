@@ -4,6 +4,12 @@ class DialogueLine {
 
   final String speaker;
   final String text;
+
+  /// Read from JSON as a pair: `["Ravi", "Hello!"]`.
+  factory DialogueLine.fromJson(List<dynamic> json) =>
+      DialogueLine(json[0] as String, json[1] as String);
+
+  List<String> toJson() => [speaker, text];
 }
 
 /// A multiple-choice question about what was said in a conversation.
@@ -20,6 +26,15 @@ class ListenQuestion {
   final List<String> options;
 
   final String answer;
+
+  factory ListenQuestion.fromJson(Map<String, dynamic> json) => ListenQuestion(
+        prompt: json['prompt'] as String,
+        options: _strings(json['options']),
+        answer: json['answer'] as String,
+      );
+
+  Map<String, dynamic> toJson() =>
+      {'prompt': prompt, 'options': options, 'answer': answer};
 }
 
 /// A short everyday conversation for listening practice: hear it, answer a
@@ -51,6 +66,34 @@ class Dialogue {
   /// Indexes into [lines] that the learner types from what they hear.
   final List<int> dictation;
 
+  factory Dialogue.fromJson(Map<String, dynamic> json) => Dialogue(
+        id: json['id'] as String,
+        title: json['title'] as String,
+        level: (json['level'] as num).toInt(),
+        situation: json['situation'] as String,
+        lines: [
+          for (final l in json['lines'] as List)
+            DialogueLine.fromJson(l as List<dynamic>)
+        ],
+        questions: [
+          for (final q in json['questions'] as List)
+            ListenQuestion.fromJson(q as Map<String, dynamic>)
+        ],
+        dictation: [
+          for (final i in json['dictation'] as List) (i as num).toInt()
+        ],
+      );
+
+  Map<String, dynamic> toJson() => {
+        'id': id,
+        'title': title,
+        'level': level,
+        'situation': situation,
+        'lines': [for (final l in lines) l.toJson()],
+        'questions': [for (final q in questions) q.toJson()],
+        'dictation': dictation,
+      };
+
   /// The people who speak, in the order they first speak.
   List<String> get speakers {
     final seen = <String>[];
@@ -70,3 +113,6 @@ class Dialogue {
       }[level] ??
       'Advanced';
 }
+
+List<String> _strings(Object? json) =>
+    [for (final s in (json as List? ?? const [])) s as String];

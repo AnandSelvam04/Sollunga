@@ -64,7 +64,7 @@ void main() {
 
   group('QuestionGenerator', () {
     final generator = QuestionGenerator(random: Random(42));
-    const pool = WordBank.words;
+    final pool = WordBank.words;
 
     test('single-mode round keeps the answer among options', () {
       final round = generator.buildRound(GameMode.meaning, pool: pool);

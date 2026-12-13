@@ -95,6 +95,35 @@ class WordEntry {
   /// collocation). Falls back to same-kind decoys when empty.
   final List<String> distractors;
 
+  /// Reads an entry from the word bank's JSON. Fields left out take their
+  /// defaults, so the file stays short.
+  factory WordEntry.fromJson(Map<String, dynamic> json) => WordEntry(
+        word: json['word'] as String,
+        meaning: json['meaning'] as String,
+        synonyms: _strings(json['synonyms']),
+        example: json['example'] as String,
+        topic: Topic.values.byName(json['topic'] as String),
+        kind: json['kind'] == null
+            ? WordKind.word
+            : WordKind.values.byName(json['kind'] as String),
+        difficulty: (json['difficulty'] as num?)?.toInt() ?? 1,
+        fillAnswer: json['fillAnswer'] as String?,
+        distractors: _strings(json['distractors']),
+      );
+
+  /// The entry as JSON, leaving out fields that have their default value.
+  Map<String, dynamic> toJson() => {
+        'word': word,
+        'meaning': meaning,
+        'synonyms': synonyms,
+        'example': example,
+        'topic': topic.name,
+        if (kind != WordKind.word) 'kind': kind.name,
+        if (difficulty != 1) 'difficulty': difficulty,
+        if (fillAnswer != null) 'fillAnswer': fillAnswer,
+        if (distractors.isNotEmpty) 'distractors': distractors,
+      };
+
   /// Stable identifier used as the persistence key for spaced repetition.
   String get id => word.toLowerCase();
 
@@ -131,3 +160,6 @@ class WordEntry {
     }
   }
 }
+
+List<String> _strings(Object? json) =>
+    [for (final s in (json as List? ?? const [])) s as String];

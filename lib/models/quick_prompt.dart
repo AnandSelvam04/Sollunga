@@ -18,4 +18,14 @@ class QuickPrompt {
 
   /// A few good ways to answer, shown after the learner replies.
   final List<String> answers;
+
+  factory QuickPrompt.fromJson(Map<String, dynamic> json) => QuickPrompt(
+        id: json['id'] as String,
+        where: json['where'] as String,
+        say: json['say'] as String,
+        answers: [for (final a in json['answers'] as List) a as String],
+      );
+
+  Map<String, dynamic> toJson() =>
+      {'id': id, 'where': where, 'say': say, 'answers': answers};
 }
