@@ -131,6 +131,7 @@ lib/
 │   ├── question.dart             # A single rendered challenge
 │   └── word_memory.dart          # Spaced-repetition state (SM-2)
 ├── data/
+│   ├── content.dart              # Loads the lesson files in assets/data/ at start-up
 │   ├── word_bank.dart            # Offline vocabulary by topic (easy → hard)
 │   ├── question_generator.dart   # Builds single-mode & mixed review rounds
 │   ├── grammar_lessons.dart      # The 12 grammar lessons
@@ -177,7 +178,7 @@ test/
 ## 🚀 Getting started
 
 You'll need the [Flutter SDK](https://docs.flutter.dev/get-started/install)
-(3.24 or newer; CI uses 3.24.5).
+(3.50 or newer; CI uses 3.50.3). Android builds need Java 17.
 
 The Android, iOS and web platform folders are already included, so there's no
 `flutter create` step.
@@ -220,17 +221,24 @@ dart run flutter_native_splash:create  # native splash screens
 
 ## 🧩 Adding your own words
 
-Open `lib/data/word_bank.dart` and add a `WordEntry`:
+All words and lessons live in plain JSON files under `assets/data/`, so you
+can add content without touching Dart code. Open `assets/data/word_bank.json`
+and add an entry:
 
-```dart
-WordEntry(
-  word: 'radiant',
-  meaning: 'sending out light; shining brightly',
-  synonyms: ['glowing', 'bright', 'beaming'],
-  example: 'Her ___ smile lit up the room.',
-  difficulty: 2, // 1 easy · 2 medium · 3 hard
-),
+```json
+{
+  "word": "radiant",
+  "meaning": "sending out light; shining brightly",
+  "synonyms": ["glowing", "bright", "beaming"],
+  "example": "Her ___ smile lit up the room.",
+  "topic": "emotions",
+  "difficulty": 2
+}
 ```
+
+`difficulty` is 1 (easy, the default), 2 (medium) or 3 (hard), and `topic` is
+one of the topic names in `lib/models/topic.dart`. Run `flutter test` after an
+edit: `test/content_test.dart` checks that every file still loads.
 
 Every game mode picks it up automatically — meanings become quiz options,
 synonyms drive the synonym round, the word gets scrambled, and the `___` in the
@@ -242,10 +250,10 @@ example becomes a fill-in-the-blank.
 - **provider** for state management
 - **shared_preferences** for persistence
 - **confetti** for celebrations
-- **flutter_tts** for offline pronunciation (pinned to 4.2.3, the last release
-  that fits this project's Android Gradle setup)
-- **speech_to_text** for speaking practice (pinned to 7.4.0, the last release
-  that supports Flutter 3.24)
+- **flutter_tts** for offline pronunciation, preferring an Indian English
+  voice (en-IN) and falling back to British, then US English
+- **speech_to_text** for speaking practice
+- **flutter_local_notifications** for the daily reminder
 
 ## 📄 License
 
