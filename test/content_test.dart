@@ -46,8 +46,8 @@ void main() {
     test('a missing file is reported by name', () {
       expect(
         () => Content.install({'word_bank': '[]'}),
-        throwsA(isA<StateError>().having(
-            (e) => e.message, 'message', contains('tamil.json'))),
+        throwsA(isA<StateError>()
+            .having((e) => e.message, 'message', contains('tamil.json'))),
       );
     });
 
@@ -60,8 +60,7 @@ void main() {
     });
 
     test('the word bank round-trips through JSON unchanged', () {
-      final raw = jsonDecode(
-              File(Content.path('word_bank')).readAsStringSync())
+      final raw = jsonDecode(File(Content.path('word_bank')).readAsStringSync())
           as List<dynamic>;
       expect(raw.length, WordBank.words.length);
       for (var i = 0; i < raw.length; i++) {

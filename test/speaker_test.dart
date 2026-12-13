@@ -38,8 +38,7 @@ void main() {
     });
 
     test('defaults to US English when nothing is known', () async {
-      expect(await pick(availableThrows: true, installedThrows: true),
-          'en-US');
+      expect(await pick(availableThrows: true, installedThrows: true), 'en-US');
       expect(await pick(), 'en-US');
     });
   });
