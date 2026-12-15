@@ -20,6 +20,11 @@ abstract class Speaker {
   });
 
   Future<void> stop();
+
+  /// How fast to read, as a multiple of the normal speed (1.0). Slow
+  /// reading is slowed by the same amount.
+  double get speed;
+  set speed(double value);
 }
 
 /// [Speaker] backed by the phone's own offline text-to-speech engine via
@@ -29,6 +34,13 @@ class DeviceSpeaker implements Speaker {
 
   FlutterTts? _tts;
   bool _configured = false;
+
+  @override
+  double speed = 1.0;
+
+  /// The engine's rate for normal or slow reading at the chosen [speed].
+  double rateFor({required bool slow}) =>
+      ((slow ? slowRate : normalRate) * speed).clamp(0.1, 1.0);
 
   /// Goes up on every [stop] or new [speak], so a conversation that is
   /// playing knows to stop.
@@ -110,7 +122,7 @@ class DeviceSpeaker implements Speaker {
       final tts = await _engine();
       await tts.stop();
       await tts.setPitch(1.0);
-      await tts.setSpeechRate(slow ? slowRate : normalRate);
+      await tts.setSpeechRate(rateFor(slow: slow));
       await tts.speak(clean);
     } catch (e) {
       debugPrint('Text-to-speech failed: $e');
@@ -128,7 +140,7 @@ class DeviceSpeaker implements Speaker {
     try {
       tts = await _engine();
       await tts.stop();
-      await tts.setSpeechRate(slow ? slowRate : normalRate);
+      await tts.setSpeechRate(rateFor(slow: slow));
       await tts.awaitSpeakCompletion(true);
       for (var i = 0; i < lines.length; i++) {
         if (generation != _generation) break;

@@ -5,9 +5,11 @@ import 'screens/home_screen.dart';
 import 'services/listener.dart';
 import 'services/reminders.dart';
 import 'services/speaker.dart';
+import 'state/lesson_mistakes.dart';
 import 'state/plan_controller.dart';
 import 'state/progress_controller.dart';
 import 'state/srs_controller.dart';
+import 'state/voice_settings.dart';
 import 'theme/app_theme.dart';
 
 class SollungaApp extends StatelessWidget {
@@ -35,7 +37,13 @@ class SollungaApp extends StatelessWidget {
           create: (_) =>
               PlanController(reminders: reminders ?? DeviceReminders()),
         ),
+        ChangeNotifierProvider(create: (_) => LessonMistakes()),
         Provider<Speaker>(create: (_) => speaker ?? DeviceSpeaker()),
+        // After the speaker, which it sets the reading speed on.
+        ChangeNotifierProvider(
+          lazy: false,
+          create: (context) => VoiceSettings(speaker: context.read<Speaker>()),
+        ),
         Provider<SpeechListener>(
           create: (_) => listener ?? DeviceSpeechListener(),
         ),

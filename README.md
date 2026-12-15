@@ -110,6 +110,18 @@ sense.
   freeze keeps your day streak (one a week, used by itself; the Progress tab
   shows if it's left). On a day you practised English another way, tap
   **Mark today as done** on the Today tab to count the day without earning XP.
+- **Tricky words** — the Progress tab lists the words you miss most, to hear
+  again and practise in their own round. A word leaves the list once you get
+  it right three times in a row.
+- **Lesson mistakes come back** — grammar, common-mistake, connecting-word and
+  verb questions you get wrong show up on Today as part of Daily Review, until
+  you answer them right twice (the second time on a later day).
+- **Your own daily goal** — pick 20, 50 or 100 XP a day on the Progress tab,
+  with a chart of your last seven days.
+- **Reading voice** — read aloud slower, at normal speed or faster; in
+  lessons, tap any word of an example to hear just that word.
+- **Badges** — nine milestones for streaks, levels and words, with how far
+  along you are.
 - **Progress that sticks** — XP, level, streaks, daily goal, per-mode best
   scores, and the full review schedule are saved locally with
   `shared_preferences`.

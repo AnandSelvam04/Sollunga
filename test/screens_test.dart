@@ -1,5 +1,7 @@
 // Widget tests for the main screens on their own: home, a game round,
 // today's plan and the progress backup.
+import 'dart:convert';
+
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -17,9 +19,15 @@ import 'package:sollunga/screens/today_plan_screen.dart';
 import 'package:sollunga/services/listener.dart';
 import 'package:sollunga/services/progress_backup.dart';
 import 'package:sollunga/services/speaker.dart';
+import 'package:sollunga/data/grammar_lessons.dart';
+import 'package:sollunga/models/grammar_lesson.dart';
+import 'package:sollunga/screens/grammar_screen.dart';
+import 'package:sollunga/screens/tricky_words_screen.dart';
+import 'package:sollunga/state/lesson_mistakes.dart';
 import 'package:sollunga/state/plan_controller.dart';
 import 'package:sollunga/state/progress_controller.dart';
 import 'package:sollunga/state/srs_controller.dart';
+import 'package:sollunga/state/voice_settings.dart';
 import 'package:sollunga/theme/app_theme.dart';
 
 import 'fake_listener.dart';
@@ -28,13 +36,21 @@ import 'fake_speaker.dart';
 
 /// What [_host] built, so a test can look at the app's state.
 class _Host {
-  _Host(this.speaker, this.reminders, this.progress, this.srs, this.plan);
+  _Host(this.speaker, this.reminders, this.progress, this.srs, this.plan,
+      this.mistakes, this.voice);
   final FakeSpeaker speaker;
   final FakeReminders reminders;
   final ProgressController progress;
   final SrsController srs;
   final PlanController plan;
+  final LessonMistakes mistakes;
+  final VoiceSettings voice;
 }
+
+/// A saved list of lesson mistakes holding [q], due now.
+String _savedMistakes(GrammarQuestion q, {String from = 'Present simple'}) =>
+    jsonEncode(
+        [LessonMistake(question: q, from: from, due: DateTime(2000)).toJson()]);
 
 /// Shows [screen] with the app's providers, saved values [prefs] and fakes
 /// for the speaker, microphone and reminders.
@@ -49,18 +65,23 @@ Future<_Host> _host(
   tester.view.devicePixelRatio = 1;
   addTearDown(tester.view.reset);
   final fakeReminders = reminders ?? FakeReminders();
+  final speaker = FakeSpeaker();
   final host = _Host(
-    FakeSpeaker(),
+    speaker,
     fakeReminders,
     ProgressController(),
     SrsController(),
     PlanController(reminders: fakeReminders),
+    LessonMistakes(),
+    VoiceSettings(speaker: speaker),
   );
   await tester.pumpWidget(MultiProvider(
     providers: [
       ChangeNotifierProvider.value(value: host.progress),
       ChangeNotifierProvider.value(value: host.srs),
       ChangeNotifierProvider.value(value: host.plan),
+      ChangeNotifierProvider.value(value: host.mistakes),
+      ChangeNotifierProvider.value(value: host.voice),
       Provider<Speaker>.value(value: host.speaker),
       Provider<SpeechListener>.value(value: FakeListener()),
     ],
@@ -263,7 +284,12 @@ void main() {
       testWidgets(
           'every tab fits with large text${dark ? ' in dark mode' : ''}',
           (tester) async {
-        SharedPreferences.setMockInitialValues({'xp': 450});
+        SharedPreferences.setMockInitialValues({
+          'xp': 450,
+          LessonMistakes.key:
+              _savedMistakes(GrammarLessons.all.first.questions.first),
+        });
+        final speaker = FakeSpeaker();
         tester.view.physicalSize = const Size(360, 780);
         tester.view.devicePixelRatio = 1;
         tester.platformDispatcher.textScaleFactorTestValue = 1.4;
@@ -275,7 +301,10 @@ void main() {
             ChangeNotifierProvider(create: (_) => SrsController()),
             ChangeNotifierProvider(
                 create: (_) => PlanController(reminders: FakeReminders())),
-            Provider<Speaker>.value(value: FakeSpeaker()),
+            ChangeNotifierProvider(create: (_) => LessonMistakes()),
+            ChangeNotifierProvider(
+                create: (_) => VoiceSettings(speaker: speaker)),
+            Provider<Speaker>.value(value: speaker),
           ],
           child: MaterialApp(
             theme: AppTheme.light(),
@@ -477,6 +506,146 @@ void main() {
       await tester.tap(find.text('Cancel'));
       await tester.pumpAndSettle();
       expect(host.progress.xp, 30);
+    });
+  });
+
+  group('stronger features', () {
+    testWidgets('the daily goal can be changed on the Progress tab',
+        (tester) async {
+      final host = await _host(tester, const HomeScreen(), prefs: {'xp': 40});
+      await _openTab(tester, 'progress');
+      expect(find.byKey(const Key('week-chart')), findsOneWidget);
+      expect(host.progress.dailyGoal, 50);
+
+      await tester.ensureVisible(find.byKey(const Key('goal-20')));
+      await tester.tap(find.byKey(const Key('goal-20')));
+      await tester.pumpAndSettle();
+      expect(host.progress.dailyGoal, 20);
+      final prefs = await SharedPreferences.getInstance();
+      expect(prefs.getInt('daily_goal'), 20);
+
+      await _openTab(tester, 'today');
+      expect(find.text('0 / 20 XP'), findsOneWidget);
+    });
+
+    testWidgets('reading speed is saved and read out as a sample',
+        (tester) async {
+      final host = await _host(tester, const HomeScreen());
+      await _openTab(tester, 'progress');
+      await tester.ensureVisible(find.byKey(const Key('speed-slower')));
+      await tester.tap(find.byKey(const Key('speed-slower')));
+      await tester.pumpAndSettle();
+      expect(host.voice.speed, VoiceSpeed.slower);
+      expect(host.speaker.speed, 0.75);
+      expect(host.speaker.spoken.last, 'This is how fast I will read.');
+      final prefs = await SharedPreferences.getInstance();
+      expect(prefs.getString('voice_speed'), 'slower');
+    });
+
+    testWidgets('a saved reading speed is applied when the app starts',
+        (tester) async {
+      final host = await _host(tester, const HomeScreen(),
+          prefs: {'voice_speed': 'faster'});
+      expect(host.voice.speed, VoiceSpeed.faster);
+      expect(host.speaker.speed, 1.3);
+    });
+
+    testWidgets('tricky words list the words missed most and practise them',
+        (tester) async {
+      final host = await _host(tester, const HomeScreen());
+      final easy = WordBank.words[0];
+      final hard = WordBank.words[1];
+      await host.srs.recordResult(easy, correct: false);
+      await host.srs.recordResult(hard, correct: false);
+      await host.srs.recordResult(hard, correct: false);
+      await tester.pumpAndSettle();
+
+      await _openTab(tester, 'progress');
+      expect(find.text('2 words to hear and practise'), findsOneWidget);
+      await tester.ensureVisible(find.byKey(const Key('progress-tricky')));
+      await tester.tap(find.byKey(const Key('progress-tricky')));
+      await tester.pumpAndSettle();
+      expect(find.byType(TrickyWordsScreen), findsOneWidget);
+      // Most missed first.
+      final hardY = tester.getTopLeft(find.byKey(Key('tricky-${hard.id}'))).dy;
+      final easyY = tester.getTopLeft(find.byKey(Key('tricky-${easy.id}'))).dy;
+      expect(hardY, lessThan(easyY));
+
+      await tester.tap(find.byTooltip('Hear "${hard.word}"'));
+      expect(host.speaker.spoken.last, hard.word);
+
+      await tester.tap(find.byKey(const Key('tricky-practise')));
+      await tester.pumpAndSettle();
+      expect(find.byType(GameScreen), findsOneWidget);
+      expect(find.text('1/2'), findsOneWidget);
+    });
+
+    testWidgets('tricky words says when there are none', (tester) async {
+      await _host(tester, const TrickyWordsScreen());
+      expect(find.byKey(const Key('tricky-empty')), findsOneWidget);
+    });
+
+    testWidgets('a missed lesson question comes back on Today', (tester) async {
+      final lesson = GrammarLessons.all.first;
+      final host = await _host(
+          tester, GrammarLessonScreen(lesson: lesson, practiseNow: true));
+      final prompt = find
+          .byType(Text)
+          .evaluate()
+          .map((e) => (e.widget as Text).data)
+          .whereType<String>()
+          .firstWhere((t) => t.contains('___'));
+      final q = lesson.questions.firstWhere((q) => q.prompt == prompt);
+      final wrong = q.options.firstWhere((o) => o != q.answer);
+      await tester.tap(find.text(wrong));
+      await tester.pumpAndSettle();
+      expect(host.mistakes.count, 1);
+      expect(host.mistakes.fromFor(q), lesson.title);
+      // The finished sentence can be heard word by word.
+      expect(find.byKey(const Key('grammar-completed')), findsOneWidget);
+    });
+
+    testWidgets('lesson mistakes are reviewed from Today and clear',
+        (tester) async {
+      final q = GrammarLessons.all.first.questions.first;
+      final host = await _host(tester, const HomeScreen(),
+          prefs: {LessonMistakes.key: _savedMistakes(q)});
+      expect(find.text('Review 1 lesson mistake'), findsOneWidget);
+
+      await tester.ensureVisible(find.byKey(const Key('review-mistakes')));
+      await tester.tap(find.byKey(const Key('review-mistakes')));
+      await tester.pumpAndSettle();
+      expect(find.text('From: Present simple'), findsOneWidget);
+      await tester.tap(find.text(q.answer));
+      await tester.pumpAndSettle();
+      // One right answer: it comes back tomorrow, not today.
+      expect(host.mistakes.count, 1);
+      expect(host.mistakes.dueCount, 0);
+      await tester.tap(find.text('Finish'));
+      await tester.pumpAndSettle();
+      expect(host.progress.grammarBest(LessonMistakes.reviewLessonId), 0);
+      expect(host.progress.xp, greaterThan(0));
+    });
+
+    testWidgets('tapping a word in a lesson example reads it', (tester) async {
+      final lesson = GrammarLessons.all.first;
+      final host = await _host(tester, GrammarLessonScreen(lesson: lesson));
+      expect(find.text('Tap any word to hear it.'), findsOneWidget);
+      final first = lesson.examples.first.split(' ').first;
+      final spoken = first.replaceAll(RegExp(r"[^A-Za-z0-9']"), '');
+      await tester.ensureVisible(find.byKey(Key('hear-$spoken')).first);
+      await tester.tap(find.byKey(Key('hear-$spoken')).first);
+      expect(host.speaker.spoken.last, spoken);
+    });
+
+    testWidgets('badges show what is earned and what is left', (tester) async {
+      await _host(tester, const HomeScreen(),
+          prefs: {'xp': 900, 'best_day_streak': 4});
+      await _openTab(tester, 'progress');
+      // First round, 3-day streak and level 5 are earned.
+      expect(find.text('3 of 9'), findsOneWidget);
+      await tester.ensureVisible(find.byKey(const Key('badge-streak-7')));
+      expect(find.text('Keep a 7-day streak: 4 of 7'), findsOneWidget);
     });
   });
 }

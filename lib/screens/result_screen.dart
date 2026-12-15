@@ -119,6 +119,7 @@ class _ResultScreenState extends State<ResultScreen> {
                     dayStreak: progress.dayStreak,
                     goalMet: progress.dailyGoalMet,
                     todayXp: progress.todayXp,
+                    dailyGoal: progress.dailyGoal,
                   ),
                   for (final mode in widget.newlyUnlocked) ...[
                     const SizedBox(height: 10),
@@ -282,17 +283,17 @@ class _DayLine extends StatelessWidget {
     required this.dayStreak,
     required this.goalMet,
     required this.todayXp,
+    required this.dailyGoal,
   });
 
   final int dayStreak;
   final bool goalMet;
   final int todayXp;
+  final int dailyGoal;
 
   @override
   Widget build(BuildContext context) {
-    final goal = goalMet
-        ? 'Daily goal met'
-        : '$todayXp / ${ProgressController.dailyGoalXp} XP today';
+    final goal = goalMet ? 'Daily goal met' : '$todayXp / $dailyGoal XP today';
     return Row(
       mainAxisAlignment: MainAxisAlignment.center,
       children: [

@@ -14,6 +14,7 @@ import '../widgets/app_loading.dart';
 import '../widgets/game_mode_card.dart';
 import '../widgets/home/daily_review_card.dart';
 import '../widgets/home/home_header.dart';
+import '../widgets/home/mistakes_button.dart';
 import '../widgets/home/practice_tiles.dart';
 import '../widgets/home/progress_summary.dart';
 import '../widgets/home/progress_tab.dart';
@@ -127,6 +128,7 @@ class _HomeScreenState extends State<HomeScreen> {
           total: _totalWords,
           onPlay: () => _launchReview(),
         ),
+        const LessonMistakesButton(),
         const SizedBox(height: 16),
         OutlinedButton.icon(
           key: const Key('today-more'),

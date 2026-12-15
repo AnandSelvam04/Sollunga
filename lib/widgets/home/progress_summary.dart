@@ -108,7 +108,7 @@ class DailyGoalBar extends StatelessWidget {
     } else if (!progress.playedToday && streak > 0) {
       note = 'Play a round today to keep your $streak-day streak.';
     } else {
-      note = 'Earn ${ProgressController.dailyGoalXp} XP a day to build '
+      note = 'Earn ${progress.dailyGoal} XP a day to build '
           'the habit.';
     }
     return Column(
@@ -135,7 +135,7 @@ class DailyGoalBar extends StatelessWidget {
             ),
             const SizedBox(width: 8),
             Text(
-              '${progress.todayXp} / ${ProgressController.dailyGoalXp} XP',
+              '${progress.todayXp} / ${progress.dailyGoal} XP',
               style: TextStyle(color: AppTheme.muted(context), fontSize: 13),
             ),
           ],

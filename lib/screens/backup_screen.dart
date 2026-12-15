@@ -4,9 +4,11 @@ import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../services/progress_backup.dart';
+import '../state/lesson_mistakes.dart';
 import '../state/plan_controller.dart';
 import '../state/progress_controller.dart';
 import '../state/srs_controller.dart';
+import '../state/voice_settings.dart';
 import '../theme/app_theme.dart';
 
 /// Lets the learner copy their progress as text and paste it back later,
@@ -61,6 +63,8 @@ class _BackupScreenState extends State<BackupScreen> {
     final progress = context.read<ProgressController>();
     final srs = context.read<SrsController>();
     final plan = context.read<PlanController>();
+    final mistakes = context.read<LessonMistakes?>();
+    final voice = context.read<VoiceSettings?>();
     final messenger = ScaffoldMessenger.of(context);
     final confirmed = await showDialog<bool>(
       context: context,
@@ -88,6 +92,8 @@ class _BackupScreenState extends State<BackupScreen> {
     await progress.reload();
     await srs.reload();
     await plan.reload();
+    await mistakes?.reload();
+    await voice?.reload();
     if (!mounted) return;
     setState(() {
       _busy = false;

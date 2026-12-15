@@ -6,6 +6,9 @@ class FakeSpeaker implements Speaker {
   final List<bool> slow = [];
 
   @override
+  double speed = 1.0;
+
+  @override
   Future<void> speak(String text, {bool slow = false}) async {
     spoken.add(text);
     this.slow.add(slow);
