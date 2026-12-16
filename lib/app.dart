@@ -2,9 +2,11 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 import 'screens/home_screen.dart';
+import 'services/cloud_backup.dart';
 import 'services/listener.dart';
 import 'services/reminders.dart';
 import 'services/speaker.dart';
+import 'state/cloud_sync.dart';
 import 'state/lesson_mistakes.dart';
 import 'state/plan_controller.dart';
 import 'state/progress_controller.dart';
@@ -13,7 +15,13 @@ import 'state/voice_settings.dart';
 import 'theme/app_theme.dart';
 
 class SollungaApp extends StatelessWidget {
-  const SollungaApp({super.key, this.speaker, this.listener, this.reminders});
+  const SollungaApp({
+    super.key,
+    this.speaker,
+    this.listener,
+    this.reminders,
+    this.cloudBackup,
+  });
 
   /// Reads words aloud. Defaults to the device's text-to-speech engine; tests
   /// pass a fake.
@@ -26,6 +34,10 @@ class SollungaApp extends StatelessWidget {
   /// Sets the daily practice reminder. Defaults to the phone's
   /// notifications; tests pass a fake.
   final Reminders? reminders;
+
+  /// Where progress is saved in the cloud. Defaults to the learner's Google
+  /// Drive; tests pass a fake.
+  final CloudBackup? cloudBackup;
 
   @override
   Widget build(BuildContext context) {
@@ -47,15 +59,53 @@ class SollungaApp extends StatelessWidget {
         Provider<SpeechListener>(
           create: (_) => listener ?? DeviceSpeechListener(),
         ),
+        ChangeNotifierProvider(
+          lazy: false,
+          create: (_) => CloudSync(backup: cloudBackup ?? GoogleDriveBackup()),
+        ),
       ],
-      child: MaterialApp(
-        title: 'Sollunga',
-        debugShowCheckedModeBanner: false,
-        theme: AppTheme.light(),
-        darkTheme: AppTheme.dark(),
-        themeMode: ThemeMode.system,
-        home: const HomeScreen(),
+      child: _SaveOnLeave(
+        child: MaterialApp(
+          title: 'Sollunga',
+          debugShowCheckedModeBanner: false,
+          theme: AppTheme.light(),
+          darkTheme: AppTheme.dark(),
+          themeMode: ThemeMode.system,
+          home: const HomeScreen(),
+        ),
       ),
     );
   }
+}
+
+/// Saves progress to Google Drive when the learner leaves the app, if they
+/// are signed in.
+class _SaveOnLeave extends StatefulWidget {
+  const _SaveOnLeave({required this.child});
+
+  final Widget child;
+
+  @override
+  State<_SaveOnLeave> createState() => _SaveOnLeaveState();
+}
+
+class _SaveOnLeaveState extends State<_SaveOnLeave> {
+  late final AppLifecycleListener _listener = AppLifecycleListener(
+    onHide: () => context.read<CloudSync>().autoSave(),
+  );
+
+  @override
+  void initState() {
+    super.initState();
+    _listener;
+  }
+
+  @override
+  void dispose() {
+    _listener.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) => widget.child;
 }

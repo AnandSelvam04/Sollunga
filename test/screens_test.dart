@@ -17,7 +17,9 @@ import 'package:sollunga/screens/game_screen.dart';
 import 'package:sollunga/screens/home_screen.dart';
 import 'package:sollunga/screens/today_plan_screen.dart';
 import 'package:sollunga/services/listener.dart';
+import 'package:sollunga/services/cloud_backup.dart';
 import 'package:sollunga/services/progress_backup.dart';
+import 'package:sollunga/state/cloud_sync.dart';
 import 'package:sollunga/services/speaker.dart';
 import 'package:sollunga/data/grammar_lessons.dart';
 import 'package:sollunga/models/grammar_lesson.dart';
@@ -30,6 +32,7 @@ import 'package:sollunga/state/srs_controller.dart';
 import 'package:sollunga/state/voice_settings.dart';
 import 'package:sollunga/theme/app_theme.dart';
 
+import 'fake_cloud_backup.dart';
 import 'fake_listener.dart';
 import 'fake_reminders.dart';
 import 'fake_speaker.dart';
@@ -59,6 +62,7 @@ Future<_Host> _host(
   Widget screen, {
   Map<String, Object> prefs = const {},
   FakeReminders? reminders,
+  CloudBackup? cloud,
 }) async {
   SharedPreferences.setMockInitialValues(prefs);
   tester.view.physicalSize = const Size(800, 2400);
@@ -84,6 +88,8 @@ Future<_Host> _host(
       ChangeNotifierProvider.value(value: host.voice),
       Provider<Speaker>.value(value: host.speaker),
       Provider<SpeechListener>.value(value: FakeListener()),
+      if (cloud != null)
+        ChangeNotifierProvider(create: (_) => CloudSync(backup: cloud)),
     ],
     child: MaterialApp(home: screen),
   ));
@@ -507,6 +513,65 @@ void main() {
       await tester.tap(find.text('Cancel'));
       await tester.pumpAndSettle();
       expect(host.progress.xp, 30);
+    });
+  });
+
+  group('Google Drive', () {
+    testWidgets('is hidden when this build has no Google setup',
+        (tester) async {
+      await _host(tester, const BackupScreen(),
+          cloud: FakeCloudBackup(isAvailable: false));
+      expect(find.byKey(const Key('drive-card')), findsNothing);
+      expect(find.byKey(const Key('backup-copy')), findsOneWidget);
+    });
+
+    testWidgets('signs in, saves and signs out', (tester) async {
+      final cloud = FakeCloudBackup();
+      await _host(tester, const BackupScreen(),
+          prefs: {'xp': 120}, cloud: cloud);
+      expect(find.byKey(const Key('drive-card')), findsOneWidget);
+
+      await tester.tap(find.byKey(const Key('drive-sign-in')));
+      await tester.pumpAndSettle();
+      expect(find.text('Signed in as learner@example.com'), findsOneWidget);
+      expect(
+          find.text('Not saved to Drive from this phone yet.'), findsOneWidget);
+
+      await tester.tap(find.byKey(const Key('drive-save')));
+      await tester.pumpAndSettle();
+      expect(find.text('Progress saved to Google Drive.'), findsOneWidget);
+      expect(ProgressBackup.parse(cloud.saved!), {'xp': 120});
+      expect(find.textContaining('Last saved'), findsOneWidget);
+
+      await tester.tap(find.byKey(const Key('drive-sign-out')));
+      await tester.pumpAndSettle();
+      expect(find.byKey(const Key('drive-sign-in')), findsOneWidget);
+    });
+
+    testWidgets('restores from Drive after asking', (tester) async {
+      final cloud = FakeCloudBackup(
+        signedInAs: 'learner@example.com',
+        saved: '{"app":"sollunga","version":1,"data":{"xp":700}}',
+      );
+      final host = await _host(tester, const BackupScreen(),
+          prefs: {'xp': 30}, cloud: cloud);
+      await tester.tap(find.byKey(const Key('drive-restore')));
+      await tester.pumpAndSettle();
+      expect(find.text('Restore from Google Drive?'), findsOneWidget);
+      await tester.tap(find.byKey(const Key('drive-restore-confirm')));
+      await tester.pumpAndSettle();
+      expect(find.text('Progress restored from Google Drive.'), findsOneWidget);
+      expect(host.progress.xp, 700);
+    });
+
+    testWidgets('shows the problem when Google can not be reached',
+        (tester) async {
+      final cloud = FakeCloudBackup(failWith: 'No internet right now.');
+      await _host(tester, const BackupScreen(), cloud: cloud);
+      await tester.tap(find.byKey(const Key('drive-sign-in')));
+      await tester.pumpAndSettle();
+      expect(find.text('No internet right now.'), findsOneWidget);
+      expect(find.byKey(const Key('drive-sign-in')), findsOneWidget);
     });
   });
 
