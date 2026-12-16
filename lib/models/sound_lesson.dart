@@ -17,6 +17,16 @@ class SoundQuestion {
 
   /// A one-line reason shown after answering.
   final String why;
+
+  factory SoundQuestion.fromJson(Map<String, dynamic> json) => SoundQuestion(
+        speak: json['speak'] as String,
+        options: _strings(json['options']),
+        answer: json['answer'] as String,
+        why: json['why'] as String,
+      );
+
+  Map<String, dynamic> toJson() =>
+      {'speak': speak, 'options': options, 'answer': answer, 'why': why};
 }
 
 /// One word to say aloud, and the word it is often confused with.
@@ -64,6 +74,35 @@ class SoundLesson {
 
   /// More words to say aloud.
   final List<String> words;
+
+  /// Reads a lesson from JSON. Lists that are empty may be left out.
+  factory SoundLesson.fromJson(Map<String, dynamic> json) => SoundLesson(
+        id: json['id'] as String,
+        title: json['title'] as String,
+        summary: json['summary'] as String,
+        tips: _strings(json['tips']),
+        tamil: json['tamil'] as String,
+        pairs: [
+          for (final p in json['pairs'] as List? ?? const []) _strings(p)
+        ],
+        questions: [
+          for (final q in json['questions'] as List? ?? const [])
+            SoundQuestion.fromJson(q as Map<String, dynamic>)
+        ],
+        words: _strings(json['words']),
+      );
+
+  Map<String, dynamic> toJson() => {
+        'id': id,
+        'title': title,
+        'summary': summary,
+        'tips': tips,
+        'tamil': tamil,
+        if (pairs.isNotEmpty) 'pairs': pairs,
+        if (questions.isNotEmpty)
+          'questions': [for (final q in questions) q.toJson()],
+        if (words.isNotEmpty) 'words': words,
+      };
 
   /// Questions in one listening round.
   static const int roundSize = 8;
@@ -128,3 +167,6 @@ class SoundCheck {
     return t.isNotEmpty && t.every(h.contains);
   }
 }
+
+List<String> _strings(Object? json) =>
+    [for (final s in (json as List? ?? const [])) s as String];

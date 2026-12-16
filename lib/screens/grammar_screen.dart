@@ -6,8 +6,10 @@ import '../data/tamil.dart';
 import '../models/game_mode.dart';
 import '../models/grammar_lesson.dart';
 import '../services/speaker.dart';
+import '../state/lesson_mistakes.dart';
 import '../state/progress_controller.dart';
 import '../theme/app_theme.dart';
+import '../widgets/tap_to_hear.dart';
 import '../widgets/tamil_hint.dart';
 import 'result_screen.dart';
 
@@ -93,20 +95,42 @@ class _GrammarLessonScreenState extends State<GrammarLessonScreen> {
   int _correct = 0;
   late List<GrammarQuestion> _questions;
 
+  /// For a review of mistakes: which lesson each question came from.
+  final Map<String, String> _from = {};
+
   @override
   void initState() {
     super.initState();
     _questions = List.of(widget.lesson.questions)..shuffle();
+    if (_isMistakeReview) {
+      final mistakes = context.read<LessonMistakes?>();
+      for (final q in _questions) {
+        final from = mistakes?.fromFor(q);
+        if (from != null) _from[q.prompt] = from;
+      }
+    }
   }
 
   GrammarQuestion get _q => _questions[_index];
 
+  bool get _isMistakeReview =>
+      widget.lesson.id == LessonMistakes.reviewLessonId;
+
   void _choose(String option) {
     if (_chosen != null) return;
+    final q = _q;
+    final right = option == q.answer;
     setState(() {
       _chosen = option;
-      if (option == _q.answer) _correct++;
+      if (right) _correct++;
     });
+    // Missed questions come back in Daily Review.
+    final mistakes = context.read<LessonMistakes?>();
+    mistakes?.record(
+      q,
+      from: mistakes.fromFor(q) ?? widget.lesson.title,
+      correct: right,
+    );
   }
 
   Future<void> _next() async {
@@ -119,11 +143,15 @@ class _GrammarLessonScreenState extends State<GrammarLessonScreen> {
     }
     final progress = context.read<ProgressController>();
     final before = progress.unlockedModes;
-    final earned = await progress.recordGrammar(
-      widget.lesson.id,
-      correct: _correct,
-      total: _questions.length,
-    );
+    // A review of mistakes gives XP but has no best score of its own.
+    final earned = _isMistakeReview
+        ? await progress.recordRound(
+            correct: _correct, total: _questions.length)
+        : await progress.recordGrammar(
+            widget.lesson.id,
+            correct: _correct,
+            total: _questions.length,
+          );
     final unlocked = GameMode.values
         .where((m) => progress.unlockedModes.contains(m) && !before.contains(m))
         .toList();
@@ -137,13 +165,26 @@ class _GrammarLessonScreenState extends State<GrammarLessonScreen> {
           total: _questions.length,
           earnedXp: earned,
           newlyUnlocked: unlocked,
-          onPlayAgain: () => Navigator.of(context).pushReplacement(
-            MaterialPageRoute<void>(
-              builder: (_) => GrammarLessonScreen(
-                  lesson: widget.lesson, practiseNow: widget.practiseNow),
-            ),
-          ),
+          onPlayAgain: () => _playAgain(context),
         ),
+      ),
+    );
+  }
+
+  void _playAgain(BuildContext context) {
+    var lesson = widget.lesson;
+    if (_isMistakeReview) {
+      final mistakes = context.read<LessonMistakes?>();
+      if (mistakes == null || mistakes.dueCount == 0) {
+        Navigator.of(context).pop();
+        return;
+      }
+      lesson = mistakes.reviewLesson();
+    }
+    Navigator.of(context).pushReplacement(
+      MaterialPageRoute<void>(
+        builder: (_) => GrammarLessonScreen(
+            lesson: lesson, practiseNow: widget.practiseNow),
       ),
     );
   }
@@ -189,12 +230,14 @@ class _GrammarLessonScreenState extends State<GrammarLessonScreen> {
                 fontWeight: FontWeight.w700,
                 letterSpacing: 0.8,
                 fontSize: 12)),
+        Text('Tap any word to hear it.',
+            style: TextStyle(color: AppTheme.muted(context), fontSize: 13)),
         const SizedBox(height: 6),
         for (final example in lesson.examples)
           Row(
             children: [
               Expanded(
-                child: Text(example,
+                child: TapToHearText(example,
                     style: const TextStyle(
                         fontStyle: FontStyle.italic, fontSize: 15)),
               ),
@@ -223,9 +266,22 @@ class _GrammarLessonScreenState extends State<GrammarLessonScreen> {
       children: [
         Text('Question ${_index + 1} of ${_questions.length}',
             style: TextStyle(color: AppTheme.muted(context))),
+        if (_isMistakeReview)
+          Text(
+            'From: ${_from[q.prompt] ?? 'a lesson'}',
+            key: const Key('mistake-from'),
+            style: TextStyle(color: AppTheme.muted(context), fontSize: 13),
+          ),
         const SizedBox(height: 14),
-        Text(answered ? q.completed : q.prompt,
-            style: const TextStyle(fontSize: 21, fontWeight: FontWeight.w700)),
+        // Once answered, the finished sentence can be heard word by word.
+        answered
+            ? TapToHearText(q.completed,
+                key: const Key('grammar-completed'),
+                style:
+                    const TextStyle(fontSize: 21, fontWeight: FontWeight.w700))
+            : Text(q.prompt,
+                style:
+                    const TextStyle(fontSize: 21, fontWeight: FontWeight.w700)),
         const SizedBox(height: 18),
         for (final option in q.options)
           Padding(

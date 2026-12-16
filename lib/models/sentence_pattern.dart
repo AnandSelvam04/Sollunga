@@ -39,6 +39,32 @@ class SentencePattern {
   /// Situations the learner answers with a sentence of their own.
   final List<String> prompts;
 
+  factory SentencePattern.fromJson(Map<String, dynamic> json) =>
+      SentencePattern(
+        id: json['id'] as String,
+        group: json['group'] as String,
+        level: (json['level'] as num).toInt(),
+        pattern: json['pattern'] as String,
+        use: json['use'] as String,
+        keys: _strings(json['keys']),
+        examples: _strings(json['examples']),
+        prompts: _strings(json['prompts']),
+      );
+
+  Map<String, dynamic> toJson() => {
+        'id': id,
+        'group': group,
+        'level': level,
+        'pattern': pattern,
+        'use': use,
+        'keys': keys,
+        'examples': examples,
+        'prompts': prompts,
+      };
+
   String get levelLabel =>
       const ['Beginner', 'Intermediate', 'Advanced'][(level - 1).clamp(0, 2)];
 }
+
+List<String> _strings(Object? json) =>
+    [for (final s in (json as List? ?? const [])) s as String];

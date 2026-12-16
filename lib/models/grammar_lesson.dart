@@ -18,6 +18,17 @@ class GrammarQuestion {
   /// A one-line reason shown after answering.
   final String why;
 
+  factory GrammarQuestion.fromJson(Map<String, dynamic> json) =>
+      GrammarQuestion(
+        prompt: json['prompt'] as String,
+        options: _strings(json['options']),
+        answer: json['answer'] as String,
+        why: json['why'] as String,
+      );
+
+  Map<String, dynamic> toJson() =>
+      {'prompt': prompt, 'options': options, 'answer': answer, 'why': why};
+
   /// The prompt with the right answer filled in.
   String get completed => prompt.replaceFirst('___', answer);
 }
@@ -53,6 +64,29 @@ class GrammarLesson {
 
   final List<GrammarQuestion> questions;
 
+  factory GrammarLesson.fromJson(Map<String, dynamic> json) => GrammarLesson(
+        id: json['id'] as String,
+        title: json['title'] as String,
+        level: (json['level'] as num).toInt(),
+        summary: json['summary'] as String,
+        rules: _strings(json['rules']),
+        examples: _strings(json['examples']),
+        questions: [
+          for (final q in json['questions'] as List)
+            GrammarQuestion.fromJson(q as Map<String, dynamic>)
+        ],
+      );
+
+  Map<String, dynamic> toJson() => {
+        'id': id,
+        'title': title,
+        'level': level,
+        'summary': summary,
+        'rules': rules,
+        'examples': examples,
+        'questions': [for (final q in questions) q.toJson()],
+      };
+
   String get levelLabel =>
       const {
         1: 'Beginner',
@@ -60,3 +94,6 @@ class GrammarLesson {
       }[level] ??
       'Advanced';
 }
+
+List<String> _strings(Object? json) =>
+    [for (final s in (json as List? ?? const [])) s as String];

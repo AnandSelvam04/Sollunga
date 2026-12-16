@@ -24,6 +24,12 @@ Future<FakeSpeaker> _boot(WidgetTester tester,
   return speaker;
 }
 
+/// Switches to one of the home page's tabs: Today, Practice or Progress.
+Future<void> _openTab(WidgetTester tester, String tab) async {
+  await tester.tap(find.byKey(Key('nav-$tab')));
+  await tester.pumpAndSettle();
+}
+
 Future<void> _tapText(WidgetTester tester, String text) async {
   final target = find.text(text);
   await tester.ensureVisible(target);
@@ -41,6 +47,9 @@ void main() {
     expect(find.text('Daily Review'), findsOneWidget);
     expect(find.text('Daily goal'), findsOneWidget);
     expect(find.text('Day streak'), findsOneWidget);
+
+    // The games are on the Practice tab.
+    await _openTab(tester, 'practice');
     expect(find.text('Practice games'), findsOneWidget);
 
     // Game-mode cards render.
@@ -50,6 +59,7 @@ void main() {
 
   testWidgets('tapping a game mode opens a round', (tester) async {
     await _boot(tester);
+    await _openTab(tester, 'practice');
     await _tapText(tester, 'Word Match');
 
     // The gameplay screen shows a progress counter like "1/8".
@@ -58,6 +68,7 @@ void main() {
 
   testWidgets('locked modes explain how to unlock them', (tester) async {
     await _boot(tester);
+    await _openTab(tester, 'practice');
 
     expect(find.text('Unlocks at level 4'), findsOneWidget); // Spell It
     await _tapText(tester, 'Spell It');
@@ -69,12 +80,14 @@ void main() {
 
   testWidgets('enough XP unlocks every mode', (tester) async {
     await _boot(tester, prefs: {'xp': 450}); // level 4
+    await _openTab(tester, 'practice');
     expect(find.textContaining('Unlocks at level'), findsNothing);
   });
 
   testWidgets('answering shows the meaning and example, read aloud on tap',
       (tester) async {
     final speaker = await _boot(tester);
+    await _openTab(tester, 'practice');
     await _tapText(tester, 'Word Match');
 
     // Listen to the word before answering.
@@ -100,6 +113,7 @@ void main() {
   testWidgets('Spell It reads the word aloud as soon as it appears',
       (tester) async {
     final speaker = await _boot(tester, prefs: {'xp': 450});
+    await _openTab(tester, 'practice');
     await _tapText(tester, 'Spell It');
 
     expect(find.text('LISTEN AND SPELL'), findsOneWidget);
@@ -115,6 +129,7 @@ void main() {
       (tester) async {
     final listener = FakeListener();
     await _boot(tester, listener: listener);
+    await _openTab(tester, 'practice');
     await tester.ensureVisible(find.byKey(const Key('home-speak')));
     await tester.tap(find.byKey(const Key('home-speak')));
     await tester.pumpAndSettle();
@@ -148,6 +163,7 @@ void main() {
 
   testWidgets('Speak It explains when the phone cannot listen', (tester) async {
     await _boot(tester, listener: FakeListener(available: false));
+    await _openTab(tester, 'practice');
     await tester.ensureVisible(find.byKey(const Key('home-speak')));
     await tester.tap(find.byKey(const Key('home-speak')));
     await tester.pumpAndSettle();
@@ -157,6 +173,7 @@ void main() {
   testWidgets('a grammar lesson teaches, then practises with feedback',
       (tester) async {
     await _boot(tester);
+    await _openTab(tester, 'practice');
     await tester.ensureVisible(find.byKey(const Key('home-grammar')));
     await tester.tap(find.byKey(const Key('home-grammar')));
     await tester.pumpAndSettle();
@@ -178,6 +195,7 @@ void main() {
   testWidgets('listening plays a conversation, asks questions, checks typing',
       (tester) async {
     final speaker = await _boot(tester);
+    await _openTab(tester, 'practice');
     await tester.ensureVisible(find.byKey(const Key('home-listen')));
     await tester.tap(find.byKey(const Key('home-listen')));
     await tester.pumpAndSettle();
@@ -231,6 +249,7 @@ void main() {
       (tester) async {
     final listener = FakeListener();
     final speaker = await _boot(tester, listener: listener);
+    await _openTab(tester, 'practice');
     await tester.ensureVisible(find.byKey(const Key('home-patterns')));
     await tester.tap(find.byKey(const Key('home-patterns')));
     await tester.pumpAndSettle();
@@ -271,6 +290,7 @@ void main() {
   testWidgets('quick replies play a line and time your answer', (tester) async {
     final listener = FakeListener();
     final speaker = await _boot(tester, listener: listener);
+    await _openTab(tester, 'practice');
     await tester.ensureVisible(find.byKey(const Key('home-quick')));
     await tester.tap(find.byKey(const Key('home-quick')));
     await tester.pumpAndSettle();
@@ -301,6 +321,7 @@ void main() {
   testWidgets('quick replies say when time runs out', (tester) async {
     final listener = FakeListener(finishes: false);
     await _boot(tester, listener: listener);
+    await _openTab(tester, 'practice');
     await tester.ensureVisible(find.byKey(const Key('home-quick')));
     await tester.tap(find.byKey(const Key('home-quick')));
     await tester.pumpAndSettle();
@@ -317,6 +338,7 @@ void main() {
   testWidgets('verb lessons open, with a chart and a mixed quiz',
       (tester) async {
     final speaker = await _boot(tester);
+    await _openTab(tester, 'practice');
     await tester.ensureVisible(find.byKey(const Key('home-verbs')));
     await tester.tap(find.byKey(const Key('home-verbs')));
     await tester.pumpAndSettle();
@@ -350,6 +372,7 @@ void main() {
 
   testWidgets('common mistakes open a lesson and a mixed quiz', (tester) async {
     await _boot(tester);
+    await _openTab(tester, 'practice');
     await tester.ensureVisible(find.byKey(const Key('home-mistakes')));
     await tester.tap(find.byKey(const Key('home-mistakes')));
     await tester.pumpAndSettle();
@@ -387,6 +410,7 @@ void main() {
 
   testWidgets('connecting words open a lesson and a quiz', (tester) async {
     await _boot(tester);
+    await _openTab(tester, 'practice');
     await tester.ensureVisible(find.byKey(const Key('home-linking')));
     await tester.tap(find.byKey(const Key('home-linking')));
     await tester.pumpAndSettle();
@@ -407,6 +431,7 @@ void main() {
       (tester) async {
     final listener = FakeListener();
     final speaker = await _boot(tester, listener: listener);
+    await _openTab(tester, 'practice');
     await tester.ensureVisible(find.byKey(const Key('home-sounds')));
     await tester.tap(find.byKey(const Key('home-sounds')));
     await tester.pumpAndSettle();
@@ -441,6 +466,7 @@ void main() {
 
   testWidgets('patterns and lessons show their Tamil meaning', (tester) async {
     await _boot(tester);
+    await _openTab(tester, 'practice');
     await tester.ensureVisible(find.byKey(const Key('home-patterns')));
     await tester.tap(find.byKey(const Key('home-patterns')));
     await tester.pumpAndSettle();

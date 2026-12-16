@@ -64,7 +64,7 @@ void main() {
 
   group('QuestionGenerator', () {
     final generator = QuestionGenerator(random: Random(42));
-    const pool = WordBank.words;
+    final pool = WordBank.words;
 
     test('single-mode round keeps the answer among options', () {
       final round = generator.buildRound(GameMode.meaning, pool: pool);
@@ -275,12 +275,210 @@ void main() {
       expect(c.dayStreak, 2);
       expect(c.bestDayStreak, 2);
 
-      // Skipping a whole day breaks it.
-      now = DateTime(2026, 12, 4, 9);
+      // Skipping two whole days breaks it, even with a streak freeze.
+      now = DateTime(2026, 12, 5, 9);
       expect(c.dayStreak, 0);
       await c.recordRound(correct: 3, total: 8);
       expect(c.dayStreak, 1);
       expect(c.bestDayStreak, 2);
+    });
+
+    group('streak freeze', () {
+      Future<(ProgressController, SharedPreferences)> start(
+          Map<String, Object> values, DateTime Function() clock) async {
+        SharedPreferences.setMockInitialValues(values);
+        final prefs = await SharedPreferences.getInstance();
+        final c = ProgressController(prefs: prefs, clock: clock);
+        await Future<void>.delayed(Duration.zero);
+        return (c, prefs);
+      }
+
+      test('week key is the Monday of the week', () {
+        expect(ProgressController.weekKey(DateTime(2026, 12, 13)),
+            '2026-12-07'); // Sunday
+        expect(ProgressController.weekKey(DateTime(2026, 12, 7)),
+            '2026-12-07'); // Monday
+        expect(ProgressController.weekKey(DateTime(2026, 12, 2, 23)),
+            '2026-11-30'); // across a month
+      });
+
+      test('one missed day is covered and the streak carries on', () async {
+        // Played Tuesday 8th, missed Wednesday 9th, back on Thursday 10th.
+        var now = DateTime(2026, 12, 10, 9);
+        final (c, prefs) = await start({
+          'day_streak': 5,
+          'best_day_streak': 5,
+          'last_active_day': '2026-12-08',
+        }, () => now);
+
+        expect(c.dayStreak, 5);
+        expect(c.freezesLeft, 0);
+        expect(c.frozenDay, '2026-12-09');
+        expect(c.freezeSavedYesterday, isTrue);
+        // Used straight away when the app opens, and saved.
+        expect(prefs.getString('streak_freeze_week'), '2026-12-07');
+        expect(prefs.getString('streak_frozen_day'), '2026-12-09');
+        expect(prefs.getString('last_active_day'), '2026-12-09');
+
+        await c.recordRound(correct: 3, total: 8);
+        expect(c.dayStreak, 6);
+        expect(c.bestDayStreak, 6);
+
+        // Next day the note about the freeze goes away.
+        now = DateTime(2026, 12, 11, 9);
+        expect(c.freezeSavedYesterday, isFalse);
+      });
+
+      test('a second missed day in the same week breaks the streak', () async {
+        // The freeze for this week already covered Monday 7th.
+        final now = DateTime(2026, 12, 11, 9);
+        final (c, _) = await start({
+          'day_streak': 3,
+          'last_active_day': '2026-12-09',
+          'streak_freeze_week': '2026-12-07',
+          'streak_frozen_day': '2026-12-07',
+        }, () => now);
+
+        expect(c.freezesLeft, 0);
+        expect(c.dayStreak, 0);
+        await c.recordRound(correct: 3, total: 8);
+        expect(c.dayStreak, 1);
+        expect(c.frozenDay, '2026-12-07');
+      });
+
+      test('a new week brings a new freeze', () async {
+        // Last week's freeze was used; Sunday 13th is missed, Monday 14th
+        // is in a new week, but the missed day is in the old one.
+        var now = DateTime(2026, 12, 15, 9);
+        final (c, _) = await start({
+          'day_streak': 4,
+          'last_active_day': '2026-12-13',
+          'streak_freeze_week': '2026-12-07',
+          'streak_frozen_day': '2026-12-10',
+        }, () => now);
+
+        // Missed Monday 14th, which is in the new week: covered.
+        expect(c.dayStreak, 4);
+        expect(c.frozenDay, '2026-12-14');
+        expect(c.freezesLeft, 0);
+
+        now = DateTime(2026, 12, 21, 9); // the Monday after
+        expect(c.freezesLeft, 1);
+      });
+
+      test('two missed days are not covered', () async {
+        final now = DateTime(2026, 12, 11, 9);
+        final (c, prefs) = await start({
+          'day_streak': 5,
+          'last_active_day': '2026-12-08',
+        }, () => now);
+
+        expect(c.dayStreak, 0);
+        expect(c.freezesLeft, 1);
+        expect(prefs.containsKey('streak_freeze_week'), isFalse);
+      });
+
+      test('without a missed day no freeze is used', () async {
+        final now = DateTime(2026, 12, 10, 9);
+        final (c, prefs) = await start({
+          'day_streak': 2,
+          'last_active_day': '2026-12-09',
+        }, () => now);
+
+        expect(c.dayStreak, 2);
+        expect(c.freezesLeft, 1);
+        expect(prefs.containsKey('streak_frozen_day'), isFalse);
+      });
+
+      test('reset clears the freeze', () async {
+        final now = DateTime(2026, 12, 10, 9);
+        final (c, prefs) = await start({
+          'day_streak': 5,
+          'last_active_day': '2026-12-08',
+        }, () => now);
+        expect(c.freezesLeft, 0);
+
+        await c.resetAll();
+        expect(c.freezesLeft, 1);
+        expect(c.frozenDay, isNull);
+        expect(prefs.containsKey('streak_freeze_week'), isFalse);
+        expect(prefs.containsKey('streak_frozen_day'), isFalse);
+      });
+    });
+
+    group('mark today as done', () {
+      test('counts today for the streak without XP', () async {
+        SharedPreferences.setMockInitialValues({
+          'xp': 120,
+          'day_streak': 3,
+          'best_day_streak': 3,
+          'last_active_day': '2026-12-09',
+        });
+        final prefs = await SharedPreferences.getInstance();
+        var now = DateTime(2026, 12, 10, 21);
+        final c = ProgressController(prefs: prefs, clock: () => now);
+        await Future<void>.delayed(Duration.zero);
+
+        expect(c.playedToday, isFalse);
+        await c.markTodayComplete();
+        expect(c.playedToday, isTrue);
+        expect(c.dayStreak, 4);
+        expect(c.bestDayStreak, 4);
+        expect(c.xp, 120);
+        expect(c.todayXp, 0);
+        expect(prefs.getString('last_active_day'), '2026-12-10');
+        expect(prefs.getInt('day_streak'), 4);
+
+        // Marking again, or playing a round, doesn't count today twice.
+        await c.markTodayComplete();
+        await c.recordRound(correct: 3, total: 8);
+        expect(c.dayStreak, 4);
+
+        // The next day the streak carries on as usual.
+        now = DateTime(2026, 12, 11, 8);
+        expect(c.dayStreak, 4);
+        await c.markTodayComplete();
+        expect(c.dayStreak, 5);
+      });
+
+      test('starts a streak of 1 after a long gap', () async {
+        SharedPreferences.setMockInitialValues({
+          'day_streak': 9,
+          'best_day_streak': 9,
+          'last_active_day': '2026-11-20',
+        });
+        final prefs = await SharedPreferences.getInstance();
+        final c = ProgressController(
+            prefs: prefs, clock: () => DateTime(2026, 12, 10, 9));
+        await Future<void>.delayed(Duration.zero);
+
+        await c.markTodayComplete();
+        expect(c.dayStreak, 1);
+        expect(c.bestDayStreak, 9);
+      });
+
+      test('uses the freeze for a missed day, then counts today', () async {
+        SharedPreferences.setMockInitialValues({});
+        final prefs = await SharedPreferences.getInstance();
+        var now = DateTime(2026, 12, 8, 9);
+        final c = ProgressController(prefs: prefs, clock: () => now);
+        await Future<void>.delayed(Duration.zero);
+        await c.markTodayComplete(); // Tue 8th: 1 day
+
+        now = DateTime(2026, 12, 10, 9); // missed Wed 9th
+        await c.markTodayComplete();
+        expect(c.dayStreak, 2);
+        expect(c.frozenDay, '2026-12-09');
+        expect(c.freezesLeft, 0);
+        expect(prefs.getString('streak_freeze_week'), '2026-12-07');
+
+        // A reload sees the same state.
+        final again = ProgressController(prefs: prefs, clock: () => now);
+        await Future<void>.delayed(Duration.zero);
+        expect(again.dayStreak, 2);
+        expect(again.freezesLeft, 0);
+        expect(again.playedToday, isTrue);
+      });
     });
 
     test('daily goal fills with today\'s XP and resets the next day', () async {

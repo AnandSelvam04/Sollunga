@@ -47,6 +47,29 @@ class SrsController extends ChangeNotifier {
   int get masteredCount =>
       _memories.values.where((m) => m.repetitions >= 3).length;
 
+  /// A word counts as tricky once it has been missed and isn't mastered
+  /// again yet.
+  static bool isTricky(WordMemory m) => m.wrong > 0 && m.repetitions < 3;
+
+  /// The words the learner misses most: most misses first, then the
+  /// hardest (lowest ease), then the most recently seen.
+  List<WordEntry> trickyWords({int limit = 30}) {
+    final byId = {for (final w in WordBank.words) w.id: w};
+    final tricky = _memories.values
+        .where((m) => isTricky(m) && byId.containsKey(m.id))
+        .toList()
+      ..sort((a, b) {
+        final byWrong = b.wrong.compareTo(a.wrong);
+        if (byWrong != 0) return byWrong;
+        final byEase = a.ease.compareTo(b.ease);
+        if (byEase != 0) return byEase;
+        return b.lastSeen.compareTo(a.lastSeen);
+      });
+    return [for (final m in tricky.take(limit)) byId[m.id]!];
+  }
+
+  int get trickyCount => _memories.values.where(isTricky).length;
+
   /// Builds the pool for a review session: overdue words first (weakest at the
   /// front), then brand-new words, padded with the least-recently-seen words.
   ///
@@ -104,6 +127,13 @@ class SrsController extends ChangeNotifier {
     memory.review(wasCorrect: correct);
     await _save();
     notifyListeners();
+  }
+
+  /// Reads the saved review history again, for example after a backup was
+  /// restored.
+  Future<void> reload() async {
+    _memories.clear();
+    await _load();
   }
 
   Future<void> _load() async {

@@ -1,3 +1,5 @@
+import 'dart:convert';
+
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -30,9 +32,24 @@ class ProgressController extends ChangeNotifier {
   static const _kGrammarPrefix = 'grammar_best_';
   static const _kListenPrefix = 'listen_best_';
   static const _kPatternPrefix = 'pattern_best_';
+  static const _kFreezeWeek = 'streak_freeze_week';
+  static const _kDailyGoal = 'daily_goal';
+  static const _kXpHistory = 'xp_history';
+  static const _kFrozenDay = 'streak_frozen_day';
 
-  /// XP to earn each day to meet the daily goal (about one good round).
-  static const int dailyGoalXp = 50;
+  /// Streak freezes given each week (Monday to Sunday). One is used by
+  /// itself when a single day is missed, so the day streak carries on.
+  static const int freezesPerWeek = 1;
+
+  /// XP to earn each day to meet the daily goal, unless the learner picks
+  /// another (about one good round).
+  static const int defaultDailyGoal = 50;
+
+  /// The daily goals the learner can pick from.
+  static const List<int> dailyGoalChoices = [20, 50, 100];
+
+  /// Days of XP kept for the chart on the Progress tab.
+  static const int historyDays = 14;
 
   int _xp = 0;
   int _perfectStreak = 0;
@@ -41,6 +58,10 @@ class ProgressController extends ChangeNotifier {
   String? _lastActiveDay;
   int _todayXp = 0;
   String? _todayXpDay;
+  int _dailyGoal = defaultDailyGoal;
+  Map<String, int> _xpHistory = {}; // day key -> XP earned that day
+  String? _freezeWeek; // the week whose freeze was used
+  String? _frozenDay; // the last day a freeze covered
   final Map<GameMode, int> _bestScores = {};
   final Map<String, int> _grammarBest = {};
   final Map<String, int> _listenBest = {};
@@ -56,15 +77,89 @@ class ProgressController extends ChangeNotifier {
   /// Days in a row with at least one finished round. It still shows
   /// yesterday's count today (you have until midnight to keep it going) and
   /// drops to 0 once a whole day is missed.
+  ///
+  /// If exactly one day was missed and this week's streak freeze is unused,
+  /// the streak still counts: the freeze covers the missed day.
   int get dayStreak {
     final last = _lastActiveDay;
     if (last == null) return 0;
     final today = _clock();
     if (last == dayKey(today) ||
-        last == dayKey(today.subtract(const Duration(days: 1)))) {
+        last == dayKey(today.subtract(const Duration(days: 1))) ||
+        _freezeCanCover(today)) {
       return _dayStreak;
     }
     return 0;
+  }
+
+  /// The Monday that starts the week of [t], as a [dayKey].
+  static String weekKey(DateTime t) =>
+      dayKey(DateTime(t.year, t.month, t.day - (t.weekday - 1)));
+
+  /// Streak freezes left this week: 1, or 0 once this week's is used.
+  int get freezesLeft => _freezeWeek == weekKey(_clock()) ? 0 : freezesPerWeek;
+
+  /// The last day a streak freeze covered, or null if none has been used.
+  String? get frozenDay => _frozenDay;
+
+  /// True when a streak freeze covered yesterday.
+  bool get freezeSavedYesterday =>
+      _frozenDay != null &&
+      _frozenDay == dayKey(_clock().subtract(const Duration(days: 1)));
+
+  /// Whether a freeze would cover yesterday: the last active day was the
+  /// day before yesterday and the freeze for yesterday's week is unused.
+  bool _freezeCanCover(DateTime now) {
+    final yesterday = now.subtract(const Duration(days: 1));
+    return _dayStreak > 0 &&
+        _lastActiveDay == dayKey(now.subtract(const Duration(days: 2))) &&
+        _freezeWeek != weekKey(yesterday);
+  }
+
+  /// Uses a streak freeze for yesterday when it is needed. Returns true if
+  /// one was used.
+  bool _useFreezeIfNeeded(DateTime now) {
+    if (!_freezeCanCover(now)) return false;
+    final yesterday = now.subtract(const Duration(days: 1));
+    _freezeWeek = weekKey(yesterday);
+    _frozenDay = dayKey(yesterday);
+    _lastActiveDay = _frozenDay;
+    return true;
+  }
+
+  Future<void> _saveFreeze() async {
+    final p = _prefs!;
+    await p.setString(_kFreezeWeek, _freezeWeek!);
+    await p.setString(_kFrozenDay, _frozenDay!);
+    await p.setString(_kLastActiveDay, _lastActiveDay!);
+  }
+
+  /// Counts today for the day streak (using a freeze first if yesterday was
+  /// missed).
+  void _countToday(DateTime now) {
+    _useFreezeIfNeeded(now);
+    final today = dayKey(now);
+    if (_lastActiveDay == today) return;
+    final yesterday = dayKey(now.subtract(const Duration(days: 1)));
+    _dayStreak = _lastActiveDay == yesterday ? _dayStreak + 1 : 1;
+    _lastActiveDay = today;
+    if (_dayStreak > _bestDayStreak) _bestDayStreak = _dayStreak;
+  }
+
+  /// Counts today for the day streak without finishing a round, for a day
+  /// the learner practised English some other way. Gives no XP.
+  Future<void> markTodayComplete() async {
+    _prefs ??= await SharedPreferences.getInstance();
+    final p = _prefs!;
+    final now = _clock();
+    if (_lastActiveDay == dayKey(now)) return;
+    final usedFreeze = _freezeCanCover(now);
+    _countToday(now);
+    if (usedFreeze) await _saveFreeze();
+    await p.setInt(_kDayStreak, _dayStreak);
+    await p.setInt(_kBestDayStreak, _bestDayStreak);
+    await p.setString(_kLastActiveDay, _lastActiveDay!);
+    notifyListeners();
   }
 
   int get bestDayStreak => _bestDayStreak;
@@ -75,9 +170,62 @@ class ProgressController extends ChangeNotifier {
   /// XP earned today (resets at local midnight).
   int get todayXp => _todayXpDay == dayKey(_clock()) ? _todayXp : 0;
 
-  double get dailyGoalProgress => (todayXp / dailyGoalXp).clamp(0.0, 1.0);
+  /// XP to earn each day to meet the daily goal.
+  int get dailyGoal => _dailyGoal;
 
-  bool get dailyGoalMet => todayXp >= dailyGoalXp;
+  double get dailyGoalProgress => (todayXp / _dailyGoal).clamp(0.0, 1.0);
+
+  bool get dailyGoalMet => todayXp >= _dailyGoal;
+
+  /// Sets the daily goal to one of [dailyGoalChoices].
+  Future<void> setDailyGoal(int xp) async {
+    if (!dailyGoalChoices.contains(xp)) {
+      throw ArgumentError.value(xp, 'xp', 'not one of $dailyGoalChoices');
+    }
+    _prefs ??= await SharedPreferences.getInstance();
+    _dailyGoal = xp;
+    await _prefs!.setInt(_kDailyGoal, xp);
+    notifyListeners();
+  }
+
+  /// XP earned on each of the last [days] days, oldest first, ending today.
+  List<(DateTime, int)> xpByDay({int days = 7}) {
+    final now = _clock();
+    final today = DateTime(now.year, now.month, now.day);
+    return [
+      for (var i = days - 1; i >= 0; i--)
+        () {
+          final d = DateTime(today.year, today.month, today.day - i);
+          final key = dayKey(d);
+          // Today's XP is also kept on its own, so use whichever is larger.
+          final xp = _xpHistory[key] ?? 0;
+          return (d, i == 0 && todayXp > xp ? todayXp : xp);
+        }(),
+    ];
+  }
+
+  /// Days in the last week on which the daily goal was met.
+  int get goalDaysThisWeek => xpByDay().where((d) => d.$2 >= _dailyGoal).length;
+
+  static Map<String, int> _readHistory(String? raw) {
+    if (raw == null || raw.isEmpty) return {};
+    try {
+      final decoded = jsonDecode(raw) as Map<String, dynamic>;
+      return {
+        for (final e in decoded.entries)
+          if (e.value is num) e.key: (e.value as num).toInt(),
+      };
+    } catch (_) {
+      return {}; // Damaged history: start a new chart rather than crash.
+    }
+  }
+
+  /// Drops days older than [historyDays].
+  void _trimHistory(DateTime now) {
+    final oldest =
+        dayKey(DateTime(now.year, now.month, now.day - (historyDays - 1)));
+    _xpHistory.removeWhere((day, _) => day.compareTo(oldest) < 0);
+  }
 
   /// A calendar-day key in local time, e.g. "2026-12-11".
   static String dayKey(DateTime t) => '${t.year.toString().padLeft(4, '0')}-'
@@ -139,6 +287,16 @@ class ProgressController extends ChangeNotifier {
   /// Best number of own sentences said with a sentence pattern.
   int patternBest(String patternId) => _patternBest[patternId] ?? 0;
 
+  /// Reads the saved progress again, for example after a backup was
+  /// restored.
+  Future<void> reload() async {
+    _bestScores.clear();
+    _grammarBest.clear();
+    _listenBest.clear();
+    _patternBest.clear();
+    await _load();
+  }
+
   Future<void> _load() async {
     _prefs ??= await SharedPreferences.getInstance();
     final p = _prefs!;
@@ -149,6 +307,14 @@ class ProgressController extends ChangeNotifier {
     _lastActiveDay = p.getString(_kLastActiveDay);
     _todayXp = p.getInt(_kTodayXp) ?? 0;
     _todayXpDay = p.getString(_kTodayXpDay);
+    _freezeWeek = p.getString(_kFreezeWeek);
+    _frozenDay = p.getString(_kFrozenDay);
+    final goal = p.getInt(_kDailyGoal);
+    _dailyGoal = dailyGoalChoices.contains(goal) ? goal! : defaultDailyGoal;
+    _xpHistory = _readHistory(p.getString(_kXpHistory));
+    // A missed day is covered as soon as the app opens, so the freeze shows
+    // as used straight away.
+    if (_useFreezeIfNeeded(_clock())) await _saveFreeze();
     for (final mode in GameMode.values) {
       _bestScores[mode] = p.getInt('$_kBestPrefix${mode.name}') ?? 0;
     }
@@ -188,12 +354,8 @@ class ProgressController extends ChangeNotifier {
     _perfectStreak = perfect ? _perfectStreak + 1 : 0;
 
     // Daily streak: any finished round counts for the day.
-    if (_lastActiveDay != today) {
-      final yesterday = dayKey(now.subtract(const Duration(days: 1)));
-      _dayStreak = _lastActiveDay == yesterday ? _dayStreak + 1 : 1;
-      _lastActiveDay = today;
-      if (_dayStreak > _bestDayStreak) _bestDayStreak = _dayStreak;
-    }
+    if (_useFreezeIfNeeded(now)) await _saveFreeze();
+    _countToday(now);
 
     // Daily goal.
     if (_todayXpDay != today) {
@@ -201,6 +363,8 @@ class ProgressController extends ChangeNotifier {
       _todayXp = 0;
     }
     _todayXp += earned;
+    _xpHistory[today] = _todayXp;
+    _trimHistory(now);
 
     if (mode != null && correct > bestScore(mode)) {
       _bestScores[mode] = correct;
@@ -214,6 +378,7 @@ class ProgressController extends ChangeNotifier {
     await p.setString(_kLastActiveDay, today);
     await p.setInt(_kTodayXp, _todayXp);
     await p.setString(_kTodayXpDay, today);
+    await p.setString(_kXpHistory, jsonEncode(_xpHistory));
     notifyListeners();
     return earned;
   }
@@ -273,6 +438,9 @@ class ProgressController extends ChangeNotifier {
     _lastActiveDay = null;
     _todayXp = 0;
     _todayXpDay = null;
+    _freezeWeek = null;
+    _frozenDay = null;
+    _xpHistory = {};
     for (final mode in GameMode.values) {
       _bestScores[mode] = 0;
       await p.remove('$_kBestPrefix${mode.name}');
@@ -295,6 +463,9 @@ class ProgressController extends ChangeNotifier {
       _kLastActiveDay,
       _kTodayXp,
       _kTodayXpDay,
+      _kFreezeWeek,
+      _kFrozenDay,
+      _kXpHistory,
     ]) {
       await p.remove(key);
     }

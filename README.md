@@ -79,7 +79,8 @@ sense.
   you can listen to, and a 6-question practice round with feedback.
 - **Hear every word** — tap the speaker to hear a word or its example
   sentence, read by the phone's own offline text-to-speech voice
-  ([flutter_tts](https://pub.dev/packages/flutter_tts)). No network needed.
+  ([flutter_tts](https://pub.dev/packages/flutter_tts)), in Indian English
+  when the phone has it. No network needed.
 - **Learn from every answer** — after each question, right or wrong, a card
   shows the word, its meaning and the full example sentence.
 - **A path from easy to hard** — Word Match and Fill the Blank are open from
@@ -105,9 +106,31 @@ sense.
   plus a perfect-round bonus. Play at least one round a day to grow your day
   streak, and earn 50 XP a day to meet your daily goal. Levels unlock harder
   vocabulary and new games. Rounds never repeat a word.
+- **Streak freeze & "Mark today as done"** — if you miss one day, a streak
+  freeze keeps your day streak (one a week, used by itself; the Progress tab
+  shows if it's left). On a day you practised English another way, tap
+  **Mark today as done** on the Today tab to count the day without earning XP.
+- **Tricky words** — the Progress tab lists the words you miss most, to hear
+  again and practise in their own round. A word leaves the list once you get
+  it right three times in a row.
+- **Lesson mistakes come back** — grammar, common-mistake, connecting-word and
+  verb questions you get wrong show up on Today as part of Daily Review, until
+  you answer them right twice (the second time on a later day).
+- **Your own daily goal** — pick 20, 50 or 100 XP a day on the Progress tab,
+  with a chart of your last seven days.
+- **Reading voice** — read aloud slower, at normal speed or faster; in
+  lessons, tap any word of an example to hear just that word.
+- **Badges** — nine milestones for streaks, levels and words, with how far
+  along you are.
 - **Progress that sticks** — XP, level, streaks, daily goal, per-mode best
   scores, and the full review schedule are saved locally with
   `shared_preferences`.
+- **Back up your progress** — on the Progress tab, copy your progress as
+  text and keep it in a note or a message to yourself; paste it back later,
+  even on a new phone.
+- **Three simple tabs** — Today (your plan and daily review), Practice
+  (topics, speaking, listening and games) and Progress (your numbers,
+  backup, and the app's version under About).
 - **Polished feel** — light **and** dark themes (follows the system), animated
   question transitions and progress bars, haptics + click sounds, a results
   medal, and confetti for good rounds.
@@ -119,8 +142,9 @@ sense.
 
 ```
 lib/
-├── main.dart                     # Entry point
+├── main.dart                     # Entry point (loads the lesson files first)
 ├── app.dart                      # Root MaterialApp + Providers + theming
+├── app_version.dart              # The version shown in the app (matches pubspec)
 ├── theme/app_theme.dart          # Light/dark ThemeData & colours
 ├── models/
 │   ├── word_entry.dart           # A vocabulary item (+ topic, id)
@@ -131,6 +155,7 @@ lib/
 │   ├── question.dart             # A single rendered challenge
 │   └── word_memory.dart          # Spaced-repetition state (SM-2)
 ├── data/
+│   ├── content.dart              # Loads the lesson files in assets/data/ at start-up
 │   ├── word_bank.dart            # Offline vocabulary by topic (easy → hard)
 │   ├── question_generator.dart   # Builds single-mode & mixed review rounds
 │   ├── grammar_lessons.dart      # The 12 grammar lessons
@@ -147,13 +172,15 @@ lib/
 │   └── speech_check.dart         # Scores reading aloud; checks own sentences
 ├── services/
 │   ├── speaker.dart              # Offline text-to-speech (swappable in tests)
+│   ├── progress_backup.dart      # Copies progress as text and restores it
 │   └── listener.dart             # Speech recognition (swappable in tests)
 ├── state/
 │   ├── progress_controller.dart  # XP / level / day streak / daily goal
 │   └── srs_controller.dart       # Review scheduling & persistence
 ├── screens/
-│   ├── home_screen.dart          # Stats, Daily Review, topics, mode picker
+│   ├── home_screen.dart          # The Today, Practice and Progress tabs
 │   ├── game_screen.dart          # Gameplay for all modes
+│   ├── backup_screen.dart        # Copy and restore progress
 │   ├── speak_screen.dart         # Speak It: read aloud, then your own sentence
 │   ├── grammar_screen.dart       # Grammar lesson list, lesson and practice
 │   ├── listen_screen.dart        # Listen: conversation list, questions, typing
@@ -164,12 +191,17 @@ lib/
 │   ├── sounds_screen.dart        # Sounds: hear pairs, listening test, say it
 │   ├── mistakes_screen.dart      # Common mistakes: lessons and mixed quiz
 │   └── result_screen.dart        # Score, XP, confetti
-└── widgets/                      # Reusable UI pieces
+└── widgets/                      # Reusable UI pieces (home/ and game/ hold
+                                  # the parts of the home and game screens)
+assets/data/                      # Words and lessons as JSON (see below)
 test/
 ├── game_logic_test.dart          # Unit tests: word bank, generator, SRS, progress
 ├── speaking_grammar_test.dart    # Unit tests: speech scoring, words, grammar
 ├── listening_test.dart          # Unit tests: conversations and typing check
 ├── app_smoke_test.dart           # Widget tests: home, rounds, audio, speaking
+├── screens_test.dart             # Widget tests: tabs, game, plan, backup, large text
+├── backup_test.dart              # Unit tests: progress backup
+├── content_test.dart             # Checks every lesson file loads
 ├── fake_speaker.dart             # Records speech in tests instead of playing it
 └── fake_listener.dart            # Pretends to hear speech in tests
 ```
@@ -177,7 +209,7 @@ test/
 ## 🚀 Getting started
 
 You'll need the [Flutter SDK](https://docs.flutter.dev/get-started/install)
-(3.24 or newer; CI uses 3.24.5).
+(3.50 or newer; CI uses 3.50.3). Android builds need Java 17.
 
 The Android, iOS and web platform folders are already included, so there's no
 `flutter create` step.
@@ -208,6 +240,10 @@ flutter build web       # Web
 flutter build ios       # iOS (on macOS)
 ```
 
+Before a release, raise `version:` in `pubspec.yaml` and the same numbers in
+`lib/app_version.dart` (the app shows that version on the Today tab and under
+About). A test fails if the two differ.
+
 ### App icon & splash screen
 
 The launcher icon and native splash are generated from the source art in
@@ -220,17 +256,24 @@ dart run flutter_native_splash:create  # native splash screens
 
 ## 🧩 Adding your own words
 
-Open `lib/data/word_bank.dart` and add a `WordEntry`:
+All words and lessons live in plain JSON files under `assets/data/`, so you
+can add content without touching Dart code. Open `assets/data/word_bank.json`
+and add an entry:
 
-```dart
-WordEntry(
-  word: 'radiant',
-  meaning: 'sending out light; shining brightly',
-  synonyms: ['glowing', 'bright', 'beaming'],
-  example: 'Her ___ smile lit up the room.',
-  difficulty: 2, // 1 easy · 2 medium · 3 hard
-),
+```json
+{
+  "word": "radiant",
+  "meaning": "sending out light; shining brightly",
+  "synonyms": ["glowing", "bright", "beaming"],
+  "example": "Her ___ smile lit up the room.",
+  "topic": "emotions",
+  "difficulty": 2
+}
 ```
+
+`difficulty` is 1 (easy, the default), 2 (medium) or 3 (hard), and `topic` is
+one of the topic names in `lib/models/topic.dart`. Run `flutter test` after an
+edit: `test/content_test.dart` checks that every file still loads.
 
 Every game mode picks it up automatically — meanings become quiz options,
 synonyms drive the synonym round, the word gets scrambled, and the `___` in the
@@ -242,10 +285,10 @@ example becomes a fill-in-the-blank.
 - **provider** for state management
 - **shared_preferences** for persistence
 - **confetti** for celebrations
-- **flutter_tts** for offline pronunciation (pinned to 4.2.3, the last release
-  that fits this project's Android Gradle setup)
-- **speech_to_text** for speaking practice (pinned to 7.4.0, the last release
-  that supports Flutter 3.24)
+- **flutter_tts** for offline pronunciation, preferring an Indian English
+  voice (en-IN) and falling back to British, then US English
+- **speech_to_text** for speaking practice
+- **flutter_local_notifications** for the daily reminder
 
 ## 📄 License
 

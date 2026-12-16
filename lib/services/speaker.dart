@@ -20,6 +20,11 @@ abstract class Speaker {
   });
 
   Future<void> stop();
+
+  /// How fast to read, as a multiple of the normal speed (1.0). Slow
+  /// reading is slowed by the same amount.
+  double get speed;
+  set speed(double value);
 }
 
 /// [Speaker] backed by the phone's own offline text-to-speech engine via
@@ -29,6 +34,13 @@ class DeviceSpeaker implements Speaker {
 
   FlutterTts? _tts;
   bool _configured = false;
+
+  @override
+  double speed = 1.0;
+
+  /// The engine's rate for normal or slow reading at the chosen [speed].
+  double rateFor({required bool slow}) =>
+      ((slow ? slowRate : normalRate) * speed).clamp(0.1, 1.0);
 
   /// Goes up on every [stop] or new [speak], so a conversation that is
   /// playing knows to stop.
@@ -40,12 +52,58 @@ class DeviceSpeaker implements Speaker {
   static const double normalRate = 0.45;
   static const double slowRate = 0.25;
 
+  /// Voices tried in order. Indian English first, so words sound the way
+  /// learners hear English around them, then British and US English for
+  /// phones without an Indian English voice.
+  static const List<String> preferredLanguages = ['en-IN', 'en-GB', 'en-US'];
+
+  /// The language the engine was set to, once it has been set up.
+  String? get language => _language;
+  String? _language;
+
+  /// Picks the first of [preferredLanguages] the engine can speak.
+  ///
+  /// [isAvailable] asks the engine about one language; [installed] lists
+  /// every language it has. Either may fail or give nothing useful on some
+  /// phones, so both are tried before falling back to US English.
+  static Future<String> pickLanguage({
+    required Future<bool> Function(String language) isAvailable,
+    required Future<List<String>> Function() installed,
+  }) async {
+    for (final language in preferredLanguages) {
+      try {
+        if (await isAvailable(language)) return language;
+      } catch (_) {
+        // Ask the next way below.
+      }
+    }
+    try {
+      final known = {
+        for (final l in await installed()) l.replaceAll('_', '-').toLowerCase()
+      };
+      for (final language in preferredLanguages) {
+        if (known.contains(language.toLowerCase())) return language;
+      }
+    } catch (_) {
+      // Use the default below.
+    }
+    return preferredLanguages.last;
+  }
+
   Future<FlutterTts> _engine() async {
     final tts = _tts ??= FlutterTts();
     if (!_configured) {
       _configured = true;
       try {
-        await tts.setLanguage('en-US');
+        final language = await pickLanguage(
+          isAvailable: (l) async => await tts.isLanguageAvailable(l) == true,
+          installed: () async {
+            final all = await tts.getLanguages;
+            return all is List ? [for (final l in all) '$l'] : const [];
+          },
+        );
+        await tts.setLanguage(language);
+        _language = language;
         await tts.setPitch(1.0);
         await tts.awaitSpeakCompletion(false);
       } catch (e) {
@@ -64,7 +122,7 @@ class DeviceSpeaker implements Speaker {
       final tts = await _engine();
       await tts.stop();
       await tts.setPitch(1.0);
-      await tts.setSpeechRate(slow ? slowRate : normalRate);
+      await tts.setSpeechRate(rateFor(slow: slow));
       await tts.speak(clean);
     } catch (e) {
       debugPrint('Text-to-speech failed: $e');
@@ -82,7 +140,7 @@ class DeviceSpeaker implements Speaker {
     try {
       tts = await _engine();
       await tts.stop();
-      await tts.setSpeechRate(slow ? slowRate : normalRate);
+      await tts.setSpeechRate(rateFor(slow: slow));
       await tts.awaitSpeakCompletion(true);
       for (var i = 0; i < lines.length; i++) {
         if (generation != _generation) break;

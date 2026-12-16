@@ -86,15 +86,15 @@ extension GameModeInfo on GameMode {
   List<Color> get gradient {
     switch (this) {
       case GameMode.meaning:
-        return const [Color(0xFF6D5EF6), Color(0xFF9C8BFF)];
+        return const [Color(0xFF6D5EF6), Color(0xFF8571F5)];
       case GameMode.synonym:
-        return const [Color(0xFF1FB6A6), Color(0xFF52E0C4)];
+        return const [Color(0xFF1CA596), Color(0xFF0E8A7D)];
       case GameMode.scramble:
-        return const [Color(0xFFFF8A3D), Color(0xFFFFB26B)];
+        return const [Color(0xFFEA580C), Color(0xFFD97706)];
       case GameMode.fillBlank:
-        return const [Color(0xFFEF5DA8), Color(0xFFF89ECB)];
+        return const [Color(0xFFEF5DA8), Color(0xFFDB4D96)];
       case GameMode.spelling:
-        return const [Color(0xFF3D8BFF), Color(0xFF6BB6FF)];
+        return const [Color(0xFF3D8BFF), Color(0xFF1E7FE0)];
       case GameMode.sentence:
         return const [Color(0xFF8E44AD), Color(0xFFB57BE0)];
     }

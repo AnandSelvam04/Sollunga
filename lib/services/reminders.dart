@@ -54,9 +54,11 @@ class DeviceReminders implements Reminders {
     if (_ready) return true;
     try {
       tzdata.initializeTimeZones();
-      await _plugin.initialize(const InitializationSettings(
-        android: AndroidInitializationSettings('@mipmap/ic_launcher'),
-      ));
+      await _plugin.initialize(
+        settings: const InitializationSettings(
+          android: AndroidInitializationSettings('@mipmap/ic_launcher'),
+        ),
+      );
       _ready = true;
     } catch (e) {
       debugPrint('Reminders unavailable: $e');
@@ -84,17 +86,15 @@ class DeviceReminders implements Reminders {
           AndroidFlutterLocalNotificationsPlugin>();
       final allowed = await android?.requestNotificationsPermission() ?? true;
       if (!allowed) return false;
-      await _plugin.cancel(_id);
+      await _plugin.cancel(id: _id);
       final at = nextFire(DateTime.now(), hour, minute);
       await _plugin.zonedSchedule(
-        _id,
-        title,
-        body,
-        tz.TZDateTime.from(at, tz.UTC),
-        _details,
+        id: _id,
+        title: title,
+        body: body,
+        scheduledDate: tz.TZDateTime.from(at, tz.UTC),
+        notificationDetails: _details,
         androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
-        uiLocalNotificationDateInterpretation:
-            UILocalNotificationDateInterpretation.absoluteTime,
         matchDateTimeComponents: DateTimeComponents.time,
       );
       return true;
@@ -108,7 +108,7 @@ class DeviceReminders implements Reminders {
   Future<void> cancel() async {
     if (!await _init()) return;
     try {
-      await _plugin.cancel(_id);
+      await _plugin.cancel(id: _id);
     } catch (e) {
       debugPrint('Could not cancel the reminder: $e');
     }
