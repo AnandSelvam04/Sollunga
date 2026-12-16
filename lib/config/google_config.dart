@@ -6,11 +6,12 @@ class GoogleConfig {
   /// Google Cloud project. Google sign-in on Android needs it as the
   /// "server client ID". It is a public identifier, not a secret.
   ///
-  /// While it is empty, Google Drive saving is hidden. A build can also set
+  /// When it is empty, Google Drive saving is hidden. A build can also set
   /// it with `--dart-define=GOOGLE_SERVER_CLIENT_ID=...`.
   static const String serverClientId = String.fromEnvironment(
     'GOOGLE_SERVER_CLIENT_ID',
-    defaultValue: '',
+    defaultValue:
+        '459068318948-uu3q0o2775uvfig4vte0tu4fgq0a3j3u.apps.googleusercontent.com',
   );
 
   static bool get isSet => serverClientId.isNotEmpty;
