@@ -1,8 +1,8 @@
 name: Android build
 
 # Builds an installable Android APK and keeps it as a download on the run's
-# page. The release build is still signed with the debug key (see
-# android/app/build.gradle), so it is for testing, not for the Play Store.
+# page. It is signed with the fixed test key (see android/app/build.gradle),
+# so it is for personal testing, not for the Play Store.
 on:
   push:
     branches: [main, feature/learning-upgrades]

@@ -10,4 +10,6 @@ GeneratedPluginRegistrant.java
 # See https://flutter.dev/to/reference-keystore
 key.properties
 **/*.keystore
+# The fixed test key is meant to be shared (see app/build.gradle).
+!app/sollunga-test.keystore
 **/*.jks
