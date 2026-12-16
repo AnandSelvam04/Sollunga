@@ -480,14 +480,18 @@ void main() {
 
   testWidgets("today's plan shows progress and the reminder", (tester) async {
     await _boot(tester);
-    expect(find.text("Today's plan"), findsOneWidget);
+    expect(find.text("Today's path"), findsOneWidget);
+    expect(find.text('Up next: Review words'), findsOneWidget);
     expect(find.text('0/4'), findsOneWidget);
 
     await tester.tap(find.byKey(const Key('home-plan')));
     await tester.pumpAndSettle();
     expect(find.text('0 of 4 done'), findsOneWidget);
     expect(find.byKey(const Key('plan-step-lesson')), findsOneWidget);
-    expect(find.byKey(const Key('plan-step-reply')), findsOneWidget);
+    expect(find.byKey(const Key('plan-step-practice')), findsOneWidget);
+    expect(
+        find.text('About 8 minutes. Do them in this order.'), findsOneWidget);
+    expect(find.byKey(const Key('plan-up-next')), findsOneWidget);
 
     // Open the sound, come back, and it counts as done.
     await tester.tap(find.byKey(const Key('plan-step-sound')));

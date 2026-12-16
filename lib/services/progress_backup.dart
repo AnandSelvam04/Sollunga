@@ -38,6 +38,9 @@ class ProgressBackup {
     'plan_done',
     'plan_lesson',
     'plan_sound',
+    'plan_steps',
+    'plan_practice',
+    'plan_practice_item',
   };
 
   static const List<String> _prefixes = [

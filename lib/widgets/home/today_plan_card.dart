@@ -9,10 +9,14 @@ class TodayPlanCard extends StatelessWidget {
     required this.done,
     required this.total,
     required this.onTap,
+    this.next,
   });
 
   final int done;
   final int total;
+
+  /// What to do next, such as "Review words", or null when all is done.
+  final String? next;
   final VoidCallback onTap;
 
   @override
@@ -49,7 +53,7 @@ class TodayPlanCard extends StatelessWidget {
                     const SizedBox(width: 10),
                     const Expanded(
                       child: Text(
-                        "Today's plan",
+                        "Today's path",
                         style: TextStyle(
                           color: Colors.white,
                           fontWeight: FontWeight.w800,
@@ -73,7 +77,10 @@ class TodayPlanCard extends StatelessWidget {
                 Text(
                   finished
                       ? 'All done for today. Come back tomorrow!'
-                      : '5 minutes: a lesson, a sound, words and quick replies',
+                      : next == null
+                          ? '$total short steps, in order'
+                          : 'Up next: $next',
+                  key: const Key('home-plan-next'),
                   style: const TextStyle(color: Colors.white),
                 ),
                 const SizedBox(height: 12),

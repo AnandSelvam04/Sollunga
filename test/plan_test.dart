@@ -1,6 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:sollunga/data/sound_lessons.dart';
+import 'package:sollunga/services/progress_backup.dart';
 import 'package:sollunga/services/reminders.dart';
 import 'package:sollunga/state/plan_controller.dart';
 import 'package:sollunga/state/progress_controller.dart';
@@ -83,6 +84,108 @@ void main() {
       now = DateTime(2026, 12, 13, 8);
       expect(plan.doneCount, 0);
       expect(plan.planFor(progress).lesson.id, isNot(first.lesson.id));
+    });
+  });
+
+  group('Guided daily path', () {
+    test('a fresh start has four steps in order', () async {
+      final (plan, progress, _) = await _make(() => DateTime(2026, 12, 12));
+      final today = plan.planFor(progress);
+      expect(today.steps, PlanController.baseSteps);
+      expect(plan.nextStep, PlanStep.words);
+      expect(plan.stepCount, 4);
+    });
+
+    test('adds tricky words and lesson mistakes after the word review',
+        () async {
+      final (plan, progress, _) = await _make(() => DateTime(2026, 12, 12));
+      final today = plan.planFor(progress, trickyCount: 5, mistakesDue: 2);
+      expect(today.steps, [
+        PlanStep.words,
+        PlanStep.tricky,
+        PlanStep.mistakes,
+        PlanStep.lesson,
+        PlanStep.sound,
+        PlanStep.practice,
+      ]);
+      expect(plan.stepCount, 6);
+    });
+
+    test('a couple of tricky words are not a step of their own', () async {
+      final (plan, progress, _) = await _make(() => DateTime(2026, 12, 12));
+      final today =
+          plan.planFor(progress, trickyCount: PlanController.trickyStepAt - 1);
+      expect(today.steps, isNot(contains(PlanStep.tricky)));
+    });
+
+    test('next step follows the order and skips what is done', () async {
+      final (plan, progress, _) = await _make(() => DateTime(2026, 12, 12));
+      plan.planFor(progress, mistakesDue: 1);
+      expect(plan.nextStep, PlanStep.words);
+      await plan.complete(PlanStep.words, progress);
+      expect(plan.nextStep, PlanStep.mistakes);
+      await plan.complete(PlanStep.lesson, progress);
+      expect(plan.nextStep, PlanStep.mistakes);
+      for (final s in plan.steps) {
+        await plan.complete(s, progress);
+      }
+      expect(plan.nextStep, isNull);
+      expect(plan.allDone, isTrue);
+    });
+
+    test('the steps stay the same all day, also after a restart', () async {
+      var now = DateTime(2026, 12, 12, 9);
+      final (plan, progress, prefs) = await _make(() => now);
+      final morning = plan.planFor(progress, trickyCount: 4);
+      now = DateTime(2026, 12, 12, 20);
+      // Fewer tricky words by evening doesn't change today's path.
+      expect(plan.planFor(progress).steps, morning.steps);
+      // Let the saves finish before reading them back.
+      await Future<void>.delayed(const Duration(milliseconds: 10));
+
+      final again = PlanController(prefs: prefs, clock: () => now);
+      await Future<void>.delayed(Duration.zero);
+      final read = again.planFor(progress);
+      expect(read.steps, morning.steps);
+      expect(read.practice, morning.practice);
+      expect(read.dialogue?.id, morning.dialogue?.id);
+      expect(read.pattern?.id, morning.pattern?.id);
+    });
+
+    test('the last step takes turns from day to day', () async {
+      final kinds = <PracticeKind>{};
+      for (var day = 0; day < 4; day++) {
+        kinds.add(PlanController.practiceForDay(day));
+      }
+      expect(kinds, PracticeKind.values.toSet());
+
+      for (var d = 12; d < 16; d++) {
+        final (plan, progress, _) = await _make(() => DateTime(2026, 12, d));
+        final today = plan.planFor(progress);
+        if (today.practice == PracticeKind.listen) {
+          expect(today.dialogue, isNotNull);
+        }
+        if (today.practice == PracticeKind.pattern) {
+          expect(today.pattern, isNotNull);
+        }
+      }
+    });
+
+    test("an old saved 'reply' counts as the last step", () async {
+      final (plan, progress, _) =
+          await _make(() => DateTime(2026, 12, 12), prefs: {
+        'plan_day': ProgressController.dayKey(DateTime(2026, 12, 12)),
+        'plan_done': ['reply'],
+      });
+      expect(plan.isDone(PlanStep.practice), isTrue);
+      expect(plan.planFor(progress).steps, PlanController.baseSteps);
+      expect(plan.doneCount, 1);
+    });
+
+    test('a backup carries the path', () {
+      for (final key in ['plan_steps', 'plan_practice', 'plan_practice_item']) {
+        expect(ProgressBackup.isProgressKey(key), isTrue, reason: key);
+      }
     });
   });
 
