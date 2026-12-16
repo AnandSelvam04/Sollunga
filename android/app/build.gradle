@@ -32,11 +32,27 @@ android {
         versionName = flutter.versionName
     }
 
+    signingConfigs {
+        // One fixed test key for every build, so the app keeps the same
+        // signature (and SHA-1 fingerprint) on every machine and in GitHub
+        // Actions. Google sign-in checks that fingerprint. The key is not
+        // secret: the repository is public, so it is only for personal
+        // testing, not for the Play Store.
+        sollungaTest {
+            storeFile = file("sollunga-test.keystore")
+            storePassword = "android"
+            keyAlias = "sollungatest"
+            keyPassword = "android"
+        }
+    }
+
     buildTypes {
+        debug {
+            signingConfig = signingConfigs.sollungaTest
+        }
         release {
-            // TODO: Add your own signing config for the release build.
-            // Signing with the debug keys for now, so `flutter run --release` works.
-            signingConfig = signingConfigs.debug
+            // Signed with the fixed test key for now (see signingConfigs).
+            signingConfig = signingConfigs.sollungaTest
         }
     }
 }

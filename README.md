@@ -244,6 +244,17 @@ Before a release, raise `version:` in `pubspec.yaml` and the same numbers in
 `lib/app_version.dart` (the app shows that version on the Today tab and under
 About). A test fails if the two differ.
 
+Android builds, on any machine and in GitHub Actions, are signed with one
+fixed test key, `android/app/sollunga-test.keystore` (password `android`,
+alias `sollungatest`), so the app always has the same SHA-1 fingerprint:
+
+```
+82:34:43:75:95:65:EE:64:A0:D7:7E:79:93:76:27:06:FA:DD:A1:CC
+```
+
+Google sign-in uses that fingerprint. The key is public, so these builds are
+for personal use, not for the Play Store.
+
 ### App icon & splash screen
 
 The launcher icon and native splash are generated from the source art in
