@@ -3,27 +3,86 @@ import 'package:provider/provider.dart';
 
 import '../data/question_generator.dart';
 import '../models/question.dart';
+import '../state/lesson_mistakes.dart';
 import '../state/plan_controller.dart';
 import '../state/progress_controller.dart';
 import '../state/srs_controller.dart';
 import 'game_screen.dart';
 import 'grammar_screen.dart';
+import 'listen_screen.dart';
+import 'patterns_screen.dart';
 import 'quick_reply_screen.dart';
 import 'sounds_screen.dart';
+import 'speak_screen.dart';
 
-/// Today's 5-minute plan: one lesson, one sound, a word review and quick
-/// replies, plus the daily reminder setting.
+/// Today's guided path: the practice areas to do today, in order. It starts
+/// with reviews (words, then tricky words and lesson mistakes when there
+/// are some), then one new lesson and one sound, then a way of using
+/// English that changes each day. Also holds the daily reminder setting.
 class TodayPlanScreen extends StatelessWidget {
   const TodayPlanScreen({super.key});
 
   static const List<Color> colors = [Color(0xFF14B8A6), Color(0xFF6366F1)];
 
+  /// What the step is about today, in a few words.
+  static String subtitleFor(PlanStep step, DailyPlan today) {
+    switch (step) {
+      case PlanStep.words:
+        return '${QuestionGenerator.questionsPerRound} words to remember';
+      case PlanStep.tricky:
+        return 'Words you often get wrong';
+      case PlanStep.mistakes:
+        return 'Questions you missed in lessons';
+      case PlanStep.lesson:
+        return today.lesson.title;
+      case PlanStep.sound:
+        return today.sound.title;
+      case PlanStep.practice:
+        switch (today.practice) {
+          case PracticeKind.reply:
+            return 'Quick replies: answer '
+                '${QuickReplyScreen.roundSize} questions out loud';
+          case PracticeKind.listen:
+            return 'Listening: ${today.dialogue?.title ?? 'a conversation'}';
+          case PracticeKind.pattern:
+            return 'Sentence pattern: '
+                '${today.pattern?.pattern ?? 'make sentences'}';
+          case PracticeKind.speak:
+            return 'Speak It: say ${SpeakScreen.wordsPerRound} words out loud';
+        }
+    }
+  }
+
+  static IconData iconFor(PlanStep step) {
+    switch (step) {
+      case PlanStep.words:
+        return Icons.psychology_rounded;
+      case PlanStep.tricky:
+        return Icons.priority_high_rounded;
+      case PlanStep.mistakes:
+        return Icons.replay_rounded;
+      case PlanStep.lesson:
+        return Icons.menu_book_rounded;
+      case PlanStep.sound:
+        return Icons.graphic_eq_rounded;
+      case PlanStep.practice:
+        return Icons.record_voice_over_rounded;
+    }
+  }
+
   @override
   Widget build(BuildContext context) {
     final plan = context.watch<PlanController>();
     final progress = context.watch<ProgressController>();
-    final today = plan.planFor(progress);
+    final srs = context.watch<SrsController>();
+    final mistakes = context.watch<LessonMistakes?>();
+    final today = plan.planFor(
+      progress,
+      trickyCount: srs.trickyCount,
+      mistakesDue: mistakes?.dueCount ?? 0,
+    );
     final scheme = Theme.of(context).colorScheme;
+    final next = plan.nextStep;
 
     Future<void> open(PlanStep step, Widget screen) async {
       await Navigator.of(context)
@@ -42,47 +101,71 @@ class TodayPlanScreen extends StatelessWidget {
       );
     }
 
-    final steps = <(PlanStep, IconData, String, Widget Function())>[
-      (
-        PlanStep.lesson,
-        Icons.menu_book_rounded,
-        today.lesson.title,
-        () => GrammarLessonScreen(lesson: today.lesson),
-      ),
-      (
-        PlanStep.sound,
-        Icons.graphic_eq_rounded,
-        today.sound.title,
-        () => SoundLessonScreen(lesson: today.sound),
-      ),
-      (
-        PlanStep.words,
-        Icons.psychology_rounded,
-        '${QuestionGenerator.questionsPerRound} words to remember',
-        () => GameScreen(
-              title: 'Review words',
-              colors: colors,
-              buildQuestions: buildWords,
-              scoringMode: null,
+    Widget practiceScreen() {
+      switch (today.practice) {
+        case PracticeKind.reply:
+          return const QuickReplyScreen();
+        case PracticeKind.listen:
+          return ListenDialogueScreen(dialogue: today.dialogue!);
+        case PracticeKind.pattern:
+          return PatternLessonScreen(pattern: today.pattern!);
+        case PracticeKind.speak:
+          return SpeakScreen(
+            buildWords: () => srs.wordsForReview(
+              count: SpeakScreen.wordsPerRound,
+              maxDifficulty: progress.unlockedDifficulty,
             ),
-      ),
-      (
-        PlanStep.reply,
-        Icons.bolt_rounded,
-        'Answer ${QuickReplyScreen.roundSize} questions out loud',
-        () => const QuickReplyScreen(),
-      ),
-    ];
+          );
+      }
+    }
+
+    Widget screenFor(PlanStep step) {
+      switch (step) {
+        case PlanStep.words:
+          return GameScreen(
+            title: 'Review words',
+            colors: colors,
+            buildQuestions: buildWords,
+            scoringMode: null,
+          );
+        case PlanStep.tricky:
+          return GameScreen(
+            title: 'Tricky words',
+            colors: colors,
+            buildQuestions: () => QuestionGenerator().buildMixedRound(
+              pool: srs.trickyWords(),
+              allowedModes: progress.unlockedModes,
+            ),
+          );
+        case PlanStep.mistakes:
+          return GrammarLessonScreen(
+            lesson: mistakes!.reviewLesson(),
+            practiseNow: true,
+          );
+        case PlanStep.lesson:
+          return GrammarLessonScreen(lesson: today.lesson);
+        case PlanStep.sound:
+          return SoundLessonScreen(lesson: today.sound);
+        case PlanStep.practice:
+          return practiceScreen();
+      }
+    }
+
+    bool canOpen(PlanStep step) => switch (step) {
+          PlanStep.tricky => srs.trickyWords().isNotEmpty,
+          PlanStep.mistakes => mistakes != null && mistakes.dueCount > 0,
+          _ => true,
+        };
 
     return Scaffold(
-      appBar: AppBar(title: const Text("Today's plan")),
+      appBar: AppBar(title: const Text("Today's path")),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(20, 8, 20, 28),
         children: [
           Text(
             plan.allDone
                 ? 'All done for today. Well done!'
-                : 'About 5 minutes. Do them in any order.',
+                : 'About ${plan.stepCount * 2} minutes. Do them in this order.',
             key: const Key('plan-summary'),
             style: Theme.of(context)
                 .textTheme
@@ -100,23 +183,51 @@ class TodayPlanScreen extends StatelessWidget {
           const SizedBox(height: 6),
           Text('${plan.doneCount} of ${plan.stepCount} done'),
           const SizedBox(height: 16),
-          for (final (step, icon, subtitle, screen) in steps) ...[
+          for (final (i, step) in today.steps.indexed) ...[
             Card(
+              shape: step == next
+                  ? RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(16),
+                      side: BorderSide(color: scheme.primary, width: 2),
+                    )
+                  : null,
               child: ListTile(
                 key: Key('plan-step-${step.name}'),
                 leading: CircleAvatar(
                   backgroundColor: plan.isDone(step)
                       ? Colors.green
-                      : scheme.primaryContainer,
-                  foregroundColor:
-                      plan.isDone(step) ? Colors.white : scheme.primary,
-                  child: Icon(plan.isDone(step) ? Icons.check_rounded : icon),
+                      : step == next
+                          ? scheme.primary
+                          : scheme.primaryContainer,
+                  foregroundColor: plan.isDone(step) || step == next
+                      ? Colors.white
+                      : scheme.primary,
+                  child: plan.isDone(step)
+                      ? const Icon(Icons.check_rounded)
+                      : Text('${i + 1}',
+                          style: const TextStyle(fontWeight: FontWeight.w800)),
                 ),
                 title: Text(step.title,
                     style: const TextStyle(fontWeight: FontWeight.w700)),
-                subtitle: Text(subtitle),
-                trailing: const Icon(Icons.chevron_right_rounded),
-                onTap: () => open(step, screen()),
+                subtitle: Text(subtitleFor(step, today)),
+                trailing: step == next
+                    ? Chip(
+                        key: const Key('plan-up-next'),
+                        label: const Text('Up next'),
+                        avatar: Icon(iconFor(step), size: 18),
+                        visualDensity: VisualDensity.compact,
+                      )
+                    : Icon(plan.isDone(step)
+                        ? Icons.check_circle_rounded
+                        : Icons.chevron_right_rounded),
+                onTap: () {
+                  if (canOpen(step)) {
+                    open(step, screenFor(step));
+                  } else {
+                    // Nothing left to review here today, so the step is done.
+                    plan.complete(step, progress);
+                  }
+                },
               ),
             ),
             const SizedBox(height: 8),

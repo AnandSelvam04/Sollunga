@@ -64,9 +64,12 @@ sense.
   school (not ischool), -ed endings, word stress and silent letters. Hear
   word pairs side by side, pick the word you heard, then say it and the
   phone checks it heard the right word.
-- **Today's plan** — a 5-minute daily mix: one lesson and one sound you
-  haven't passed yet, a word review and quick replies, with progress on the
-  home screen.
+- **Today's path** — a guided daily path through the practice areas, in
+  order: review due words, then tricky words (once you have 3 or more) and
+  lesson mistakes (when some are due), then one lesson and one sound you
+  haven't passed yet, then a way of using English that changes each day
+  (quick replies, a listening conversation, a sentence pattern or Speak It).
+  The home card shows what's up next, and the path stays the same all day.
 - **Daily reminder** — a phone notification once a day at the time you pick.
 - **Everyday conversation words** — a Daily Life topic (home, family,
   shopping, travel, phone) and a Real-life Talk topic with phrases for shops,
@@ -128,7 +131,7 @@ sense.
 - **Back up your progress** — on the Progress tab, copy your progress as
   text and keep it in a note or a message to yourself; paste it back later,
   even on a new phone.
-- **Three simple tabs** — Today (your plan and daily review), Practice
+- **Three simple tabs** — Today (your daily path and review), Practice
   (topics, speaking, listening and games) and Progress (your numbers,
   backup, and the app's version under About).
 - **Polished feel** — light **and** dark themes (follows the system), animated

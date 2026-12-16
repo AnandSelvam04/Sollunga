@@ -405,8 +405,9 @@ void main() {
         'plan_day': today,
         'plan_done': ['lesson', 'reply'],
       });
+      // A plan saved before the path called the last step 'reply'.
       expect(find.text('2 of 4 done'), findsOneWidget);
-      for (final step in PlanStep.values) {
+      for (final step in PlanController.baseSteps) {
         expect(find.byKey(Key('plan-step-${step.name}')), findsOneWidget);
       }
     });

@@ -6,6 +6,7 @@ import '../data/word_bank.dart';
 import '../models/game_mode.dart';
 import '../models/question.dart';
 import '../models/topic.dart';
+import '../state/lesson_mistakes.dart';
 import '../state/plan_controller.dart';
 import '../state/progress_controller.dart';
 import '../state/srs_controller.dart';
@@ -113,13 +114,21 @@ class _HomeScreenState extends State<HomeScreen> {
         const SizedBox(height: 8),
         MarkTodayDone(progress: progress),
         const SizedBox(height: 16),
-        TodayPlanCard(
-          done: plan.doneCount,
-          total: plan.stepCount,
-          onTap: () => Navigator.of(context).push(
-            MaterialPageRoute<void>(builder: (_) => const TodayPlanScreen()),
-          ),
-        ),
+        Builder(builder: (context) {
+          plan.planFor(
+            progress,
+            trickyCount: srs.trickyCount,
+            mistakesDue: context.watch<LessonMistakes?>()?.dueCount ?? 0,
+          );
+          return TodayPlanCard(
+            done: plan.doneCount,
+            total: plan.stepCount,
+            next: plan.nextStep?.title,
+            onTap: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(builder: (_) => const TodayPlanScreen()),
+            ),
+          );
+        }),
         const SizedBox(height: 16),
         DailyReviewCard(
           dueCount: srs.dueCount(),

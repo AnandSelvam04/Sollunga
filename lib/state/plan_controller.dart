@@ -1,41 +1,88 @@
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../data/dialogues.dart';
 import '../data/grammar_lessons.dart';
 import '../data/linking_lessons.dart';
 import '../data/mistake_lessons.dart';
+import '../data/sentence_patterns.dart';
 import '../data/sound_lessons.dart';
 import '../data/verb_lessons.dart';
+import '../models/dialogue.dart';
 import '../models/grammar_lesson.dart';
+import '../models/sentence_pattern.dart';
 import '../models/sound_lesson.dart';
 import '../services/reminders.dart';
 import 'progress_controller.dart';
 
-/// The four parts of today's plan, in the order they are shown.
-enum PlanStep { lesson, sound, words, reply }
+/// The parts of today's path, in the order they are done: first review
+/// what is fading (words, then tricky words, then lesson mistakes), then
+/// learn one new lesson and one sound, then use English out loud or by ear.
+enum PlanStep { words, tricky, mistakes, lesson, sound, practice }
 
 extension PlanStepInfo on PlanStep {
   String get title {
     switch (this) {
+      case PlanStep.words:
+        return 'Review words';
+      case PlanStep.tricky:
+        return 'Tricky words';
+      case PlanStep.mistakes:
+        return 'Fix lesson mistakes';
       case PlanStep.lesson:
         return 'One lesson';
       case PlanStep.sound:
         return 'One sound';
-      case PlanStep.words:
-        return 'Review words';
-      case PlanStep.reply:
-        return 'Quick replies';
+      case PlanStep.practice:
+        return 'Use it';
     }
   }
 }
 
-/// Today's lesson and sound, picked once a day so they don't change while
-/// the learner works through the plan.
-class DailyPlan {
-  const DailyPlan({required this.lesson, required this.sound});
+/// The ways of using English that take turns as the last step of the path,
+/// one a day.
+enum PracticeKind { reply, listen, pattern, speak }
 
+extension PracticeKindInfo on PracticeKind {
+  String get title {
+    switch (this) {
+      case PracticeKind.reply:
+        return 'Quick replies';
+      case PracticeKind.listen:
+        return 'Listening';
+      case PracticeKind.pattern:
+        return 'Sentence pattern';
+      case PracticeKind.speak:
+        return 'Speak It';
+    }
+  }
+}
+
+/// Today's path, picked once a day so it doesn't change while the learner
+/// works through it.
+class DailyPlan {
+  const DailyPlan({
+    required this.steps,
+    required this.lesson,
+    required this.sound,
+    required this.practice,
+    this.dialogue,
+    this.pattern,
+  });
+
+  /// The steps for today, in order.
+  final List<PlanStep> steps;
   final GrammarLesson lesson;
   final SoundLesson sound;
+
+  /// What the last step ([PlanStep.practice]) is today.
+  final PracticeKind practice;
+
+  /// The conversation, when [practice] is listening.
+  final Dialogue? dialogue;
+
+  /// The pattern, when [practice] is a sentence pattern.
+  final SentencePattern? pattern;
 }
 
 /// Keeps today's 5-minute plan (one lesson, one sound, a word review and
@@ -59,6 +106,21 @@ class PlanController extends ChangeNotifier {
   static const _kDone = 'plan_done';
   static const _kLesson = 'plan_lesson';
   static const _kSound = 'plan_sound';
+  static const _kSteps = 'plan_steps';
+  static const _kPractice = 'plan_practice';
+  static const _kPracticeItem = 'plan_practice_item';
+
+  /// Tricky words get their own step once there are this many.
+  static const int trickyStepAt = 3;
+
+  /// The steps every day has. Tricky words and lesson mistakes are added
+  /// on days they are needed.
+  static const List<PlanStep> baseSteps = [
+    PlanStep.words,
+    PlanStep.lesson,
+    PlanStep.sound,
+    PlanStep.practice,
+  ];
   static const _kReminderOn = 'reminder_on';
   static const _kReminderHour = 'reminder_hour';
   static const _kReminderMinute = 'reminder_minute';
@@ -72,6 +134,9 @@ class PlanController extends ChangeNotifier {
   final Set<PlanStep> _done = {};
   String? _lessonId;
   String? _soundId;
+  List<PlanStep> _steps = baseSteps;
+  PracticeKind _practice = PracticeKind.reply;
+  String? _practiceItem;
   bool _reminderOn = false;
   int _reminderHour = defaultHour;
   int _reminderMinute = defaultMinute;
@@ -113,6 +178,9 @@ class PlanController extends ChangeNotifier {
     _day = null;
     _lessonId = null;
     _soundId = null;
+    _steps = baseSteps;
+    _practice = PracticeKind.reply;
+    _practiceItem = null;
     _done.clear();
     await _load();
   }
@@ -124,10 +192,19 @@ class PlanController extends ChangeNotifier {
     _lessonId = p.getString(_kLesson);
     _soundId = p.getString(_kSound);
     for (final name in p.getStringList(_kDone) ?? const <String>[]) {
-      for (final step in PlanStep.values) {
-        if (step.name == name) _done.add(step);
-      }
+      final step = _stepNamed(name);
+      if (step != null) _done.add(step);
     }
+    final steps = [
+      for (final name in p.getStringList(_kSteps) ?? const <String>[])
+        if (_stepNamed(name) != null) _stepNamed(name)!,
+    ];
+    // A plan saved before the path had its own steps uses the base steps.
+    _steps = steps.isEmpty ? baseSteps : steps;
+    _practice = PracticeKind.values.firstWhere(
+        (k) => k.name == p.getString(_kPractice),
+        orElse: () => PracticeKind.reply);
+    _practiceItem = p.getString(_kPracticeItem);
     _reminderOn = p.getBool(_kReminderOn) ?? false;
     _reminderHour = p.getInt(_kReminderHour) ?? defaultHour;
     _reminderMinute = p.getInt(_kReminderMinute) ?? defaultMinute;
@@ -140,21 +217,78 @@ class PlanController extends ChangeNotifier {
     }
   }
 
-  /// Today's lesson and sound. On a new day it picks the first lesson and
-  /// sound the learner hasn't passed yet, then keeps them for the day.
-  DailyPlan planFor(ProgressController progress) {
-    if (_day != _today) _startDay(progress);
+  /// Saved step names, including the old name for the last step.
+  static PlanStep? _stepNamed(String name) {
+    if (name == 'reply') return PlanStep.practice;
+    for (final step in PlanStep.values) {
+      if (step.name == name) return step;
+    }
+    return null;
+  }
+
+  /// Today's path. On a new day it picks the steps that are needed (tricky
+  /// words once there are [trickyStepAt] of them, lesson mistakes when any
+  /// are due), the first lesson and sound the learner hasn't passed yet, and
+  /// one way of using English, then keeps them for the day.
+  DailyPlan planFor(
+    ProgressController progress, {
+    int trickyCount = 0,
+    int mistakesDue = 0,
+  }) {
+    if (_day != _today) {
+      _startDay(progress, trickyCount: trickyCount, mistakesDue: mistakesDue);
+    }
     final lessons = lessonOrder;
     final lesson = lessons.firstWhere((l) => l.id == _lessonId,
         orElse: () => lessons.first);
     final sound = SoundLessons.all.firstWhere((s) => s.id == _soundId,
         orElse: () => SoundLessons.all.first);
-    return DailyPlan(lesson: lesson, sound: sound);
+    Dialogue? dialogue;
+    SentencePattern? pattern;
+    var practice = _practice;
+    if (practice == PracticeKind.listen) {
+      dialogue = _byId(Dialogues.all, (d) => d.id);
+      if (dialogue == null) practice = PracticeKind.reply;
+    } else if (practice == PracticeKind.pattern) {
+      pattern = _byId(SentencePatterns.all, (p) => p.id);
+      if (pattern == null) practice = PracticeKind.reply;
+    }
+    return DailyPlan(
+      steps: _steps,
+      lesson: lesson,
+      sound: sound,
+      practice: practice,
+      dialogue: dialogue,
+      pattern: pattern,
+    );
   }
 
-  void _startDay(ProgressController progress) {
+  T? _byId<T>(List<T> all, String Function(T) id) {
+    for (final item in all) {
+      if (id(item) == _practiceItem) return item;
+    }
+    return all.isEmpty ? null : all.first;
+  }
+
+  /// The way of using English for day number [day]: they take turns.
+  static PracticeKind practiceForDay(int day) =>
+      PracticeKind.values[day % PracticeKind.values.length];
+
+  void _startDay(
+    ProgressController progress, {
+    required int trickyCount,
+    required int mistakesDue,
+  }) {
     _day = _today;
     _done.clear();
+    _steps = [
+      PlanStep.words,
+      if (trickyCount >= trickyStepAt) PlanStep.tricky,
+      if (mistakesDue > 0) PlanStep.mistakes,
+      PlanStep.lesson,
+      PlanStep.sound,
+      PlanStep.practice,
+    ];
     final lessons = lessonOrder;
     final day = _dayNumber;
     final lesson = lessons.firstWhere(
@@ -168,22 +302,49 @@ class PlanController extends ChangeNotifier {
     );
     _lessonId = lesson.id;
     _soundId = sound.id;
+    _practice = practiceForDay(day);
+    _practiceItem = null;
+    if (_practice == PracticeKind.listen && Dialogues.all.isNotEmpty) {
+      final all = Dialogues.all;
+      _practiceItem = all
+          .firstWhere((d) => progress.listenBest(d.id) < d.total,
+              orElse: () => all[day % all.length])
+          .id;
+    } else if (_practice == PracticeKind.pattern &&
+        SentencePatterns.all.isNotEmpty) {
+      final all = SentencePatterns.all;
+      _practiceItem = all
+          .firstWhere((p) => progress.patternBest(p.id) < p.prompts.length,
+              orElse: () => all[day % all.length])
+          .id;
+    }
     _save();
   }
 
   /// Whether [step] is done today.
   bool isDone(PlanStep step) => _day == _today && _done.contains(step);
 
-  /// How many parts of today's plan are done.
-  int get doneCount => PlanStep.values.where(isDone).length;
+  /// Today's steps, in order. Before today's path is picked, the base steps.
+  List<PlanStep> get steps => _day == _today ? _steps : baseSteps;
 
-  int get stepCount => PlanStep.values.length;
+  /// How many parts of today's path are done.
+  int get doneCount => steps.where(isDone).length;
+
+  int get stepCount => steps.length;
 
   bool get allDone => doneCount == stepCount;
 
+  /// The first step not done yet, or null when the path is finished.
+  PlanStep? get nextStep {
+    for (final step in steps) {
+      if (!isDone(step)) return step;
+    }
+    return null;
+  }
+
   /// Marks [step] done for today.
   Future<void> complete(PlanStep step, ProgressController progress) async {
-    if (_day != _today) _startDay(progress);
+    if (_day != _today) _startDay(progress, trickyCount: 0, mistakesDue: 0);
     if (!_done.add(step)) return;
     notifyListeners();
     await _save();
@@ -196,6 +357,13 @@ class PlanController extends ChangeNotifier {
     await p.setStringList(_kDone, [for (final s in _done) s.name]);
     if (_lessonId != null) await p.setString(_kLesson, _lessonId!);
     if (_soundId != null) await p.setString(_kSound, _soundId!);
+    await p.setStringList(_kSteps, [for (final s in _steps) s.name]);
+    await p.setString(_kPractice, _practice.name);
+    if (_practiceItem != null) {
+      await p.setString(_kPracticeItem, _practiceItem!);
+    } else {
+      await p.remove(_kPracticeItem);
+    }
   }
 
   /// Turns the daily reminder on at [hour]:[minute], or off. Returns false
