@@ -47,6 +47,11 @@ jobs:
       - name: Build arm64-v8a APK
         run: flutter build apk --release --split-per-abi --target-platform android-arm64
 
+      # Prints the certificate the APK is signed with. Its SHA-1 must match
+      # the one on the Android client in Google Cloud for Google sign-in.
+      - name: Show signing fingerprint
+        run: keytool -printcert -jarfile build/app/outputs/flutter-apk/app-arm64-v8a-release.apk
+
       - name: Upload arm64-v8a APK
         uses: actions/upload-artifact@v4
         with:
