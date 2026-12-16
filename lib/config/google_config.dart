@@ -11,7 +11,7 @@ class GoogleConfig {
   static const String serverClientId = String.fromEnvironment(
     'GOOGLE_SERVER_CLIENT_ID',
     defaultValue:
-        '459068318948-uu3q0o2775uvfig4vte0tu4fgq0a3j3u.apps.googleusercontent.com',
+        '459068318948-nokrklf25vlb4sls0i9cftsdicq5gb9e.apps.googleusercontent.com',
   );
 
   static bool get isSet => serverClientId.isNotEmpty;
