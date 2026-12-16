@@ -50,7 +50,9 @@ jobs:
       # Prints the certificate the APK is signed with. Its SHA-1 must match
       # the one on the Android client in Google Cloud for Google sign-in.
       - name: Show signing fingerprint
-        run: keytool -printcert -jarfile build/app/outputs/flutter-apk/app-arm64-v8a-release.apk
+        run: |
+          apksigner=$(ls "$ANDROID_HOME"/build-tools/*/apksigner | sort -V | tail -1)
+          "$apksigner" verify --print-certs build/app/outputs/flutter-apk/app-arm64-v8a-release.apk
 
       - name: Upload arm64-v8a APK
         uses: actions/upload-artifact@v4
