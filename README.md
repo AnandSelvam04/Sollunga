@@ -70,6 +70,10 @@ sense.
   haven't passed yet, then a way of using English that changes each day
   (quick replies, a listening conversation, a sentence pattern or Speak It).
   The home card shows what's up next, and the path stays the same all day.
+- **Google Drive saving** — sign in with Google on the backup page and your
+  progress is saved to a private app folder in your own Google Drive. It
+  saves by itself when you leave the app, and you can restore it on a new
+  phone.
 - **Daily reminder** — a phone notification once a day at the time you pick.
 - **Everyday conversation words** — a Daily Life topic (home, family,
   shopping, travel, phone) and a Real-life Talk topic with phrases for shops,
@@ -255,7 +259,13 @@ alias `sollungatest`), so the app always has the same SHA-1 fingerprint:
 82:34:43:75:95:65:EE:64:A0:D7:7E:79:93:76:27:06:FA:DD:A1:CC
 ```
 
-Google sign-in uses that fingerprint. The key is public, so these builds are
+Google sign-in uses that fingerprint. Google Drive saving also needs the
+*Web application* OAuth client ID from the same Google Cloud project, set in
+`lib/config/google_config.dart` (or with
+`--dart-define=GOOGLE_SERVER_CLIENT_ID=...`). Until it is set, the Google
+Drive part of the backup page is hidden. The Cloud project needs the Google
+Drive API turned on, an Android OAuth client for `com.sollunga.sollunga` with
+the SHA-1 above, and the `drive.appdata` scope. The key is public, so these builds are
 for personal use, not for the Play Store.
 
 ### App icon & splash screen
