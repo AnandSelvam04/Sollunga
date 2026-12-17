@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:convert';
 
 import 'package:extension_google_sign_in_as_googleapis_auth/extension_google_sign_in_as_googleapis_auth.dart';
+import 'package:flutter/foundation.dart';
 import 'package:google_sign_in/google_sign_in.dart';
 import 'package:googleapis/drive/v3.dart' as drive;
 
@@ -90,7 +91,7 @@ class GoogleDriveBackup implements CloudBackup {
       await account.authorizationClient.authorizeScopes(scopes);
       return account.email;
     } on GoogleSignInException catch (e) {
-      throw CloudBackupException(_signInMessage(e));
+      throw CloudBackupException(signInMessage(e));
     }
   }
 
@@ -122,7 +123,7 @@ class GoogleDriveBackup implements CloudBackup {
       }
       return drive.DriveApi(auth.authClient(scopes: scopes));
     } on GoogleSignInException catch (e) {
-      throw CloudBackupException(_signInMessage(e));
+      throw CloudBackupException(signInMessage(e));
     }
   }
 
@@ -131,6 +132,8 @@ class GoogleDriveBackup implements CloudBackup {
       return await run();
     } on CloudBackupException {
       rethrow;
+    } on drive.DetailedApiRequestError catch (e) {
+      throw CloudBackupException(driveMessage(e));
     } catch (_) {
       throw const CloudBackupException(
           "Couldn't reach Google Drive. Check your internet and try again.");
@@ -181,16 +184,38 @@ class GoogleDriveBackup implements CloudBackup {
     });
   }
 
-  static String _signInMessage(GoogleSignInException e) {
+  @visibleForTesting
+  static String signInMessage(GoogleSignInException e) {
     switch (e.code) {
       case GoogleSignInExceptionCode.canceled:
         return 'Sign-in was cancelled.';
       case GoogleSignInExceptionCode.clientConfigurationError:
       case GoogleSignInExceptionCode.providerConfigurationError:
-        return "Google sign-in isn't set up right for this app yet.";
+        return "Google sign-in isn't set up right for this app yet."
+            '${_details(e)}';
       default:
         return "Couldn't sign in with Google. Check your internet and try "
-            'again.';
+            'again.${_details(e)}';
     }
+  }
+
+  /// Google's own words for the problem, so it can be looked up.
+  /// Google Drive answered with an error, for example because the Drive API
+  /// is not turned on in the Google Cloud project.
+  @visibleForTesting
+  static String driveMessage(drive.DetailedApiRequestError e) {
+    final message = e.message?.trim();
+    final text = message == null || message.isEmpty
+        ? '${e.status}'
+        : '${e.status}: $message';
+    return "Couldn't reach Google Drive.\n\nDetails: $text";
+  }
+
+  static String _details(GoogleSignInException e) {
+    final description = e.description?.trim();
+    final text = description == null || description.isEmpty
+        ? e.code.name
+        : '${e.code.name}: $description';
+    return '\n\nDetails: $text';
   }
 }
