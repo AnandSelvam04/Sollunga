@@ -18,6 +18,12 @@
         "I have been working here for two years.",
         "I had finished before he came."
       ],
+      "uses": [
+        "Making a question: Are you coming? Do you like it? Have you finished?",
+        "Saying no: I'm not ready. I don't know. She hasn't called.",
+        "Choosing the tense: is going for now, was going for the past, has gone for news.",
+        "Short answers: Yes, I am. No, I don't. Yes, she has."
+      ],
       "questions": [
         {
           "prompt": "She ___ a teacher.",
@@ -72,6 +78,12 @@
         "I am happy today.",
         "The tickets were very expensive.",
         "My grandfather was a farmer."
+      ],
+      "uses": [
+        "Describing yourself or others: I am a nurse. My parents are in Trichy.",
+        "Saying how you feel: I'm tired. Were you busy yesterday?",
+        "Saying where someone was: I was at home. They were at the wedding.",
+        "Describing places and weather: It is very hot today. The roads were empty."
       ],
       "questions": [
         {
@@ -192,6 +204,12 @@
         "They have been living here since 2015.",
         "Have you ever been to Mysore?"
       ],
+      "uses": [
+        "Saying how long something has lasted: I have been a teacher for ten years.",
+        "Explaining why you are tired or busy: I've been working since morning.",
+        "Asking how someone is after a long time: How have you been?",
+        "Talking about weather or health until now: It has been raining all week."
+      ],
       "questions": [
         {
           "prompt": "I ___ waiting for you since 6 o'clock.",
@@ -247,6 +265,12 @@
         "By the time we arrived, the film had started.",
         "He was tired because he had been working all day."
       ],
+      "uses": [
+        "Telling a story with two past times: When I reached the station, the train had left.",
+        "Explaining a past reason: I was hungry because I hadn't eaten all day.",
+        "Saying how long before a past moment: I had been waiting for an hour when he came.",
+        "Talking about first experiences: I had never flown before that trip."
+      ],
       "questions": [
         {
           "prompt": "When I got to the shop, it ___.",
@@ -301,6 +325,12 @@
         "There is a problem with my phone.",
         "There were many people at the temple.",
         "There will be a meeting tomorrow."
+      ],
+      "uses": [
+        "Describing a place: There is a temple near my house. There are two banks on this road.",
+        "Pointing out a problem: There is no water in the tap. There's a mistake in the bill.",
+        "Asking if something is available: Is there an ATM nearby? Are there any seats left?",
+        "Talking about the past: There was a power cut yesterday. There were many people at the function."
       ],
       "questions": [
         {
@@ -361,6 +391,12 @@
         "It rained all night yesterday.",
         "It has rained every day this week."
       ],
+      "uses": [
+        "Talking about habits: present simple, I go to the gym.",
+        "Talking about right now: present continuous, I'm going to the gym.",
+        "Talking about yesterday or last year: past simple, I went to the gym.",
+        "Sharing news or experience: present perfect, I've joined a gym."
+      ],
       "questions": [
         {
           "prompt": "Please be quiet. The baby ___.",
@@ -415,6 +451,12 @@
         "I usually go to work by bus, but today I'm taking an auto.",
         "She teaches English. This month she's teaching in Coimbatore.",
         "I understand you. (not I'm understanding you)"
+      ],
+      "uses": [
+        "Your usual job versus this week: I teach maths, but this week I'm teaching science.",
+        "Answering \"What do you do?\": I work in a bank. Not: I am working in a bank.",
+        "Answering \"What are you doing?\": I'm cooking. Not: I cook.",
+        "Feelings and likes: I like this song. Not: I am liking this song."
       ],
       "questions": [
         {
@@ -471,6 +513,12 @@
         "I lived in Salem when I was a child.",
         "Have you ever eaten Japanese food? Yes, I ate it last year."
       ],
+      "uses": [
+        "When you say the time, use the past: I went to Goa last year.",
+        "News with no time: I've lost my keys. Have you seen them?",
+        "Something that is still true: I have lived here for five years (and I still do).",
+        "In a job interview: I have worked in IT for six years. I worked at Infosys from 2018 to 2021."
+      ],
       "questions": [
         {
           "prompt": "I ___ him yesterday at the market.",
@@ -524,6 +572,12 @@
         "At eight o'clock I was watching TV.",
         "We were walking home when it started to rain.",
         "What were you doing at ten last night?"
+      ],
+      "uses": [
+        "Setting the scene of a story: It was raining and we were waiting for the bus.",
+        "Explaining why you missed a call: Sorry, I was driving when you called.",
+        "Saying what you were doing at a time: At nine last night I was watching the match.",
+        "Two things happening together: She was cooking while I was cleaning."
       ],
       "questions": [
         {
@@ -580,6 +634,12 @@
         "He doesn't work on Sundays.",
         "I can't come today, but I will call you."
       ],
+      "uses": [
+        "Asking about the past: Did you go to the office? Not: Did you went?",
+        "Saying no about the past: I didn't see him. Not: I didn't saw him.",
+        "After can, should, must or will: She can drive. He will come.",
+        "After does or doesn't: Does he know? She doesn't eat meat."
+      ],
       "questions": [
         {
           "prompt": "Did you ___ the email?",
@@ -635,6 +695,12 @@
         "She took the bus. She has taken the bus.",
         "The shop was closed. The food was eaten."
       ],
+      "uses": [
+        "Telling what happened: I wrote the report yesterday.",
+        "Saying something is done: I have written the report.",
+        "Using the passive: The report was written by our team.",
+        "Checking irregular verbs: go, went, gone; eat, ate, eaten; see, saw, seen."
+      ],
       "questions": [
         {
           "prompt": "I have ___ that film twice.",
@@ -689,6 +755,12 @@
         "I want to learn English.",
         "I enjoy talking to new people.",
         "Thank you for helping me."
+      ],
+      "uses": [
+        "Talking about hobbies: I enjoy cooking. I love reading.",
+        "Talking about plans and wishes: I want to learn the guitar. I hope to visit Kashmir.",
+        "Asking someone to stop or start: Please stop talking. Remember to lock the door.",
+        "Making suggestions: How about going for a walk? Would you like to come?"
       ],
       "questions": [
         {
@@ -929,6 +1001,12 @@
         "I do the shopping on Saturdays.",
         "Everyone makes mistakes."
       ],
+      "uses": [
+        "In the kitchen: make tea, make chapati, do the dishes.",
+        "At work: make a plan, make a call, do a report, do business.",
+        "At school: do homework, make a mistake, do an exam.",
+        "Asking a favour: Can you do me a favour?"
+      ],
       "questions": [
         {
           "prompt": "Please don't ___ so much noise.",
@@ -983,6 +1061,12 @@
         "Tell me your name.",
         "He said that he was tired.",
         "Always tell the truth."
+      ],
+      "uses": [
+        "Passing on a message: He said he was busy. He told me he was busy.",
+        "Asking for information: Can you tell me the way to the station?",
+        "Polite words: say sorry, say thank you, say hello.",
+        "Stories and the truth: tell a story, tell the truth, tell a joke."
       ],
       "questions": [
         {
@@ -1039,6 +1123,12 @@
         "We need to talk about the trip.",
         "May I speak to Mr Kumar, please?"
       ],
+      "uses": [
+        "Languages: Do you speak English? She speaks three languages.",
+        "On the phone or at an office: Can I speak to the manager, please?",
+        "Chatting with friends: We talked for hours about old times.",
+        "Discussing a problem: We need to talk about the rent."
+      ],
       "questions": [
         {
           "prompt": "Do you ___ Malayalam?",
@@ -1094,6 +1184,12 @@
         "I saw your brother at the bus stand.",
         "We watched the cricket match together."
       ],
+      "uses": [
+        "Pointing something out: Look at that bird!",
+        "Things you notice without trying: I saw an accident on the way.",
+        "TV, matches and films: We watched the match last night.",
+        "Meeting people: I'll see you tomorrow. Did you see the doctor?"
+      ],
       "questions": [
         {
           "prompt": "___ at this beautiful flower!",
@@ -1147,6 +1243,12 @@
         "Can you hear me?",
         "I listen to podcasts in the bus.",
         "Did you hear that sound?"
+      ],
+      "uses": [
+        "On a bad phone line: Can you hear me now?",
+        "Asking for attention: Please listen. This is important.",
+        "Music and the radio: I listen to music in the car.",
+        "News you got: Did you hear about the new metro line?"
       ],
       "questions": [
         {
@@ -1202,6 +1304,12 @@
         "Please take your umbrella. It might rain.",
         "Come here, I want to show you something."
       ],
+      "uses": [
+        "Asking someone to come with something: Bring your ID card tomorrow.",
+        "Carrying something away: Take an umbrella with you.",
+        "Inviting someone: Can you come to my house on Sunday?",
+        "Leaving: I'm going to the market. I'll take the car."
+      ],
       "questions": [
         {
           "prompt": "Please ___ me the newspaper.",
@@ -1255,6 +1363,12 @@
         "I borrowed some money from my brother.",
         "He lent me his bike.",
         "Can I borrow your charger?"
+      ],
+      "uses": [
+        "Asking for something for a short time: Can I borrow your pen?",
+        "Asking someone to give it: Can you lend me 500 rupees till Friday?",
+        "At a library or bank: I borrowed two books. The bank lent us money for the house.",
+        "Returning things: Thanks for lending me your charger."
       ],
       "questions": [
         {
@@ -1310,6 +1424,12 @@
         "I can't remember her name.",
         "You remind me of my brother."
       ],
+      "uses": [
+        "Asking for help with your memory: Please remind me to call Amma.",
+        "Talking about your own memory: I remember my first day at school.",
+        "Saying something looks like something else: This place reminds me of my village.",
+        "Before leaving the house: Remember to switch off the gas."
+      ],
       "questions": [
         {
           "prompt": "Please ___ me to buy milk.",
@@ -1364,6 +1484,12 @@
         "I've lost my glasses again.",
         "I left my phone in the car."
       ],
+      "uses": [
+        "Things you can't find: I've lost my wallet.",
+        "Transport and chances: I missed the bus. Don't miss this offer.",
+        "Missing people: I miss my family when I travel.",
+        "Forgetting: I forgot my phone at home. Not: I lost my phone at home."
+      ],
       "questions": [
         {
           "prompt": "We ran, but we ___ the bus.",
@@ -1417,6 +1543,12 @@
         "It's cold. Put on a sweater.",
         "He always wears a watch.",
         "Please take off your shoes."
+      ],
+      "uses": [
+        "Describing clothes: She is wearing a red saree.",
+        "Getting dressed: Put on your shoes. We're late.",
+        "Rules at work or school: We have to wear a uniform.",
+        "Taking things off: Take off your shoes before you come in."
       ],
       "questions": [
         {
@@ -1473,6 +1605,12 @@
         "My father taught me to ride a bike.",
         "He studies at Anna University."
       ],
+      "uses": [
+        "Talking about new skills: I'm learning to drive.",
+        "Your job: My wife teaches English at a school.",
+        "College and exams: My son is studying engineering. I have to study for my exam.",
+        "Asking for help: Can you teach me how to use this app?"
+      ],
       "questions": [
         {
           "prompt": "Can you ___ me how to cook rasam?",
@@ -1527,6 +1665,12 @@
         "I got a new job!",
         "The food is getting cold.",
         "We got to Ooty at noon."
+      ],
+      "uses": [
+        "Receiving: I got your message. She got a gift.",
+        "Arriving: What time did you get home?",
+        "Changing: It's getting dark. He got angry.",
+        "Buying or fetching: Can you get some milk on the way?"
       ],
       "questions": [
         {

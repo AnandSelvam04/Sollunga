@@ -131,6 +131,7 @@ void main() {
       for (final lesson in GrammarLessons.all) {
         expect(ids.add(lesson.id), isTrue, reason: lesson.id);
         expect(lesson.rules, isNotEmpty);
+        expect(lesson.uses.length, greaterThanOrEqualTo(3), reason: lesson.id);
         expect(lesson.questions.length, greaterThanOrEqualTo(5));
         for (final q in lesson.questions) {
           expect('___'.allMatches(q.prompt).length, 1, reason: q.prompt);

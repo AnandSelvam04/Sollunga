@@ -53,6 +53,7 @@ void main() {
       expect(l.rules.length, greaterThanOrEqualTo(3));
       expect(l.examples.length, greaterThanOrEqualTo(3));
       expect(l.questions, hasLength(6));
+      expect(l.uses.length, greaterThanOrEqualTo(3), reason: l.id);
       for (final q in l.questions) {
         if (!q.prompt.contains('___')) {
           // A which-is-correct question: the options are whole sentences.

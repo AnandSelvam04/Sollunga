@@ -15,6 +15,12 @@
       "She waited for an hour.",
       "Can you switch off the fan?"
     ],
+    "uses": [
+      "Saying your job: I am an engineer, not I am engineer.",
+      "Describing things: It's a good idea. He has a big house.",
+      "Things you both know: The food was good. Can you pass the salt?",
+      "General talk needs no article: I like coffee. Children love games."
+    ],
     "questions": [
       {
         "prompt": "My sister is ___ teacher.",
@@ -73,6 +79,12 @@
       "Let's discuss the budget tomorrow.",
       "I will return on Monday.",
       "Could you repeat that, please?"
+    ],
+    "uses": [
+      "At meetings: Let's discuss the plan. Not: discuss about the plan.",
+      "Coming back: I'll return at five. Not: return back.",
+      "Repeating: Can you repeat that? Not: repeat it again.",
+      "Asking for things: Can you explain it? Not: explain about it."
     ],
     "questions": [
       {
@@ -145,6 +157,12 @@
       "My cousin lives in Dubai.",
       "We have two cars."
     ],
+    "uses": [
+      "Times of today: this morning, yesterday evening. Not: today morning.",
+      "Family: my cousin. Not: my cousin brother.",
+      "Asking for things politely: Could you send it? Not: Kindly do the needful.",
+      "Saying where you live: I live in Chennai. Not: I am staying in Chennai (unless it's for a short time)."
+    ],
     "questions": [
       {
         "prompt": "I spoke to him ___.",
@@ -216,6 +234,12 @@
       "She gave me some good advice.",
       "One of my friends lives in Pune."
     ],
+    "uses": [
+      "Thanking someone: Thanks for the information. Not: informations.",
+      "Asking for help: Can you give me some advice? Not: advices.",
+      "Shopping for the house: We bought new furniture. Not: furnitures.",
+      "At the airport: My luggage is heavy. Not: My luggages are."
+    ],
     "questions": [
       {
         "prompt": "Can you give me some ___?",
@@ -274,6 +298,12 @@
       "What are you doing?",
       "Why didn't you call me?",
       "Do you know what time it is?"
+    ],
+    "uses": [
+      "Asking where someone is going: Where are you going? Not: Where you are going?",
+      "Asking what someone wants: What do you want? Not: What you want?",
+      "Polite questions inside a sentence: Can you tell me where the station is?",
+      "At work: When will the report be ready? Not: When the report will be ready?"
     ],
     "questions": [
       {
@@ -342,6 +372,12 @@
       "This is a photo of my brother and me.",
       "Hi, I'm Priya. I work in sales."
     ],
+    "uses": [
+      "At the start of a sentence: My friend and I went to the movie.",
+      "After the verb: The manager called Ravi and me.",
+      "Introducing your family: My wife and I live in Madurai.",
+      "Putting yourself last is polite: You and I, Priya and me."
+    ],
     "questions": [
       {
         "prompt": "Which is correct?",
@@ -405,6 +441,12 @@
       "He left five minutes ago.",
       "The shop opens in ten minutes."
     ],
+    "uses": [
+      "Saying how long: I have worked here for five years.",
+      "Saying from when: I have worked here since 2020.",
+      "Saying when it happened: I joined five years ago.",
+      "Talking about earlier: I had met him before."
+    ],
     "questions": [
       {
         "prompt": "I have worked here ___ 2020.",
@@ -467,6 +509,12 @@
       "This phone is better than my old one.",
       "My elder sister is a nurse.",
       "He is two years older than me."
+    ],
+    "uses": [
+      "Shopping: This one is better. Not: more better.",
+      "Family: my elder brother, but my brother is older than me.",
+      "Saying the best: She is the best student. Not: most best.",
+      "Comparing prices: This is cheaper than that. Not: more cheaper."
     ],
     "questions": [
       {
@@ -535,6 +583,12 @@
       "Everybody knows him.",
       "One of my friends is a singer."
     ],
+    "uses": [
+      "Talking about one person: She doesn't eat fish. He has a car.",
+      "Talking about habits: My father goes for a walk every day.",
+      "Asking questions: Does he know? Not: Do he know?",
+      "Everyone and nobody: Everyone likes him. Nobody knows."
+    ],
     "questions": [
       {
         "prompt": "He ___ know the answer.",
@@ -594,6 +648,12 @@
       "The journey was very tiring.",
       "She is excited about the trip."
     ],
+    "uses": [
+      "Saying how you feel: I'm bored. I'm tired. I'm interested in music.",
+      "Describing a film, class or trip: The film was boring. The trip was exciting.",
+      "Talking about news: The result was surprising. We were surprised.",
+      "Describing work: My job is tiring, so I'm tired in the evening."
+    ],
     "questions": [
       {
         "prompt": "The class was so ___ that I fell asleep.",
@@ -652,6 +712,12 @@
       "I didn't see anyone.",
       "There is nothing in the fridge.",
       "I don't think it will rain."
+    ],
+    "uses": [
+      "Saying you don't know: I don't know anything about it. Not: I don't know nothing.",
+      "Saying nobody came: Nobody came. Or: I didn't see anyone.",
+      "Saying you have none: I don't have any money. Or: I have no money.",
+      "Answering at a shop: No, thanks, I don't need anything."
     ],
     "questions": [
       {
@@ -720,6 +786,12 @@
       "I reached home at nine.",
       "He's very good at maths."
     ],
+    "uses": [
+      "Family: She is married to a doctor. Not: married with.",
+      "Feelings: I'm angry with him. I'm afraid of dogs.",
+      "Going places: reach home, reach the office, arrive at the station.",
+      "At work: depend on, wait for, listen to, explain to."
+    ],
     "questions": [
       {
         "prompt": "She is married ___ my cousin.",
@@ -783,6 +855,12 @@
       "Would you mind closing the window?",
       "Sorry, could you say that again?"
     ],
+    "uses": [
+      "At a restaurant: Could I have the bill, please?",
+      "At a shop: I'd like a kilo of onions, please.",
+      "Asking a colleague: Could you send me the file when you're free?",
+      "On the phone: May I speak to Mr Kumar, please?"
+    ],
     "questions": [
       {
         "prompt": "Which is most polite at a restaurant?",
@@ -845,6 +923,12 @@
       "I'll see you on Friday.",
       "We met last week.",
       "The meeting is at three."
+    ],
+    "uses": [
+      "Days: on Monday, on my birthday.",
+      "Next and last need nothing: next Monday, last week. Not: on next Monday.",
+      "Times of day: in the morning, at night, at noon.",
+      "Fixing an appointment: See you on Friday at ten."
     ],
     "questions": [
       {

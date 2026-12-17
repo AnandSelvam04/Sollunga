@@ -386,7 +386,7 @@ void main() {
     await tester.ensureVisible(item);
     await tester.tap(item);
     await tester.pumpAndSettle();
-    expect(find.textContaining('discuss about'), findsOneWidget);
+    expect(find.textContaining('discuss about'), findsWidgets);
     await tester.tap(find.textContaining('Practise'));
     await tester.pumpAndSettle();
     // Answer every question with its right option and finish the round.

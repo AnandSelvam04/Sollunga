@@ -14,6 +14,12 @@
       "My brother works in a bank.",
       "Water boils at 100 degrees."
     ],
+    "uses": [
+      "Talking about your daily routine: I get up at six and go for a walk.",
+      "Introducing yourself at work: I work in the accounts team. I live in Tambaram.",
+      "Saying what you like: My son loves cricket, but he doesn't like football.",
+      "Timetables and facts: The train leaves at 7.15. Water boils at 100 degrees."
+    ],
     "questions": [
       {
         "prompt": "She ___ to school by bus.",
@@ -67,6 +73,12 @@
       "I am cooking dinner right now.",
       "She is studying for an exam this week.",
       "Look! It is raining."
+    ],
+    "uses": [
+      "Answering a phone call: I'm driving now. Can I call you back?",
+      "Saying what's happening around you: The baby is sleeping, so please speak softly.",
+      "Talking about this week or this month: I'm working from home this week.",
+      "Plans that are already fixed: We're meeting the doctor at five tomorrow."
     ],
     "questions": [
       {
@@ -122,6 +134,12 @@
       "She bought a new phone yesterday.",
       "I didn't sleep well last night."
     ],
+    "uses": [
+      "Telling what you did yesterday or last weekend: We went to the beach on Sunday.",
+      "Telling a story or news: I met Ravi at the bank. He looked very happy.",
+      "In a job interview: I joined the company in 2019 and worked in sales.",
+      "Asking about a finished time: What did you eat for lunch?"
+    ],
     "questions": [
       {
         "prompt": "Yesterday I ___ to the market.",
@@ -176,6 +194,12 @@
       "Can you close the door, please?",
       "She is a doctor."
     ],
+    "uses": [
+      "Saying your job: I'm an engineer. She's a teacher.",
+      "Talking about something both of you know: Please close the door. Where's the remote?",
+      "Mentioning something for the first time, then again: I bought a phone. The phone is very fast.",
+      "Things there is only one of: the sun, the Prime Minister, the internet."
+    ],
     "questions": [
       {
         "prompt": "I need ___ umbrella.",
@@ -229,6 +253,12 @@
       "The class starts at nine.",
       "My birthday is on Friday.",
       "We moved here in 2019."
+    ],
+    "uses": [
+      "Fixing a time to meet: See you at four, on Monday.",
+      "Saying when you were born or when something happened: I was born in 1990, on 3rd May.",
+      "Talking about parts of the day: in the morning, in the evening, at night.",
+      "Talking about festivals and dates: on Pongal, on my birthday, in December."
     ],
     "questions": [
       {
@@ -344,6 +374,12 @@
       "Where do you live?",
       "What time does the train leave?",
       "Why are you late?"
+    ],
+    "uses": [
+      "Asking for directions: Where is the bus stand? How do I get there?",
+      "Getting to know someone: Where do you work? What do you do on weekends?",
+      "At a shop: How much is this? Do you have it in blue?",
+      "At work: When is the meeting? Why was the order late?"
     ],
     "questions": [
       {
@@ -521,6 +557,12 @@
       "I don't have much time.",
       "There are a lot of people here."
     ],
+    "uses": [
+      "Shopping: How many eggs do you need? How much rice is left?",
+      "Talking about money and time: I don't have much time. We spent a lot of money.",
+      "Asking about family: How many children do you have?",
+      "Saying there is little of something: There isn't much traffic today."
+    ],
     "questions": [
       {
         "prompt": "How ___ sugar do you want?",
@@ -697,6 +739,12 @@
       "This is the most interesting book I have read.",
       "My cooking is better than yours!"
     ],
+    "uses": [
+      "Choosing between two things in a shop: This one is cheaper and better.",
+      "Comparing cities, weather or food: Chennai is hotter than Bengaluru.",
+      "Saying which is the best: This is the best dosa in town.",
+      "Comparing people politely: My brother is taller than me."
+    ],
     "questions": [
       {
         "prompt": "My brother is ___ than me.",
@@ -751,6 +799,12 @@
       "I'll call you tonight, I promise.",
       "Look at the clouds. It's going to rain."
     ],
+    "uses": [
+      "Talking about plans you have made: I'm going to visit my parents next week.",
+      "Offering help on the spot: The bag looks heavy. I'll carry it.",
+      "Making a promise: I'll call you as soon as I reach.",
+      "Predicting: Look at the clouds. It's going to rain."
+    ],
     "questions": [
       {
         "prompt": "The phone is ringing. I ___ answer it.",
@@ -804,6 +858,12 @@
       "She can speak three languages.",
       "You should drink more water.",
       "Students must not use phones in exams."
+    ],
+    "uses": [
+      "Asking for permission: Can I use your phone?",
+      "Saying what you are able to do: I can speak Tamil, English and a little Hindi.",
+      "Giving advice to a friend: You should see a doctor.",
+      "Explaining rules: You must carry your ID card in the office."
     ],
     "questions": [
       {
@@ -1042,6 +1102,12 @@
       "She has just finished her exams.",
       "We have lived here for ten years."
     ],
+    "uses": [
+      "Sharing news: I've got a new job! She has passed her exam.",
+      "Talking about experiences: Have you ever been to Delhi? I've never tried sushi.",
+      "Saying something is done: I've sent the email. Have you eaten?",
+      "Talking about this week or today, when it isn't over: I've had three cups of coffee today."
+    ],
     "questions": [
       {
         "prompt": "Have you ever ___ to Mumbai?",
@@ -1095,6 +1161,12 @@
       "If you study, you will pass.",
       "If she calls, I'll tell her.",
       "We will be late if we don't hurry."
+    ],
+    "uses": [
+      "Making plans that depend on something: If it rains, we'll stay at home.",
+      "Warning someone: If you don't hurry, you'll miss the bus.",
+      "Making offers: If you need help, I'll come.",
+      "Bargaining: If you give me a discount, I'll buy two."
     ],
     "questions": [
       {
