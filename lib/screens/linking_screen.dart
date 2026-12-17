@@ -28,7 +28,12 @@ class LinkingScreen extends StatelessWidget {
     'Contrast and conditions': [
       'link-although-though',
       'link-despite-however',
+      'link-whereas-other-hand',
       'link-if-unless',
+    ],
+    'Reasons and results': [
+      'link-due-to-thanks-to',
+      'link-results',
     ],
     'More ways to join ideas': [
       'link-purpose',
@@ -36,9 +41,11 @@ class LinkingScreen extends StatelessWidget {
       'link-pairs-of-linkers',
       'link-relative-words',
       'link-like-as-such-as',
+      'link-instead-rather-except',
     ],
-    'Sounding natural when you speak': [
+    'Speaking and writing well': [
       'link-speaking-linkers',
+      'link-opinions-conclusions',
     ],
   };
 

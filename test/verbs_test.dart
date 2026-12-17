@@ -88,7 +88,17 @@ void main() {
     expect(LinkingLessons.all.length, greaterThanOrEqualTo(12));
     final titles =
         LinkingLessons.all.map((l) => l.title).join(' ').toLowerCase();
-    for (final word in ['although', 'since', 'unless', 'however']) {
+    for (final word in [
+      'although',
+      'since',
+      'unless',
+      'however',
+      'therefore',
+      'whereas',
+      'due to',
+      'instead of',
+      'in conclusion',
+    ]) {
       expect(titles, contains(word));
     }
     final shown = [

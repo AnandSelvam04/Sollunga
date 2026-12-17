@@ -810,5 +810,326 @@
         "why": "A surprising fact, so actually."
       }
     ]
+  },
+  {
+    "id": "link-results",
+    "title": "Therefore, as a result, that's why",
+    "level": 2,
+    "summary": "Words that show what happened because of something",
+    "rules": [
+      "So joins two parts of one sentence: It rained, so the match stopped.",
+      "That's why starts a new sentence and sounds natural in speech: My bus was late. That's why I missed the class.",
+      "Therefore and as a result are more formal. They usually start a new sentence and take a comma: The road was closed. As a result, we were late.",
+      "Consequently means the same as as a result, but is used mostly in writing."
+    ],
+    "examples": [
+      "Prices went up. As a result, people bought less.",
+      "He didn't study. That's why he failed.",
+      "The data was wrong. Therefore, the report must be changed."
+    ],
+    "uses": [
+      "Explaining in speech: I had a fever. That's why I didn't come.",
+      "Reports and emails at work: Sales fell. As a result, we cut costs.",
+      "Essays and exam answers: Trees give oxygen. Therefore, we must protect them.",
+      "News and formal letters: Consequently, the office will stay closed."
+    ],
+    "questions": [
+      {
+        "prompt": "I missed the bus. ___ I was late.",
+        "options": ["That's why", "Because", "Although"],
+        "answer": "That's why",
+        "why": "Being late is the result, and that's why starts a new sentence."
+      },
+      {
+        "prompt": "There was heavy rain. As a ___, the roads were flooded.",
+        "options": ["reason", "result", "because"],
+        "answer": "result",
+        "why": "The phrase is as a result."
+      },
+      {
+        "prompt": "The machine was broken. ___, the work stopped.",
+        "options": ["Therefore", "Because", "Unless"],
+        "answer": "Therefore",
+        "why": "Stopping is the result, so therefore."
+      },
+      {
+        "prompt": "Which sentence sounds most natural when talking to a friend?",
+        "options": [
+          "I was sick. Therefore, I stayed home.",
+          "I was sick. That's why I stayed home.",
+          "I was sick. Consequently, I stayed home."
+        ],
+        "answer": "I was sick. That's why I stayed home.",
+        "why": "That's why is the natural spoken choice; therefore and consequently are formal."
+      },
+      {
+        "prompt": "He worked hard. ___ a result, he got a promotion.",
+        "options": ["As", "So", "For"],
+        "answer": "As",
+        "why": "The phrase is as a result."
+      },
+      {
+        "prompt": "It was very hot, ___ we stayed inside.",
+        "options": ["therefore", "so", "as a result"],
+        "answer": "so",
+        "why": "Inside one sentence after a comma, use so."
+      }
+    ]
+  },
+  {
+    "id": "link-whereas-other-hand",
+    "title": "Whereas, on the other hand, in contrast",
+    "level": 3,
+    "summary": "Comparing two people, places or ideas that are different",
+    "rules": [
+      "Whereas joins two different facts in one sentence: My brother likes cricket, whereas I like football.",
+      "On the other hand starts a new sentence and gives the other side: The city has good jobs. On the other hand, it is very crowded.",
+      "In contrast is more formal and shows a big difference: Chennai is hot. In contrast, Ooty is cool.",
+      "While can also compare two facts: I drink tea, while my wife drinks coffee."
+    ],
+    "examples": [
+      "Rice grows in wet places, whereas wheat needs less water.",
+      "Buses are cheap. On the other hand, they are slow.",
+      "Last year sales were low. In contrast, this year they are high."
+    ],
+    "uses": [
+      "Comparing two things: Trains are cheap, whereas flights are fast.",
+      "Thinking about good and bad points: The job pays well. On the other hand, the hours are long.",
+      "Essays and reports: In contrast, the second group did better.",
+      "Talking about people: My father is quiet, while my mother loves to talk."
+    ],
+    "questions": [
+      {
+        "prompt": "I like sweets, ___ my sister likes spicy food.",
+        "options": ["whereas", "because", "so"],
+        "answer": "whereas",
+        "why": "Two different facts in one sentence, so whereas."
+      },
+      {
+        "prompt": "The flat is big. On the other ___, it is far from my office.",
+        "options": ["side", "hand", "way"],
+        "answer": "hand",
+        "why": "The phrase is on the other hand."
+      },
+      {
+        "prompt": "Village life is peaceful. ___, city life is busy.",
+        "options": ["In contrast", "Because of", "As a result"],
+        "answer": "In contrast",
+        "why": "City life is the opposite, so in contrast."
+      },
+      {
+        "prompt": "Which sentence compares two things correctly?",
+        "options": [
+          "He is tall, whereas his brother is short.",
+          "He is tall, whereas because his brother is short.",
+          "He is tall. Whereas his brother short."
+        ],
+        "answer": "He is tall, whereas his brother is short.",
+        "why": "Whereas joins two full parts in one sentence."
+      },
+      {
+        "prompt": "My phone is old. ___, it still works well.",
+        "options": ["On the other hand", "Whereas", "Because"],
+        "answer": "On the other hand",
+        "why": "A new sentence giving the other side, so on the other hand."
+      },
+      {
+        "prompt": "I drink tea, ___ my wife drinks coffee.",
+        "options": ["while", "so", "unless"],
+        "answer": "while",
+        "why": "While can compare two facts."
+      }
+    ]
+  },
+  {
+    "id": "link-due-to-thanks-to",
+    "title": "Because of, due to, thanks to",
+    "level": 2,
+    "summary": "Giving a reason with a noun, not a full sentence",
+    "rules": [
+      "Because comes before a full sentence: The match stopped because it rained.",
+      "Because of, due to and thanks to come before a noun: The match stopped because of the rain.",
+      "Due to is more formal. It is common in notices: The train is late due to bad weather.",
+      "Thanks to gives a good reason: I passed thanks to my teacher. For a bad reason, use because of or due to."
+    ],
+    "examples": [
+      "We were late because of the traffic.",
+      "The flight was cancelled due to fog.",
+      "Thanks to your help, I finished on time."
+    ],
+    "uses": [
+      "Everyday reasons: I couldn't sleep because of the noise.",
+      "Notices and announcements: The office is closed due to the festival.",
+      "Thanking someone: Thanks to my friend, I got this job.",
+      "Explaining a delay at work: The work is late due to a power cut."
+    ],
+    "questions": [
+      {
+        "prompt": "We stayed home ___ the rain.",
+        "options": ["because", "because of", "so"],
+        "answer": "because of",
+        "why": "The rain is a noun, so because of."
+      },
+      {
+        "prompt": "We stayed home ___ it was raining.",
+        "options": ["because", "because of", "due to"],
+        "answer": "because",
+        "why": "It was raining is a full sentence, so because."
+      },
+      {
+        "prompt": "The train is delayed ___ a signal problem.",
+        "options": ["due to", "thanks to", "because"],
+        "answer": "due to",
+        "why": "A bad reason before a noun, in a notice, so due to."
+      },
+      {
+        "prompt": "I passed the exam ___ my teacher's help.",
+        "options": ["thanks to", "due to", "because"],
+        "answer": "thanks to",
+        "why": "A good reason before a noun, so thanks to."
+      },
+      {
+        "prompt": "Which sentence is correct?",
+        "options": [
+          "I was late because the traffic.",
+          "I was late because of the traffic.",
+          "I was late due the traffic."
+        ],
+        "answer": "I was late because of the traffic.",
+        "why": "Before a noun, use because of or due to."
+      },
+      {
+        "prompt": "___ heavy fog, the flight was cancelled.",
+        "options": ["Thanks to", "Due to", "Because"],
+        "answer": "Due to",
+        "why": "Fog is a bad reason and a noun, so due to."
+      }
+    ]
+  },
+  {
+    "id": "link-instead-rather-except",
+    "title": "Instead of, rather than, apart from, except",
+    "level": 2,
+    "summary": "Choosing one thing, and leaving out or adding another",
+    "rules": [
+      "Instead of means in place of. Use a noun or an ing word after it: I had tea instead of coffee. Walk instead of taking an auto.",
+      "Rather than is like instead of, and often shows what you prefer: I'd rather walk than wait. I'll call rather than send a message.",
+      "Except means not including: Everyone came except Ravi. The shop is open every day except Sunday.",
+      "Apart from can mean except (Apart from Ravi, everyone came) or in addition to (Apart from English, he speaks Hindi)."
+    ],
+    "examples": [
+      "Let's eat at home instead of going out.",
+      "I'd rather stay home than go to the party.",
+      "I like all vegetables except bitter gourd."
+    ],
+    "uses": [
+      "Changing a plan: Let's meet on Monday instead of Sunday.",
+      "Saying what you prefer: I'd rather take the train than drive.",
+      "Leaving someone or something out: The shop is open every day except Tuesday.",
+      "Adding more: Apart from Tamil, she speaks English and Hindi."
+    ],
+    "questions": [
+      {
+        "prompt": "I had idli ___ dosa this morning.",
+        "options": ["instead of", "except", "rather"],
+        "answer": "instead of",
+        "why": "In place of dosa, so instead of."
+      },
+      {
+        "prompt": "Everyone passed ___ Kumar.",
+        "options": ["instead of", "except", "rather than"],
+        "answer": "except",
+        "why": "Kumar is not included, so except."
+      },
+      {
+        "prompt": "I'd rather walk ___ take a crowded bus.",
+        "options": ["than", "instead", "except"],
+        "answer": "than",
+        "why": "The pattern is would rather ... than."
+      },
+      {
+        "prompt": "___ cricket, he also plays chess.",
+        "options": ["Instead of", "Apart from", "Rather than"],
+        "answer": "Apart from",
+        "why": "Chess is added, so apart from means in addition to."
+      },
+      {
+        "prompt": "Let's take the train instead of ___.",
+        "options": ["drive", "driving", "to drive"],
+        "answer": "driving",
+        "why": "After instead of, use an ing word."
+      },
+      {
+        "prompt": "The office is open every day ___ Sunday.",
+        "options": ["except", "instead of", "rather than"],
+        "answer": "except",
+        "why": "Sunday is not included, so except."
+      }
+    ]
+  },
+  {
+    "id": "link-opinions-conclusions",
+    "title": "Firstly, in my opinion, overall, in conclusion",
+    "level": 2,
+    "summary": "Ordering your points, giving your view and finishing well",
+    "rules": [
+      "Firstly, secondly and finally put your points in order: Firstly, it is cheap. Secondly, it is close. Finally, the food is good.",
+      "In my opinion and I think give your own view: In my opinion, online classes are useful. Don't say: According to me.",
+      "Overall gives a short summary of everything: Overall, it was a good trip.",
+      "In conclusion and to sum up start the last part of an essay or talk: In conclusion, we need more trees."
+    ],
+    "examples": [
+      "Firstly, exercise keeps you healthy. Secondly, it reduces stress.",
+      "In my opinion, children should learn to cook.",
+      "To sum up, the plan is good but needs more money."
+    ],
+    "uses": [
+      "Essays and exam answers: Firstly, ... Secondly, ... In conclusion, ...",
+      "Meetings and interviews: In my opinion, we should start next month.",
+      "Reviews and feedback: Overall, the service was good.",
+      "Ending a talk or presentation: To sum up, thank you all for your help."
+    ],
+    "questions": [
+      {
+        "prompt": "___, the hotel is near the station. Secondly, it is cheap.",
+        "options": ["Firstly", "Finally", "In conclusion"],
+        "answer": "Firstly",
+        "why": "The first point, so firstly."
+      },
+      {
+        "prompt": "Which is the correct way to give your view?",
+        "options": [
+          "According to me, it is good.",
+          "In my opinion, it is good.",
+          "In my opinion, I think it is good."
+        ],
+        "answer": "In my opinion, it is good.",
+        "why": "In my opinion is natural; don't add I think to it, and avoid according to me."
+      },
+      {
+        "prompt": "In ___, we need to save water.",
+        "options": ["conclusion", "conclude", "the end of"],
+        "answer": "conclusion",
+        "why": "The phrase is in conclusion."
+      },
+      {
+        "prompt": "The food was average, but the service was great. ___, it was a good evening.",
+        "options": ["Overall", "Firstly", "Instead"],
+        "answer": "Overall",
+        "why": "A short summary of everything, so overall."
+      },
+      {
+        "prompt": "To ___ up, the project was a success.",
+        "options": ["sum", "end", "close"],
+        "answer": "sum",
+        "why": "The phrase is to sum up."
+      },
+      {
+        "prompt": "Firstly, it saves time. Secondly, it saves money. ___, it is good for health.",
+        "options": ["Firstly", "Finally", "In my opinion"],
+        "answer": "Finally",
+        "why": "The last point in the list, so finally."
+      }
+    ]
   }
 ]
