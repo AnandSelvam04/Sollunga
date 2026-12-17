@@ -6,12 +6,17 @@ import 'dialogues.dart';
 import 'grammar_lessons.dart';
 import 'linking_lessons.dart';
 import 'mistake_lessons.dart';
+import 'number_lessons.dart';
 import 'quick_replies.dart';
+import 'reading_lessons.dart';
+import 'sentence_lessons.dart';
 import 'sentence_patterns.dart';
 import 'sound_lessons.dart';
+import 'talk_topics.dart';
 import 'tamil.dart';
 import 'verb_lessons.dart';
 import 'word_bank.dart';
+import 'writing_lessons.dart';
 
 /// Loads the app's content (the word bank, lessons, conversations, sentence
 /// patterns, quick replies and Tamil help) from the JSON files in
@@ -38,6 +43,11 @@ class Content {
     'mistake_lessons': (j) => MistakeLessons.load(j as List<dynamic>),
     'sound_lessons': (j) => SoundLessons.load(j as List<dynamic>),
     'verb_lessons': (j) => VerbLessons.load(j as Map<String, dynamic>),
+    'number_lessons': (j) => NumberLessons.load(j as List<dynamic>),
+    'reading_lessons': (j) => ReadingLessons.load(j as List<dynamic>),
+    'writing_lessons': (j) => WritingLessons.load(j as List<dynamic>),
+    'talk_topics': (j) => TalkTopics.load(j as List<dynamic>),
+    'sentence_lessons': (j) => SentenceLessons.load(j as List<dynamic>),
   };
 
   /// The names of the content files, without `.json`.

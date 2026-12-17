@@ -130,8 +130,11 @@ class WordEntry {
   /// The token expected in the fill-in-the-blank game.
   String get blankAnswer => fillAnswer ?? word;
 
-  /// Game modes appropriate for this item.
-  Set<GameMode> get suitableModes => kind.suitableModes;
+  /// The game modes that work for this item. Beginner words like colours and
+  /// numbers have no synonyms, so they leave out the synonym game.
+  Set<GameMode> get suitableModes => synonyms.isEmpty
+      ? kind.suitableModes.difference(const {GameMode.synonym})
+      : kind.suitableModes;
 
   /// The example sentence with the blank filled back in. When the blank
   /// starts a sentence (or a quoted line), the answer gets a capital letter.

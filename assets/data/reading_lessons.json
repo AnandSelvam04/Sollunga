@@ -1,0 +1,673 @@
+[
+  {
+    "id": "reading-water-notice",
+    "title": "A notice in your building",
+    "level": 1,
+    "summary": "Find who, what and when in a short notice",
+    "passage": [
+      "NOTICE TO ALL RESIDENTS",
+      "There will be no water supply on Saturday, 12th July, from 9 a.m. to 4 p.m. The workers will clean the water tank on the terrace.",
+      "Please store enough water on Friday night. The lift will also be off from 10 a.m. to 12 noon.",
+      "For any help, call the watchman, Murugan, on 98400 55123.",
+      "Secretary, Green Park Apartments"
+    ],
+    "rules": [
+      "Read the questions first, so you know what to look for.",
+      "In a notice, look for three things: what will happen, when, and what you must do.",
+      "Words like please, must and will not tell you what to do.",
+      "You don't need every word. Find the key words: dates, times and names."
+    ],
+    "examples": [
+      "There will be no water supply on Saturday.",
+      "Please store enough water on Friday night.",
+      "For any help, call the watchman."
+    ],
+    "uses": [
+      "Reading notices in your apartment, office or school",
+      "Understanding a power cut or holiday announcement",
+      "Reading signs in a bank, hospital or station"
+    ],
+    "questions": [
+      {
+        "prompt": "Why will there be no water?",
+        "options": ["The tank will be cleaned", "The pipe is broken", "The motor is old"],
+        "answer": "The tank will be cleaned",
+        "why": "The workers will clean the water tank."
+      },
+      {
+        "prompt": "On which day is there no water?",
+        "options": ["Saturday", "Friday", "Sunday"],
+        "answer": "Saturday",
+        "why": "No water supply on Saturday, 12th July."
+      },
+      {
+        "prompt": "What should residents do on Friday night?",
+        "options": ["Store water", "Clean the tank", "Call the secretary"],
+        "answer": "Store water",
+        "why": "Please store enough water on Friday night."
+      },
+      {
+        "prompt": "When will the lift be off?",
+        "options": ["From 10 a.m. to 12 noon", "From 9 a.m. to 4 p.m.", "All day"],
+        "answer": "From 10 a.m. to 12 noon",
+        "why": "The notice gives a separate time for the lift."
+      },
+      {
+        "prompt": "Who should you call for help?",
+        "options": ["Murugan, the watchman", "The secretary", "The workers"],
+        "answer": "Murugan, the watchman",
+        "why": "Call the watchman, Murugan."
+      },
+      {
+        "prompt": "Who wrote the notice?",
+        "options": ["The secretary", "The watchman", "A resident"],
+        "answer": "The secretary",
+        "why": "It is signed by the Secretary."
+      }
+    ]
+  },
+  {
+    "id": "reading-whatsapp",
+    "title": "A WhatsApp message from a friend",
+    "level": 1,
+    "summary": "Understand short messages and plans",
+    "passage": [
+      "Hi Priya! Are you free this Sunday? Meena and I are going to Marina Beach in the evening. 🙂",
+      "We'll meet at Meena's house at 4:30 and take an auto from there. After the beach, we can eat at the new dosa place near the lighthouse.",
+      "Bring a cap. It will be very hot till 5. Let me know by Saturday so I can tell Meena. Bye!",
+      "Kavya"
+    ],
+    "rules": [
+      "Messages are short and friendly. Find the main question first.",
+      "Look for the plan: where, when, who and how.",
+      "Let me know by... tells you when to reply.",
+      "Emoji and short forms like we'll and I'm are normal in messages."
+    ],
+    "examples": [
+      "Are you free this Sunday?",
+      "We'll meet at Meena's house at 4:30.",
+      "Let me know by Saturday."
+    ],
+    "uses": [
+      "Reading messages from friends and family groups",
+      "Understanding plans in office WhatsApp groups",
+      "Replying in time to an invitation"
+    ],
+    "questions": [
+      {
+        "prompt": "What is Kavya asking Priya?",
+        "options": ["If she is free on Sunday", "If she has a cap", "If she likes dosa"],
+        "answer": "If she is free on Sunday",
+        "why": "The main question is Are you free this Sunday?"
+      },
+      {
+        "prompt": "Where will they meet?",
+        "options": ["At Meena's house", "At the beach", "At the lighthouse"],
+        "answer": "At Meena's house",
+        "why": "We'll meet at Meena's house."
+      },
+      {
+        "prompt": "How will they go to the beach?",
+        "options": ["By auto", "By bus", "On foot"],
+        "answer": "By auto",
+        "why": "They will take an auto."
+      },
+      {
+        "prompt": "Why should Priya bring a cap?",
+        "options": ["It will be hot", "It will rain", "It is a party"],
+        "answer": "It will be hot",
+        "why": "It will be very hot till 5."
+      },
+      {
+        "prompt": "Where will they eat?",
+        "options": ["At a dosa place near the lighthouse", "At Meena's house", "At home"],
+        "answer": "At a dosa place near the lighthouse",
+        "why": "The new dosa place near the lighthouse."
+      },
+      {
+        "prompt": "By when should Priya reply?",
+        "options": ["By Saturday", "By Sunday evening", "By 4:30"],
+        "answer": "By Saturday",
+        "why": "Let me know by Saturday."
+      }
+    ]
+  },
+  {
+    "id": "reading-medicine",
+    "title": "A medicine label",
+    "level": 1,
+    "summary": "Read instructions carefully and safely",
+    "passage": [
+      "PARACETAMOL TABLETS 500 mg",
+      "Adults: take one or two tablets every four to six hours, after food. Do not take more than eight tablets in 24 hours.",
+      "Children under 12: ask a doctor first.",
+      "Store in a cool, dry place, away from children. Do not use after the expiry date: 03/2027.",
+      "If the fever lasts more than three days, see a doctor."
+    ],
+    "rules": [
+      "With instructions, read every line slowly. Small words like not and after change the meaning.",
+      "Numbers matter: how many, how often, and how long.",
+      "Do not and must are warnings. Read them twice.",
+      "If you are not sure, ask a doctor or pharmacist instead of guessing."
+    ],
+    "examples": [
+      "Take one or two tablets every four to six hours.",
+      "Do not take more than eight tablets in 24 hours.",
+      "Store in a cool, dry place."
+    ],
+    "uses": [
+      "Reading medicine labels and doctor's notes",
+      "Following instructions on food packets and machines",
+      "Understanding safety notices at work"
+    ],
+    "questions": [
+      {
+        "prompt": "When should adults take the tablets?",
+        "options": ["After food", "Before food", "Only at night"],
+        "answer": "After food",
+        "why": "The label says after food."
+      },
+      {
+        "prompt": "What is the most an adult can take in 24 hours?",
+        "options": ["Eight tablets", "Two tablets", "Six tablets"],
+        "answer": "Eight tablets",
+        "why": "Not more than eight tablets in 24 hours."
+      },
+      {
+        "prompt": "What should children under 12 do?",
+        "options": ["Ask a doctor first", "Take one tablet", "Take half the dose"],
+        "answer": "Ask a doctor first",
+        "why": "Children under 12: ask a doctor first."
+      },
+      {
+        "prompt": "Where should you keep the tablets?",
+        "options": ["In a cool, dry place", "In the sun", "In the fridge"],
+        "answer": "In a cool, dry place",
+        "why": "Store in a cool, dry place."
+      },
+      {
+        "prompt": "When does the medicine expire?",
+        "options": ["March 2027", "March 2024", "December 2027"],
+        "answer": "March 2027",
+        "why": "03/2027 means March 2027."
+      },
+      {
+        "prompt": "What should you do if the fever lasts more than three days?",
+        "options": ["See a doctor", "Take more tablets", "Stop eating"],
+        "answer": "See a doctor",
+        "why": "The last line says see a doctor."
+      }
+    ]
+  },
+  {
+    "id": "reading-office-email",
+    "title": "An email at work",
+    "level": 2,
+    "summary": "Find the main point and the action in an email",
+    "passage": [
+      "Subject: Team meeting moved to Thursday",
+      "Hi all,",
+      "Our weekly team meeting will move from Wednesday to Thursday this week, because the client visit is on Wednesday. The time is the same, 11 a.m., in Room 3.",
+      "Before the meeting, please update your task status in the tracker by Wednesday evening. Ramesh will present the sales numbers, so the meeting may take a little longer than usual.",
+      "If you can't come, reply to this email and send someone from your team.",
+      "Thanks,",
+      "Lakshmi"
+    ],
+    "rules": [
+      "Read the subject line first. It usually gives the main point.",
+      "Find the reason: because or due to tells you why something changed.",
+      "Look for please, by and before. They show what you must do, and when.",
+      "The last lines often say what to do if there is a problem."
+    ],
+    "examples": [
+      "Our weekly team meeting will move from Wednesday to Thursday.",
+      "Please update your task status by Wednesday evening.",
+      "If you can't come, reply to this email."
+    ],
+    "uses": [
+      "Reading office emails quickly and correctly",
+      "Understanding changes to meetings and deadlines",
+      "Knowing what action someone wants from you"
+    ],
+    "questions": [
+      {
+        "prompt": "What is the main point of the email?",
+        "options": ["The meeting is moving to Thursday", "The client is unhappy", "Room 3 is closed"],
+        "answer": "The meeting is moving to Thursday",
+        "why": "The subject line says it."
+      },
+      {
+        "prompt": "Why is the meeting moving?",
+        "options": ["The client visit is on Wednesday", "Lakshmi is on leave", "Room 3 is busy"],
+        "answer": "The client visit is on Wednesday",
+        "why": "because the client visit is on Wednesday."
+      },
+      {
+        "prompt": "What time is the meeting?",
+        "options": ["11 a.m.", "3 p.m.", "Wednesday evening"],
+        "answer": "11 a.m.",
+        "why": "The time is the same, 11 a.m."
+      },
+      {
+        "prompt": "What must everyone do before the meeting?",
+        "options": ["Update their task status", "Prepare the sales numbers", "Book Room 3"],
+        "answer": "Update their task status",
+        "why": "Please update your task status in the tracker."
+      },
+      {
+        "prompt": "Why may the meeting take longer?",
+        "options": ["Ramesh will present sales numbers", "The client will come", "It starts late"],
+        "answer": "Ramesh will present sales numbers",
+        "why": "Ramesh will present the sales numbers, so it may take longer."
+      },
+      {
+        "prompt": "What should you do if you can't come?",
+        "options": ["Reply and send someone from your team", "Call Ramesh", "Do nothing"],
+        "answer": "Reply and send someone from your team",
+        "why": "The email says reply and send someone."
+      }
+    ]
+  },
+  {
+    "id": "reading-job-ad",
+    "title": "A job advertisement",
+    "level": 2,
+    "summary": "Read what a job needs and how to apply",
+    "passage": [
+      "WANTED: Customer Support Executive, Coimbatore",
+      "We are looking for a friendly person to answer customer calls and emails in English and Tamil.",
+      "You need: a degree in any subject, good spoken English, and basic computer skills. One year of experience is preferred but not required. Freshers can apply.",
+      "We offer: ₹22,000 per month, free lunch, and training for two weeks. Day shift only, Monday to Saturday.",
+      "To apply, email your CV to jobs@brightcare.in before 30th June. Write the job title in the subject line."
+    ],
+    "rules": [
+      "Job ads have parts: the job, what you need, what they offer, and how to apply.",
+      "Required means you must have it. Preferred means it is good to have, but not a must.",
+      "Look for numbers: salary, experience, dates and timings.",
+      "Read the how to apply part carefully and follow it exactly."
+    ],
+    "examples": [
+      "We are looking for a friendly person.",
+      "One year of experience is preferred but not required.",
+      "Email your CV before 30th June."
+    ],
+    "uses": [
+      "Reading job ads online and in newspapers",
+      "Checking if you can apply for a job",
+      "Writing your application the right way"
+    ],
+    "questions": [
+      {
+        "prompt": "Which languages does the job need?",
+        "options": ["English and Tamil", "Only English", "Hindi and English"],
+        "answer": "English and Tamil",
+        "why": "Answer calls in English and Tamil."
+      },
+      {
+        "prompt": "Can a fresher apply?",
+        "options": ["Yes", "No", "Only with two years of experience"],
+        "answer": "Yes",
+        "why": "Freshers can apply."
+      },
+      {
+        "prompt": "What does preferred mean here?",
+        "options": ["Good to have, but not a must", "You must have it", "Not allowed"],
+        "answer": "Good to have, but not a must",
+        "why": "Preferred but not required."
+      },
+      {
+        "prompt": "How much is the salary?",
+        "options": ["₹22,000 per month", "₹22,000 per year", "₹2,200 per week"],
+        "answer": "₹22,000 per month",
+        "why": "We offer ₹22,000 per month."
+      },
+      {
+        "prompt": "How long is the training?",
+        "options": ["Two weeks", "One year", "Six days"],
+        "answer": "Two weeks",
+        "why": "Training for two weeks."
+      },
+      {
+        "prompt": "What should you write in the subject line?",
+        "options": ["The job title", "Your name", "Your salary"],
+        "answer": "The job title",
+        "why": "Write the job title in the subject line."
+      }
+    ]
+  },
+  {
+    "id": "reading-lost-wallet",
+    "title": "A short story: the lost wallet",
+    "level": 2,
+    "summary": "Follow what happens in a story",
+    "passage": [
+      "Last Monday, Arun was in a hurry. He jumped onto the crowded bus to his office and stood near the door.",
+      "When he got off, he put his hand in his pocket. His wallet was gone! It had his money, his ID card and a photo of his daughter.",
+      "Arun was worried all morning. At lunch time, his phone rang. A woman said, \"I'm the conductor of the 21G bus. I found your wallet under a seat. Your ID card has your office address.\"",
+      "That evening, Arun went to the bus depot. The conductor gave him the wallet. Nothing was missing. Arun wanted to give her some money, but she smiled and said, \"Just be careful next time.\"",
+      "Arun bought a box of sweets for everyone at the depot the next day."
+    ],
+    "rules": [
+      "Stories are told in the past: was, got, found, said. Follow the order of events.",
+      "Words like when, at lunch time, that evening and the next day show the time.",
+      "To find how someone felt, look for words like worried, happy or surprised.",
+      "The end often shows the lesson of the story."
+    ],
+    "examples": [
+      "When he got off, he put his hand in his pocket.",
+      "I found your wallet under a seat.",
+      "Just be careful next time."
+    ],
+    "uses": [
+      "Reading stories in books and newspapers",
+      "Following what happened in a friend's long message",
+      "Telling your own story in the right order"
+    ],
+    "questions": [
+      {
+        "prompt": "Where did Arun lose his wallet?",
+        "options": ["On the bus", "At the office", "At the depot"],
+        "answer": "On the bus",
+        "why": "He found it was gone when he got off the bus."
+      },
+      {
+        "prompt": "How did Arun feel in the morning?",
+        "options": ["Worried", "Happy", "Angry with his daughter"],
+        "answer": "Worried",
+        "why": "Arun was worried all morning."
+      },
+      {
+        "prompt": "Who found the wallet?",
+        "options": ["The bus conductor", "Arun's daughter", "His manager"],
+        "answer": "The bus conductor",
+        "why": "I'm the conductor of the 21G bus."
+      },
+      {
+        "prompt": "How did the conductor find Arun?",
+        "options": ["From the ID card", "From the photo", "From the money"],
+        "answer": "From the ID card",
+        "why": "Your ID card has your office address."
+      },
+      {
+        "prompt": "What did the conductor say when Arun offered money?",
+        "options": ["Just be careful next time.", "Give me a thousand rupees.", "Come back tomorrow."],
+        "answer": "Just be careful next time.",
+        "why": "She smiled and said this."
+      },
+      {
+        "prompt": "What did Arun do the next day?",
+        "options": ["Bought sweets for the depot", "Bought a new wallet", "Took a taxi"],
+        "answer": "Bought sweets for the depot",
+        "why": "He bought a box of sweets for everyone at the depot."
+      }
+    ]
+  },
+  {
+    "id": "reading-recipe",
+    "title": "A recipe: lemon rice",
+    "level": 2,
+    "summary": "Follow steps in order",
+    "passage": [
+      "Lemon rice (serves 2, takes 15 minutes)",
+      "You need: two cups of cooked rice, one lemon, one teaspoon of mustard seeds, a few curry leaves, two green chillies, a handful of peanuts, half a teaspoon of turmeric and salt.",
+      "First, heat two spoons of oil in a pan. Add the mustard seeds and wait until they pop.",
+      "Next, add the peanuts, curry leaves and chillies, and fry for one minute. Then add the turmeric.",
+      "After that, turn off the heat and add the rice and salt. Finally, squeeze the lemon on top and mix well. Serve warm."
+    ],
+    "rules": [
+      "Instructions use orders: heat, add, fry, mix. They tell you what to do.",
+      "First, next, then, after that and finally show the order of steps.",
+      "Check amounts and times: two cups, one minute, 15 minutes.",
+      "Until tells you when to stop: wait until they pop."
+    ],
+    "examples": [
+      "First, heat two spoons of oil in a pan.",
+      "Add the mustard seeds and wait until they pop.",
+      "Finally, squeeze the lemon on top and mix well."
+    ],
+    "uses": [
+      "Following recipes, manuals and set-up guides",
+      "Explaining how to do something step by step",
+      "Understanding instructions at work"
+    ],
+    "questions": [
+      {
+        "prompt": "How many people does this recipe serve?",
+        "options": ["Two", "Four", "Fifteen"],
+        "answer": "Two",
+        "why": "Serves 2."
+      },
+      {
+        "prompt": "What do you do first?",
+        "options": ["Heat oil in a pan", "Squeeze the lemon", "Cook the peanuts"],
+        "answer": "Heat oil in a pan",
+        "why": "First, heat two spoons of oil."
+      },
+      {
+        "prompt": "When do you add the next things after the mustard seeds?",
+        "options": ["When the seeds pop", "After 15 minutes", "Before heating the oil"],
+        "answer": "When the seeds pop",
+        "why": "Wait until they pop."
+      },
+      {
+        "prompt": "How long do you fry the peanuts and leaves?",
+        "options": ["One minute", "Ten minutes", "Fifteen minutes"],
+        "answer": "One minute",
+        "why": "Fry for one minute."
+      },
+      {
+        "prompt": "What do you add just before the rice?",
+        "options": ["You turn off the heat", "You add the lemon", "You add more oil"],
+        "answer": "You turn off the heat",
+        "why": "After that, turn off the heat and add the rice."
+      },
+      {
+        "prompt": "What is the last step?",
+        "options": ["Squeeze the lemon and mix", "Add turmeric", "Fry the chillies"],
+        "answer": "Squeeze the lemon and mix",
+        "why": "Finally, squeeze the lemon on top."
+      }
+    ]
+  },
+  {
+    "id": "reading-news",
+    "title": "A news report: heavy rain",
+    "level": 3,
+    "summary": "Find facts in a news report",
+    "passage": [
+      "Schools closed as heavy rain hits Chennai",
+      "CHENNAI: Schools and colleges in Chennai, Kanchipuram and Tiruvallur will remain closed on Tuesday after heavy rain flooded several roads on Monday night.",
+      "The city received 18 cm of rain in 24 hours, the highest this year. Trains on the suburban line were delayed by up to an hour, and two subways were closed to traffic.",
+      "The weather department has warned of more rain over the next two days and asked fishermen not to go to sea. Officials said offices would stay open, but advised people to avoid travel unless it is necessary.",
+      "The helpline 1913 is open 24 hours for people who need help."
+    ],
+    "rules": [
+      "The headline gives the main news in a few words. The first lines give the most important facts.",
+      "News reports answer who, what, where, when and why.",
+      "Said, warned and advised tell you who gave the information.",
+      "Words like up to, several and over mean the number is not exact."
+    ],
+    "examples": [
+      "Schools will remain closed on Tuesday.",
+      "Trains were delayed by up to an hour.",
+      "The weather department has warned of more rain."
+    ],
+    "uses": [
+      "Reading English newspapers and news apps",
+      "Understanding weather and traffic alerts",
+      "Talking about the news with colleagues"
+    ],
+    "questions": [
+      {
+        "prompt": "Why are the schools closed?",
+        "options": ["Heavy rain flooded roads", "It is a festival", "There is a strike"],
+        "answer": "Heavy rain flooded roads",
+        "why": "After heavy rain flooded several roads."
+      },
+      {
+        "prompt": "How much rain fell in 24 hours?",
+        "options": ["18 cm", "24 cm", "2 cm"],
+        "answer": "18 cm",
+        "why": "The city received 18 cm of rain."
+      },
+      {
+        "prompt": "How late were some trains?",
+        "options": ["Up to an hour", "Two days", "18 minutes"],
+        "answer": "Up to an hour",
+        "why": "Delayed by up to an hour."
+      },
+      {
+        "prompt": "What did the weather department tell fishermen?",
+        "options": ["Not to go to sea", "To close their shops", "To call 1913"],
+        "answer": "Not to go to sea",
+        "why": "It asked fishermen not to go to sea."
+      },
+      {
+        "prompt": "Will offices be open?",
+        "options": ["Yes", "No", "Only in Kanchipuram"],
+        "answer": "Yes",
+        "why": "Officials said offices would stay open."
+      },
+      {
+        "prompt": "What does advised people to avoid travel mean?",
+        "options": ["It is better not to travel", "Travel is banned", "Travel is free"],
+        "answer": "It is better not to travel",
+        "why": "Advise means suggest, not order."
+      }
+    ]
+  },
+  {
+    "id": "reading-fraud-sms",
+    "title": "A warning about fake messages",
+    "level": 3,
+    "summary": "Read carefully and spot what is true",
+    "passage": [
+      "Beware of fake bank messages",
+      "Many people are getting SMS messages that say, \"Your bank account will be blocked today. Update your KYC now by clicking this link.\" These messages are not from your bank.",
+      "The link opens a page that looks like the bank's website. When people type their card number or OTP, the criminals use it to take money from their account.",
+      "Remember: a real bank will never ask for your OTP, PIN or password by SMS, phone or email. If you are not sure, call the number on the back of your card or visit your branch.",
+      "If you have lost money, call the cyber crime helpline 1930 immediately. The sooner you report it, the better the chance of getting the money back."
+    ],
+    "rules": [
+      "Some texts warn you. Find what the danger is and what you should do.",
+      "Never, always and immediately are strong words. They are the key advice.",
+      "Look for the difference between what the fake message says and what is true.",
+      "If and when show conditions: if you are not sure, do this."
+    ],
+    "examples": [
+      "These messages are not from your bank.",
+      "A real bank will never ask for your OTP.",
+      "The sooner you report it, the better."
+    ],
+    "uses": [
+      "Staying safe from fake SMS and calls",
+      "Reading bank and government notices",
+      "Warning your family about online fraud"
+    ],
+    "questions": [
+      {
+        "prompt": "What do the fake messages say?",
+        "options": ["Your account will be blocked", "You won a prize", "Your card has arrived"],
+        "answer": "Your account will be blocked",
+        "why": "Your bank account will be blocked today."
+      },
+      {
+        "prompt": "What do the criminals want?",
+        "options": ["Your card number or OTP", "Your address", "Your photo"],
+        "answer": "Your card number or OTP",
+        "why": "They use the card number or OTP to take money."
+      },
+      {
+        "prompt": "Will a real bank ask for your OTP by SMS?",
+        "options": ["Never", "Sometimes", "Always"],
+        "answer": "Never",
+        "why": "A real bank will never ask for your OTP."
+      },
+      {
+        "prompt": "What should you do if you are not sure?",
+        "options": ["Call the number on your card", "Click the link", "Reply to the SMS"],
+        "answer": "Call the number on your card",
+        "why": "Call the number on the back of your card."
+      },
+      {
+        "prompt": "Which number should you call if you lost money?",
+        "options": ["1930", "1913", "100"],
+        "answer": "1930",
+        "why": "Call the cyber crime helpline 1930."
+      },
+      {
+        "prompt": "Why should you report quickly?",
+        "options": ["There is a better chance to get the money back", "The bank closes early", "The SMS will be deleted"],
+        "answer": "There is a better chance to get the money back",
+        "why": "The sooner you report it, the better the chance."
+      }
+    ]
+  },
+  {
+    "id": "reading-opinion",
+    "title": "An opinion: phones and children",
+    "level": 3,
+    "summary": "Tell facts from opinions",
+    "passage": [
+      "Should young children have smartphones?",
+      "Today, many children under ten have their own phones. Parents say phones help children learn and keep them safe, because they can call home.",
+      "However, I believe young children should not have their own smartphones. Studies show that too much screen time can affect sleep and attention. Children also need time to play outside and talk to people face to face.",
+      "In my opinion, a simple phone for calls is enough until the age of thirteen. Parents can share a family tablet for learning, with time limits.",
+      "Of course, every family is different. But we should think carefully before giving a small child a device that is designed to keep us looking at it."
+    ],
+    "rules": [
+      "A fact can be checked. An opinion is what someone thinks: I believe, in my opinion, should.",
+      "However and but introduce the other side.",
+      "Find the writer's main opinion. It is often near the start or the end.",
+      "Notice the reasons the writer gives: because, studies show, also."
+    ],
+    "examples": [
+      "However, I believe young children should not have their own smartphones.",
+      "In my opinion, a simple phone for calls is enough.",
+      "Of course, every family is different."
+    ],
+    "uses": [
+      "Reading editorials and opinion posts",
+      "Understanding both sides in a discussion",
+      "Giving your own opinion with reasons"
+    ],
+    "questions": [
+      {
+        "prompt": "What is the writer's main opinion?",
+        "options": ["Young children should not have smartphones", "All children need phones", "Tablets are bad"],
+        "answer": "Young children should not have smartphones",
+        "why": "I believe young children should not have their own smartphones."
+      },
+      {
+        "prompt": "What do parents say is good about phones?",
+        "options": ["Children can learn and call home", "Children sleep better", "Children play outside"],
+        "answer": "Children can learn and call home",
+        "why": "Phones help children learn and keep them safe."
+      },
+      {
+        "prompt": "Which sentence is a fact, not an opinion?",
+        "options": ["Many children under ten have phones.", "Children should not have phones.", "A simple phone is enough."],
+        "answer": "Many children under ten have phones.",
+        "why": "It can be checked. The others say what the writer thinks."
+      },
+      {
+        "prompt": "What does the writer suggest until thirteen?",
+        "options": ["A simple phone for calls", "No phone at all", "A new smartphone"],
+        "answer": "A simple phone for calls",
+        "why": "A simple phone for calls is enough until thirteen."
+      },
+      {
+        "prompt": "What word shows the other side is coming?",
+        "options": ["However", "Today", "Because"],
+        "answer": "However",
+        "why": "However introduces a different idea."
+      },
+      {
+        "prompt": "What problem with screens does the writer mention?",
+        "options": ["Sleep and attention", "Cost", "Eyesight only"],
+        "answer": "Sleep and attention",
+        "why": "Too much screen time can affect sleep and attention."
+      }
+    ]
+  }
+]

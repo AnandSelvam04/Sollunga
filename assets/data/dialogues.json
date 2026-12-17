@@ -254,6 +254,170 @@
     "dictation": [1, 3]
   },
   {
+    "id": "pharmacy",
+    "title": "At the pharmacy",
+    "level": 1,
+    "situation": "Meena buys medicine for a cold.",
+    "lines": [
+      ["Pharmacist", "Good evening. How can I help you?"],
+      ["Meena", "I have a cold and a sore throat. Can you give me something for it?"],
+      ["Pharmacist", "Do you have a fever?"],
+      ["Meena", "No, just a running nose and a cough."],
+      [
+        "Pharmacist",
+        "Take this syrup three times a day, after food. And these lozenges for your throat."
+      ],
+      ["Meena", "How much is it?"],
+      [
+        "Pharmacist",
+        "One hundred and twenty rupees. If you're not better in three days, please see a doctor."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "What is Meena's problem?",
+        "options": [
+          "A cold and a sore throat",
+          "A headache",
+          "A high fever",
+          "A stomach ache"
+        ],
+        "answer": "A cold and a sore throat"
+      },
+      {
+        "prompt": "How often should she take the syrup?",
+        "options": ["Three times a day", "Once a day", "Twice a day", "Every hour"],
+        "answer": "Three times a day"
+      },
+      {
+        "prompt": "How much does she pay?",
+        "options": [
+          "One hundred and twenty rupees",
+          "Two hundred and twenty rupees",
+          "Twelve rupees",
+          "One hundred rupees"
+        ],
+        "answer": "One hundred and twenty rupees"
+      },
+      {
+        "prompt": "When should she see a doctor?",
+        "options": [
+          "If she isn't better in three days",
+          "Tomorrow morning",
+          "Right now",
+          "Never"
+        ],
+        "answer": "If she isn't better in three days"
+      }
+    ],
+    "dictation": [1, 4]
+  },
+  {
+    "id": "auto-ride",
+    "title": "Taking an auto",
+    "level": 1,
+    "situation": "Kumar takes an auto to the railway station.",
+    "lines": [
+      ["Kumar", "Central station, how much?"],
+      ["Driver", "Two hundred rupees, sir."],
+      ["Kumar", "That's too much. It's only five kilometres. Can you go by the meter?"],
+      ["Driver", "The meter is not working. One hundred and fifty, final."],
+      ["Kumar", "OK, one hundred and fifty. Please go fast, my train is at six."],
+      ["Driver", "Don't worry, sir. We'll reach in fifteen minutes."],
+      ["Kumar", "Please stop near the main entrance. Thank you."]
+    ],
+    "questions": [
+      {
+        "prompt": "Where does Kumar want to go?",
+        "options": ["Central station", "The airport", "The bus stand", "His office"],
+        "answer": "Central station"
+      },
+      {
+        "prompt": "How much does the driver ask for first?",
+        "options": [
+          "Two hundred rupees",
+          "One hundred and fifty rupees",
+          "Fifty rupees",
+          "Five hundred rupees"
+        ],
+        "answer": "Two hundred rupees"
+      },
+      {
+        "prompt": "Why can't they use the meter?",
+        "options": [
+          "It is not working",
+          "It is too expensive",
+          "The driver lost it",
+          "It is night"
+        ],
+        "answer": "It is not working"
+      },
+      {
+        "prompt": "When is Kumar's train?",
+        "options": ["At six", "At five", "In fifteen minutes", "At seven"],
+        "answer": "At six"
+      }
+    ],
+    "dictation": [2, 6]
+  },
+  {
+    "id": "delivery-call",
+    "title": "A call from the delivery person",
+    "level": 1,
+    "situation": "A delivery person can't find Priya's house.",
+    "lines": [
+      [
+        "Delivery",
+        "Hello, madam. I have your parcel from Amazon. I can't find your house."
+      ],
+      ["Priya", "Where are you now?"],
+      ["Delivery", "I'm near the Murugan temple on Gandhi Street."],
+      [
+        "Priya",
+        "Go straight and take the second left. My house is the third one, with a blue gate."
+      ],
+      ["Delivery", "Second left, blue gate. OK. Is it cash on delivery?"],
+      [
+        "Priya",
+        "No, I paid online. Please leave it with the watchman if I don't come down."
+      ],
+      ["Delivery", "OK, madam. I'll be there in five minutes."]
+    ],
+    "questions": [
+      {
+        "prompt": "Where is the delivery person now?",
+        "options": [
+          "Near the Murugan temple",
+          "At the blue gate",
+          "At the post office",
+          "At the bus stop"
+        ],
+        "answer": "Near the Murugan temple"
+      },
+      {
+        "prompt": "What colour is Priya's gate?",
+        "options": ["Blue", "Green", "Red", "White"],
+        "answer": "Blue"
+      },
+      {
+        "prompt": "Which turn should he take?",
+        "options": [
+          "The second left",
+          "The first right",
+          "The second right",
+          "The third left"
+        ],
+        "answer": "The second left"
+      },
+      {
+        "prompt": "How did Priya pay?",
+        "options": ["Online", "Cash on delivery", "By cheque", "She didn't pay"],
+        "answer": "Online"
+      }
+    ],
+    "dictation": [3, 5]
+  },
+  {
     "id": "doctor-visit",
     "title": "At the doctor",
     "level": 2,
@@ -582,6 +746,124 @@
     "dictation": [0, 4]
   },
   {
+    "id": "school-meeting",
+    "title": "A parent-teacher meeting",
+    "level": 2,
+    "situation": "Ravi meets his daughter's class teacher.",
+    "lines": [
+      ["Teacher", "Good morning, Mr. Ravi. Thank you for coming. Please sit down."],
+      ["Ravi", "Good morning, ma'am. How is Divya doing?"],
+      [
+        "Teacher",
+        "She's doing very well in science and English. She's also very helpful in class."
+      ],
+      ["Ravi", "That's good to hear. What about maths?"],
+      [
+        "Teacher",
+        "Her maths marks have dropped this term. She makes careless mistakes and doesn't finish her homework."
+      ],
+      ["Ravi", "I see. What can we do at home to help her?"],
+      [
+        "Teacher",
+        "Please make sure she practises for thirty minutes every day, and check her homework before she comes to school."
+      ],
+      ["Ravi", "Sure, we'll do that. Thank you for telling me, ma'am."]
+    ],
+    "questions": [
+      {
+        "prompt": "Which subjects is Divya good at?",
+        "options": [
+          "Science and English",
+          "Maths and English",
+          "Science and maths",
+          "Only maths"
+        ],
+        "answer": "Science and English"
+      },
+      {
+        "prompt": "What is the problem with maths?",
+        "options": [
+          "Her marks have dropped",
+          "She has no teacher",
+          "She hates numbers",
+          "She was absent"
+        ],
+        "answer": "Her marks have dropped"
+      },
+      {
+        "prompt": "How long should she practise every day?",
+        "options": ["Thirty minutes", "One hour", "Ten minutes", "Two hours"],
+        "answer": "Thirty minutes"
+      },
+      {
+        "prompt": "What should the parents check?",
+        "options": ["Her homework", "Her bag", "Her phone", "Her bus pass"],
+        "answer": "Her homework"
+      }
+    ],
+    "dictation": [5, 6]
+  },
+  {
+    "id": "government-office",
+    "title": "At the government office",
+    "level": 2,
+    "situation": "Lakshmi wants to correct her name on a ration card.",
+    "lines": [
+      ["Clerk", "Next, please. What do you need?"],
+      [
+        "Lakshmi",
+        "My name is spelt wrongly on my ration card. I'd like to get it corrected."
+      ],
+      ["Clerk", "Did you bring a copy of your Aadhaar card and the old ration card?"],
+      ["Lakshmi", "Yes, here they are. I also have two passport-size photos."],
+      [
+        "Clerk",
+        "Good. Fill in this form and sign at the bottom. Then go to counter number four to pay the fee."
+      ],
+      ["Lakshmi", "How long will it take to get the new card?"],
+      ["Clerk", "About two weeks. You'll get an SMS when it's ready."],
+      ["Lakshmi", "Thank you, sir."]
+    ],
+    "questions": [
+      {
+        "prompt": "What is wrong on the ration card?",
+        "options": [
+          "Her name is spelt wrongly",
+          "The address is old",
+          "The photo is missing",
+          "It is torn"
+        ],
+        "answer": "Her name is spelt wrongly"
+      },
+      {
+        "prompt": "Which documents does the clerk ask for?",
+        "options": [
+          "Aadhaar and the old ration card",
+          "Passport and PAN card",
+          "Bank passbook",
+          "Electricity bill"
+        ],
+        "answer": "Aadhaar and the old ration card"
+      },
+      {
+        "prompt": "Where should she pay the fee?",
+        "options": ["Counter number four", "Counter number one", "Online", "At the bank"],
+        "answer": "Counter number four"
+      },
+      {
+        "prompt": "How will she know the card is ready?",
+        "options": [
+          "She will get an SMS",
+          "The clerk will call",
+          "A letter will come",
+          "She must check every day"
+        ],
+        "answer": "She will get an SMS"
+      }
+    ],
+    "dictation": [1, 6]
+  },
+  {
     "id": "flat-rent",
     "title": "Looking for a flat",
     "level": 3,
@@ -843,5 +1125,68 @@
       }
     ],
     "dictation": [0, 5]
+  },
+  {
+    "id": "emergency-call",
+    "title": "Calling for an ambulance",
+    "level": 3,
+    "situation": "Arjun calls 108 after his neighbour falls down.",
+    "lines": [
+      ["Operator", "108 emergency. What is the emergency?"],
+      [
+        "Arjun",
+        "My neighbour has fallen down. He's about seventy, and he's not answering me."
+      ],
+      ["Operator", "Is he breathing?"],
+      ["Arjun", "Yes, he's breathing, but his eyes are closed."],
+      ["Operator", "What is the exact address?"],
+      [
+        "Arjun",
+        "Flat 3B, Lotus Apartments, 12 Bharathi Street, Anna Nagar, opposite the post office."
+      ],
+      [
+        "Operator",
+        "An ambulance is on the way. Don't move him. Stay with him and keep this phone near you."
+      ],
+      ["Arjun", "OK. Please come quickly."]
+    ],
+    "questions": [
+      {
+        "prompt": "Why does Arjun call 108?",
+        "options": [
+          "His neighbour fell and isn't answering",
+          "There is a fire",
+          "His car broke down",
+          "Someone stole his phone"
+        ],
+        "answer": "His neighbour fell and isn't answering"
+      },
+      {
+        "prompt": "Is the neighbour breathing?",
+        "options": ["Yes", "No", "Arjun doesn't know", "Only a little, he says"],
+        "answer": "Yes"
+      },
+      {
+        "prompt": "Which landmark does Arjun give?",
+        "options": [
+          "Opposite the post office",
+          "Near the temple",
+          "Next to the bank",
+          "Behind the school"
+        ],
+        "answer": "Opposite the post office"
+      },
+      {
+        "prompt": "What does the operator tell Arjun to do?",
+        "options": [
+          "Stay with him and not move him",
+          "Take him to hospital",
+          "Give him water",
+          "Call his family first"
+        ],
+        "answer": "Stay with him and not move him"
+      }
+    ],
+    "dictation": [1, 5]
   }
 ]

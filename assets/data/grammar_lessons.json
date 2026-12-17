@@ -1267,5 +1267,194 @@
         "why": "Imagined, so were."
       }
     ]
+  },
+  {
+    "id": "third-conditional",
+    "title": "If I had known: talking about the past",
+    "level": 3,
+    "summary": "Imagining a different past, and regrets",
+    "rules": [
+      "For a past that did not happen, use if + had + past participle, then would have + past participle: If I had known, I would have called you.",
+      "It is about the past, so it is too late to change it. It often shows regret.",
+      "Use could have or might have for less sure results: If we had left early, we could have caught the train.",
+      "Don't put would in the if part. Not: If I would have known.",
+      "In speech, would have sounds like would've, and had sounds like I'd."
+    ],
+    "examples": [
+      "If I had studied harder, I would have passed the exam.",
+      "If you had told me, I would have helped you.",
+      "We could have won if we hadn't dropped that catch.",
+      "If it hadn't rained, we would have gone to the beach."
+    ],
+    "uses": [
+      "Talking about regrets: If I had saved more, I would have bought a house.",
+      "Explaining what went wrong in a meeting: If we had tested it, we would have found the bug.",
+      "Saying sorry: If I had known you were in hospital, I would have visited.",
+      "Discussing a match or an exam result with friends"
+    ],
+    "questions": [
+      {
+        "prompt": "If I ___ about the traffic, I would have left earlier.",
+        "options": ["had known", "knew", "would know"],
+        "answer": "had known",
+        "why": "Past that didn't happen: if + had + past participle."
+      },
+      {
+        "prompt": "If you had asked me, I ___ you.",
+        "options": ["would have helped", "would help", "will help"],
+        "answer": "would have helped",
+        "why": "The result part uses would have + past participle."
+      },
+      {
+        "prompt": "We ___ the train if we had left at six.",
+        "options": ["could have caught", "can catch", "could catch"],
+        "answer": "could have caught",
+        "why": "Could have + past participle for the past."
+      },
+      {
+        "prompt": "If she ___ the alarm, she wouldn't have been late.",
+        "options": ["had heard", "would have heard", "has heard"],
+        "answer": "had heard",
+        "why": "No would in the if part."
+      },
+      {
+        "prompt": "If I had seen him yesterday, I ___ hello.",
+        "options": ["would have said", "will say", "would say"],
+        "answer": "would have said",
+        "why": "Had seen + would have said talks about the past."
+      },
+      {
+        "prompt": "If it ___ rained, the match would have finished.",
+        "options": ["hadn't", "didn't", "wouldn't have"],
+        "answer": "hadn't",
+        "why": "Negative in the if part: hadn't + past participle."
+      }
+    ]
+  },
+  {
+    "id": "wish",
+    "title": "I wish and if only",
+    "level": 3,
+    "summary": "Saying what you want to be different",
+    "rules": [
+      "For now, use wish + past simple: I wish I had a car (but I don't).",
+      "Use were for every person, especially in careful English: I wish I were taller.",
+      "For the past, use wish + had + past participle: I wish I had studied harder (but I didn't).",
+      "For something annoying that you want someone to change, use wish + would: I wish you would stop shouting.",
+      "If only means the same as I wish, but stronger: If only I had listened!"
+    ],
+    "examples": [
+      "I wish I spoke English fluently.",
+      "I wish I had taken that job.",
+      "I wish my neighbours would turn the music down.",
+      "If only I knew her phone number!"
+    ],
+    "uses": [
+      "Talking about dreams and things you'd like to change",
+      "Expressing regret about the past",
+      "Complaining politely about someone's habit",
+      "Sharing feelings with close friends"
+    ],
+    "questions": [
+      {
+        "prompt": "I wish I ___ more free time. I'm always busy.",
+        "options": ["had", "have", "will have"],
+        "answer": "had",
+        "why": "For now, wish + past simple."
+      },
+      {
+        "prompt": "I wish I ___ to the doctor earlier. Now it's serious.",
+        "options": ["had gone", "went", "would go"],
+        "answer": "had gone",
+        "why": "For the past, wish + had + past participle."
+      },
+      {
+        "prompt": "I wish you ___ stop using your phone at dinner.",
+        "options": ["would", "will", "had"],
+        "answer": "would",
+        "why": "To ask someone to change a habit, wish + would."
+      },
+      {
+        "prompt": "I wish I ___ taller.",
+        "options": ["were", "am", "will be"],
+        "answer": "were",
+        "why": "Were for every person after wish."
+      },
+      {
+        "prompt": "___ I had listened to my father!",
+        "options": ["If only", "Only if", "Even if"],
+        "answer": "If only",
+        "why": "If only is a strong wish or regret."
+      },
+      {
+        "prompt": "She wishes she ___ in Chennai. She misses her parents.",
+        "options": ["lived", "lives", "has lived"],
+        "answer": "lived",
+        "why": "A wish about now uses the past simple."
+      }
+    ]
+  },
+  {
+    "id": "future-perfect",
+    "title": "Will be doing and will have done",
+    "level": 3,
+    "summary": "Future continuous and future perfect",
+    "rules": [
+      "Will be + -ing is for something in progress at a time in the future: At 8 tomorrow, I'll be travelling to Madurai.",
+      "Will have + past participle is for something finished before a future time: By Friday, I'll have finished the report.",
+      "By, by then and by the time often go with will have done.",
+      "Will be doing also sounds polite when you ask about plans: Will you be coming to the meeting?",
+      "With by the time, use the present simple in the other part: By the time you arrive, we'll have eaten."
+    ],
+    "examples": [
+      "This time next week, I'll be sitting on a beach in Goa.",
+      "Don't call at nine. I'll be teaching a class.",
+      "By the end of this year, I'll have saved one lakh rupees.",
+      "By the time you get here, the film will have started."
+    ],
+    "uses": [
+      "Planning work: By Monday, we'll have finished testing.",
+      "Telling people when you are busy: I'll be driving at six, so call me later.",
+      "Talking about goals: By 2030, I'll have built my own house.",
+      "Asking about plans politely: Will you be using the car tomorrow?"
+    ],
+    "questions": [
+      {
+        "prompt": "At 10 a.m. tomorrow, I ___ in a meeting, so I can't answer.",
+        "options": ["will be sitting", "will have sat", "sit"],
+        "answer": "will be sitting",
+        "why": "In progress at a future time: will be + -ing."
+      },
+      {
+        "prompt": "By Friday, I ___ the report.",
+        "options": ["will have finished", "will be finishing", "finish"],
+        "answer": "will have finished",
+        "why": "Finished before a future time: will have + past participle."
+      },
+      {
+        "prompt": "By the time you ___, we will have left.",
+        "options": ["arrive", "will arrive", "will have arrived"],
+        "answer": "arrive",
+        "why": "After by the time, use the present simple."
+      },
+      {
+        "prompt": "___ you be using the car tomorrow? I need it.",
+        "options": ["Will", "Do", "Have"],
+        "answer": "Will",
+        "why": "Will you be + -ing is a polite question about plans."
+      },
+      {
+        "prompt": "This time next year, she ___ in London.",
+        "options": ["will be studying", "will have studied", "studies"],
+        "answer": "will be studying",
+        "why": "In progress at that future time."
+      },
+      {
+        "prompt": "By 2030, I ___ my own house.",
+        "options": ["will have built", "will be building", "build"],
+        "answer": "will have built",
+        "why": "Finished by a future date."
+      }
+    ]
   }
 ]

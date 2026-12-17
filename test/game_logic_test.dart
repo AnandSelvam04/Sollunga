@@ -35,9 +35,15 @@ void main() {
       }
     });
 
-    test('single words are spellable: lowercase letters only', () {
+    test('single words are spellable: letters only, lowercase but for names',
+        () {
+      // Days and months keep their capital letter, as in a sentence.
       for (final w in WordBank.words.where((w) => w.kind == WordKind.word)) {
-        expect(RegExp(r'^[a-z]+$').hasMatch(w.word), isTrue, reason: w.word);
+        expect(RegExp(r'^[A-Za-z][a-z]+$').hasMatch(w.word), isTrue,
+            reason: w.word);
+        if (w.word != w.word.toLowerCase()) {
+          expect(w.topic, Topic.basics, reason: w.word);
+        }
       }
     });
 
