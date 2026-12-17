@@ -131,12 +131,33 @@ void main() {
       for (final lesson in GrammarLessons.all) {
         expect(ids.add(lesson.id), isTrue, reason: lesson.id);
         expect(lesson.rules, isNotEmpty);
+        expect(lesson.uses.length, greaterThanOrEqualTo(3), reason: lesson.id);
         expect(lesson.questions.length, greaterThanOrEqualTo(5));
         for (final q in lesson.questions) {
           expect('___'.allMatches(q.prompt).length, 1, reason: q.prompt);
           expect(q.options, contains(q.answer), reason: q.prompt);
           expect(q.options.toSet().length, q.options.length, reason: q.prompt);
         }
+      }
+    });
+
+    test('the newer lessons teach where to use them', () {
+      const ids = [
+        'prepositions-place',
+        'pronouns',
+        'adverbs',
+        'some-any-too-enough',
+        'agreement',
+        'might-could-would',
+        'have-to',
+        'question-tags',
+        'second-conditional',
+      ];
+      for (final id in ids) {
+        final lesson = GrammarLessons.byId(id);
+        expect(lesson, isNotNull, reason: id);
+        expect(lesson!.uses.length, greaterThanOrEqualTo(3), reason: id);
+        expect(lesson.questions.length, 6, reason: id);
       }
     });
 

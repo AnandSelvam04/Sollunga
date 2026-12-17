@@ -704,6 +704,14 @@ void main() {
       expect(host.speaker.spoken.last, spoken);
     });
 
+    testWidgets('a lesson shows where to use it', (tester) async {
+      final lesson = GrammarLessons.byId('question-tags')!;
+      await _host(tester, GrammarLessonScreen(lesson: lesson));
+      expect(find.byKey(const Key('lesson-uses')), findsOneWidget);
+      await tester.ensureVisible(find.text(lesson.uses.first));
+      expect(find.text(lesson.uses.first), findsOneWidget);
+    });
+
     testWidgets('badges show what is earned and what is left', (tester) async {
       await _host(tester, const HomeScreen(),
           prefs: {'xp': 900, 'best_day_streak': 4});

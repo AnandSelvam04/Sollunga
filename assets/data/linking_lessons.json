@@ -15,6 +15,12 @@
       "He is rich, but he isn't happy.",
       "Do you want to walk or take the bus?"
     ],
+    "uses": [
+      "Adding: I bought rice and dal.",
+      "Showing the opposite: The hotel was nice, but it was expensive.",
+      "Giving a result: It was raining, so we took an auto.",
+      "Giving a choice: Tea or coffee?"
+    ],
     "questions": [
       {
         "prompt": "I was hungry, ___ I made some upma.",
@@ -69,6 +75,12 @@
       "I'm late because the bus didn't come.",
       "Since it's Sunday, the bank is closed.",
       "The match was cancelled because of the rain."
+    ],
+    "uses": [
+      "Explaining why you are late: I'm late because the bus didn't come.",
+      "Giving a reason at work: Since you're here, let's start the meeting.",
+      "Writing a polite email: As I am on leave tomorrow, please call Priya.",
+      "Answering why: Why are you happy? Because I got a raise."
     ],
     "questions": [
       {
@@ -129,6 +141,12 @@
       "I enjoyed the film, though it was long.",
       "Even though he lives near, he is always late."
     ],
+    "uses": [
+      "Two things that don't match: Although it was raining, we went out.",
+      "Talking about effort: Even though I was tired, I finished the work.",
+      "Adding a small change of mind at the end: The food was good. It was a bit spicy, though.",
+      "Being fair in a review: Although the room was small, it was clean."
+    ],
     "questions": [
       {
         "prompt": "___ it was hot, he wore a jacket.",
@@ -186,6 +204,12 @@
       "Despite the traffic, we arrived on time.",
       "In spite of feeling sick, she came to work.",
       "I wanted to go. However, I had no time."
+    ],
+    "uses": [
+      "With a noun or -ing: Despite the traffic, we reached on time.",
+      "Writing emails and reports: The sales went up. However, the costs also went up.",
+      "Talking about health: In spite of his fever, he went to work.",
+      "Starting a new sentence that shows contrast: However, there is one problem."
     ],
     "questions": [
       {
@@ -246,6 +270,12 @@
       "She fell asleep while she was reading.",
       "I'll wait until you finish."
     ],
+    "uses": [
+      "Instructions: Call me when you reach.",
+      "Two actions at the same time: I listen to music while I cook.",
+      "Order of events: Wash your hands before you eat. Rest after you eat.",
+      "Waiting: Wait here until I come back."
+    ],
     "questions": [
       {
         "prompt": "I'll call you when I ___ home.",
@@ -300,6 +330,12 @@
       "I came here to meet you.",
       "Speak slowly so that everyone can understand.",
       "We left early in order to avoid traffic."
+    ],
+    "uses": [
+      "Saying why you went somewhere: I went to the bank to open an account.",
+      "Explaining a plan: I'm saving money so that I can buy a car.",
+      "Formal emails: In order to apply, please fill in the form.",
+      "Advice: Leave early so that you don't miss the train."
     ],
     "questions": [
       {
@@ -360,6 +396,12 @@
       "I won't go unless you come with me.",
       "Keep some cash in case the shop doesn't take cards."
     ],
+    "uses": [
+      "Conditions: If you're free, come for dinner.",
+      "Warnings: Unless you hurry, we'll be late.",
+      "Being ready: Take an umbrella in case it rains.",
+      "Giving a reason to act: Wear a helmet, otherwise you'll get a fine."
+    ],
     "questions": [
       {
         "prompt": "___ you study, you won't pass.",
@@ -419,6 +461,12 @@
       "I'm hungry too.",
       "The flat is cheap. Besides, it's close to my office."
     ],
+    "uses": [
+      "Adding in speech: I like dosa. I like idli too.",
+      "Adding a strong point in writing: The flat is cheap. Moreover, it's close to the metro.",
+      "Telling extra skills: I speak Tamil and also Hindi.",
+      "Giving one more reason: Besides being cheap, the shop has good service."
+    ],
     "questions": [
       {
         "prompt": "I ___ want to come.",
@@ -473,6 +521,12 @@
       "Both the food and the service were great.",
       "We can go either today or tomorrow.",
       "He neither smokes nor drinks."
+    ],
+    "uses": [
+      "Saying both things are true: Both my sons work in Chennai.",
+      "Giving two choices: You can pay either by card or in cash.",
+      "Saying neither is true: Neither the bus nor the train was on time.",
+      "Praising strongly: She is not only clever but also kind."
     ],
     "questions": [
       {
@@ -529,6 +583,12 @@
       "This is the book that I told you about.",
       "The town where I grew up is very small."
     ],
+    "uses": [
+      "Describing a person: My friend who lives in Dubai is coming next week.",
+      "Describing a thing: This is the phone that I bought last month.",
+      "Describing a place: This is the school where I studied.",
+      "Saying whose: I have a neighbour whose son is a doctor."
+    ],
     "questions": [
       {
         "prompt": "The woman ___ lives next door is a nurse.",
@@ -583,6 +643,12 @@
       "He works as a teacher.",
       "It looks like rain.",
       "I play sports such as cricket and football."
+    ],
+    "uses": [
+      "Giving examples: I like fruits such as mango and banana.",
+      "Saying someone's job or role: He works as a driver.",
+      "Comparing: She sings like a professional.",
+      "Explaining in writing: Some states, for example Kerala, get a lot of rain."
     ],
     "questions": [
       {
@@ -639,6 +705,12 @@
       "After that, I took the bus to work.",
       "Finally, I reached the office at ten."
     ],
+    "uses": [
+      "Telling what happened: First we went to the temple. Then we had lunch.",
+      "Giving directions: First turn left, then go straight, and finally turn right.",
+      "Explaining a recipe: First heat the oil. After that, add the onions.",
+      "Talking about a process at work: First, fill in the form. Finally, sign it."
+    ],
     "questions": [
       {
         "prompt": "___, wash the rice. Then put it in the cooker.",
@@ -693,6 +765,12 @@
       "Actually, I've already eaten.",
       "By the way, happy birthday!",
       "Anyway, let's talk tomorrow."
+    ],
+    "uses": [
+      "Correcting someone politely: Actually, the meeting is at four, not three.",
+      "Changing the topic: By the way, did you get my message?",
+      "Going back to the main point: Anyway, let's get started.",
+      "Explaining what you mean: He's busy. I mean, he's always busy."
     ],
     "questions": [
       {

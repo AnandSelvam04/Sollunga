@@ -44,6 +44,7 @@ class GrammarLesson {
     required this.rules,
     required this.examples,
     required this.questions,
+    this.uses = const [],
   });
 
   /// Stable key used to save the best score.
@@ -62,6 +63,10 @@ class GrammarLesson {
   /// Example sentences that follow the rule.
   final List<String> examples;
 
+  /// Everyday situations where the rule is used, each with an example.
+  /// Shown under "Where to use it"; empty for lessons without them.
+  final List<String> uses;
+
   final List<GrammarQuestion> questions;
 
   factory GrammarLesson.fromJson(Map<String, dynamic> json) => GrammarLesson(
@@ -71,6 +76,7 @@ class GrammarLesson {
         summary: json['summary'] as String,
         rules: _strings(json['rules']),
         examples: _strings(json['examples']),
+        uses: json['uses'] == null ? const [] : _strings(json['uses']),
         questions: [
           for (final q in json['questions'] as List)
             GrammarQuestion.fromJson(q as Map<String, dynamic>)
@@ -84,6 +90,7 @@ class GrammarLesson {
         'summary': summary,
         'rules': rules,
         'examples': examples,
+        if (uses.isNotEmpty) 'uses': uses,
         'questions': [for (final q in questions) q.toJson()],
       };
 
