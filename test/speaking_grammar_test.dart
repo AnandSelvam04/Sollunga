@@ -140,6 +140,26 @@ void main() {
       }
     });
 
+    test('the newer lessons teach where to use them', () {
+      const ids = [
+        'prepositions-place',
+        'pronouns',
+        'adverbs',
+        'some-any-too-enough',
+        'agreement',
+        'might-could-would',
+        'have-to',
+        'question-tags',
+        'second-conditional',
+      ];
+      for (final id in ids) {
+        final lesson = GrammarLessons.byId(id);
+        expect(lesson, isNotNull, reason: id);
+        expect(lesson!.uses.length, greaterThanOrEqualTo(3), reason: id);
+        expect(lesson.questions.length, 6, reason: id);
+      }
+    });
+
     test('lessons go from beginner to advanced', () {
       final levels = GrammarLessons.all.map((l) => l.level).toList();
       expect(levels, List.of(levels)..sort());

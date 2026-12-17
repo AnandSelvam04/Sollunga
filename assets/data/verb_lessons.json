@@ -128,6 +128,14 @@
         "I had a headache yesterday.",
         "We have finished the work."
       ],
+      "uses": [
+        "Owning or having something: I have a bike. She has two children.",
+        "Meals and drinks: Let's have lunch. I had tea at four.",
+        "Illness: I have a cold. He had a fever yesterday.",
+        "Activities and events: We had a meeting. Have a good trip! I'll have a bath.",
+        "Finished actions, with the third form: I have paid the bill. They had left before we came.",
+        "Things you need to do: I have to go now. (See the have to lesson.)"
+      ],
       "questions": [
         {
           "prompt": "My sister ___ long hair.",
@@ -718,6 +726,189 @@
           "options": ["to close", "closing", "close"],
           "answer": "closing",
           "why": "Mind is followed by -ing."
+        }
+      ]
+    },
+    {
+      "id": "verb-used-to",
+      "title": "Used to: things you did before",
+      "level": 2,
+      "summary": "Past habits that have stopped",
+      "rules": [
+        "Use used to + verb for a habit or a state in the past that is not true now: I used to play cricket every evening.",
+        "For questions and negatives, use did and use to, without d: Did you use to live here? I didn't use to like coffee.",
+        "For a habit now, do not say I use to. Say I usually or just the present simple: I usually walk to work.",
+        "Be used to + ing is different. It means something is normal for you: I'm used to waking up early."
+      ],
+      "examples": [
+        "I used to live in Madurai.",
+        "She didn't use to drink tea, but now she loves it.",
+        "Did you use to walk to school?"
+      ],
+      "uses": [
+        "Talking about your childhood: I used to climb the mango tree in our garden.",
+        "Saying how a place has changed: There used to be a cinema here.",
+        "Telling someone about an old habit: I used to smoke, but I stopped five years ago.",
+        "Comparing then and now in an interview: I used to work in sales; now I manage a team."
+      ],
+      "questions": [
+        {
+          "prompt": "When I was a child, I ___ play in the rain.",
+          "options": ["use to", "used to", "was used to"],
+          "answer": "used to",
+          "why": "A past habit: used to + verb."
+        },
+        {
+          "prompt": "Did you ___ live near the temple?",
+          "options": ["used to", "use to", "using to"],
+          "answer": "use to",
+          "why": "After did, write use to, without d."
+        },
+        {
+          "prompt": "I ___ eat meat, but now I'm vegetarian.",
+          "options": ["used to", "use to", "am used to"],
+          "answer": "used to",
+          "why": "It was true before and is not true now."
+        },
+        {
+          "prompt": "Now I ___ go to the gym on Mondays.",
+          "options": ["use to", "usually", "used to"],
+          "answer": "usually",
+          "why": "For a habit now, say usually, not use to."
+        },
+        {
+          "prompt": "He didn't ___ like spicy food.",
+          "options": ["used to", "use to", "uses to"],
+          "answer": "use to",
+          "why": "After didn't, write use to."
+        },
+        {
+          "prompt": "I'm used to ___ in a hot place.",
+          "options": ["live", "living", "lived"],
+          "answer": "living",
+          "why": "Be used to is followed by the -ing form."
+        }
+      ]
+    },
+    {
+      "id": "verb-passive",
+      "title": "It was built: the passive",
+      "level": 2,
+      "summary": "When the action matters more than who did it",
+      "rules": [
+        "Use the passive when the action or the thing matters more than the person who does it: The bridge was built in 1990.",
+        "Make it with a form of be + the third form of the verb: is made, are sold, was built, were given, has been sent.",
+        "To say who did it, add by: The book was written by Kalki.",
+        "Keep the tense of be: present is or are, past was or were, will be for the future."
+      ],
+      "examples": [
+        "Tea is grown in the Nilgiris.",
+        "My phone was stolen yesterday.",
+        "The results will be announced next week."
+      ],
+      "uses": [
+        "News and notices: The train has been cancelled. The office will be closed on Monday.",
+        "Talking about where things come from: This saree was made in Kanchipuram.",
+        "When you don't know who did it: My bike was stolen last night.",
+        "Instructions and processes at work: The form must be signed by your manager."
+      ],
+      "questions": [
+        {
+          "prompt": "This temple ___ about 800 years ago.",
+          "options": ["built", "was built", "is build"],
+          "answer": "was built",
+          "why": "Past passive: was + built."
+        },
+        {
+          "prompt": "Rice ___ in many parts of Tamil Nadu.",
+          "options": ["grows", "is grown", "is grow"],
+          "answer": "is grown",
+          "why": "Present passive: is + grown."
+        },
+        {
+          "prompt": "The letters ___ every morning.",
+          "options": ["are delivered", "is delivered", "are deliver"],
+          "answer": "are delivered",
+          "why": "Letters is plural, so are, then the third form."
+        },
+        {
+          "prompt": "The parcel has ___ to your address.",
+          "options": ["send", "been sent", "sent been"],
+          "answer": "been sent",
+          "why": "Present perfect passive: has been + sent."
+        },
+        {
+          "prompt": "Ponniyin Selvan was written ___ Kalki.",
+          "options": ["from", "with", "by"],
+          "answer": "by",
+          "why": "Use by to say who did it."
+        },
+        {
+          "prompt": "The new road ___ next year.",
+          "options": ["will open", "will be opened", "is opened"],
+          "answer": "will be opened",
+          "why": "Future passive: will be + the third form."
+        }
+      ]
+    },
+    {
+      "id": "verb-reported-speech",
+      "title": "He said that: reported speech",
+      "level": 3,
+      "summary": "Telling someone what another person said",
+      "rules": [
+        "To tell someone what a person said, use said that or told me that: He said that he was busy.",
+        "Say has no person after it; tell needs one: She said that... She told me that...",
+        "Usually move the verb one step back: is becomes was, am going becomes was going, will becomes would, can becomes could.",
+        "For questions, use asked and normal word order, with no do or did: He asked where I lived. She asked if I was free."
+      ],
+      "examples": [
+        "Ravi said that he was tired.",
+        "My manager told me that the meeting was cancelled.",
+        "She asked if I could help her."
+      ],
+      "uses": [
+        "Passing on a message: The doctor said that you should rest for two days.",
+        "Telling your family what happened: My boss told me that I got the promotion.",
+        "At work, after a call: The client asked if we could deliver by Friday.",
+        "Explaining a mix-up: She said she was coming, so I waited."
+      ],
+      "questions": [
+        {
+          "prompt": "\"I am busy,\" he said. He said that he ___ busy.",
+          "options": ["is being", "was", "were"],
+          "answer": "was",
+          "why": "Is moves back to was."
+        },
+        {
+          "prompt": "She ___ me that she would come.",
+          "options": ["said", "told", "spoke"],
+          "answer": "told",
+          "why": "Tell needs a person: told me."
+        },
+        {
+          "prompt": "He ___ that the shop was closed.",
+          "options": ["told", "said", "told to"],
+          "answer": "said",
+          "why": "Said has no person straight after it."
+        },
+        {
+          "prompt": "\"I will call you,\" she said. She said she ___ call me.",
+          "options": ["will", "would", "can"],
+          "answer": "would",
+          "why": "Will moves back to would."
+        },
+        {
+          "prompt": "He asked where I ___.",
+          "options": ["did live", "lived", "do live"],
+          "answer": "lived",
+          "why": "In a reported question, use normal order with no did."
+        },
+        {
+          "prompt": "She asked ___ I was free on Sunday.",
+          "options": ["that", "if", "what"],
+          "answer": "if",
+          "why": "For a yes or no question, use asked if."
         }
       ]
     }

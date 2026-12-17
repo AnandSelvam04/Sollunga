@@ -223,6 +223,31 @@ class _GrammarLessonScreenState extends State<GrammarLessonScreen> {
             ),
           ),
         TamilHint(Tamil.lesson(lesson.id), fontSize: 14.5),
+        if (lesson.uses.isNotEmpty) ...[
+          const SizedBox(height: 12),
+          Text('WHERE TO USE IT',
+              key: const Key('lesson-uses'),
+              style: TextStyle(
+                  color: AppTheme.muted(context),
+                  fontWeight: FontWeight.w700,
+                  letterSpacing: 0.8,
+                  fontSize: 12)),
+          const SizedBox(height: 6),
+          for (final use in lesson.uses)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 8),
+              child: Row(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Icon(Icons.place_outlined,
+                      size: 18, color: _grammarColors.first),
+                  const SizedBox(width: 10),
+                  Expanded(
+                      child: Text(use, style: const TextStyle(fontSize: 15))),
+                ],
+              ),
+            ),
+        ],
         const SizedBox(height: 12),
         Text('EXAMPLES',
             style: TextStyle(

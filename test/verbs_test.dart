@@ -13,11 +13,32 @@ import 'package:sollunga/screens/verbs_screen.dart';
 void main() {
   test('verb lessons cover helping verbs, tenses and mixed-up verbs', () {
     expect(VerbLessons.helpers.length, greaterThanOrEqualTo(6));
-    expect(VerbLessons.tenses.length, greaterThanOrEqualTo(7));
+    expect(VerbLessons.tenses.length, greaterThanOrEqualTo(10));
     expect(VerbLessons.pairs.length, greaterThanOrEqualTo(10));
     final titles = VerbLessons.all.map((l) => l.title.toLowerCase()).join(' ');
-    for (final word in ['was', 'had', 'has been', 'make or do']) {
+    for (final word in [
+      'was',
+      'had',
+      'has been',
+      'make or do',
+      'used to',
+      'passive',
+      'reported speech',
+    ]) {
       expect(titles, contains(word));
+    }
+  });
+
+  test('the have, has, had lesson says where to use have', () {
+    final have = VerbLessons.all.firstWhere((l) => l.id == 'verb-have-has-had');
+    expect(have.uses.join(' '), allOf(contains('lunch'), contains('fever')));
+    for (final id in [
+      'verb-used-to',
+      'verb-passive',
+      'verb-reported-speech',
+    ]) {
+      final l = VerbLessons.all.firstWhere((l) => l.id == id);
+      expect(l.uses.length, greaterThanOrEqualTo(3), reason: id);
     }
   });
 

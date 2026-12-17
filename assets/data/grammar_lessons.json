@@ -270,6 +270,67 @@
     ]
   },
   {
+    "id": "prepositions-place",
+    "title": "In, on and at for places",
+    "level": 1,
+    "summary": "Saying where something is and where you go",
+    "rules": [
+      "Use in for inside a space: in the room, in the bag, in Chennai, in the car.",
+      "Use on for a surface or a line: on the table, on the wall, on the road, on the bus or train.",
+      "Use at for a point or a place where something happens: at the door, at the bus stop, at home, at work, at school.",
+      "For movement use to: go to the office. Into means moving inside: She walked into the room. Say go home and reach home, with no to."
+    ],
+    "examples": [
+      "The keys are in my bag.",
+      "Your phone is on the table.",
+      "I'll wait for you at the bus stop."
+    ],
+    "uses": [
+      "Telling someone where to meet: I'm at the bus stop near the temple.",
+      "Finding things at home: Your glasses are on the table, and the keys are in the drawer.",
+      "Giving your address: I live in Anna Nagar, on 2nd Avenue.",
+      "Saying where you are going: I'm going to the market. Come into the house."
+    ],
+    "questions": [
+      {
+        "prompt": "My brother lives ___ Coimbatore.",
+        "options": ["at", "in", "on"],
+        "answer": "in",
+        "why": "Use in for a city."
+      },
+      {
+        "prompt": "The calendar is ___ the wall.",
+        "options": ["in", "at", "on"],
+        "answer": "on",
+        "why": "A surface, so on."
+      },
+      {
+        "prompt": "I'm ___ the station. Where are you?",
+        "options": ["at", "on", "into"],
+        "answer": "at",
+        "why": "A point where you are waiting, so at."
+      },
+      {
+        "prompt": "I go ___ the office by bike.",
+        "options": ["at", "to", "in"],
+        "answer": "to",
+        "why": "Moving towards a place, so to."
+      },
+      {
+        "prompt": "She is sitting ___ the bus.",
+        "options": ["on", "in", "at"],
+        "answer": "on",
+        "why": "We say on the bus and on the train."
+      },
+      {
+        "prompt": "He came ___ the kitchen and took a glass.",
+        "options": ["into", "at", "on"],
+        "answer": "into",
+        "why": "Moving inside a room, so into."
+      }
+    ]
+  },
+  {
     "id": "questions",
     "title": "Asking questions",
     "level": 1,
@@ -324,6 +385,128 @@
     ]
   },
   {
+    "id": "pronouns",
+    "title": "He, him, his and himself",
+    "level": 1,
+    "summary": "The right word for a person",
+    "rules": [
+      "Before the verb, use I, you, he, she, we, they: He called me.",
+      "After the verb or after words like to, with and for, use me, you, him, her, us, them: I called him. Come with us.",
+      "To say whose, use my, your, his, her, our, their before a noun, and mine, yours, his, hers, ours, theirs alone: This is my bag. This bag is mine.",
+      "When you do something to yourself, use myself, yourself, himself, herself, ourselves, themselves: I cut myself."
+    ],
+    "examples": [
+      "She gave him her phone number.",
+      "This pen is mine, not yours.",
+      "They made the cake themselves."
+    ],
+    "uses": [
+      "Introducing people: This is my friend Priya. She works with me.",
+      "Asking whose something is: Is this bag yours or hers?",
+      "Asking for help: Can you help me? Please call him back.",
+      "Saying you did it alone: I fixed the fan myself."
+    ],
+    "questions": [
+      {
+        "prompt": "___ is my best friend.",
+        "options": ["Him", "He", "His"],
+        "answer": "He",
+        "why": "Before the verb, use he."
+      },
+      {
+        "prompt": "Can you help ___?",
+        "options": ["I", "my", "me"],
+        "answer": "me",
+        "why": "After the verb, use me."
+      },
+      {
+        "prompt": "Is this book ___?",
+        "options": ["your", "yours", "you"],
+        "answer": "yours",
+        "why": "Alone at the end, use yours."
+      },
+      {
+        "prompt": "My sister lost ___ purse.",
+        "options": ["she", "her", "hers"],
+        "answer": "her",
+        "why": "Before a noun, use her."
+      },
+      {
+        "prompt": "He taught ___ to cook.",
+        "options": ["him", "his", "himself"],
+        "answer": "himself",
+        "why": "He taught himself: the same person."
+      },
+      {
+        "prompt": "Please give this to ___.",
+        "options": ["they", "them", "their"],
+        "answer": "them",
+        "why": "After to, use them."
+      }
+    ]
+  },
+  {
+    "id": "adverbs",
+    "title": "Quick or quickly? Good or well?",
+    "level": 1,
+    "summary": "Describing a thing or an action",
+    "rules": [
+      "An adjective describes a person or thing: a quick lunch, a careful driver.",
+      "An adverb describes how someone does something. Most add -ly: She drives carefully. He ate quickly.",
+      "Good is an adjective; well is the adverb: He is a good singer. He sings well.",
+      "Some adverbs have no -ly: fast, hard, late, early. Hardly and lately mean something different."
+    ],
+    "examples": [
+      "She speaks English fluently.",
+      "You did the work very well.",
+      "He works hard and drives fast."
+    ],
+    "uses": [
+      "Giving instructions: Please speak slowly. Drive carefully.",
+      "Praising someone: You did that very well. She sings beautifully.",
+      "Describing your work: I work hard, and I learn quickly.",
+      "Talking about time: The train came late, so I got home late."
+    ],
+    "questions": [
+      {
+        "prompt": "Please drive ___. The road is wet.",
+        "options": ["careful", "carefully", "care"],
+        "answer": "carefully",
+        "why": "How to drive, so the adverb."
+      },
+      {
+        "prompt": "She speaks Hindi very ___.",
+        "options": ["good", "well", "best"],
+        "answer": "well",
+        "why": "How she speaks, so well."
+      },
+      {
+        "prompt": "That was a ___ answer.",
+        "options": ["quickly", "quick", "quicker than"],
+        "answer": "quick",
+        "why": "It describes the answer, so the adjective."
+      },
+      {
+        "prompt": "He works very ___.",
+        "options": ["hard", "hardly", "hardy"],
+        "answer": "hard",
+        "why": "Hard is already an adverb; hardly means almost not."
+      },
+      {
+        "prompt": "The bus came ___ today.",
+        "options": ["lately", "late", "latest"],
+        "answer": "late",
+        "why": "Late is the adverb; lately means recently."
+      },
+      {
+        "prompt": "Your English is ___.",
+        "options": ["well", "good", "nicely"],
+        "answer": "good",
+        "why": "After is, describe the thing: good."
+      }
+    ]
+  },
+  {
     "id": "countable",
     "title": "Much, many and a lot of",
     "level": 2,
@@ -374,6 +557,128 @@
         "options": ["a little", "a few", "much"],
         "answer": "a few",
         "why": "Eggs can be counted, so use a few."
+      }
+    ]
+  },
+  {
+    "id": "some-any-too-enough",
+    "title": "Some, any, too and enough",
+    "level": 2,
+    "summary": "Talking about amounts",
+    "rules": [
+      "Use some in positive sentences and in offers: I have some money. Would you like some tea?",
+      "Use any in questions and negatives: Do you have any questions? I don't have any change.",
+      "Too means more than you want, and goes before an adjective: This tea is too hot.",
+      "Enough means as much as you need. It goes after an adjective and before a noun: He isn't old enough. We have enough time."
+    ],
+    "examples": [
+      "There are some biscuits in the tin.",
+      "Is there any milk left?",
+      "The room is too small for ten people."
+    ],
+    "uses": [
+      "Shopping: I need some tomatoes. Do you have any curd?",
+      "Offering food: Would you like some more rice?",
+      "Complaining nicely: This shirt is too big. The tea isn't hot enough.",
+      "Planning: Do we have enough chairs for everyone?"
+    ],
+    "questions": [
+      {
+        "prompt": "I bought ___ vegetables at the market.",
+        "options": ["any", "some", "too"],
+        "answer": "some",
+        "why": "A positive sentence, so some."
+      },
+      {
+        "prompt": "Do you have ___ brothers?",
+        "options": ["some", "any", "enough"],
+        "answer": "any",
+        "why": "A question, so any."
+      },
+      {
+        "prompt": "I can't drink this coffee. It's ___ sweet.",
+        "options": ["too", "enough", "very much"],
+        "answer": "too",
+        "why": "More than you want, so too."
+      },
+      {
+        "prompt": "Is your son old ___ to drive?",
+        "options": ["too", "enough", "some"],
+        "answer": "enough",
+        "why": "Enough goes after the adjective."
+      },
+      {
+        "prompt": "We don't have ___ time to finish today.",
+        "options": ["enough", "too", "some"],
+        "answer": "enough",
+        "why": "As much as we need: enough time."
+      },
+      {
+        "prompt": "There isn't ___ sugar in the jar.",
+        "options": ["some", "any", "too"],
+        "answer": "any",
+        "why": "A negative, so any."
+      }
+    ]
+  },
+  {
+    "id": "agreement",
+    "title": "One of my friends is: is or are?",
+    "level": 2,
+    "summary": "Matching the verb to the subject",
+    "rules": [
+      "One of + a plural noun takes a singular verb: One of my friends is a doctor.",
+      "Everyone, everybody, someone, nobody and each take a singular verb: Everyone has a phone.",
+      "Uncountable nouns take a singular verb: The news is good. My luggage is heavy.",
+      "Two things joined by and take a plural verb: Ravi and Meena are here."
+    ],
+    "examples": [
+      "One of my cousins lives in Dubai.",
+      "Everybody in my family likes biryani.",
+      "Each student has a locker."
+    ],
+    "uses": [
+      "Talking about family and friends: One of my brothers works abroad.",
+      "Speaking to a group: Everyone has to sign the register.",
+      "Sharing news: The news is good. The information is on the notice board.",
+      "Describing a team: My manager and I are working on it."
+    ],
+    "questions": [
+      {
+        "prompt": "One of my teachers ___ from Kerala.",
+        "options": ["are", "is", "were"],
+        "answer": "is",
+        "why": "One of takes a singular verb."
+      },
+      {
+        "prompt": "Everyone ___ ready.",
+        "options": ["are", "is", "were"],
+        "answer": "is",
+        "why": "Everyone takes a singular verb."
+      },
+      {
+        "prompt": "The news ___ very surprising.",
+        "options": ["was", "were", "are"],
+        "answer": "was",
+        "why": "News is uncountable, so singular."
+      },
+      {
+        "prompt": "My father and my uncle ___ engineers.",
+        "options": ["is", "are", "was"],
+        "answer": "are",
+        "why": "Two people joined by and: plural."
+      },
+      {
+        "prompt": "Each of the rooms ___ a fan.",
+        "options": ["have", "has", "having"],
+        "answer": "has",
+        "why": "Each takes a singular verb."
+      },
+      {
+        "prompt": "Nobody ___ the answer.",
+        "options": ["know", "knows", "are knowing"],
+        "answer": "knows",
+        "why": "Nobody takes a singular verb: knows."
       }
     ]
   },
@@ -540,6 +845,189 @@
     ]
   },
   {
+    "id": "might-could-would",
+    "title": "Could, would, may and might",
+    "level": 2,
+    "summary": "Polite requests and saying something is possible",
+    "rules": [
+      "For polite requests, use could or would: Could you open the window? Would you like some tea?",
+      "Use may or might when something is possible but not sure: It might rain. I may be late.",
+      "Use could for ability in the past: I could swim when I was six.",
+      "After all of these, use the base verb, with no to and no -s: She might come. Not: She might comes."
+    ],
+    "examples": [
+      "Could you tell me the time, please?",
+      "I might go to Ooty next week.",
+      "Would you like to join us for dinner?"
+    ],
+    "uses": [
+      "Asking politely at a shop or office: Could you show me a smaller size?",
+      "Offering something to a guest: Would you like some coffee?",
+      "Talking about plans that aren't fixed: I might visit my uncle this weekend.",
+      "Asking for permission formally: May I come in?"
+    ],
+    "questions": [
+      {
+        "prompt": "___ you pass the salt, please?",
+        "options": ["Could", "Should", "Must"],
+        "answer": "Could",
+        "why": "A polite request, so could."
+      },
+      {
+        "prompt": "Take an umbrella. It ___ rain later.",
+        "options": ["must", "might", "would"],
+        "answer": "might",
+        "why": "Possible but not sure, so might."
+      },
+      {
+        "prompt": "___ you like some coffee?",
+        "options": ["Would", "Will", "Do"],
+        "answer": "Would",
+        "why": "Would you like is a polite offer."
+      },
+      {
+        "prompt": "When I was young, I ___ run very fast.",
+        "options": ["can", "could", "might"],
+        "answer": "could",
+        "why": "Ability in the past, so could."
+      },
+      {
+        "prompt": "He may ___ late today.",
+        "options": ["be", "is", "to be"],
+        "answer": "be",
+        "why": "After may, use the base verb: be."
+      },
+      {
+        "prompt": "I'm not sure, but she ___ be at home.",
+        "options": ["might", "should", "would"],
+        "answer": "might",
+        "why": "You are not sure, so might."
+      }
+    ]
+  },
+  {
+    "id": "have-to",
+    "title": "Have to, had to, don't have to",
+    "level": 2,
+    "summary": "Things you need to do",
+    "rules": [
+      "Use have to or has to for something you need to do because of a rule or a situation: I have to wake up at 5 tomorrow.",
+      "For the past, use had to: I had to wait an hour.",
+      "Don't have to means it is not needed, but you can if you want: You don't have to come.",
+      "Mustn't is different. It means do not do it: You mustn't park here."
+    ],
+    "examples": [
+      "She has to finish the report today.",
+      "We had to take an auto because the bus didn't come.",
+      "You don't have to bring anything."
+    ],
+    "uses": [
+      "Explaining rules: We have to wear an ID card at the office.",
+      "Saying no politely: Sorry, I have to pick up my son at five.",
+      "Telling what happened: I had to take leave because my mother was ill.",
+      "Telling a guest it isn't needed: You don't have to take off your shoes."
+    ],
+    "questions": [
+      {
+        "prompt": "My son ___ wear a uniform to school.",
+        "options": ["have to", "has to", "had"],
+        "answer": "has to",
+        "why": "With he or she, use has to."
+      },
+      {
+        "prompt": "Yesterday I ___ stay late at work.",
+        "options": ["have to", "had to", "must"],
+        "answer": "had to",
+        "why": "For the past, use had to."
+      },
+      {
+        "prompt": "Tomorrow is a holiday, so I ___ go to the office.",
+        "options": ["mustn't", "don't have to", "haven't"],
+        "answer": "don't have to",
+        "why": "It is not needed, so don't have to."
+      },
+      {
+        "prompt": "You ___ smoke in the hospital.",
+        "options": ["mustn't", "don't have to", "haven't to"],
+        "answer": "mustn't",
+        "why": "It is not allowed, so mustn't."
+      },
+      {
+        "prompt": "___ you have to work on Saturdays?",
+        "options": ["Have", "Do", "Are"],
+        "answer": "Do",
+        "why": "Questions with have to use do or does."
+      },
+      {
+        "prompt": "She ___ leave early because her mother was ill.",
+        "options": ["had to", "has to", "have"],
+        "answer": "had to",
+        "why": "A past reason, so had to."
+      }
+    ]
+  },
+  {
+    "id": "question-tags",
+    "title": "Question tags: aren't you? didn't he?",
+    "level": 2,
+    "summary": "Checking something at the end of a sentence",
+    "rules": [
+      "A question tag checks something at the end of a sentence: You're coming, aren't you?",
+      "Use the same helping verb as the sentence: is with isn't, can with can't, did with didn't. If there is none, use do, does or did.",
+      "A positive sentence takes a negative tag, and a negative sentence takes a positive tag: She can't swim, can she?",
+      "Avoid using isn't it for every sentence. Say You know him, don't you? not You know him, isn't it? For I am, the tag is aren't I."
+    ],
+    "examples": [
+      "It's hot today, isn't it?",
+      "You didn't call me, did you?",
+      "He works in a bank, doesn't he?"
+    ],
+    "uses": [
+      "Starting small talk: Nice weather today, isn't it?",
+      "Checking a plan: The meeting is at three, isn't it?",
+      "Checking what someone said: You're coming tomorrow, aren't you?",
+      "Being polite when you are not sure: You haven't seen my phone, have you?"
+    ],
+    "questions": [
+      {
+        "prompt": "You're from Salem, ___?",
+        "options": ["isn't it", "aren't you", "don't you"],
+        "answer": "aren't you",
+        "why": "You are, so the tag is aren't you."
+      },
+      {
+        "prompt": "She can drive, ___?",
+        "options": ["can't she", "isn't it", "doesn't she"],
+        "answer": "can't she",
+        "why": "Can in the sentence, so can't she."
+      },
+      {
+        "prompt": "They went home, ___?",
+        "options": ["didn't they", "isn't it", "weren't they"],
+        "answer": "didn't they",
+        "why": "Past with no helping verb, so didn't."
+      },
+      {
+        "prompt": "You don't eat meat, ___?",
+        "options": ["don't you", "do you", "isn't it"],
+        "answer": "do you",
+        "why": "A negative sentence takes a positive tag."
+      },
+      {
+        "prompt": "He likes cricket, ___?",
+        "options": ["isn't it", "doesn't he", "don't he"],
+        "answer": "doesn't he",
+        "why": "He likes takes doesn't he."
+      },
+      {
+        "prompt": "I'm late, ___?",
+        "options": ["am not I", "aren't I", "isn't it"],
+        "answer": "aren't I",
+        "why": "The tag for I am is aren't I."
+      }
+    ]
+  },
+  {
     "id": "present-perfect",
     "title": "Present perfect",
     "level": 3,
@@ -644,6 +1132,67 @@
         "options": ["press", "will press", "pressed"],
         "answer": "press",
         "why": "A fact: present simple."
+      }
+    ]
+  },
+  {
+    "id": "second-conditional",
+    "title": "If I were, if I had: imagined situations",
+    "level": 3,
+    "summary": "Talking about things that are not real",
+    "rules": [
+      "For something imagined or unlikely, use if + past simple, then would + verb: If I had a car, I would drive to Kodaikanal.",
+      "It talks about now or the future, not the past, even though the verb looks past.",
+      "Use were for every person, especially in If I were you, which gives advice: If I were you, I'd take the job.",
+      "Do not put would in the if part. Not: If I would have money."
+    ],
+    "examples": [
+      "If I won the lottery, I would buy a house for my parents.",
+      "If I were you, I would talk to the doctor.",
+      "What would you do if you lost your phone?"
+    ],
+    "uses": [
+      "Giving advice: If I were you, I would talk to the manager.",
+      "Dreaming or wishing: If I had more money, I would buy a bigger house.",
+      "Saying no politely: I would come if I weren't so busy.",
+      "Asking fun questions: What would you do if you were the Chief Minister?"
+    ],
+    "questions": [
+      {
+        "prompt": "If I ___ more time, I would learn the veena.",
+        "options": ["have", "had", "would have"],
+        "answer": "had",
+        "why": "Imagined now: if + past simple."
+      },
+      {
+        "prompt": "If I were rich, I ___ travel the world.",
+        "options": ["will", "would", "am"],
+        "answer": "would",
+        "why": "The other part uses would."
+      },
+      {
+        "prompt": "If I ___ you, I would call her today.",
+        "options": ["am", "was being", "were"],
+        "answer": "were",
+        "why": "Use If I were you to give advice."
+      },
+      {
+        "prompt": "What would you do if you ___ a snake?",
+        "options": ["saw", "see", "would see"],
+        "answer": "saw",
+        "why": "Imagined: if + past simple."
+      },
+      {
+        "prompt": "If it rains tomorrow, I ___ stay home.",
+        "options": ["would", "will", "would have"],
+        "answer": "will",
+        "why": "This is likely, not imagined, so will."
+      },
+      {
+        "prompt": "She would buy it if it ___ cheaper.",
+        "options": ["is", "were", "will be"],
+        "answer": "were",
+        "why": "Imagined, so were."
       }
     ]
   }

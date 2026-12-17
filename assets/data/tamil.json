@@ -1187,7 +1187,7 @@
     "first-conditional": "நடக்க வாய்ப்புள்ள எதிர்காலத்துக்கு: If it rains, I will stay home. If பகுதியில் will வராது.",
     "verb-helper-big-picture": "Be (am, is, are, was, were) நிலையைக் காட்டும். Have முடிந்ததைக் காட்டும். Do கேள்வி, மறுப்புக்கு உதவும்.",
     "verb-am-is-are-was-were": "I உடன் am, he, she, it உடன் is, மற்றவைக்கு are. கடந்த காலத்தில் was அல்லது were.",
-    "verb-have-has-had": "I, you, we, they உடன் have, he, she, it உடன் has, கடந்த காலத்தில் had.",
+    "verb-have-has-had": "I, you, we, they உடன் have, he, she, it உடன் has, கடந்த காலத்தில் had. சொந்தமாக இருப்பதற்கு மட்டுமல்ல; சாப்பிட (have lunch), உடல்நலக் குறைவுக்கு (have a fever), நிகழ்வுகளுக்கு (have a meeting) என்றும் have பயன்படும்.",
     "verb-has-been-have-been": "கடந்த காலத்தில் தொடங்கி இப்போதும் தொடர்வதற்கு: I have been here for two years = இரண்டு வருடமாக இங்கே இருக்கிறேன்.",
     "verb-had-been-had-done": "கடந்த காலத்தில் ஒரு செயலுக்கு முன்பே நடந்த இன்னொரு செயலுக்கு had + மூன்றாம் வடிவம்.",
     "verb-there-is-there-are": "ஒன்று இருக்கிறது என்றால் there is, பல இருக்கின்றன என்றால் there are. \"இங்கே ஒரு கடை இருக்கிறது\" = There is a shop here.",
@@ -1268,6 +1268,18 @@
     "why-dont-we": "நாம் ஏன் ... செய்யக்கூடாது?",
     "how-about": "... செய்தால் என்ன?",
     "you-should": "நீங்கள் ... செய்ய வேண்டும்",
-    "if-i-were-you": "நான் நீங்களாக இருந்தால், ... செய்வேன்"
+    "if-i-were-you": "நான் நீங்களாக இருந்தால், ... செய்வேன்",
+    "verb-used-to": "முன்பு பழக்கமாக இருந்து இப்போது இல்லாததைச் சொல்ல used to: I used to play cricket = நான் முன்பு கிரிக்கெட் விளையாடுவேன். இப்போதைய பழக்கத்துக்கு I use to என்று சொல்லக்கூடாது; I usually என்று சொல்லுங்கள்.",
+    "verb-passive": "செயலைச் செய்தவர் யார் என்பதைவிட செயலே முக்கியமானால் passive: be + மூன்றாவது வடிவம். The bridge was built in 1990 = அந்தப் பாலம் 1990-ல் கட்டப்பட்டது. செய்தவரைச் சொல்ல by சேர்க்கவும்.",
+    "verb-reported-speech": "ஒருவர் சொன்னதை இன்னொருவரிடம் சொல்ல: He said that he was busy = தான் பிஸியாக இருப்பதாக அவன் சொன்னான். Said-க்குப் பின் ஆள் வராது; told-க்குப் பின் ஆள் வரும்: told me. வினை பொதுவாக ஒரு படி பின்னால் போகும்: is → was, will → would.",
+    "prepositions-place": "உள்ளே இருந்தால் in (in the bag, in Chennai), மேற்பரப்பில் இருந்தால் on (on the table, on the bus), ஒரு குறிப்பிட்ட இடத்தில் இருந்தால் at (at the bus stop, at home). ஓர் இடத்தை நோக்கிப் போனால் to; உள்ளே நுழைந்தால் into.",
+    "pronouns": "வினைக்கு முன் he, she, they; வினைக்குப் பின் him, her, them. 'யாருடையது' என்று சொல்ல பெயர்ச்சொல்லுக்கு முன் my, his; தனியாக mine, his. தனக்குத் தானே செய்தால் myself, himself: I cut myself = நானே என்னை வெட்டிக்கொண்டேன்.",
+    "adverbs": "பொருளையோ ஆளையோ விவரிக்க adjective: a quick lunch. ஒரு செயல் எப்படி நடக்கிறது என்று சொல்ல adverb, பெரும்பாலும் -ly: He ate quickly. Good-இன் adverb வடிவம் well: He sings well = அவன் நன்றாகப் பாடுவான்.",
+    "have-to": "கட்டாயம் செய்ய வேண்டியதைச் சொல்ல have to / has to; கடந்த காலத்தில் had to. Don't have to = தேவையில்லை, விரும்பினால் செய்யலாம். Mustn't = செய்யக்கூடாது. இரண்டையும் குழப்ப வேண்டாம்.",
+    "might-could-would": "மரியாதையாகக் கேட்க could, would: Could you help me? = எனக்கு உதவ முடியுமா? நிச்சயமில்லாத வாய்ப்புக்கு may, might: It might rain = மழை பெய்யலாம். இவற்றுக்குப் பின் வினையின் அடிப்படை வடிவம், to வேண்டாம்.",
+    "some-any-too-enough": "நேர்மறை வாக்கியத்தில் some, கேள்வியிலும் எதிர்மறையிலும் any. Too = தேவைக்கு அதிகமாக: too hot = மிகவும் சூடு, குடிக்க முடியாது. Enough = போதுமான: old enough = போதுமான வயது; enough time = போதுமான நேரம்.",
+    "agreement": "One of my friends என்று தொடங்கினாலும் பேசப்படுவது ஒருவர் பற்றியே, அதனால் is. Everyone, nobody, each ஆகியவற்றுக்கும் ஒருமை வினை: Everyone has. News, luggage போன்றவற்றுக்கும் is. And-ஆல் இரண்டு பேர் சேர்ந்தால் are.",
+    "question-tags": "வாக்கியத்தின் முடிவில் 'இல்லையா?' என்று உறுதிசெய்ய question tag. எல்லாவற்றுக்கும் isn't it சொல்லாமல் வாக்கியத்தின் helping verb-ஐயே பயன்படுத்துங்கள்: You know him, don't you? She can swim, can't she? நேர்மறை வாக்கியத்துக்கு எதிர்மறை tag.",
+    "second-conditional": "நடக்க வாய்ப்பில்லாத அல்லது கற்பனையான நிலைக்கு if + past, அதன் பின் would: If I had a car, I would drive = என்னிடம் கார் இருந்தால் ஓட்டிச் செல்வேன். அறிவுரை சொல்ல If I were you. If பகுதியில் would வராது."
   }
 }
