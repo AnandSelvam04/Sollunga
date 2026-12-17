@@ -10,6 +10,7 @@ import 'package:sollunga/data/dialogues.dart';
 import 'package:sollunga/data/grammar_lessons.dart';
 import 'package:sollunga/data/number_lessons.dart';
 import 'package:sollunga/data/reading_lessons.dart';
+import 'package:sollunga/data/sentence_lessons.dart';
 import 'package:sollunga/data/talk_topics.dart';
 import 'package:sollunga/data/tamil.dart';
 import 'package:sollunga/data/word_bank.dart';
@@ -20,6 +21,7 @@ import 'package:sollunga/models/talk_topic.dart';
 import 'package:sollunga/models/topic.dart';
 import 'package:sollunga/screens/numbers_screen.dart';
 import 'package:sollunga/screens/reading_screen.dart';
+import 'package:sollunga/screens/sentences_screen.dart';
 import 'package:sollunga/screens/talk_screen.dart';
 import 'package:sollunga/screens/writing_screen.dart';
 import 'package:sollunga/services/listener.dart';
@@ -50,12 +52,12 @@ Future<ProgressController> _show(WidgetTester tester, Widget screen,
 }
 
 /// Checks a set of lessons like the other lesson books.
-void _wellFormed(List<GrammarLesson> lessons) {
+void _wellFormed(List<GrammarLesson> lessons, {int questions = 6}) {
   for (final l in lessons) {
     expect(l.rules.length, greaterThanOrEqualTo(3), reason: l.id);
     expect(l.examples.length, greaterThanOrEqualTo(3), reason: l.id);
     expect(l.uses.length, greaterThanOrEqualTo(3), reason: l.id);
-    expect(l.questions, hasLength(6), reason: l.id);
+    expect(l.questions.length, greaterThanOrEqualTo(questions), reason: l.id);
     expect(Tamil.lesson(l.id), isNotNull, reason: l.id);
     for (final q in l.questions) {
       expect(q.prompt.contains('___') || q.prompt.endsWith('?'), isTrue,
@@ -131,6 +133,27 @@ void main() {
       expect(GrammarLesson.fromJson(json).task, WritingLessons.all.first.task);
     });
 
+    test('build a sentence covers word order and present, past and future', () {
+      expect(SentenceLessons.all.length, greaterThanOrEqualTo(5));
+      _wellFormed(SentenceLessons.all, questions: 8);
+      final rules = SentenceLessons.all
+          .expand((l) => [...l.rules, ...l.examples])
+          .join(' ');
+      for (final form in [
+        "I don't eat",
+        'Do you eat?',
+        "I didn't eat",
+        'Did you eat?',
+        "I won't eat",
+        'Will you eat?',
+        'going to',
+      ]) {
+        expect(rules, contains(form));
+      }
+      expect(sentenceChart.map((r) => r.time),
+          containsAll(['Present', 'Past', 'Future, will']));
+    });
+
     test('the last grammar lessons are there', () {
       for (final id in ['third-conditional', 'wish', 'future-perfect']) {
         final l = GrammarLessons.byId(id);
@@ -147,6 +170,7 @@ void main() {
         for (final l in ReadingLessons.all) l.id,
         for (final l in WritingLessons.all) l.id,
         for (final t in TalkTopics.all) t.id,
+        for (final l in SentenceLessons.all) l.id,
       ];
       expect(ids.toSet().length, ids.length);
     });
@@ -210,6 +234,22 @@ void main() {
       await tester.tap(find.byKey(const Key('writing-show-model')));
       await tester.pumpAndSettle();
       expect(find.byKey(const Key('writing-model')), findsOneWidget);
+    });
+
+    testWidgets('build a sentence opens the chart and a lesson',
+        (tester) async {
+      await _show(tester, const SentencesScreen());
+      await tester.tap(find.byKey(const Key('sentences-chart')));
+      await tester.pumpAndSettle();
+      expect(find.text("I didn't eat."), findsOneWidget);
+      expect(find.text('Will you eat?'), findsOneWidget);
+      await tester.pageBack();
+      await tester.pumpAndSettle();
+      final lesson = SentenceLessons.all.first;
+      await tester.ensureVisible(find.byKey(Key('lesson-item-${lesson.id}')));
+      await tester.tap(find.byKey(Key('lesson-item-${lesson.id}')));
+      await tester.pumpAndSettle();
+      expect(find.byKey(const Key('lesson-uses')), findsOneWidget);
     });
 
     testWidgets('the numbers book lists every lesson', (tester) async {

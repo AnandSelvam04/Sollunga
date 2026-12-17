@@ -6,6 +6,7 @@ import 'package:sollunga/data/linking_lessons.dart';
 import 'package:sollunga/data/mistake_lessons.dart';
 import 'package:sollunga/data/number_lessons.dart';
 import 'package:sollunga/data/reading_lessons.dart';
+import 'package:sollunga/data/sentence_lessons.dart';
 import 'package:sollunga/data/sentence_patterns.dart';
 import 'package:sollunga/data/sound_lessons.dart';
 import 'package:sollunga/data/talk_topics.dart';
@@ -40,6 +41,7 @@ void main() {
         for (final l in ReadingLessons.all) l.id,
         for (final l in WritingLessons.all) l.id,
         for (final t in TalkTopics.all) t.id,
+        for (final l in SentenceLessons.all) l.id,
       ];
       for (final id in ids) {
         expect(Tamil.lesson(id), isNotNull, reason: id);

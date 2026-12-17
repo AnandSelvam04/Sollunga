@@ -1427,6 +1427,11 @@
     "talk-person-admire": "நீங்கள் மதிக்கும் ஒருவர்: யார், எப்படித் தெரியும், என்ன செய்தார், சிறந்த குணம் ஒரு உதாரணத்துடன் (For instance), அவரிடம் கற்றது. உதாரணம்தான் பேச்சை உயிர்ப்பாக்கும்.",
     "third-conditional": "நடக்காமல் போன கடந்த காலத்தைக் கற்பனை செய்ய: if + had + past participle, அதன் பின் would have + past participle. If I had known, I would have called = தெரிந்திருந்தால் அழைத்திருப்பேன். பெரும்பாலும் வருத்தத்தைக் காட்டும். If பகுதியில் would வராது.",
     "wish": "இப்போது வேறு மாதிரி இருக்க வேண்டும் என்றால் wish + past: I wish I had a car (கார் இல்லை, இருந்தால் நன்றாக இருக்கும்). கடந்த காலத்துக்கு wish + had + past participle: I wish I had studied. ஒருவரின் பழக்கம் மாற வேண்டும் என்றால் wish + would. If only இன்னும் வலுவானது.",
-    "future-perfect": "எதிர்காலத்தில் ஒரு நேரத்தில் நடந்துகொண்டிருப்பது: will be + -ing (I'll be travelling at 8). எதிர்கால நேரத்துக்குள் முடிந்திருப்பது: will have + past participle (By Friday, I'll have finished). by, by the time உடன் அடிக்கடி வரும்."
+    "future-perfect": "எதிர்காலத்தில் ஒரு நேரத்தில் நடந்துகொண்டிருப்பது: will be + -ing (I'll be travelling at 8). எதிர்கால நேரத்துக்குள் முடிந்திருப்பது: will have + past participle (By Friday, I'll have finished). by, by the time உடன் அடிக்கடி வரும்.",
+    "sentence-word-order": "ஆங்கில வாக்கிய வரிசை: யார் + செயல் + என்ன + எங்கே + எப்போது. தமிழில் வினைச்சொல் கடைசியில் வரும் (நான் தோசை சாப்பிடுகிறேன்), ஆங்கிலத்தில் இரண்டாவது இடத்தில்: I eat dosa. இடம் முதலில், நேரம் பிறகு: at home every morning.",
+    "sentence-present": "நிகழ்காலம்: நேர்மறை I eat (he, she-க்கு eats). எதிர்மறை I don't eat, he doesn't eat (s வராது). கேள்வி Do you eat? Does he eat? am, is, are இருந்தால் do வேண்டாம்: Are you happy?",
+    "sentence-past": "இறந்த காலம்: நேர்மறை I ate, I worked (எல்லோருக்கும் ஒரே வடிவம்). எதிர்மறை I didn't eat (didn't-க்குப் பின் அடிப்படை வினை). கேள்வி Did you eat? Did you ate என்பது தவறு.",
+    "sentence-future": "எதிர்காலம்: I will eat, I won't eat (won't = will not), Will you eat? ஏற்கனவே முடிவு செய்த திட்டத்துக்கு going to: I'm going to eat, I'm not going to eat, Are you going to eat?",
+    "sentence-change": "வாக்கியத்தை மாற்ற: helping verb-ஐக் கண்டுபிடியுங்கள் (do/does, did, will, am/is/are). எதிர்மறைக்கு அதன் பின் not, கேள்விக்கு அதை முன்னால் கொண்டு வாருங்கள். do, does, did, will-க்குப் பின் வினை அடிப்படை வடிவத்துக்குத் திரும்பும்: she eats → does she eat?"
   }
 }

@@ -9,6 +9,7 @@ import 'mistake_lessons.dart';
 import 'number_lessons.dart';
 import 'quick_replies.dart';
 import 'reading_lessons.dart';
+import 'sentence_lessons.dart';
 import 'sentence_patterns.dart';
 import 'sound_lessons.dart';
 import 'talk_topics.dart';
@@ -46,6 +47,7 @@ class Content {
     'reading_lessons': (j) => ReadingLessons.load(j as List<dynamic>),
     'writing_lessons': (j) => WritingLessons.load(j as List<dynamic>),
     'talk_topics': (j) => TalkTopics.load(j as List<dynamic>),
+    'sentence_lessons': (j) => SentenceLessons.load(j as List<dynamic>),
   };
 
   /// The names of the content files, without `.json`.

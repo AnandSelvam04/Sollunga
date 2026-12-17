@@ -1,0 +1,382 @@
+[
+  {
+    "id": "sentence-word-order",
+    "title": "Word order: who, action, what, where, when",
+    "level": 1,
+    "summary": "The order English sentences follow",
+    "rules": [
+      "Step 1, who: start with the person or thing doing the action. I, you, he, she, we, they, Ravi, the bus.",
+      "Step 2, action: put the verb straight after it. I eat. She works. They played.",
+      "Step 3, what: put the thing after the verb. I eat dosa. She sells phones.",
+      "Step 4, where, then when: put the place before the time, both at the end. I eat dosa at home every morning.",
+      "Tamil puts the verb at the end (நான் காலையில் தோசை சாப்பிடுகிறேன்). English puts it second: I eat dosa in the morning.",
+      "Words like always, usually and never go just before the main verb: I always drink tea."
+    ],
+    "examples": [
+      "I eat dosa at home every morning.",
+      "My father reads the newspaper in the garden after breakfast.",
+      "We played cricket on the beach yesterday.",
+      "She always takes the bus to work."
+    ],
+    "uses": [
+      "Making any sentence, in speaking or writing",
+      "Translating a Tamil thought into English: move the verb up to second place",
+      "Fixing sentences that sound mixed up, like Daily I office go",
+      "Adding detail to short answers: I went to Madurai by train last week."
+    ],
+    "questions": [
+      {
+        "prompt": "Which sentence has the right word order?",
+        "options": ["I eat rice every day.", "I rice eat every day.", "Every day rice I eat."],
+        "answer": "I eat rice every day.",
+        "why": "Who, then action, then what, then when."
+      },
+      {
+        "prompt": "Which sentence has the right word order?",
+        "options": ["She works in Chennai.", "She in Chennai works.", "In Chennai works she."],
+        "answer": "She works in Chennai.",
+        "why": "The verb comes straight after the person."
+      },
+      {
+        "prompt": "We watched a film ___.",
+        "options": ["at the theatre last night", "last night at the theatre at", "theatre last night the at"],
+        "answer": "at the theatre last night",
+        "why": "Place first, then time."
+      },
+      {
+        "prompt": "Which sentence has the right word order?",
+        "options": ["I always drink coffee.", "I drink always coffee.", "Always I coffee drink."],
+        "answer": "I always drink coffee.",
+        "why": "Always goes just before the main verb."
+      },
+      {
+        "prompt": "My brother ___ in a bank.",
+        "options": ["works", "a bank works", "is works"],
+        "answer": "works",
+        "why": "Who + action: my brother works."
+      },
+      {
+        "prompt": "Which sentence has the right word order?",
+        "options": ["I go to the office by bus.", "I office go by bus.", "By bus office I go."],
+        "answer": "I go to the office by bus.",
+        "why": "Daily I office go is Tamil order; English puts go second."
+      },
+      {
+        "prompt": "They ___ every Sunday.",
+        "options": ["play cricket", "cricket play", "playing cricket do"],
+        "answer": "play cricket",
+        "why": "Action, then what: play cricket."
+      },
+      {
+        "prompt": "Which sentence has the right word order?",
+        "options": ["Ravi bought a phone in the market yesterday.", "Ravi yesterday a phone bought in the market.", "Bought Ravi a phone yesterday market."],
+        "answer": "Ravi bought a phone in the market yesterday.",
+        "why": "Who, action, what, where, when."
+      }
+    ]
+  },
+  {
+    "id": "sentence-present",
+    "title": "Present: I eat, I don't eat, do you eat?",
+    "level": 1,
+    "summary": "Positive, negative and question in the present simple",
+    "rules": [
+      "Positive: who + verb. I eat, you eat, we eat, they eat. With he, she or it add -s or -es: he eats, she watches.",
+      "Negative: who + don't + verb. I don't eat. With he, she or it use doesn't, and drop the -s: he doesn't eat, not he doesn't eats.",
+      "Question: Do + who + verb? Do you eat? With he, she or it: Does he eat? Again, no -s on the verb.",
+      "With a question word, put it first: Where do you work? What does she want?",
+      "Short answers: Yes, I do. No, I don't. Yes, she does. No, she doesn't.",
+      "Am, is and are work differently: I am happy. I'm not happy. Are you happy? Don't use do with them."
+    ],
+    "examples": [
+      "I eat meat. I don't eat meat. Do you eat meat?",
+      "She works on Saturday. She doesn't work on Saturday. Does she work on Saturday?",
+      "Where do you live? I live in Trichy.",
+      "Does your son like maths? Yes, he does."
+    ],
+    "uses": [
+      "Talking about habits and routines: I don't drink coffee at night.",
+      "Asking about someone's life: Where do you work? Does your wife work?",
+      "Saying what you like and don't like",
+      "Answering yes or no questions politely: Yes, I do."
+    ],
+    "questions": [
+      {
+        "prompt": "I ___ eat non-veg on Tuesdays.",
+        "options": ["don't", "doesn't", "not"],
+        "answer": "don't",
+        "why": "With I, the negative is don't."
+      },
+      {
+        "prompt": "My mother ___ watch TV in the morning.",
+        "options": ["doesn't", "don't", "isn't"],
+        "answer": "doesn't",
+        "why": "With he or she, the negative is doesn't."
+      },
+      {
+        "prompt": "He doesn't ___ English at home.",
+        "options": ["speak", "speaks", "speaking"],
+        "answer": "speak",
+        "why": "After doesn't, no -s on the verb."
+      },
+      {
+        "prompt": "___ you like spicy food?",
+        "options": ["Do", "Does", "Are"],
+        "answer": "Do",
+        "why": "Questions with you start with Do."
+      },
+      {
+        "prompt": "___ your brother live in Chennai?",
+        "options": ["Does", "Do", "Is"],
+        "answer": "Does",
+        "why": "Questions with he or she start with Does."
+      },
+      {
+        "prompt": "Where ___ you work?",
+        "options": ["do", "does", "are"],
+        "answer": "do",
+        "why": "Question word, then do, then you."
+      },
+      {
+        "prompt": "Does she ___ to school by bus?",
+        "options": ["go", "goes", "going"],
+        "answer": "go",
+        "why": "After does, use the base verb."
+      },
+      {
+        "prompt": "Do you have a car? Yes, I ___.",
+        "options": ["do", "have a car do", "am"],
+        "answer": "do",
+        "why": "Short answer: Yes, I do."
+      }
+    ]
+  },
+  {
+    "id": "sentence-past",
+    "title": "Past: I ate, I didn't eat, did you eat?",
+    "level": 1,
+    "summary": "Positive, negative and question in the past simple",
+    "rules": [
+      "Positive: who + past verb. Regular verbs add -ed: I worked, she called. Many common verbs change: eat, ate; go, went; buy, bought.",
+      "The past verb is the same for everyone: I ate, he ate, they ate. No -s in the past.",
+      "Negative: who + didn't + base verb. I didn't eat, not I didn't ate. Did already shows the past.",
+      "Question: Did + who + base verb? Did you eat? Did she call? Never did you ate.",
+      "With a question word, put it first: What did you eat? Where did he go?",
+      "Short answers: Yes, I did. No, I didn't. For was and were: I was tired. I wasn't tired. Were you tired?"
+    ],
+    "examples": [
+      "I ate idli. I didn't eat idli. Did you eat idli?",
+      "He went to Madurai. He didn't go to Madurai. Did he go to Madurai?",
+      "What did you buy at the market? I bought vegetables.",
+      "Did you call the plumber? No, I didn't."
+    ],
+    "uses": [
+      "Telling what happened yesterday or last week",
+      "Asking someone about their weekend: What did you do on Sunday?",
+      "Explaining a problem: I didn't get the OTP.",
+      "Telling a story in order: I woke up late, missed the bus and took an auto."
+    ],
+    "questions": [
+      {
+        "prompt": "Yesterday I ___ biryani for lunch.",
+        "options": ["ate", "eat", "eated"],
+        "answer": "ate",
+        "why": "Eat changes to ate in the past."
+      },
+      {
+        "prompt": "I didn't ___ the news.",
+        "options": ["see", "saw", "seen"],
+        "answer": "see",
+        "why": "After didn't, use the base verb."
+      },
+      {
+        "prompt": "___ you call your mother last night?",
+        "options": ["Did", "Do", "Were"],
+        "answer": "Did",
+        "why": "Past questions start with Did."
+      },
+      {
+        "prompt": "Did she ___ the exam?",
+        "options": ["pass", "passed", "passes"],
+        "answer": "pass",
+        "why": "After did, use the base verb."
+      },
+      {
+        "prompt": "Where ___ you go on Sunday?",
+        "options": ["did", "do", "were"],
+        "answer": "did",
+        "why": "Question word, then did."
+      },
+      {
+        "prompt": "He ___ come to the office yesterday. He was sick.",
+        "options": ["didn't", "doesn't", "wasn't"],
+        "answer": "didn't",
+        "why": "Past negative: didn't + base verb."
+      },
+      {
+        "prompt": "We ___ a new TV last month.",
+        "options": ["bought", "buyed", "buy"],
+        "answer": "bought",
+        "why": "Buy changes to bought."
+      },
+      {
+        "prompt": "Did you get my message? Yes, I ___.",
+        "options": ["did", "got", "was"],
+        "answer": "did",
+        "why": "Short answer: Yes, I did."
+      }
+    ]
+  },
+  {
+    "id": "sentence-future",
+    "title": "Future: I will eat, I won't eat, will you eat?",
+    "level": 1,
+    "summary": "Positive, negative and question with will and going to",
+    "rules": [
+      "Will, positive: who + will + base verb. I will eat. Spoken: I'll, you'll, she'll. The same for everyone.",
+      "Will, negative: who + won't + base verb. I won't eat. Won't means will not.",
+      "Will, question: Will + who + base verb? Will you eat? Short answers: Yes, I will. No, I won't.",
+      "Going to, positive: who + am, is or are + going to + verb. I'm going to eat. She's going to call.",
+      "Going to, negative: add not. I'm not going to eat. He isn't going to come. Question: Are you going to eat? Is she going to come?",
+      "Use going to for a plan you already made, and will for a decision you make now, a promise or an offer."
+    ],
+    "examples": [
+      "I will call you. I won't call you. Will you call me?",
+      "I'm going to visit my aunt. I'm not going to visit her. Are you going to visit her?",
+      "It's raining. I'll take an umbrella.",
+      "What are you going to do this weekend?"
+    ],
+    "uses": [
+      "Making plans: I'm going to apply for a new job.",
+      "Promising: I won't be late again.",
+      "Offering help: I'll carry that bag for you.",
+      "Asking about plans: Will you come to the wedding?"
+    ],
+    "questions": [
+      {
+        "prompt": "Don't worry, I ___ tell anyone.",
+        "options": ["won't", "don't", "willn't"],
+        "answer": "won't",
+        "why": "Future negative: won't."
+      },
+      {
+        "prompt": "___ you come to the party tomorrow?",
+        "options": ["Will", "Do", "Did"],
+        "answer": "Will",
+        "why": "Future question: Will you...?"
+      },
+      {
+        "prompt": "She will ___ you tomorrow.",
+        "options": ["call", "calls", "calling"],
+        "answer": "call",
+        "why": "After will, the base verb."
+      },
+      {
+        "prompt": "I'm ___ visit my grandmother next week.",
+        "options": ["going to", "go to", "will"],
+        "answer": "going to",
+        "why": "Am + going to + verb."
+      },
+      {
+        "prompt": "He ___ going to buy a car. He has no money.",
+        "options": ["isn't", "doesn't", "won't"],
+        "answer": "isn't",
+        "why": "Going to negative: is not, isn't."
+      },
+      {
+        "prompt": "___ they going to move to Bangalore?",
+        "options": ["Are", "Do", "Will"],
+        "answer": "Are",
+        "why": "Going to question: Are they going to...?"
+      },
+      {
+        "prompt": "Will you help me? Yes, I ___.",
+        "options": ["will", "do", "am"],
+        "answer": "will",
+        "why": "Short answer: Yes, I will."
+      },
+      {
+        "prompt": "What ___ you going to do after college?",
+        "options": ["are", "do", "will"],
+        "answer": "are",
+        "why": "Question word, then are, then you going to."
+      }
+    ]
+  },
+  {
+    "id": "sentence-change",
+    "title": "Change the sentence: make it negative or a question",
+    "level": 2,
+    "summary": "Present, past and future side by side",
+    "rules": [
+      "Find the helping verb. Present: do or does. Past: did. Future: will, or am, is, are with going to.",
+      "To make it negative, put not after the helping verb: don't, doesn't, didn't, won't, isn't going to.",
+      "To make a question, move the helping verb to the front: Do you...? Did you...? Will you...? Are you going to...?",
+      "After do, does, did and will, the main verb goes back to its base form: she eats, does she eat? he went, did he go?",
+      "If the sentence has am, is, are, was, were, can or should, use that word instead of do: She can swim. She can't swim. Can she swim?",
+      "Question words go first: Where do you work? Where did you work? Where will you work?"
+    ],
+    "examples": [
+      "She cooks. She doesn't cook. Does she cook?",
+      "She cooked. She didn't cook. Did she cook?",
+      "She will cook. She won't cook. Will she cook?",
+      "She is going to cook. She isn't going to cook. Is she going to cook?"
+    ],
+    "uses": [
+      "Turning what you know into questions in a conversation",
+      "Saying no clearly: I didn't sign that form.",
+      "Checking facts at work: Did the client pay? Will the parcel come today?",
+      "Talking about the same thing at any time: yesterday, every day or tomorrow"
+    ],
+    "questions": [
+      {
+        "prompt": "He plays cricket. As a question: ___ he play cricket?",
+        "options": ["Does", "Did", "Is"],
+        "answer": "Does",
+        "why": "Present, he: Does."
+      },
+      {
+        "prompt": "They went home. As a question: ___ they go home?",
+        "options": ["Did", "Do", "Were"],
+        "answer": "Did",
+        "why": "Past: Did, and went goes back to go."
+      },
+      {
+        "prompt": "I will come. As a negative: I ___ come.",
+        "options": ["won't", "don't", "didn't"],
+        "answer": "won't",
+        "why": "Future negative: won't."
+      },
+      {
+        "prompt": "She speaks Hindi. As a negative: She ___ Hindi.",
+        "options": ["doesn't speak", "doesn't speaks", "don't speak"],
+        "answer": "doesn't speak",
+        "why": "Doesn't, then the base verb."
+      },
+      {
+        "prompt": "We saw the film. As a negative: We ___ the film.",
+        "options": ["didn't see", "didn't saw", "don't saw"],
+        "answer": "didn't see",
+        "why": "Didn't, then the base verb."
+      },
+      {
+        "prompt": "You are going to sell the house. As a question: ___ you going to sell the house?",
+        "options": ["Are", "Do", "Will"],
+        "answer": "Are",
+        "why": "Move are to the front."
+      },
+      {
+        "prompt": "She can drive. As a question: ___ she drive?",
+        "options": ["Can", "Does", "Do"],
+        "answer": "Can",
+        "why": "With can, move can to the front, not do."
+      },
+      {
+        "prompt": "You work in Coimbatore. Ask where: Where ___ you work?",
+        "options": ["do", "are", "did"],
+        "answer": "do",
+        "why": "Present question with a question word: Where do you...?"
+      }
+    ]
+  }
+]

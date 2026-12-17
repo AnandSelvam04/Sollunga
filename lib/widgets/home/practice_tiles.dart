@@ -9,6 +9,7 @@ import '../../screens/numbers_screen.dart';
 import '../../screens/patterns_screen.dart';
 import '../../screens/quick_reply_screen.dart';
 import '../../screens/reading_screen.dart';
+import '../../screens/sentences_screen.dart';
 import '../../screens/sounds_screen.dart';
 import '../../screens/speak_screen.dart';
 import '../../screens/talk_screen.dart';
@@ -83,6 +84,17 @@ class PracticeTiles extends StatelessWidget {
           colors: ListenScreen.colors,
           onTap: () => Navigator.of(context).push(
             MaterialPageRoute<void>(builder: (_) => const ListenScreen()),
+          ),
+        ),
+        const SizedBox(height: 12),
+        WideTile(
+          key: const Key('home-sentences'),
+          icon: Icons.view_week_rounded,
+          title: 'Build a sentence',
+          subtitle: "I eat, I don't eat, do you eat? Present, past and future",
+          colors: SentencesScreen.colors,
+          onTap: () => Navigator.of(context).push(
+            MaterialPageRoute<void>(builder: (_) => const SentencesScreen()),
           ),
         ),
         const SizedBox(height: 12),
