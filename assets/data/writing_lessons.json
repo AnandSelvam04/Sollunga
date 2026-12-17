@@ -1,0 +1,512 @@
+[
+  {
+    "id": "writing-whatsapp-invite",
+    "title": "A WhatsApp invitation",
+    "level": 1,
+    "summary": "Invite a friend in a short, clear message",
+    "task": "Write a WhatsApp message to your friend Suresh. Invite him to your son's birthday party on Sunday at 6 p.m. at your house. Ask him to reply.",
+    "model": "Hi Suresh! My son Arjun turns five this Sunday. 🎉 We're having a small party at our house at 6 p.m. Please come with your family. Can you let me know by Friday? See you!",
+    "rules": [
+      "Start with a greeting and the name: Hi Suresh!",
+      "Say what, when and where in one or two short sentences.",
+      "Use friendly words: please come, see you.",
+      "End with what you want him to do: Can you let me know by Friday?"
+    ],
+    "examples": [
+      "We're having a small party at our house.",
+      "Please come with your family.",
+      "Can you let me know by Friday?",
+      "Hope you can make it!"
+    ],
+    "uses": [
+      "Inviting friends and relatives to functions",
+      "Planning outings in a family group",
+      "Inviting colleagues to a team lunch"
+    ],
+    "questions": [
+      {
+        "prompt": "Which is the best way to start a message to a friend?",
+        "options": ["Hi Suresh!", "Dear Sir,", "Respected Suresh,"],
+        "answer": "Hi Suresh!",
+        "why": "A friendly message starts with Hi and the name."
+      },
+      {
+        "prompt": "We're ___ a small party on Sunday.",
+        "options": ["having", "doing", "making"],
+        "answer": "having",
+        "why": "We have a party, not do or make."
+      },
+      {
+        "prompt": "Please come ___ your family.",
+        "options": ["with", "along", "by"],
+        "answer": "with",
+        "why": "Come with someone."
+      },
+      {
+        "prompt": "Which sentence asks for a reply politely?",
+        "options": ["Can you let me know by Friday?", "Reply me fast.", "Tell me your answer immediately."],
+        "answer": "Can you let me know by Friday?",
+        "why": "Let me know is the friendly way."
+      },
+      {
+        "prompt": "The party is ___ Sunday at 6 p.m.",
+        "options": ["on", "in", "at"],
+        "answer": "on",
+        "why": "Use on with a day."
+      },
+      {
+        "prompt": "Which is a good friendly ending?",
+        "options": ["See you!", "Yours faithfully,", "Thanking you,"],
+        "answer": "See you!",
+        "why": "Yours faithfully is for formal letters."
+      }
+    ]
+  },
+  {
+    "id": "writing-self-intro",
+    "title": "Introducing yourself",
+    "level": 1,
+    "summary": "Write a few lines about yourself",
+    "task": "Write five or six sentences to introduce yourself to a new group: your name, where you are from, your work or studies, your family and one hobby.",
+    "model": "Hello everyone! My name is Anand, and I'm from Madurai. I work as an accountant in a textile company. I live with my wife and our two children. In my free time, I enjoy reading Tamil novels and playing cricket. I'm happy to be part of this group.",
+    "rules": [
+      "Start with your name: My name is... or I'm...",
+      "Say where you are from and what you do: I work as... or I'm studying...",
+      "Add one or two personal things: family, hobbies.",
+      "Use I enjoy or I like + -ing for hobbies: I enjoy reading.",
+      "End on a friendly note: Nice to meet you all."
+    ],
+    "examples": [
+      "My name is Anand, and I'm from Madurai.",
+      "I work as an accountant.",
+      "In my free time, I enjoy playing cricket.",
+      "Nice to meet you all."
+    ],
+    "uses": [
+      "Joining a new office, class or WhatsApp group",
+      "Starting a job interview",
+      "Writing a short profile on LinkedIn or a form"
+    ],
+    "questions": [
+      {
+        "prompt": "I work ___ an accountant.",
+        "options": ["as", "like", "for"],
+        "answer": "as",
+        "why": "Say I work as + your job."
+      },
+      {
+        "prompt": "I'm ___ Madurai.",
+        "options": ["from", "belong to", "native"],
+        "answer": "from",
+        "why": "Say I'm from, not I belong to."
+      },
+      {
+        "prompt": "In my free time, I enjoy ___ novels.",
+        "options": ["reading", "to read", "read"],
+        "answer": "reading",
+        "why": "Enjoy is followed by -ing."
+      },
+      {
+        "prompt": "Which is the most natural first line?",
+        "options": ["Hello everyone! My name is Anand.", "Myself Anand.", "I am Anand myself."],
+        "answer": "Hello everyone! My name is Anand.",
+        "why": "Myself Anand is common in India but not correct English."
+      },
+      {
+        "prompt": "I live ___ my parents.",
+        "options": ["with", "along", "to"],
+        "answer": "with",
+        "why": "Live with someone."
+      },
+      {
+        "prompt": "Which is a good friendly ending?",
+        "options": ["Nice to meet you all.", "That's all about me, finished.", "Thank you for your kind attention, sir."],
+        "answer": "Nice to meet you all.",
+        "why": "Short and friendly."
+      }
+    ]
+  },
+  {
+    "id": "writing-thank-you",
+    "title": "A thank-you note",
+    "level": 1,
+    "summary": "Thank someone warmly and simply",
+    "task": "Your neighbour Mrs. Rani looked after your plants while you were away for a week. Write a short thank-you message to her.",
+    "model": "Dear Rani aunty, thank you so much for watering my plants last week. They all look healthy and green! It was very kind of you to help. Please accept these sweets from Tirunelveli. Thanks again!",
+    "rules": [
+      "Say thank you for + what they did: thank you for watering my plants.",
+      "Say why it mattered: they all look healthy.",
+      "Add a warm line: It was very kind of you.",
+      "Finish with thanks again or a small offer to help back."
+    ],
+    "examples": [
+      "Thank you so much for your help.",
+      "It was very kind of you.",
+      "I really appreciate it.",
+      "Please let me know if I can ever help you."
+    ],
+    "uses": [
+      "Thanking neighbours, friends and teachers",
+      "Replying to birthday wishes",
+      "Thanking a colleague for help at work"
+    ],
+    "questions": [
+      {
+        "prompt": "Thank you ___ watering my plants.",
+        "options": ["for", "to", "about"],
+        "answer": "for",
+        "why": "Thank you for + -ing."
+      },
+      {
+        "prompt": "It was very kind ___ you.",
+        "options": ["of", "for", "to"],
+        "answer": "of",
+        "why": "Kind of you."
+      },
+      {
+        "prompt": "I really ___ your help.",
+        "options": ["appreciate", "appreciate for", "thankful"],
+        "answer": "appreciate",
+        "why": "Appreciate takes no for."
+      },
+      {
+        "prompt": "Which line explains why the help mattered?",
+        "options": ["They all look healthy and green!", "Thanks.", "Bye."],
+        "answer": "They all look healthy and green!",
+        "why": "It shows the result of her help."
+      },
+      {
+        "prompt": "Which is too formal for a neighbour?",
+        "options": ["I hereby express my gratitude.", "Thanks so much!", "That was so kind of you."],
+        "answer": "I hereby express my gratitude.",
+        "why": "Hereby is for legal letters."
+      },
+      {
+        "prompt": "Please let me know if I can ever ___ you.",
+        "options": ["help", "helping", "to help"],
+        "answer": "help",
+        "why": "Can + base verb."
+      }
+    ]
+  },
+  {
+    "id": "writing-leave-email",
+    "title": "A leave email to your manager",
+    "level": 2,
+    "summary": "Ask for leave politely and clearly",
+    "task": "Write an email to your manager, Mr. Kumar. You need two days of leave, 14th and 15th March, for your sister's wedding in Trichy. Say who will handle your work.",
+    "model": "Subject: Leave request for 14th and 15th March\n\nDear Mr. Kumar,\n\nI would like to request two days of leave on 14th and 15th March for my sister's wedding in Trichy.\n\nI will finish the monthly report before I leave, and Divya has agreed to handle any urgent client calls. I will be back in the office on 16th March.\n\nPlease let me know if this is fine.\n\nThank you,\nAnand",
+    "rules": [
+      "Write a clear subject: Leave request for 14th and 15th March.",
+      "Start with Dear and the name, then say what you want in the first line.",
+      "Give the dates and a short reason. You don't need to explain too much.",
+      "Say how your work will be handled and when you'll be back.",
+      "Use I would like to request, not I want leave. End with Thank you and your name."
+    ],
+    "examples": [
+      "I would like to request two days of leave.",
+      "Divya has agreed to handle any urgent calls.",
+      "I will be back in the office on 16th March.",
+      "Please let me know if this is fine."
+    ],
+    "uses": [
+      "Asking for leave at work or college",
+      "Telling your team you'll be away",
+      "Asking for permission politely in any email"
+    ],
+    "questions": [
+      {
+        "prompt": "Which is the best subject line?",
+        "options": ["Leave request for 14th and 15th March", "Leave", "Urgent!!! Please read"],
+        "answer": "Leave request for 14th and 15th March",
+        "why": "Clear and specific."
+      },
+      {
+        "prompt": "Which opening is polite and clear?",
+        "options": ["I would like to request two days of leave.", "I want leave.", "Kindly do the needful and give leave."],
+        "answer": "I would like to request two days of leave.",
+        "why": "Would like to request is polite. Do the needful sounds old."
+      },
+      {
+        "prompt": "I need leave ___ 14th and 15th March.",
+        "options": ["on", "in", "at"],
+        "answer": "on",
+        "why": "Use on with dates."
+      },
+      {
+        "prompt": "I will be back ___ office on 16th March.",
+        "options": ["in the", "to", "at the in"],
+        "answer": "in the",
+        "why": "Back in the office."
+      },
+      {
+        "prompt": "Why should you say who will handle your work?",
+        "options": ["So the manager is not worried", "To make it longer", "It is a rule of grammar"],
+        "answer": "So the manager is not worried",
+        "why": "It makes it easy to say yes."
+      },
+      {
+        "prompt": "Which ending fits a work email?",
+        "options": ["Thank you, Anand", "Love, Anand", "Bye bye"],
+        "answer": "Thank you, Anand",
+        "why": "Thank you and your name is right for work."
+      }
+    ]
+  },
+  {
+    "id": "writing-complaint",
+    "title": "A complaint email",
+    "level": 2,
+    "summary": "Complain firmly but politely, and ask for a fix",
+    "task": "You bought a mixer grinder online. It stopped working after five days. Write to the company's customer care. Give the order number, the problem and what you want.",
+    "model": "Subject: Mixer grinder not working, order 45821\n\nDear Customer Care,\n\nI bought a mixer grinder from your website on 2nd May (order number 45821). It stopped working after five days. When I switch it on, the motor makes a noise but the blades do not turn.\n\nThe product is under warranty. Could you please replace it or send a technician this week?\n\nI have attached a photo of the bill. I look forward to your reply.\n\nRegards,\nAnand Selvam\n98400 12345",
+    "rules": [
+      "Put the problem and order number in the subject line.",
+      "Give the facts: what you bought, when, and the order number.",
+      "Describe the problem clearly: what happens when you use it.",
+      "Say exactly what you want: a replacement, a repair or a refund.",
+      "Stay polite. Could you please... works better than angry words. End with your contact details."
+    ],
+    "examples": [
+      "It stopped working after five days.",
+      "Could you please replace it this week?",
+      "I have attached a photo of the bill.",
+      "I look forward to your reply."
+    ],
+    "uses": [
+      "Complaining about a product or online order",
+      "Reporting a problem to your landlord or society",
+      "Writing to a bank or internet company about a problem"
+    ],
+    "questions": [
+      {
+        "prompt": "Which subject line is best?",
+        "options": ["Mixer grinder not working, order 45821", "Very bad company", "Complaint"],
+        "answer": "Mixer grinder not working, order 45821",
+        "why": "Problem and order number together."
+      },
+      {
+        "prompt": "It stopped ___ after five days.",
+        "options": ["working", "to work", "work"],
+        "answer": "working",
+        "why": "Stopped working means it doesn't work now."
+      },
+      {
+        "prompt": "Which request is polite and clear?",
+        "options": ["Could you please replace it this week?", "Replace it now or I will complain everywhere.", "Do something."],
+        "answer": "Could you please replace it this week?",
+        "why": "Polite, with exactly what you want."
+      },
+      {
+        "prompt": "I have ___ a photo of the bill.",
+        "options": ["attached", "attaching with", "enclosed with"],
+        "answer": "attached",
+        "why": "I have attached is the usual email phrase."
+      },
+      {
+        "prompt": "I look forward to your ___.",
+        "options": ["reply", "replying", "replied"],
+        "answer": "reply",
+        "why": "Look forward to + a noun or -ing."
+      },
+      {
+        "prompt": "Why give the order number?",
+        "options": ["So they can find your order quickly", "To look smart", "It is not needed"],
+        "answer": "So they can find your order quickly",
+        "why": "Facts help them help you."
+      }
+    ]
+  },
+  {
+    "id": "writing-ask-info",
+    "title": "An email asking for information",
+    "level": 2,
+    "summary": "Ask clear questions and get useful answers",
+    "task": "Write to a computer training centre. Ask about their weekend course in Excel: the fees, the timings, how long it lasts and whether you get a certificate.",
+    "model": "Subject: Enquiry about the weekend Excel course\n\nDear Sir or Madam,\n\nI saw your advertisement for the weekend Excel course, and I am interested in joining.\n\nCould you please tell me:\n1. What are the fees?\n2. What are the class timings?\n3. How many weeks does the course last?\n4. Will I get a certificate at the end?\n\nThank you for your help.\n\nRegards,\nPriya",
+    "rules": [
+      "Say why you are writing in the first line: I am interested in your course.",
+      "Put each question on its own line, with a number, so nothing is missed.",
+      "Start with Could you please tell me... to sound polite.",
+      "Use Dear Sir or Madam when you don't know the name.",
+      "End with Thank you for your help and Regards."
+    ],
+    "examples": [
+      "I am interested in joining the weekend course.",
+      "Could you please tell me the fees?",
+      "How many weeks does the course last?",
+      "Thank you for your help."
+    ],
+    "uses": [
+      "Asking a school, college or course about admission",
+      "Asking a shop or company about a product",
+      "Asking a hotel or travel agent about a trip"
+    ],
+    "questions": [
+      {
+        "prompt": "Which greeting fits when you don't know the person's name?",
+        "options": ["Dear Sir or Madam,", "Hi dude,", "Dear Friend,"],
+        "answer": "Dear Sir or Madam,",
+        "why": "The usual formal greeting."
+      },
+      {
+        "prompt": "I am interested ___ joining the course.",
+        "options": ["in", "to", "for"],
+        "answer": "in",
+        "why": "Interested in + -ing."
+      },
+      {
+        "prompt": "Could you please tell me what the fees ___?",
+        "options": ["are", "are they", "is they"],
+        "answer": "are",
+        "why": "Inside a question like this, use normal word order: what the fees are."
+      },
+      {
+        "prompt": "How many weeks ___ the course last?",
+        "options": ["does", "is", "do"],
+        "answer": "does",
+        "why": "Course is one thing, so does."
+      },
+      {
+        "prompt": "Why number your questions?",
+        "options": ["So the reader answers each one", "Because emails need numbers", "To make it formal"],
+        "answer": "So the reader answers each one",
+        "why": "Clear questions get clear answers."
+      },
+      {
+        "prompt": "Which first line says why you are writing?",
+        "options": ["I saw your advertisement for the Excel course.", "Good morning, how are you, hope all is well.", "This is Priya."],
+        "answer": "I saw your advertisement for the Excel course.",
+        "why": "Get to the point quickly."
+      }
+    ]
+  },
+  {
+    "id": "writing-job-email",
+    "title": "Applying for a job by email",
+    "level": 3,
+    "summary": "Write a short, strong job application",
+    "task": "Write an email applying for a Customer Support Executive job. Mention where you saw the job, your degree, your experience and why you are a good fit. Say your CV is attached.",
+    "model": "Subject: Application for Customer Support Executive\n\nDear Hiring Manager,\n\nI am writing to apply for the Customer Support Executive position advertised on your website.\n\nI have a B.Com degree and two years of experience handling customer calls at a mobile service centre in Coimbatore. I speak English and Tamil fluently, and I am comfortable using computers and email.\n\nI enjoy solving customers' problems patiently, and I believe I would be a good fit for your team. I have attached my CV for your review.\n\nThank you for considering my application. I look forward to hearing from you.\n\nYours sincerely,\nAnand Selvam\n98400 12345",
+    "rules": [
+      "Name the job and where you saw it in the first line: I am writing to apply for...",
+      "Give your qualifications and experience in two or three sentences, with numbers.",
+      "Show why you fit: link your skills to what the job needs.",
+      "Keep it short: about 100 to 150 words. The CV has the details.",
+      "End with Thank you for considering my application and Yours sincerely."
+    ],
+    "examples": [
+      "I am writing to apply for the position of...",
+      "I have two years of experience in customer service.",
+      "I believe I would be a good fit for your team.",
+      "I look forward to hearing from you."
+    ],
+    "uses": [
+      "Applying for jobs by email or on job portals",
+      "Writing a cover letter",
+      "Asking for an internship or a transfer"
+    ],
+    "questions": [
+      {
+        "prompt": "Which is the best first line?",
+        "options": ["I am writing to apply for the Customer Support Executive position.", "I am searching job.", "Please give me job sir."],
+        "answer": "I am writing to apply for the Customer Support Executive position.",
+        "why": "Name the job straight away."
+      },
+      {
+        "prompt": "I have two years ___ experience in sales.",
+        "options": ["of", "in", "with"],
+        "answer": "of",
+        "why": "Years of experience."
+      },
+      {
+        "prompt": "I look forward to ___ from you.",
+        "options": ["hearing", "hear", "be heard"],
+        "answer": "hearing",
+        "why": "Look forward to + -ing."
+      },
+      {
+        "prompt": "I believe I would be a good ___ for your team.",
+        "options": ["fit", "fitting", "fixed"],
+        "answer": "fit",
+        "why": "A good fit means a good match."
+      },
+      {
+        "prompt": "Which closing is right when you used Dear Hiring Manager?",
+        "options": ["Yours sincerely,", "Yours lovingly,", "Cheers,"],
+        "answer": "Yours sincerely,",
+        "why": "Formal and correct."
+      },
+      {
+        "prompt": "Which sentence shows why you fit the job?",
+        "options": ["I speak English and Tamil fluently.", "I need this job badly.", "My father wants me to work."],
+        "answer": "I speak English and Tamil fluently.",
+        "why": "It matches what the job needs."
+      }
+    ]
+  },
+  {
+    "id": "writing-apology",
+    "title": "Apologising at work",
+    "level": 3,
+    "summary": "Say sorry, explain briefly and fix it",
+    "task": "You sent a report to a client with wrong figures. Write a short email to the client to apologise, give the correct report and say what you will do so it doesn't happen again.",
+    "model": "Subject: Corrected sales report for April\n\nDear Ms. Fernandes,\n\nI apologise for the error in the April sales report I sent yesterday. Some figures in the second table were from March by mistake.\n\nI have attached the corrected report. The total sales figure is now ₹14.2 lakh.\n\nFrom now on, a second person on our team will check every report before it is sent. I'm sorry for any confusion this may have caused.\n\nBest regards,\nAnand",
+    "rules": [
+      "Say sorry clearly at the start: I apologise for the error in...",
+      "Explain what went wrong in one sentence. Don't give long excuses.",
+      "Give the fix: the corrected file, a new date, a refund.",
+      "Say what you will do so it doesn't happen again.",
+      "Keep the tone calm and professional."
+    ],
+    "examples": [
+      "I apologise for the error in the report.",
+      "I have attached the corrected version.",
+      "From now on, we will check every report twice.",
+      "I'm sorry for any confusion this may have caused."
+    ],
+    "uses": [
+      "Apologising to clients or your manager",
+      "Correcting a mistake in an email you sent",
+      "Saying sorry for a delay in delivery or a reply"
+    ],
+    "questions": [
+      {
+        "prompt": "I apologise ___ the error in the report.",
+        "options": ["for", "to", "about of"],
+        "answer": "for",
+        "why": "Apologise for something."
+      },
+      {
+        "prompt": "Which explanation is best?",
+        "options": ["Some figures were from March by mistake.", "My computer, my team, the traffic and the rain all caused problems.", "It was not my fault."],
+        "answer": "Some figures were from March by mistake.",
+        "why": "One honest sentence, no excuses."
+      },
+      {
+        "prompt": "I have attached the ___ report.",
+        "options": ["corrected", "correcting", "correct it"],
+        "answer": "corrected",
+        "why": "Corrected means it has been fixed."
+      },
+      {
+        "prompt": "___ now on, a second person will check every report.",
+        "options": ["From", "Since", "After"],
+        "answer": "From",
+        "why": "From now on means starting now."
+      },
+      {
+        "prompt": "Which line promises it won't happen again?",
+        "options": ["A second person will check every report before it is sent.", "Sorry again and again.", "Mistakes happen."],
+        "answer": "A second person will check every report before it is sent.",
+        "why": "It shows what you will change."
+      },
+      {
+        "prompt": "I'm sorry for any confusion this may ___ caused.",
+        "options": ["have", "has", "had been"],
+        "answer": "have",
+        "why": "May have + past participle."
+      }
+    ]
+  }
+]

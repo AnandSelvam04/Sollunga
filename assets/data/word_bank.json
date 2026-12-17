@@ -9435,5 +9435,782 @@
     "difficulty": 3,
     "fillAnswer": "commit",
     "distractors": ["do", "make", "carry"]
+  },
+  {
+    "word": "one",
+    "meaning": "the number 1",
+    "synonyms": [],
+    "example": "I have ___ brother and two sisters.",
+    "topic": "basics"
+  },
+  {
+    "word": "two",
+    "meaning": "the number 2",
+    "synonyms": [],
+    "example": "A bicycle has ___ wheels.",
+    "topic": "basics"
+  },
+  {
+    "word": "three",
+    "meaning": "the number 3",
+    "synonyms": [],
+    "example": "A triangle has ___ sides.",
+    "topic": "basics"
+  },
+  {
+    "word": "four",
+    "meaning": "the number 4",
+    "synonyms": [],
+    "example": "A dog has ___ legs.",
+    "topic": "basics"
+  },
+  {
+    "word": "five",
+    "meaning": "the number 5",
+    "synonyms": [],
+    "example": "There are ___ fingers on one hand.",
+    "topic": "basics"
+  },
+  {
+    "word": "six",
+    "meaning": "the number 6",
+    "synonyms": [],
+    "example": "An insect has ___ legs.",
+    "topic": "basics"
+  },
+  {
+    "word": "seven",
+    "meaning": "the number 7",
+    "synonyms": [],
+    "example": "There are ___ days in a week.",
+    "topic": "basics"
+  },
+  {
+    "word": "eight",
+    "meaning": "the number 8",
+    "synonyms": [],
+    "example": "A spider has ___ legs.",
+    "topic": "basics"
+  },
+  {
+    "word": "nine",
+    "meaning": "the number 9",
+    "synonyms": [],
+    "example": "Five plus four is ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "ten",
+    "meaning": "the number 10",
+    "synonyms": [],
+    "example": "Two hands have ___ fingers.",
+    "topic": "basics"
+  },
+  {
+    "word": "eleven",
+    "meaning": "the number 11",
+    "synonyms": [],
+    "example": "A cricket team has ___ players.",
+    "topic": "basics"
+  },
+  {
+    "word": "twelve",
+    "meaning": "the number 12",
+    "synonyms": [],
+    "example": "There are ___ months in a year.",
+    "topic": "basics"
+  },
+  {
+    "word": "twenty",
+    "meaning": "the number 20",
+    "synonyms": [],
+    "example": "Ten plus ten is ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "fifty",
+    "meaning": "the number 50",
+    "synonyms": [],
+    "example": "Half of a hundred is ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "hundred",
+    "meaning": "the number 100",
+    "synonyms": [],
+    "example": "A century in cricket is one ___ runs.",
+    "topic": "basics"
+  },
+  {
+    "word": "thousand",
+    "meaning": "the number 1,000",
+    "synonyms": [],
+    "example": "Ten hundreds make one ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "first",
+    "meaning": "coming before all the others; number 1 in order",
+    "synonyms": [],
+    "example": "January is the ___ month of the year.",
+    "topic": "basics"
+  },
+  {
+    "word": "second",
+    "meaning": "coming after the first; number 2 in order",
+    "synonyms": [],
+    "example": "February is the ___ month of the year.",
+    "topic": "basics"
+  },
+  {
+    "word": "third",
+    "meaning": "coming after the second; number 3 in order",
+    "synonyms": [],
+    "example": "We live on the ___ floor, above the second.",
+    "topic": "basics"
+  },
+  {
+    "word": "Monday",
+    "meaning": "the day after Sunday",
+    "synonyms": [],
+    "example": "The week starts on ___ for most offices.",
+    "topic": "basics"
+  },
+  {
+    "word": "Tuesday",
+    "meaning": "the day after Monday",
+    "synonyms": [],
+    "example": "The day after Monday is ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "Wednesday",
+    "meaning": "the day in the middle of the working week",
+    "synonyms": [],
+    "example": "The day after Tuesday is ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "Thursday",
+    "meaning": "the day after Wednesday",
+    "synonyms": [],
+    "example": "The day before Friday is ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "Friday",
+    "meaning": "the last working day of the week for many offices",
+    "synonyms": [],
+    "example": "The day after Thursday is ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "Saturday",
+    "meaning": "the day after Friday",
+    "synonyms": [],
+    "example": "Many schools have half a day on ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "Sunday",
+    "meaning": "the day before Monday; a holiday for most people",
+    "synonyms": [],
+    "example": "Most shops in the market are closed on ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "January",
+    "meaning": "the first month of the year",
+    "synonyms": [],
+    "example": "Pongal comes in ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "February",
+    "meaning": "the second month of the year; the shortest",
+    "synonyms": [],
+    "example": "___ has only 28 or 29 days.",
+    "topic": "basics"
+  },
+  {
+    "word": "March",
+    "meaning": "the third month of the year",
+    "synonyms": [],
+    "example": "Many board exams are held in ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "April",
+    "meaning": "the fourth month of the year",
+    "synonyms": [],
+    "example": "Tamil New Year is on the 14th of ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "May",
+    "meaning": "the fifth month of the year; very hot in Tamil Nadu",
+    "synonyms": [],
+    "example": "Schools close for summer holidays in ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "June",
+    "meaning": "the sixth month of the year",
+    "synonyms": [],
+    "example": "Schools reopen in ___ after the summer.",
+    "topic": "basics"
+  },
+  {
+    "word": "July",
+    "meaning": "the seventh month of the year",
+    "synonyms": [],
+    "example": "___ comes after June.",
+    "topic": "basics"
+  },
+  {
+    "word": "August",
+    "meaning": "the eighth month of the year",
+    "synonyms": [],
+    "example": "Independence Day is on the 15th of ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "September",
+    "meaning": "the ninth month of the year",
+    "synonyms": [],
+    "example": "Teachers' Day is on the 5th of ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "October",
+    "meaning": "the tenth month of the year",
+    "synonyms": [],
+    "example": "Gandhi Jayanti is on the 2nd of ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "November",
+    "meaning": "the eleventh month of the year",
+    "synonyms": [],
+    "example": "Children's Day is on the 14th of ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "December",
+    "meaning": "the last month of the year",
+    "synonyms": [],
+    "example": "Christmas is on the 25th of ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "red",
+    "meaning": "the colour of blood",
+    "synonyms": [],
+    "example": "Stop when the traffic light is ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "blue",
+    "meaning": "the colour of a clear sky",
+    "synonyms": [],
+    "example": "The sky is ___ on a sunny day.",
+    "topic": "basics"
+  },
+  {
+    "word": "green",
+    "meaning": "the colour of leaves and grass",
+    "synonyms": [],
+    "example": "Banana leaves are ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "yellow",
+    "meaning": "the colour of a ripe banana or turmeric",
+    "synonyms": [],
+    "example": "Turmeric makes the rice ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "black",
+    "meaning": "the darkest colour, like the night sky",
+    "synonyms": [],
+    "example": "Crows are ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "white",
+    "meaning": "the colour of milk",
+    "synonyms": [],
+    "example": "Milk is ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "orange",
+    "meaning": "a colour between red and yellow",
+    "synonyms": [],
+    "example": "Marigold flowers are bright ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "pink",
+    "meaning": "a light red colour",
+    "synonyms": [],
+    "example": "She wore a ___ saree to the wedding.",
+    "topic": "basics"
+  },
+  {
+    "word": "purple",
+    "meaning": "a colour made of red and blue",
+    "synonyms": [],
+    "example": "Brinjals are dark ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "brown",
+    "meaning": "the colour of soil or coffee",
+    "synonyms": [],
+    "example": "Coffee powder is dark ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "grey",
+    "meaning": "a colour between black and white",
+    "synonyms": [],
+    "example": "My grandfather's hair is ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "colour",
+    "meaning": "red, blue, green and so on",
+    "synonyms": [],
+    "example": "What ___ is your new car?",
+    "topic": "basics"
+  },
+  {
+    "word": "mother",
+    "meaning": "a female parent",
+    "synonyms": [],
+    "example": "My ___ cooks the best sambar.",
+    "topic": "basics"
+  },
+  {
+    "word": "father",
+    "meaning": "a male parent",
+    "synonyms": [],
+    "example": "My ___ drives me to school.",
+    "topic": "basics"
+  },
+  {
+    "word": "brother",
+    "meaning": "a boy or man with the same parents as you",
+    "synonyms": [],
+    "example": "My younger ___ is in college.",
+    "topic": "basics"
+  },
+  {
+    "word": "sister",
+    "meaning": "a girl or woman with the same parents as you",
+    "synonyms": [],
+    "example": "My elder ___ is a nurse.",
+    "topic": "basics"
+  },
+  {
+    "word": "grandmother",
+    "meaning": "the mother of your father or mother",
+    "synonyms": [],
+    "example": "My ___ tells us old stories.",
+    "topic": "basics"
+  },
+  {
+    "word": "grandfather",
+    "meaning": "the father of your father or mother",
+    "synonyms": [],
+    "example": "My ___ is eighty years old.",
+    "topic": "basics"
+  },
+  {
+    "word": "uncle",
+    "meaning": "the brother of your father or mother",
+    "synonyms": [],
+    "example": "My ___ lives in Dubai.",
+    "topic": "basics"
+  },
+  {
+    "word": "aunt",
+    "meaning": "the sister of your father or mother",
+    "synonyms": [],
+    "example": "My ___ makes lovely murukku.",
+    "topic": "basics"
+  },
+  {
+    "word": "children",
+    "meaning": "sons and daughters; young people",
+    "synonyms": [],
+    "example": "They have two ___, a boy and a girl.",
+    "topic": "basics"
+  },
+  {
+    "word": "baby",
+    "meaning": "a very young child",
+    "synonyms": [],
+    "example": "The ___ is sleeping, so please talk softly.",
+    "topic": "basics"
+  },
+  {
+    "word": "relatives",
+    "meaning": "people in your family, like uncles and cousins",
+    "synonyms": [],
+    "example": "All our ___ came for the wedding.",
+    "topic": "basics"
+  },
+  {
+    "word": "head",
+    "meaning": "the top part of the body, with the face and brain",
+    "synonyms": [],
+    "example": "I have a pain in my ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "hair",
+    "meaning": "the thin threads that grow on your head",
+    "synonyms": [],
+    "example": "She oils her ___ every Sunday.",
+    "topic": "basics"
+  },
+  {
+    "word": "face",
+    "meaning": "the front of the head, with the eyes, nose and mouth",
+    "synonyms": [],
+    "example": "Wash your ___ when you wake up.",
+    "topic": "basics"
+  },
+  {
+    "word": "eye",
+    "meaning": "the part of the body you see with",
+    "synonyms": [],
+    "example": "I have dust in my ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "ear",
+    "meaning": "the part of the body you hear with",
+    "synonyms": [],
+    "example": "He has a pain in his left ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "nose",
+    "meaning": "the part of the face you breathe and smell with",
+    "synonyms": [],
+    "example": "I have a cold and a running ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "mouth",
+    "meaning": "the part of the face you eat and speak with",
+    "synonyms": [],
+    "example": "Don't talk with your ___ full.",
+    "topic": "basics"
+  },
+  {
+    "word": "teeth",
+    "meaning": "the hard white parts in your mouth for biting",
+    "synonyms": [],
+    "example": "Brush your ___ twice a day.",
+    "topic": "basics"
+  },
+  {
+    "word": "tongue",
+    "meaning": "the soft part in your mouth that tastes food",
+    "synonyms": [],
+    "example": "The hot tea burnt my ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "neck",
+    "meaning": "the part between the head and the shoulders",
+    "synonyms": [],
+    "example": "She wore a gold chain around her ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "shoulder",
+    "meaning": "the part where your arm joins your body",
+    "synonyms": [],
+    "example": "He carried the bag on his ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "arm",
+    "meaning": "the part of the body between the shoulder and the hand",
+    "synonyms": [],
+    "example": "She broke her ___ and it is in a cast.",
+    "topic": "basics"
+  },
+  {
+    "word": "hand",
+    "meaning": "the part at the end of the arm, with fingers",
+    "synonyms": [],
+    "example": "Raise your ___ if you know the answer.",
+    "topic": "basics"
+  },
+  {
+    "word": "finger",
+    "meaning": "one of the five long parts of the hand",
+    "synonyms": [],
+    "example": "She wears a ring on her ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "stomach",
+    "meaning": "the part inside your body where food goes",
+    "synonyms": [],
+    "example": "I ate too much and my ___ hurts.",
+    "topic": "basics"
+  },
+  {
+    "word": "back",
+    "meaning": "the part of the body behind you, from neck to hips",
+    "synonyms": [],
+    "example": "Lifting heavy boxes hurt my ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "leg",
+    "meaning": "the part of the body you stand and walk on",
+    "synonyms": [],
+    "example": "He hurt his ___ playing football.",
+    "topic": "basics"
+  },
+  {
+    "word": "knee",
+    "meaning": "the joint in the middle of the leg",
+    "synonyms": [],
+    "example": "My grandmother has pain in her ___ when she climbs stairs.",
+    "topic": "basics"
+  },
+  {
+    "word": "foot",
+    "meaning": "the part at the end of the leg that you stand on",
+    "synonyms": [],
+    "example": "I stepped on a stone and hurt my ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "shirt",
+    "meaning": "a piece of clothing for the top of the body, with buttons",
+    "synonyms": [],
+    "example": "He wore a white ___ to the office.",
+    "topic": "basics"
+  },
+  {
+    "word": "trousers",
+    "meaning": "clothing that covers each leg separately; pants",
+    "synonyms": [],
+    "example": "These ___ are too long for me.",
+    "topic": "basics"
+  },
+  {
+    "word": "saree",
+    "meaning": "a long cloth that women wrap around the body",
+    "synonyms": [],
+    "example": "She wore a silk ___ for Deepavali.",
+    "topic": "basics"
+  },
+  {
+    "word": "dhoti",
+    "meaning": "a long white cloth that men wrap around the waist",
+    "synonyms": [],
+    "example": "My grandfather wears a ___ every day.",
+    "topic": "basics"
+  },
+  {
+    "word": "dress",
+    "meaning": "a piece of clothing for a girl or woman, top and skirt together",
+    "synonyms": [],
+    "example": "My daughter wants a new ___ for her birthday.",
+    "topic": "basics"
+  },
+  {
+    "word": "skirt",
+    "meaning": "clothing for women that hangs from the waist",
+    "synonyms": [],
+    "example": "Her school uniform is a blue ___ and a white blouse.",
+    "topic": "basics"
+  },
+  {
+    "word": "shoes",
+    "meaning": "things you wear on your feet, often with laces",
+    "synonyms": [],
+    "example": "Take off your ___ before you enter the temple.",
+    "topic": "basics"
+  },
+  {
+    "word": "slippers",
+    "meaning": "light, open shoes you wear at home or outside",
+    "synonyms": [],
+    "example": "Leave your ___ outside the door.",
+    "topic": "basics"
+  },
+  {
+    "word": "socks",
+    "meaning": "soft things you wear on your feet inside shoes",
+    "synonyms": [],
+    "example": "Wear ___ with your school shoes.",
+    "topic": "basics"
+  },
+  {
+    "word": "cap",
+    "meaning": "a soft hat with a peak at the front",
+    "synonyms": [],
+    "example": "Wear a ___ in the sun.",
+    "topic": "basics"
+  },
+  {
+    "word": "sweater",
+    "meaning": "a warm knitted top with long sleeves",
+    "synonyms": [],
+    "example": "Take a ___ to Ooty. It's cold there.",
+    "topic": "basics"
+  },
+  {
+    "word": "uniform",
+    "meaning": "the same clothes that everyone in a school or job wears",
+    "synonyms": [],
+    "example": "The children wear their school ___ on weekdays.",
+    "topic": "basics"
+  },
+  {
+    "word": "pocket",
+    "meaning": "a small bag sewn into clothes to keep things in",
+    "synonyms": [],
+    "example": "I keep my phone in my shirt ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "rice",
+    "meaning": "small white grains that we cook and eat every day",
+    "synonyms": [],
+    "example": "We eat ___ with sambar for lunch.",
+    "topic": "basics"
+  },
+  {
+    "word": "bread",
+    "meaning": "food made from flour and baked, often sliced",
+    "synonyms": [],
+    "example": "I eat ___ and jam for breakfast.",
+    "topic": "basics"
+  },
+  {
+    "word": "milk",
+    "meaning": "the white drink that comes from cows",
+    "synonyms": [],
+    "example": "Children should drink ___ every day.",
+    "topic": "basics"
+  },
+  {
+    "word": "curd",
+    "meaning": "milk that has become thick and sour",
+    "synonyms": [],
+    "example": "Curd rice needs fresh ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "egg",
+    "meaning": "the oval thing a hen lays, which we cook and eat",
+    "synonyms": [],
+    "example": "I had a boiled ___ for breakfast.",
+    "topic": "basics"
+  },
+  {
+    "word": "water",
+    "meaning": "the clear drink that falls as rain",
+    "synonyms": [],
+    "example": "Drink plenty of ___ in summer.",
+    "topic": "basics"
+  },
+  {
+    "word": "tea",
+    "meaning": "a hot drink made from leaves",
+    "synonyms": [],
+    "example": "Would you like a cup of ___?",
+    "topic": "basics"
+  },
+  {
+    "word": "coffee",
+    "meaning": "a hot drink made from roasted beans",
+    "synonyms": [],
+    "example": "Filter ___ is famous in Kumbakonam.",
+    "topic": "basics"
+  },
+  {
+    "word": "sugar",
+    "meaning": "the sweet white powder we put in tea",
+    "synonyms": [],
+    "example": "No ___ in my coffee, please.",
+    "topic": "basics"
+  },
+  {
+    "word": "salt",
+    "meaning": "the white powder that makes food less bland",
+    "synonyms": [],
+    "example": "The sambar needs a little more ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "chicken",
+    "meaning": "meat from a hen",
+    "synonyms": [],
+    "example": "We had ___ biryani on Sunday.",
+    "topic": "basics"
+  },
+  {
+    "word": "fish",
+    "meaning": "an animal that lives in water, often eaten",
+    "synonyms": [],
+    "example": "My mother makes ___ curry every Saturday.",
+    "topic": "basics"
+  },
+  {
+    "word": "banana",
+    "meaning": "a long yellow fruit",
+    "synonyms": [],
+    "example": "A ___ a day is good for health.",
+    "topic": "basics"
+  },
+  {
+    "word": "mango",
+    "meaning": "a sweet yellow fruit, popular in summer",
+    "synonyms": [],
+    "example": "Salem is famous for its ___ trees.",
+    "topic": "basics"
+  },
+  {
+    "word": "onion",
+    "meaning": "a round vegetable that makes your eyes water when you cut it",
+    "synonyms": [],
+    "example": "Cutting an ___ makes me cry.",
+    "topic": "basics"
+  },
+  {
+    "word": "tomato",
+    "meaning": "a soft red vegetable used in rasam",
+    "synonyms": [],
+    "example": "Rasam needs a ripe ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "potato",
+    "meaning": "a vegetable that grows under the ground",
+    "synonyms": [],
+    "example": "My son loves ___ fry.",
+    "topic": "basics"
+  },
+  {
+    "word": "oil",
+    "meaning": "a liquid used for cooking, from seeds",
+    "synonyms": [],
+    "example": "Heat the ___ before you add the mustard seeds.",
+    "topic": "basics"
   }
 ]

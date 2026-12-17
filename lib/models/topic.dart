@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 /// Thematic groups that organise the word bank into browsable lessons.
 enum Topic {
+  basics,
   everyday,
   phrases,
   daily,
@@ -27,6 +28,8 @@ enum Topic {
 extension TopicInfo on Topic {
   String get title {
     switch (this) {
+      case Topic.basics:
+        return 'First Words';
       case Topic.everyday:
         return 'Everyday Talk';
       case Topic.phrases:
@@ -72,6 +75,8 @@ extension TopicInfo on Topic {
 
   IconData get icon {
     switch (this) {
+      case Topic.basics:
+        return Icons.looks_one_rounded;
       case Topic.everyday:
         return Icons.chat_bubble_rounded;
       case Topic.phrases:
@@ -117,6 +122,8 @@ extension TopicInfo on Topic {
 
   Color get color {
     switch (this) {
+      case Topic.basics:
+        return const Color(0xFFF59E0B);
       case Topic.everyday:
         return const Color(0xFF0EA5E9);
       case Topic.phrases:

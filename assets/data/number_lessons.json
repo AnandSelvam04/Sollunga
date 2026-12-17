@@ -1,0 +1,317 @@
+[
+  {
+    "id": "numbers-counting",
+    "title": "Big numbers: hundred, thousand, lakh, million",
+    "level": 1,
+    "summary": "Saying and reading big numbers",
+    "rules": [
+      "Say and between hundreds and the rest: 245 is two hundred and forty-five.",
+      "Hundred, thousand and million take no s after a number: three hundred rupees, five thousand people, not five thousands.",
+      "In India we say lakh (1,00,000) and crore (1,00,00,000). Abroad people say one hundred thousand and ten million.",
+      "Use hundreds of or thousands of only without a number: thousands of people came.",
+      "Thirteen and thirty sound alike. Stress the end of thirTEEN and the start of THIRty."
+    ],
+    "examples": [
+      "There are two hundred and fifty students in our school.",
+      "The car costs six lakh rupees, about seven thousand dollars.",
+      "Thousands of people watched the match.",
+      "The town has a population of one million."
+    ],
+    "uses": [
+      "Talking about prices, salaries and loans",
+      "Reading news about population, votes and money",
+      "Telling an overseas colleague an amount: 50 lakh is five million",
+      "Giving a count at work: we sold three hundred and twenty units"
+    ],
+    "questions": [
+      {
+        "prompt": "The phone costs fifteen ___ rupees.",
+        "options": ["thousand", "thousands", "thousands of"],
+        "answer": "thousand",
+        "why": "After a number, thousand takes no s."
+      },
+      {
+        "prompt": "___ of people came to the temple festival.",
+        "options": ["Thousand", "Thousands", "Three thousands"],
+        "answer": "Thousands",
+        "why": "Without a number, say thousands of."
+      },
+      {
+        "prompt": "How do you say 345?",
+        "options": ["Three hundred and forty-five", "Three hundreds forty-five", "Thirty-four five"],
+        "answer": "Three hundred and forty-five",
+        "why": "Hundreds, then and, then the rest."
+      },
+      {
+        "prompt": "One lakh is the same as one hundred ___.",
+        "options": ["thousand", "million", "hundred"],
+        "answer": "thousand",
+        "why": "1,00,000 = one hundred thousand."
+      },
+      {
+        "prompt": "Ten lakh is the same as one ___.",
+        "options": ["million", "billion", "thousand"],
+        "answer": "million",
+        "why": "10,00,000 = 1,000,000 = one million."
+      },
+      {
+        "prompt": "The bus has ___ seats, not thirteen.",
+        "options": ["thirty", "thirtieth", "three ten"],
+        "answer": "thirty",
+        "why": "Thirty is 30; stress the start: THIRty."
+      }
+    ]
+  },
+  {
+    "id": "numbers-money",
+    "title": "Prices and money",
+    "level": 1,
+    "summary": "Asking and saying how much things cost",
+    "rules": [
+      "Ask How much is this? for one thing and How much are these? for more than one.",
+      "Say the amount, then rupees: two hundred rupees. In writing, put the sign first: ₹200 or Rs 200.",
+      "For rupees and paise, say fifty rupees and fifty paise, or just fifty fifty in a shop.",
+      "Ask for change with Do you have change for five hundred? and for a lower price with Can you reduce it a little?",
+      "Say It costs, not It is costing: It costs eighty rupees."
+    ],
+    "examples": [
+      "How much are these bananas? Sixty rupees a dozen.",
+      "It costs one thousand two hundred rupees.",
+      "Do you have change for two thousand?",
+      "That's too expensive. Can you give it for four hundred?"
+    ],
+    "uses": [
+      "Shopping at the market or a mall",
+      "Paying an auto driver or a delivery person",
+      "Asking for the bill or splitting it with friends",
+      "Talking about your salary or rent"
+    ],
+    "questions": [
+      {
+        "prompt": "How much ___ these shoes?",
+        "options": ["is", "are", "does"],
+        "answer": "are",
+        "why": "Shoes is more than one, so are."
+      },
+      {
+        "prompt": "How much ___ this shirt?",
+        "options": ["is", "are", "costs"],
+        "answer": "is",
+        "why": "One shirt, so is."
+      },
+      {
+        "prompt": "The ticket ___ two hundred rupees.",
+        "options": ["costs", "is costing", "cost"],
+        "answer": "costs",
+        "why": "Use the present simple: it costs."
+      },
+      {
+        "prompt": "Do you have ___ for five hundred? I only have big notes.",
+        "options": ["change", "changes", "money back"],
+        "answer": "change",
+        "why": "Small notes and coins are change, with no s."
+      },
+      {
+        "prompt": "How do you write two hundred rupees?",
+        "options": ["₹200", "200₹ rupees", "Rs. two hundred 200"],
+        "answer": "₹200",
+        "why": "In writing, the rupee sign goes before the number."
+      },
+      {
+        "prompt": "That is too ___. Can you reduce the price?",
+        "options": ["expensive", "cheap", "costly price"],
+        "answer": "expensive",
+        "why": "Expensive means it costs a lot."
+      }
+    ]
+  },
+  {
+    "id": "numbers-phone",
+    "title": "Phone numbers, OTPs and spelling",
+    "level": 1,
+    "summary": "Reading out numbers and letters clearly",
+    "rules": [
+      "Read a phone number one digit at a time, in small groups: 98400 12345 is nine eight four double-oh, one two three four five.",
+      "Say 0 as zero or oh. For two same digits together, you can say double: 44 is double four.",
+      "Pause between groups so the listener can write it down.",
+      "To spell a name, say each letter, and add a word for unclear letters: B for Bombay, P for Pune, M for Madras.",
+      "Check by reading it back: Let me repeat that."
+    ],
+    "examples": [
+      "My number is nine eight four double-oh, one two three four five.",
+      "The OTP is four seven two, nine one six.",
+      "My name is Anand: A, N, A, N, D.",
+      "Let me repeat that: nine one six, double two."
+    ],
+    "uses": [
+      "Giving your number to a delivery person or a new friend",
+      "Reading an OTP or booking number to customer care",
+      "Spelling your name or email at a bank or office",
+      "Taking down someone's number on a call"
+    ],
+    "questions": [
+      {
+        "prompt": "How do you usually say 77 in a phone number?",
+        "options": ["Double seven", "Seventy-seven hundred", "Seven times seven"],
+        "answer": "Double seven",
+        "why": "Two same digits together: double seven."
+      },
+      {
+        "prompt": "In a phone number, 0 is said as zero or ___.",
+        "options": ["oh", "nothing", "no"],
+        "answer": "oh",
+        "why": "People say zero or oh."
+      },
+      {
+        "prompt": "What should you say to check a number you heard?",
+        "options": ["Let me repeat that.", "Repeat me that.", "I am repeating."],
+        "answer": "Let me repeat that.",
+        "why": "Let me repeat that, then read it back."
+      },
+      {
+        "prompt": "Read a phone number one ___ at a time, in small groups.",
+        "options": ["digit", "lakh", "hundred"],
+        "answer": "digit",
+        "why": "Phone numbers go digit by digit."
+      },
+      {
+        "prompt": "Could you ___ your name, please?",
+        "options": ["spell", "spelling", "tell spell"],
+        "answer": "spell",
+        "why": "Spell it means say each letter."
+      },
+      {
+        "prompt": "To make M clear, you can say M for ___.",
+        "options": ["Madras", "Nagpur", "Nellore"],
+        "answer": "Madras",
+        "why": "Use a word that starts with that letter."
+      }
+    ]
+  },
+  {
+    "id": "numbers-time",
+    "title": "Telling the time",
+    "level": 2,
+    "summary": "Quarter past four, half past six, ten to nine",
+    "rules": [
+      "On the hour, say o'clock: 7:00 is seven o'clock.",
+      "Use past for the first half hour: 4:15 is quarter past four, 6:30 is half past six, 9:10 is ten past nine.",
+      "Use to for the second half hour: 4:45 is quarter to five, 8:50 is ten to nine.",
+      "You can also just read the digits: 4:15 is four fifteen, 8:50 is eight fifty.",
+      "Say in the morning, in the afternoon, in the evening or at night, or a.m. and p.m.; use at before a time: at half past six."
+    ],
+    "examples": [
+      "The meeting is at quarter past ten.",
+      "My train leaves at ten to six in the morning.",
+      "It's half past three. We're late!",
+      "The shop opens at nine a.m. and closes at nine p.m."
+    ],
+    "uses": [
+      "Fixing a time to meet or call",
+      "Telling someone when a train, bus or flight leaves",
+      "Booking a doctor's appointment",
+      "Asking What time is it? or Do you have the time?"
+    ],
+    "questions": [
+      {
+        "prompt": "4:15 is quarter ___ four.",
+        "options": ["past", "to", "after of"],
+        "answer": "past",
+        "why": "Up to half past, use past."
+      },
+      {
+        "prompt": "5:45 is quarter to ___.",
+        "options": ["six", "five", "four"],
+        "answer": "six",
+        "why": "Fifteen minutes before six."
+      },
+      {
+        "prompt": "6:30 is ___ past six.",
+        "options": ["half", "thirty", "quarter"],
+        "answer": "half",
+        "why": "Thirty minutes is half an hour."
+      },
+      {
+        "prompt": "9:50 is ten ___ ten.",
+        "options": ["to", "past", "before of"],
+        "answer": "to",
+        "why": "Ten minutes before ten o'clock."
+      },
+      {
+        "prompt": "The class starts ___ eight o'clock.",
+        "options": ["at", "on", "in"],
+        "answer": "at",
+        "why": "Use at with a clock time."
+      },
+      {
+        "prompt": "What is the polite way to ask the time?",
+        "options": ["Excuse me, do you have the time?", "Tell me the time.", "What is time now you?"],
+        "answer": "Excuse me, do you have the time?",
+        "why": "Do you have the time? is the polite way."
+      }
+    ]
+  },
+  {
+    "id": "numbers-dates",
+    "title": "Dates, years and ordinal numbers",
+    "level": 2,
+    "summary": "First, second, the 15th of August, 1947",
+    "rules": [
+      "For dates, use first, second, third, fourth and so on: the 1st, 2nd, 3rd, 4th, 21st, 22nd, 23rd.",
+      "Say the 15th of August or August the 15th. Write 15 August or August 15.",
+      "Use on with a date and a day: on the 26th of January, on Monday. Use in with a month or a year: in May, in 2024.",
+      "Read years in two pairs before 2000: 1947 is nineteen forty-seven. From 2000, say two thousand and five or twenty twenty-four.",
+      "Floors and order also use these numbers: the third floor, my second job."
+    ],
+    "examples": [
+      "Independence Day is on the 15th of August.",
+      "I was born in 1995, on the 3rd of June.",
+      "Our office is on the fourth floor.",
+      "The exam is on the 21st, not the 20th."
+    ],
+    "uses": [
+      "Saying your date of birth in a form or interview",
+      "Booking tickets and appointments",
+      "Talking about festivals and holidays",
+      "Giving a deadline: Please send it by the 10th."
+    ],
+    "questions": [
+      {
+        "prompt": "My birthday is ___ the 5th of March.",
+        "options": ["on", "in", "at"],
+        "answer": "on",
+        "why": "Use on with a date."
+      },
+      {
+        "prompt": "Pongal comes ___ January.",
+        "options": ["in", "on", "at"],
+        "answer": "in",
+        "why": "Use in with a month."
+      },
+      {
+        "prompt": "How do you say 1998?",
+        "options": ["Nineteen ninety-eight", "One nine nine eight hundred", "One thousand nine ninety-eight"],
+        "answer": "Nineteen ninety-eight",
+        "why": "Read the year in two pairs."
+      },
+      {
+        "prompt": "Republic Day is on the twenty-___ of January.",
+        "options": ["sixth", "six", "sixed"],
+        "answer": "sixth",
+        "why": "Dates use ordinal numbers: sixth."
+      },
+      {
+        "prompt": "We live on the ___ floor.",
+        "options": ["third", "three", "thirdth"],
+        "answer": "third",
+        "why": "Floors use ordinal numbers: third."
+      },
+      {
+        "prompt": "Which is correct for 22nd?",
+        "options": ["Twenty-second", "Twenty-twoth", "Twenty-two"],
+        "answer": "Twenty-second",
+        "why": "22nd is twenty-second."
+      }
+    ]
+  }
+]

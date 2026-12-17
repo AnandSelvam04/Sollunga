@@ -98,6 +98,17 @@ class _GrammarLessonScreenState extends State<GrammarLessonScreen> {
   /// For a review of mistakes: which lesson each question came from.
   final Map<String, String> _from = {};
 
+  /// For a writing lesson: what the learner wrote, and whether the model
+  /// answer is showing.
+  final TextEditingController _writing = TextEditingController();
+  bool _showModel = false;
+
+  @override
+  void dispose() {
+    _writing.dispose();
+    super.dispose();
+  }
+
   @override
   void initState() {
     super.initState();
@@ -124,6 +135,8 @@ class _GrammarLessonScreenState extends State<GrammarLessonScreen> {
       _chosen = option;
       if (right) _correct++;
     });
+    // Reading questions need their text, so they don't go to the review.
+    if (widget.lesson.isReading) return;
     // Missed questions come back in Daily Review.
     final mistakes = context.read<LessonMistakes?>();
     mistakes?.record(
@@ -208,6 +221,8 @@ class _GrammarLessonScreenState extends State<GrammarLessonScreen> {
         Text('${lesson.levelLabel} · ${lesson.summary}',
             style: TextStyle(color: AppTheme.muted(context))),
         const SizedBox(height: 16),
+        if (lesson.isReading) ..._passage(context, lesson, speaker),
+        if (lesson.isReading || lesson.isWriting) _heading(context, 'TIPS'),
         for (final rule in lesson.rules)
           Padding(
             padding: const EdgeInsets.only(bottom: 10),
@@ -274,6 +289,7 @@ class _GrammarLessonScreenState extends State<GrammarLessonScreen> {
               ),
             ],
           ),
+        if (lesson.isWriting) ..._writingTask(context, lesson, speaker),
         const SizedBox(height: 20),
         FilledButton(
           onPressed: () => setState(() => _practising = true),
@@ -281,6 +297,112 @@ class _GrammarLessonScreenState extends State<GrammarLessonScreen> {
         ),
       ],
     );
+  }
+
+  Widget _heading(BuildContext context, String text) => Padding(
+        padding: const EdgeInsets.only(bottom: 8),
+        child: Text(text,
+            style: TextStyle(
+                color: AppTheme.muted(context),
+                fontWeight: FontWeight.w700,
+                letterSpacing: 0.8,
+                fontSize: 12)),
+      );
+
+  /// The text of a reading lesson, with a button that reads it aloud.
+  List<Widget> _passage(
+      BuildContext context, GrammarLesson lesson, Speaker speaker) {
+    return [
+      Row(
+        children: [
+          Expanded(child: _heading(context, 'READ')),
+          TextButton.icon(
+            key: const Key('reading-listen'),
+            onPressed: () => speaker.speak(lesson.passage.join(' ')),
+            icon: const Icon(Icons.volume_up_rounded),
+            label: const Text('Listen'),
+          ),
+        ],
+      ),
+      Container(
+        key: const Key('reading-passage'),
+        padding: const EdgeInsets.all(16),
+        decoration: BoxDecoration(
+          color: AppTheme.card(context),
+          borderRadius: BorderRadius.circular(16),
+        ),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            for (final p in lesson.passage)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 10),
+                child: TapToHearText(p,
+                    style: const TextStyle(fontSize: 16, height: 1.45)),
+              ),
+          ],
+        ),
+      ),
+      const SizedBox(height: 18),
+    ];
+  }
+
+  /// The writing task: a box to write in, then the model answer and a
+  /// checklist made from the tips, to compare.
+  List<Widget> _writingTask(
+      BuildContext context, GrammarLesson lesson, Speaker speaker) {
+    return [
+      const SizedBox(height: 16),
+      _heading(context, 'YOUR TURN'),
+      Text(lesson.task!, style: const TextStyle(fontSize: 15.5)),
+      const SizedBox(height: 10),
+      TextField(
+        key: const Key('writing-box'),
+        controller: _writing,
+        minLines: 4,
+        maxLines: 10,
+        textCapitalization: TextCapitalization.sentences,
+        decoration: const InputDecoration(
+          hintText: 'Write your answer here',
+          border: OutlineInputBorder(),
+        ),
+      ),
+      const SizedBox(height: 10),
+      if (!_showModel)
+        OutlinedButton(
+          key: const Key('writing-show-model'),
+          onPressed: () => setState(() => _showModel = true),
+          child: const Text('Compare with a model answer'),
+        )
+      else ...[
+        Row(
+          children: [
+            Expanded(child: _heading(context, 'MODEL ANSWER')),
+            IconButton(
+              tooltip: 'Listen to the model answer',
+              onPressed: () => speaker.speak(lesson.model ?? ''),
+              icon: const Icon(Icons.volume_up_rounded),
+              color: _grammarColors.first,
+            ),
+          ],
+        ),
+        Container(
+          key: const Key('writing-model'),
+          padding: const EdgeInsets.all(16),
+          decoration: BoxDecoration(
+            color: _grammarColors.first.withOpacity(0.08),
+            borderRadius: BorderRadius.circular(16),
+          ),
+          child: Text(lesson.model ?? '',
+              style: const TextStyle(fontSize: 15, height: 1.45)),
+        ),
+        const SizedBox(height: 10),
+        Text(
+            'Check yours: did you follow each tip above? Change anything '
+            'you missed, then practise.',
+            style: TextStyle(color: AppTheme.muted(context))),
+      ],
+    ];
   }
 
   Widget _practice(BuildContext context) {
@@ -296,6 +418,25 @@ class _GrammarLessonScreenState extends State<GrammarLessonScreen> {
             'From: ${_from[q.prompt] ?? 'a lesson'}',
             key: const Key('mistake-from'),
             style: TextStyle(color: AppTheme.muted(context), fontSize: 13),
+          ),
+        if (widget.lesson.isReading)
+          Padding(
+            padding: const EdgeInsets.only(top: 8),
+            child: ExpansionTile(
+              key: const Key('reading-again'),
+              tilePadding: EdgeInsets.zero,
+              title: const Text('Read the text again'),
+              children: [
+                for (final p in widget.lesson.passage)
+                  Padding(
+                    padding: const EdgeInsets.only(bottom: 8),
+                    child: Align(
+                      alignment: Alignment.centerLeft,
+                      child: Text(p, style: const TextStyle(height: 1.4)),
+                    ),
+                  ),
+              ],
+            ),
           ),
         const SizedBox(height: 14),
         // Once answered, the finished sentence can be heard word by word.

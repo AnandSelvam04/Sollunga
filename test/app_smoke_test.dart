@@ -3,6 +3,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:sollunga/app.dart';
+import 'package:sollunga/data/speech_check.dart';
 
 import 'fake_listener.dart';
 import 'fake_reminders.dart';
@@ -155,7 +156,10 @@ void main() {
     // Saying something without the word doesn't count.
     await tester.tap(find.text('Try again'));
     await tester.pumpAndSettle();
-    listener.reply = () => 'the weather is nice';
+    // A sentence without the word, nor one that sounds like it (nice, nine).
+    final without = ['the weather is nice', 'we sat quietly in the garden']
+        .firstWhere((s) => !SpeechCheck.usesItem(word, s));
+    listener.reply = () => without;
     await tester.tap(find.byKey(const Key('speak-mic')));
     await tester.pumpAndSettle();
     expect(find.textContaining('Try a full sentence'), findsOneWidget);

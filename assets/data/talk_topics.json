@@ -1,0 +1,264 @@
+[
+  {
+    "id": "talk-myself",
+    "title": "About me",
+    "level": 1,
+    "prompt": "Tell me about yourself.",
+    "ideas": [
+      "Your name and where you are from",
+      "Your work or studies",
+      "Your family",
+      "What you like to do in your free time",
+      "One thing you want to do in the future"
+    ],
+    "phrases": [
+      "My name is…",
+      "I'm from…",
+      "I work as…",
+      "I live with…",
+      "In my free time, I like…",
+      "In the future, I want to…"
+    ],
+    "model": "My name is Anand, and I'm from Madurai, a temple city in Tamil Nadu. I work as an accountant in a textile company. I've been there for six years. I live with my wife, our two children and my mother. My son is in the fifth standard and my daughter is in the second. In my free time, I like reading Tamil novels and playing cricket with my neighbours on Sunday mornings. I'm learning English because I want to speak confidently at work and help my children with their studies. In the future, I want to start my own small business.",
+    "uses": [
+      "The first minute of a job interview",
+      "Meeting new people at a function or training",
+      "Joining a new team or class"
+    ]
+  },
+  {
+    "id": "talk-hometown",
+    "title": "My hometown",
+    "level": 1,
+    "prompt": "Describe your hometown.",
+    "ideas": [
+      "Where it is and how big it is",
+      "What it is famous for",
+      "The food",
+      "What you like about it",
+      "What you would change"
+    ],
+    "phrases": [
+      "My hometown is…",
+      "It is famous for…",
+      "There is a…",
+      "The best thing about it is…",
+      "If I could change one thing, I would…"
+    ],
+    "model": "My hometown is Thanjavur. It is a medium-sized town in the delta area of Tamil Nadu, about three hundred kilometres from Chennai. It is famous for the Big Temple, which is more than a thousand years old. There is also a lovely art gallery and the Saraswathi Mahal library. The food is simple and tasty. I love the meals with fresh vegetables from the fields. The best thing about Thanjavur is that it is peaceful and people are friendly. If I could change one thing, I would improve the roads and the bus service.",
+    "uses": [
+      "Small talk with new colleagues",
+      "Talking to tourists or people from other states",
+      "Speaking tests and interviews"
+    ]
+  },
+  {
+    "id": "talk-daily-routine",
+    "title": "My daily routine",
+    "level": 1,
+    "prompt": "Describe a normal day in your life.",
+    "ideas": [
+      "When you get up and what you do first",
+      "How you go to work or college",
+      "Your work or classes",
+      "Your evening",
+      "When you go to sleep"
+    ],
+    "phrases": [
+      "I usually get up at…",
+      "First, I…",
+      "After that, I…",
+      "In the evening, I…",
+      "I go to bed at around…"
+    ],
+    "model": "I usually get up at half past five. First, I make coffee and read the newspaper for a few minutes. After that, I help my wife get the children ready for school. I leave home at eight and go to the office by bike. It takes about thirty minutes. At work, I check emails, prepare reports and meet clients. I have lunch with my colleagues at one o'clock. I come back home at around six thirty. In the evening, I take a walk and help my children with their homework. We have dinner together and watch some TV. I go to bed at around ten thirty.",
+    "uses": [
+      "Talking about your life with new friends",
+      "Answering a doctor's questions about your habits",
+      "Speaking practice: the present simple"
+    ]
+  },
+  {
+    "id": "talk-favourite-food",
+    "title": "My favourite food",
+    "level": 1,
+    "prompt": "What is your favourite food, and why?",
+    "ideas": [
+      "What it is",
+      "What it tastes like",
+      "Who makes it best, or where you eat it",
+      "When you eat it",
+      "How it is made"
+    ],
+    "phrases": [
+      "My favourite food is…",
+      "It tastes…",
+      "The best… I've ever had was…",
+      "We usually eat it when…",
+      "It's made with…"
+    ],
+    "model": "My favourite food is my mother's fish curry. It is a little sour because of the tamarind, and quite spicy. We usually eat it with hot rice on Sundays, when the whole family is at home. It's made with fresh fish from the market, tomatoes, onions, tamarind and a special masala that my mother grinds at home. Many restaurants make fish curry, but nothing tastes like hers. The best fish curry I've ever had was at my grandmother's house in Nagapattinam, near the sea. Whenever I smell that curry, I feel happy and hungry at the same time.",
+    "uses": [
+      "Chatting at lunch with colleagues",
+      "Talking to guests or visitors",
+      "Describing things you like"
+    ]
+  },
+  {
+    "id": "talk-memorable-day",
+    "title": "A day I will never forget",
+    "level": 2,
+    "prompt": "Talk about a day you will never forget.",
+    "ideas": [
+      "When it was",
+      "Where you were and who was with you",
+      "What happened, in order",
+      "How you felt",
+      "Why you still remember it"
+    ],
+    "phrases": [
+      "I'll never forget the day…",
+      "It was in…",
+      "At first,…",
+      "Then,…",
+      "I felt…",
+      "I still remember it because…"
+    ],
+    "model": "I'll never forget the day I got my first job. It was in June 2015, and I had just finished college. I went to the interview in Chennai with my father. At first, I was very nervous because the other candidates looked so confident. Then, the manager asked me about my final year project, and I spoke well because I really knew the subject. After the interview, we waited for two hours. Finally, the HR lady came out and said, Congratulations, you're selected. I felt so happy that I almost cried. My father hugged me in front of everyone. I still remember it because it changed my life and made my family proud.",
+    "uses": [
+      "Telling stories to friends",
+      "Interview questions like Tell me about a time when…",
+      "Practising the past tense"
+    ]
+  },
+  {
+    "id": "talk-my-job",
+    "title": "My work",
+    "level": 2,
+    "prompt": "Describe your job, or the job you want.",
+    "ideas": [
+      "Your job title and company",
+      "What you do every day",
+      "What you like about it",
+      "What is difficult",
+      "What you want to do next"
+    ],
+    "phrases": [
+      "I'm responsible for…",
+      "My main job is to…",
+      "What I like most is…",
+      "The hardest part is…",
+      "In the next few years, I hope to…"
+    ],
+    "model": "I work as a sales executive for a company that makes water purifiers. I'm responsible for the Coimbatore region. My main job is to visit shops and dealers, take orders and solve their problems. I also train new salespeople. What I like most is meeting different people every day. I've learned a lot about how to talk to customers. The hardest part is reaching my monthly target, especially in the rainy season, when sales are slow. In the next few years, I hope to become an area manager and lead a team of my own.",
+    "uses": [
+      "Job interviews",
+      "Meeting people at events and functions",
+      "Talking to your manager about your growth"
+    ]
+  },
+  {
+    "id": "talk-festival",
+    "title": "A festival I love",
+    "level": 2,
+    "prompt": "Describe a festival you celebrate.",
+    "ideas": [
+      "Which festival and when it is",
+      "How you prepare for it",
+      "What you do on the day",
+      "The food",
+      "What it means to you"
+    ],
+    "phrases": [
+      "We celebrate… in…",
+      "A few days before,…",
+      "On the day itself,…",
+      "The special dish is…",
+      "For me, it means…"
+    ],
+    "model": "My favourite festival is Pongal. We celebrate it in the middle of January, for four days. It is a harvest festival, and we thank the sun and the farm animals. A few days before, we clean the whole house and paint the walls. On the day itself, we wake up early, draw big kolams in front of the house and cook pongal in a new clay pot outside. When the milk boils over, everyone shouts Pongalo Pongal! The special dish is sweet pongal with jaggery, ghee and cashews. On the third day, we decorate the cows and give them special food. For me, Pongal means family, gratitude and a fresh start.",
+    "uses": [
+      "Explaining Indian culture to colleagues or foreigners",
+      "Writing or speaking in exams",
+      "Chatting during the festival season"
+    ]
+  },
+  {
+    "id": "talk-phones-good-bad",
+    "title": "Are mobile phones good or bad?",
+    "level": 3,
+    "prompt": "Are mobile phones good or bad for us? Give your opinion.",
+    "ideas": [
+      "Your opinion in one sentence",
+      "One or two good things",
+      "One or two bad things",
+      "An example from your life",
+      "Your conclusion"
+    ],
+    "phrases": [
+      "In my opinion,…",
+      "On the one hand,…",
+      "On the other hand,…",
+      "For example,…",
+      "Overall, I think…"
+    ],
+    "model": "In my opinion, mobile phones are very useful, but we need to control how we use them. On the one hand, phones have made life much easier. We can pay bills, book tickets, talk to family abroad and even learn English, all from one device. For example, my mother video-calls my brother in Dubai every evening. On the other hand, many people are addicted to their phones. They scroll through videos for hours and don't sleep well. Children also spend less time playing outside. Overall, I think phones are good servants but bad masters. We should set limits, like no phones at the dinner table.",
+    "uses": [
+      "Group discussions in interviews",
+      "Giving your opinion in meetings",
+      "Debates and speaking tests"
+    ]
+  },
+  {
+    "id": "talk-change-city",
+    "title": "If I could change one thing",
+    "level": 3,
+    "prompt": "If you could change one thing about your city, what would it be?",
+    "ideas": [
+      "What you would change",
+      "Why it is a problem now",
+      "How you would change it",
+      "Who it would help",
+      "What the city would be like after"
+    ],
+    "phrases": [
+      "If I could change one thing, I would…",
+      "At the moment,…",
+      "The problem is that…",
+      "This would help…",
+      "As a result,…"
+    ],
+    "model": "If I could change one thing about Chennai, I would improve public transport. At the moment, the roads are full of cars and bikes, and it can take an hour to travel ten kilometres. The problem is that buses are crowded and the metro doesn't reach many areas yet. I would add more buses with fixed timings and extend the metro to the suburbs. I would also make safe footpaths so that people can walk to the stations. This would help students, office workers and older people the most. As a result, there would be less traffic, less pollution and more time for families.",
+    "uses": [
+      "Group discussions and interviews",
+      "Talking about local issues with neighbours",
+      "Practising the second conditional"
+    ]
+  },
+  {
+    "id": "talk-person-admire",
+    "title": "A person I admire",
+    "level": 3,
+    "prompt": "Describe a person you admire, and explain why.",
+    "ideas": [
+      "Who the person is",
+      "How you know them",
+      "What they have done",
+      "Their best qualities, with an example",
+      "What you have learned from them"
+    ],
+    "phrases": [
+      "The person I admire most is…",
+      "I've known her since…",
+      "What I admire most is…",
+      "For instance,…",
+      "She has taught me that…"
+    ],
+    "model": "The person I admire most is my school teacher, Mrs. Jayanthi. I've known her since I was in the sixth standard. She taught us maths, but she taught us much more about life. What I admire most is her patience. For instance, I was very weak in maths, and she stayed after school for weeks to help me, without asking for any money. She also helped many poor students pay their exam fees. Even today, she remembers every student's name. She has taught me that kindness and hard work can change someone's life. Because of her, I try to help younger people at my office.",
+    "uses": [
+      "Interview questions about role models",
+      "Speeches at school or office events",
+      "Describing people in detail"
+    ]
+  }
+]
