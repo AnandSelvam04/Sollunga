@@ -1432,6 +1432,11 @@
     "sentence-present": "நிகழ்காலம்: நேர்மறை I eat (he, she-க்கு eats). எதிர்மறை I don't eat, he doesn't eat (s வராது). கேள்வி Do you eat? Does he eat? am, is, are இருந்தால் do வேண்டாம்: Are you happy?",
     "sentence-past": "இறந்த காலம்: நேர்மறை I ate, I worked (எல்லோருக்கும் ஒரே வடிவம்). எதிர்மறை I didn't eat (didn't-க்குப் பின் அடிப்படை வினை). கேள்வி Did you eat? Did you ate என்பது தவறு.",
     "sentence-future": "எதிர்காலம்: I will eat, I won't eat (won't = will not), Will you eat? ஏற்கனவே முடிவு செய்த திட்டத்துக்கு going to: I'm going to eat, I'm not going to eat, Are you going to eat?",
-    "sentence-change": "வாக்கியத்தை மாற்ற: helping verb-ஐக் கண்டுபிடியுங்கள் (do/does, did, will, am/is/are). எதிர்மறைக்கு அதன் பின் not, கேள்விக்கு அதை முன்னால் கொண்டு வாருங்கள். do, does, did, will-க்குப் பின் வினை அடிப்படை வடிவத்துக்குத் திரும்பும்: she eats → does she eat?"
+    "sentence-change": "வாக்கியத்தை மாற்ற: helping verb-ஐக் கண்டுபிடியுங்கள் (do/does, did, will, am/is/are). எதிர்மறைக்கு அதன் பின் not, கேள்விக்கு அதை முன்னால் கொண்டு வாருங்கள். do, does, did, will-க்குப் பின் வினை அடிப்படை வடிவத்துக்குத் திரும்பும்: she eats → does she eat?",
+    "link-results": "that's why = அதனால் தான், therefore / as a result = எனவே, அதன் விளைவாக. இவை புதிய வாக்கியத்தின் தொடக்கத்தில் வரும்.",
+    "link-whereas-other-hand": "whereas / while = ஆனால் அதே நேரம் (இரண்டை ஒப்பிட), on the other hand = மறுபுறம், in contrast = மாறாக.",
+    "link-due-to-thanks-to": "because க்குப் பின் முழு வாக்கியம். because of, due to (காரணமாக), thanks to (நல்ல காரணத்தால்) க்குப் பின் பெயர்ச்சொல்.",
+    "link-instead-rather-except": "instead of = பதிலாக, rather than = விட, except = தவிர, apart from = தவிர / அது மட்டுமல்லாமல்.",
+    "link-opinions-conclusions": "firstly = முதலாவதாக, finally = இறுதியாக, in my opinion = என் கருத்துப்படி, overall = மொத்தத்தில், in conclusion / to sum up = முடிவாக."
   }
 }
