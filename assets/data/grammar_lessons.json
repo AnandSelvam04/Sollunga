@@ -1088,6 +1088,132 @@
     ]
   },
   {
+    "id": "short-answers",
+    "title": "Yes, I do. So do I. Me too.",
+    "level": 2,
+    "summary": "Short replies that sound natural in conversation",
+    "rules": [
+      "Answer a yes/no question with the helping verb from the question: Do you like tea? Yes, I do. Are you ready? No, I'm not. Can you swim? Yes, I can.",
+      "Don't answer with only yes or no in a polite talk, and don't repeat the whole sentence. Yes, I do is enough.",
+      "To agree with a positive sentence, use so + helping verb + you: I like mangoes. So do I. I'm tired. So am I.",
+      "To agree with a negative sentence, use neither + helping verb + you: I don't eat meat. Neither do I. I can't swim. Neither can I.",
+      "In easy talk, me too agrees with a positive sentence and me neither with a negative one."
+    ],
+    "examples": [
+      "Have you eaten? Yes, I have.",
+      "Did she call? No, she didn't.",
+      "I'm hungry. So am I.",
+      "I didn't sleep well. Neither did I."
+    ],
+    "uses": [
+      "Answering questions at work: Have you sent the mail? Yes, I have.",
+      "Agreeing with friends: I love biryani. So do I!",
+      "Showing you feel the same: I can't wait for the holiday. Neither can I.",
+      "Quick chats: I'm going home now. Me too."
+    ],
+    "questions": [
+      {
+        "prompt": "Do you live in Chennai? Yes, I ___.",
+        "options": ["do", "am", "live"],
+        "answer": "do",
+        "why": "The question uses do, so the short answer uses do."
+      },
+      {
+        "prompt": "Is your brother a doctor? No, he ___.",
+        "options": ["doesn't", "isn't", "not"],
+        "answer": "isn't",
+        "why": "The question uses is, so the answer is he isn't."
+      },
+      {
+        "prompt": "I like cricket. So ___ I.",
+        "options": ["do", "am", "like"],
+        "answer": "do",
+        "why": "Like is a present simple verb, so so do I."
+      },
+      {
+        "prompt": "I'm tired. ___ am I.",
+        "options": ["So", "Neither", "Too"],
+        "answer": "So",
+        "why": "A positive sentence, so so am I."
+      },
+      {
+        "prompt": "I can't drive. Neither ___ I.",
+        "options": ["can", "do", "am"],
+        "answer": "can",
+        "why": "The sentence uses can't, so neither can I."
+      },
+      {
+        "prompt": "I didn't go to the party. ___ did I.",
+        "options": ["So", "Neither", "Also"],
+        "answer": "Neither",
+        "why": "A negative sentence, so neither did I."
+      }
+    ]
+  },
+  {
+    "id": "word-prepositions",
+    "title": "Good at, interested in, depend on",
+    "level": 2,
+    "summary": "Words that always go with the same preposition",
+    "rules": [
+      "Many adjectives need a fixed preposition: good at, bad at, interested in, afraid of, proud of, worried about, angry with a person, married to.",
+      "Many verbs need one too: depend on, listen to, wait for, look for, think about, agree with a person, belong to, pay for.",
+      "Some verbs take no preposition: discuss the plan, enter the room, call me, reach home. Don't add about, into or to.",
+      "For movement, use into (going inside), out of (coming outside), across (from one side to the other), through (in one end and out the other) and along (following a line).",
+      "After a preposition, use a noun or an -ing word: I'm good at cooking. Thank you for helping me."
+    ],
+    "examples": [
+      "She is good at maths.",
+      "It depends on the weather.",
+      "I'm waiting for the bus.",
+      "He walked across the road and into the shop."
+    ],
+    "uses": [
+      "Talking about skills in an interview: I'm good at solving problems.",
+      "Explaining plans: It depends on my manager.",
+      "Everyday talk: I'm looking for my keys. Please listen to me.",
+      "Giving directions: Go through the gate and walk along the river."
+    ],
+    "questions": [
+      {
+        "prompt": "She is very good ___ drawing.",
+        "options": ["in", "at", "on"],
+        "answer": "at",
+        "why": "The fixed phrase is good at."
+      },
+      {
+        "prompt": "Are you interested ___ music?",
+        "options": ["in", "on", "about"],
+        "answer": "in",
+        "why": "The fixed phrase is interested in."
+      },
+      {
+        "prompt": "It depends ___ the price.",
+        "options": ["of", "on", "from"],
+        "answer": "on",
+        "why": "The fixed phrase is depend on."
+      },
+      {
+        "prompt": "I'm waiting ___ my friend.",
+        "options": ["to", "for", "on"],
+        "answer": "for",
+        "why": "The fixed phrase is wait for."
+      },
+      {
+        "prompt": "We need to ___ the problem.",
+        "options": ["discuss", "discuss about", "discuss on"],
+        "answer": "discuss",
+        "why": "Discuss takes no preposition."
+      },
+      {
+        "prompt": "The cat jumped ___ the box and hid.",
+        "options": ["into", "across", "along"],
+        "answer": "into",
+        "why": "Going inside something, so into."
+      }
+    ]
+  },
+  {
     "id": "present-perfect",
     "title": "Present perfect",
     "level": 3,
@@ -1391,6 +1517,70 @@
         "options": ["lived", "lives", "has lived"],
         "answer": "lived",
         "why": "A wish about now uses the past simple."
+      }
+    ]
+  },
+  {
+    "id": "should-have",
+    "title": "Should have, could have, must have",
+    "level": 3,
+    "summary": "Regrets, missed chances and guesses about the past",
+    "rules": [
+      "Should have + past participle means it was the right thing, but it didn't happen. Use it for regrets and advice about the past: I should have studied harder.",
+      "Shouldn't have done means it happened, but it was wrong: You shouldn't have shouted at him.",
+      "Could have done means it was possible, but it didn't happen: You could have called me. I could have helped.",
+      "Must have done is a strong guess about the past: The road is wet. It must have rained.",
+      "Can't have done is a strong guess that something didn't happen: He can't have finished already. He only started at ten.",
+      "In speech, should have sounds like should've. Never write should of."
+    ],
+    "examples": [
+      "I should have left earlier. Now I'm late.",
+      "You shouldn't have eaten so much.",
+      "We could have won, but we didn't try.",
+      "She isn't answering. She must have gone to sleep."
+    ],
+    "uses": [
+      "Saying sorry for a mistake: I should have told you earlier.",
+      "Telling someone there was another way: You could have asked me for help.",
+      "Guessing what happened: My keys aren't here. I must have left them in the car.",
+      "Thinking about the past: I shouldn't have bought that phone."
+    ],
+    "questions": [
+      {
+        "prompt": "I failed the exam. I ___ harder.",
+        "options": ["should have studied", "must have studied", "should study"],
+        "answer": "should have studied",
+        "why": "A regret about the past: should have + past participle."
+      },
+      {
+        "prompt": "The ground is wet. It ___ in the night.",
+        "options": ["should have rained", "must have rained", "could rain"],
+        "answer": "must have rained",
+        "why": "A strong guess about the past: must have."
+      },
+      {
+        "prompt": "Why didn't you tell me? I ___ you.",
+        "options": ["could have helped", "must have helped", "can help"],
+        "answer": "could have helped",
+        "why": "Help was possible but didn't happen: could have."
+      },
+      {
+        "prompt": "You ___ so much money. Now you have nothing left.",
+        "options": ["shouldn't have spent", "couldn't have spent", "mustn't spend"],
+        "answer": "shouldn't have spent",
+        "why": "It happened, but it was wrong: shouldn't have."
+      },
+      {
+        "prompt": "He ___ the report already. He only started an hour ago.",
+        "options": ["can't have finished", "should have finished", "must have finished"],
+        "answer": "can't have finished",
+        "why": "A strong guess that it didn't happen: can't have."
+      },
+      {
+        "prompt": "I should ___ the bus. Now I'm late.",
+        "options": ["have caught", "of caught", "caught"],
+        "answer": "have caught",
+        "why": "Should have + past participle; never should of."
       }
     ]
   },

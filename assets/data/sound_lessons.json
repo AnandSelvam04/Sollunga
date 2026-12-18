@@ -526,5 +526,98 @@
       "Wednesday",
       "lamb"
     ]
+  },
+  {
+    "id": "sound-sentence-tone",
+    "title": "Stress and tone in sentences",
+    "summary": "Stress the key words, and let your voice go up or down",
+    "tips": [
+      "Stress the words that carry the meaning: nouns, main verbs, adjectives and question words. Say small words like a, the, to and of quickly and softly: I WANT to GO to the MARket.",
+      "Stress a word more to show what you mean: I want TEA, not coffee.",
+      "For a yes/no question, your voice usually goes up at the end: Are you COMing? For a wh- question (what, where, why) it usually goes down: WHERE are you GOing?",
+      "For a normal statement, your voice goes down at the end. If it goes up, it can sound like a question.",
+      "Join words together when one ends in a consonant and the next starts with a vowel: pick it up sounds like pi-ki-tup, an apple sounds like a-napple."
+    ],
+    "tamil": "ஆங்கில வாக்கியத்தில் பொருள் தரும் சொற்களை (பெயர்ச்சொல், வினைச்சொல், what, where போன்றவை) அழுத்தமாகச் சொல்லுங்கள்; a, the, to போன்ற சிறு சொற்களை மெதுவாகச் சொல்லுங்கள். ஆம்/இல்லை கேள்வியில் குரல் இறுதியில் மேலே போகும்; what, where கேள்விகளில் கீழே இறங்கும்.",
+    "questions": [
+      {
+        "speak": "I want to go to the market.",
+        "options": [
+          "I WANT to GO to the MARket.",
+          "I want TO go TO THE market.",
+          "i want to go to THE MARKET."
+        ],
+        "answer": "I WANT to GO to the MARket.",
+        "why": "Stress the words that carry meaning: want, go, market."
+      },
+      {
+        "speak": "Where are you going?",
+        "options": ["Voice goes up at the end", "Voice goes down at the end"],
+        "answer": "Voice goes down at the end",
+        "why": "A where question usually goes down at the end."
+      },
+      {
+        "speak": "Are you coming?",
+        "options": ["Voice goes up at the end", "Voice goes down at the end"],
+        "answer": "Voice goes up at the end",
+        "why": "A yes/no question usually goes up at the end."
+      },
+      {
+        "speak": "Did you eat lunch?",
+        "options": ["Voice goes up at the end", "Voice goes down at the end"],
+        "answer": "Voice goes up at the end",
+        "why": "A yes/no question usually goes up at the end."
+      },
+      {
+        "speak": "What time is it?",
+        "options": ["Voice goes up at the end", "Voice goes down at the end"],
+        "answer": "Voice goes down at the end",
+        "why": "A what question usually goes down at the end."
+      },
+      {
+        "speak": "I live in Chennai.",
+        "options": ["Voice goes up at the end", "Voice goes down at the end"],
+        "answer": "Voice goes down at the end",
+        "why": "A normal statement goes down at the end."
+      },
+      {
+        "speak": "Pick it up.",
+        "options": ["pi-ki-tup", "pick. it. up.", "pick-it-tup"],
+        "answer": "pi-ki-tup",
+        "why": "The k joins the next vowel: pi-ki-tup."
+      },
+      {
+        "speak": "an apple",
+        "options": ["a-napple", "an. apple.", "an-ap-pull"],
+        "answer": "a-napple",
+        "why": "The n joins the vowel in apple: a-napple."
+      },
+      {
+        "speak": "Turn it off.",
+        "options": ["tur-ni-toff", "turn. it. off.", "turn-it-tof"],
+        "answer": "tur-ni-toff",
+        "why": "Each final consonant joins the next vowel: tur-ni-toff."
+      },
+      {
+        "speak": "I want tea, not coffee.",
+        "options": [
+          "I want TEA, not COFfee.",
+          "I WANT tea, NOT coffee.",
+          "I want tea, not coffee."
+        ],
+        "answer": "I want TEA, not COFfee.",
+        "why": "The two things you compare, tea and coffee, get the stress."
+      }
+    ],
+    "words": [
+      "Where are you going?",
+      "Are you coming?",
+      "pick it up",
+      "an apple",
+      "turn it off",
+      "I want to go home",
+      "What time is it?",
+      "Can you help me?"
+    ]
   }
 ]
