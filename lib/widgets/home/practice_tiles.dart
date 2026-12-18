@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../models/topic.dart';
 import '../../screens/grammar_screen.dart';
+import '../../screens/level_screen.dart';
 import '../../screens/linking_screen.dart';
 import '../../screens/listen_screen.dart';
 import '../../screens/mistakes_screen.dart';
@@ -14,6 +15,7 @@ import '../../screens/sounds_screen.dart';
 import '../../screens/speak_screen.dart';
 import '../../screens/talk_screen.dart';
 import '../../screens/verbs_screen.dart';
+import '../../screens/work_screen.dart';
 import '../../screens/writing_screen.dart';
 import 'wide_tile.dart';
 
@@ -32,6 +34,17 @@ class PracticeTiles extends StatelessWidget {
     final topic = this.topic;
     return Column(
       children: [
+        WideTile(
+          key: const Key('home-level'),
+          icon: Icons.explore_rounded,
+          title: 'Your level',
+          subtitle: 'Find where to start, and test yourself at each level',
+          colors: LevelScreen.colors,
+          onTap: () => Navigator.of(context).push(
+            MaterialPageRoute<void>(builder: (_) => const LevelScreen()),
+          ),
+        ),
+        const SizedBox(height: 12),
         WideTile(
           key: const Key('home-speak'),
           icon: Icons.mic_rounded,
@@ -80,7 +93,8 @@ class PracticeTiles extends StatelessWidget {
           key: const Key('home-listen'),
           icon: Icons.headphones_rounded,
           title: 'Listen',
-          subtitle: 'Everyday conversations: hear, answer and type',
+          subtitle:
+              'Everyday conversations: hear, answer, type and speak your part',
           colors: ListenScreen.colors,
           onTap: () => Navigator.of(context).push(
             MaterialPageRoute<void>(builder: (_) => const ListenScreen()),
@@ -118,6 +132,17 @@ class PracticeTiles extends StatelessWidget {
           colors: WritingScreen.colors,
           onTap: () => Navigator.of(context).push(
             MaterialPageRoute<void>(builder: (_) => const WritingScreen()),
+          ),
+        ),
+        const SizedBox(height: 12),
+        WideTile(
+          key: const Key('home-work'),
+          icon: Icons.work_rounded,
+          title: 'English at work',
+          subtitle: 'Phone calls, video calls, meetings and presentations',
+          colors: WorkScreen.colors,
+          onTap: () => Navigator.of(context).push(
+            MaterialPageRoute<void>(builder: (_) => const WorkScreen()),
           ),
         ),
         const SizedBox(height: 12),

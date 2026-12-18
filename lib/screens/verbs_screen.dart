@@ -58,6 +58,8 @@ class VerbsScreen extends StatelessWidget {
             'Helping verbs: is, was, have, been', VerbLessons.helpers),
         LessonBookSection('Which tense?', VerbLessons.tenses),
         LessonBookSection('Verbs people mix up', VerbLessons.pairs),
+        LessonBookSection(
+            'Phrasal verbs: turn on, give up', VerbLessons.phrasal),
       ],
     );
   }

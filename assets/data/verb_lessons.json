@@ -1711,5 +1711,133 @@
         }
       ]
     }
+  ],
+  "phrasal": [
+    {
+      "id": "verb-phrasal-how",
+      "title": "Phrasal verbs: how they work",
+      "level": 2,
+      "summary": "Turn it off, not turn off it",
+      "rules": [
+        "A phrasal verb is a verb plus a small word like up, off, on, out or down. Together they make a new meaning: give up means stop trying.",
+        "Many can be split: turn off the light or turn the light off. Both are correct.",
+        "With it, them, him or her, the small word always goes after: turn it off. Never: turn off it.",
+        "Some can't be split: look after the baby, get on the bus, run into a friend. Keep them together.",
+        "Some have three words and stay together: look forward to the trip, put up with the noise, run out of milk."
+      ],
+      "examples": [
+        "Please switch off the fan. Please switch it off.",
+        "Can you pick me up at six?",
+        "I look after my grandmother on Sundays.",
+        "We ran out of sugar."
+      ],
+      "uses": [
+        "At home: Turn on the light. Put on your shoes. Throw away the old papers.",
+        "At work: Fill in this form. I'll find out and call you back.",
+        "With friends: Let's hang out this weekend. I'll pick you up.",
+        "Giving instructions: Take it out, clean it and put it back."
+      ],
+      "questions": [
+        {
+          "prompt": "This music is too loud. Please turn ___.",
+          "options": ["it down", "down it", "it"],
+          "answer": "it down",
+          "why": "With it, the small word goes after: turn it down."
+        },
+        {
+          "prompt": "Can you pick ___ from the station?",
+          "options": ["me up", "up me", "me"],
+          "answer": "me up",
+          "why": "With me, the small word goes after: pick me up."
+        },
+        {
+          "prompt": "I ___ my little brother after school.",
+          "options": ["look after", "look him after", "after look"],
+          "answer": "look after",
+          "why": "Look after can't be split."
+        },
+        {
+          "prompt": "We have run ___ milk. Can you buy some?",
+          "options": ["out of", "out", "off"],
+          "answer": "out of",
+          "why": "Run out of has three words."
+        },
+        {
+          "prompt": "Which sentence is correct?",
+          "options": ["Switch off it.", "Switch it off.", "Switch it of."],
+          "answer": "Switch it off.",
+          "why": "With it, say switch it off."
+        },
+        {
+          "prompt": "I'm looking forward ___ the holidays.",
+          "options": ["to", "for", "at"],
+          "answer": "to",
+          "why": "The phrase is look forward to."
+        }
+      ]
+    },
+    {
+      "id": "verb-phrasal-everyday",
+      "title": "Phrasal verbs for every day",
+      "level": 2,
+      "summary": "Get up, give up, find out, set up and more",
+      "rules": [
+        "Daily routine: wake up, get up, get dressed, put on, take off, go out, come back.",
+        "Problems and plans: give up (stop trying), put off (delay), call off (cancel), sort out (fix), find out (learn a fact).",
+        "At work: set up a meeting, fill in a form, carry out a task, look into a problem, hand in a report.",
+        "With people: get along with (be friendly), look up to (respect), let down (disappoint), turn down (say no to).",
+        "One phrasal verb can mean the same as a longer verb: put off = postpone, find out = discover. In speech, phrasal verbs sound more natural."
+      ],
+      "examples": [
+        "I wake up at six but get up at half past.",
+        "Don't give up. You're nearly there.",
+        "The match was called off because of rain.",
+        "Can you look into this problem today?"
+      ],
+      "uses": [
+        "Daily routine: I get up early and go out for a walk.",
+        "Changing plans: We put off the trip until next month.",
+        "At the office: Please fill in this form and hand it in by Friday.",
+        "Talking about people: I get along well with my team."
+      ],
+      "questions": [
+        {
+          "prompt": "The meeting was ___ because the manager was ill.",
+          "options": ["called off", "called up", "called on"],
+          "answer": "called off",
+          "why": "Call off means cancel."
+        },
+        {
+          "prompt": "Don't ___ up! You can do it.",
+          "options": ["give", "put", "take"],
+          "answer": "give",
+          "why": "Give up means stop trying."
+        },
+        {
+          "prompt": "Please fill ___ this form.",
+          "options": ["in", "on", "at"],
+          "answer": "in",
+          "why": "Fill in a form means write the details."
+        },
+        {
+          "prompt": "I'll find ___ the price and tell you.",
+          "options": ["out", "up", "off"],
+          "answer": "out",
+          "why": "Find out means learn a fact."
+        },
+        {
+          "prompt": "We put ___ the trip until next week.",
+          "options": ["off", "on", "up"],
+          "answer": "off",
+          "why": "Put off means delay."
+        },
+        {
+          "prompt": "I get ___ well with my neighbours.",
+          "options": ["along", "up", "over"],
+          "answer": "along",
+          "why": "Get along with means be friendly with."
+        }
+      ]
+    }
   ]
 }

@@ -48,6 +48,7 @@ class ProgressBackup {
     'grammar_best_',
     'listen_best_',
     'pattern_best_',
+    'level_',
   ];
 
   /// Whether [key] holds progress that belongs in a backup.

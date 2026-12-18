@@ -10,6 +10,7 @@ import '../services/speaker.dart';
 import '../state/progress_controller.dart';
 import '../theme/app_theme.dart';
 import 'result_screen.dart';
+import 'role_play_screen.dart';
 
 /// The list of everyday conversations, from beginner to advanced.
 class ListenScreen extends StatelessWidget {
@@ -306,6 +307,20 @@ class _ListenDialogueScreenState extends State<ListenDialogueScreen> {
           key: const Key('listen-start'),
           onPressed: _startQuestions,
           child: Text('Answer questions (${_d.total})'),
+        ),
+        const SizedBox(height: 10),
+        OutlinedButton.icon(
+          key: const Key('listen-roleplay'),
+          onPressed: () {
+            _speaker.stop();
+            Navigator.of(context).push(
+              MaterialPageRoute<void>(
+                builder: (_) => RolePlayScreen(dialogue: _d),
+              ),
+            );
+          },
+          icon: const Icon(Icons.record_voice_over_rounded),
+          label: const Text('Speak your part'),
         ),
       ],
     );

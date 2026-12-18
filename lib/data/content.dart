@@ -16,6 +16,7 @@ import 'talk_topics.dart';
 import 'tamil.dart';
 import 'verb_lessons.dart';
 import 'word_bank.dart';
+import 'work_lessons.dart';
 import 'writing_lessons.dart';
 
 /// Loads the app's content (the word bank, lessons, conversations, sentence
@@ -48,6 +49,7 @@ class Content {
     'writing_lessons': (j) => WritingLessons.load(j as List<dynamic>),
     'talk_topics': (j) => TalkTopics.load(j as List<dynamic>),
     'sentence_lessons': (j) => SentenceLessons.load(j as List<dynamic>),
+    'work_lessons': (j) => WorkLessons.load(j as List<dynamic>),
   };
 
   /// The names of the content files, without `.json`.

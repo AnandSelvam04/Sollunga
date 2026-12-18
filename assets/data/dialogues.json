@@ -864,6 +864,89 @@
     "dictation": [1, 6]
   },
   {
+    "id": "video-call",
+    "title": "A video call with the team",
+    "level": 2,
+    "situation": "Lakshmi starts an online meeting with her team.",
+    "lines": [
+      ["Lakshmi", "Good morning, everyone. Can you all hear me?"],
+      ["Vijay", "Yes, we can hear you. But I think Siva is on mute."],
+      ["Siva", "Sorry about that. Can you hear me now?"],
+      ["Lakshmi", "Yes, that's better. Let me share my screen."],
+      ["Vijay", "Sorry, your voice broke up. Could you say that again?"],
+      ["Lakshmi", "I said I'm sharing my screen. Can everyone see the report?"],
+      ["Siva", "Yes, we can see it clearly."]
+    ],
+    "questions": [
+      {
+        "prompt": "What was Siva's problem?",
+        "options": [
+          "He was on mute",
+          "His video froze",
+          "He joined late",
+          "He left early"
+        ],
+        "answer": "He was on mute"
+      },
+      {
+        "prompt": "What does Lakshmi share?",
+        "options": ["Her screen", "A link", "A photo", "Her phone number"],
+        "answer": "Her screen"
+      },
+      {
+        "prompt": "Why does Vijay ask Lakshmi to say it again?",
+        "options": [
+          "Her voice broke up",
+          "She spoke too fast",
+          "He was busy",
+          "She was on mute"
+        ],
+        "answer": "Her voice broke up"
+      }
+    ],
+    "dictation": [0, 3]
+  },
+  {
+    "id": "voice-message",
+    "title": "Leaving a voice message",
+    "level": 2,
+    "situation": "Gopal calls a customer, who doesn't answer, so he leaves a message.",
+    "lines": [
+      [
+        "Phone",
+        "The person you are calling is not available. Please leave a message after the beep."
+      ],
+      ["Gopal", "Hi Mrs Shanthi, this is Gopal from Star Electricals."],
+      ["Gopal", "I'm calling about the fridge you ordered last week."],
+      ["Gopal", "It will be delivered tomorrow between ten and twelve."],
+      ["Gopal", "Could you call me back to confirm? My number is 98401 23456."],
+      ["Gopal", "Again, that's 98401 23456. Thank you. Bye."]
+    ],
+    "questions": [
+      {
+        "prompt": "Where does Gopal work?",
+        "options": ["Star Electricals", "A bank", "A hospital", "A school"],
+        "answer": "Star Electricals"
+      },
+      {
+        "prompt": "What is the call about?",
+        "options": ["A fridge delivery", "A bill", "A job", "A meeting"],
+        "answer": "A fridge delivery"
+      },
+      {
+        "prompt": "When will the delivery come?",
+        "options": [
+          "Tomorrow between ten and twelve",
+          "Today at six",
+          "Next week",
+          "Tomorrow evening"
+        ],
+        "answer": "Tomorrow between ten and twelve"
+      }
+    ],
+    "dictation": [2, 4]
+  },
+  {
     "id": "flat-rent",
     "title": "Looking for a flat",
     "level": 3,

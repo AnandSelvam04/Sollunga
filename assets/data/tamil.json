@@ -1440,6 +1440,14 @@
     "link-opinions-conclusions": "firstly = முதலாவதாக, finally = இறுதியாக, in my opinion = என் கருத்துப்படி, overall = மொத்தத்தில், in conclusion / to sum up = முடிவாக.",
     "short-answers": "Do you ...? க்கு Yes, I do / No, I don't என்று கேள்வியில் உள்ள உதவி வினையோடு பதில் சொல்லுங்கள். நானும் அப்படியே = So do I / Me too; நானும் இல்லை = Neither do I / Me neither.",
     "word-prepositions": "சில சொற்களுடன் எப்போதும் ஒரே முன்னிடைச்சொல் வரும்: good at, interested in, depend on, wait for. discuss, enter, reach க்குப் பின் about, into, to வேண்டாம்.",
-    "should-have": "should have done = செய்திருக்க வேண்டும் (செய்யவில்லை), could have done = செய்திருக்கலாம், must have done = செய்திருக்க வேண்டும் (உறுதியான ஊகம்), can't have done = செய்திருக்க முடியாது."
+    "should-have": "should have done = செய்திருக்க வேண்டும் (செய்யவில்லை), could have done = செய்திருக்கலாம், must have done = செய்திருக்க வேண்டும் (உறுதியான ஊகம்), can't have done = செய்திருக்க முடியாது.",
+    "work-phone-calls": "தொலைபேசியில் I am என்பதற்குப் பதில் this is சொல்லுங்கள். Could I speak to ...? = ...விடம் பேசலாமா? Can I take a message? = செய்தி சொல்லட்டுமா?",
+    "work-voice-messages": "குரல் செய்தியில் வரிசை: உங்கள் பெயர், எதற்காக அழைத்தீர்கள், அவர்கள் என்ன செய்ய வேண்டும், உங்கள் எண்ணை மெதுவாக இரண்டு முறை.",
+    "work-video-calls": "Can you hear me? = நான் பேசுவது கேட்கிறதா? You're on mute = உங்கள் மைக் அணைந்துள்ளது. You're breaking up = உங்கள் குரல் துண்டுதுண்டாக வருகிறது.",
+    "work-meetings": "Sorry to interrupt = குறுக்கிடுவதற்கு மன்னிக்கவும். I see your point, but ... = நீங்கள் சொல்வது புரிகிறது, ஆனால் ... (மரியாதையாக மறுக்க).",
+    "work-presentations": "Today I'd like to talk about ... என்று தொடங்குங்கள், Let's move on to ... என்று அடுத்ததற்குச் செல்லுங்கள், To sum up ... Thank you என்று முடியுங்கள்.",
+    "work-small-talk": "சக ஊழியர்களுடன் வார இறுதி, வானிலை, உணவு பற்றிப் பேசுங்கள். ஒரு சொல்லில் பதில் சொல்லாமல் கொஞ்சம் விளக்கி, What about you? என்று திருப்பிக் கேளுங்கள்.",
+    "verb-phrasal-how": "phrasal verb = வினை + up, off, on, out போன்ற சிறு சொல். it, them, him வந்தால் சிறு சொல் கடைசியில்: turn it off, turn off it அல்ல.",
+    "verb-phrasal-everyday": "give up = கைவிடு, put off = தள்ளிவை, call off = ரத்து செய், find out = கண்டுபிடி, fill in = நிரப்பு, get along with = நன்றாகப் பழகு."
   }
 }

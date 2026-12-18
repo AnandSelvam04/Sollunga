@@ -13,6 +13,7 @@ import 'package:sollunga/data/talk_topics.dart';
 import 'package:sollunga/data/tamil.dart';
 import 'package:sollunga/data/verb_lessons.dart';
 import 'package:sollunga/data/word_bank.dart';
+import 'package:sollunga/data/work_lessons.dart';
 import 'package:sollunga/data/writing_lessons.dart';
 import 'package:sollunga/models/sound_lesson.dart';
 import 'package:sollunga/screens/sounds_screen.dart';
@@ -42,6 +43,7 @@ void main() {
         for (final l in WritingLessons.all) l.id,
         for (final t in TalkTopics.all) t.id,
         for (final l in SentenceLessons.all) l.id,
+        for (final l in WorkLessons.all) l.id,
       ];
       for (final id in ids) {
         expect(Tamil.lesson(id), isNotNull, reason: id);
