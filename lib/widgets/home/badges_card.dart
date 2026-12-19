@@ -71,7 +71,7 @@ class _BadgeTile extends StatelessWidget {
         padding: const EdgeInsets.all(12),
         decoration: BoxDecoration(
           color: AppTheme.card(context),
-          borderRadius: BorderRadius.circular(16),
+          borderRadius: BorderRadius.circular(AppTheme.radius),
           border: Border.all(
             color: earned
                 ? AppTheme.streakColor.withOpacity(0.6)

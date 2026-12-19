@@ -43,7 +43,7 @@ class SentenceBuilder extends StatelessWidget {
           padding: const EdgeInsets.all(12),
           decoration: BoxDecoration(
             color: AppTheme.card(context),
-            borderRadius: BorderRadius.circular(16),
+            borderRadius: BorderRadius.circular(AppTheme.radius),
             border: Border.all(color: trayBorder, width: 1.5),
           ),
           child: order.isEmpty

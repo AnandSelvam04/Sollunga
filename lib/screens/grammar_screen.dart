@@ -9,6 +9,7 @@ import '../services/speaker.dart';
 import '../state/lesson_mistakes.dart';
 import '../state/progress_controller.dart';
 import '../theme/app_theme.dart';
+import '../widgets/lesson_book.dart';
 import '../widgets/tap_to_hear.dart';
 import '../widgets/tamil_hint.dart';
 import 'result_screen.dart';
@@ -22,50 +23,35 @@ class GrammarScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final progress = context.watch<ProgressController>();
+    final lessons = GrammarLessons.all;
+    final done = lessons
+        .where(
+            (l) => lessonDone(progress.grammarBest(l.id), l.questions.length))
+        .length;
     return Scaffold(
       appBar: AppBar(title: const Text('Grammar')),
-      body: ListView.separated(
+      body: ListView(
         padding: const EdgeInsets.fromLTRB(20, 8, 20, 28),
-        itemCount: GrammarLessons.all.length,
-        separatorBuilder: (_, __) => const SizedBox(height: 12),
-        itemBuilder: (context, i) {
-          final lesson = GrammarLessons.all[i];
-          final best = progress.grammarBest(lesson.id);
-          final total = lesson.questions.length;
-          return Material(
-            color: AppTheme.card(context),
-            borderRadius: BorderRadius.circular(18),
-            child: ListTile(
-              shape: RoundedRectangleBorder(
-                  borderRadius: BorderRadius.circular(18)),
-              contentPadding:
-                  const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
-              leading: CircleAvatar(
-                backgroundColor: _grammarColors.first.withOpacity(0.15),
-                child: Text('${i + 1}',
-                    style: TextStyle(
-                        color: _grammarColors.first,
-                        fontWeight: FontWeight.w800)),
-              ),
-              title: Text(lesson.title,
-                  style: const TextStyle(fontWeight: FontWeight.w700)),
-              subtitle: Text('${lesson.levelLabel} · ${lesson.summary}'),
-              trailing: best == 0
-                  ? const Icon(Icons.chevron_right_rounded)
-                  : Text('$best/$total',
-                      style: TextStyle(
-                          color: best == total
-                              ? AppTheme.correct
-                              : AppTheme.muted(context),
-                          fontWeight: FontWeight.w700)),
-              onTap: () => Navigator.of(context).push(
-                MaterialPageRoute<void>(
-                  builder: (_) => GrammarLessonScreen(lesson: lesson),
+        children: [
+          LessonProgressHeader(
+              done: done, total: lessons.length, color: _grammarColors.first),
+          const SizedBox(height: 12),
+          for (var i = 0; i < lessons.length; i++)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 10),
+              child: LessonTile(
+                lesson: lessons[i],
+                number: i + 1,
+                best: progress.grammarBest(lessons[i].id),
+                color: _grammarColors.first,
+                onTap: () => Navigator.of(context).push(
+                  MaterialPageRoute<void>(
+                    builder: (_) => GrammarLessonScreen(lesson: lessons[i]),
+                  ),
                 ),
               ),
             ),
-          );
-        },
+        ],
       ),
     );
   }
@@ -209,6 +195,20 @@ class _GrammarLessonScreenState extends State<GrammarLessonScreen> {
       body: SafeArea(
         child: _practising ? _practice(context) : _learn(context),
       ),
+      // The practice button stays at the bottom while the learner reads.
+      bottomNavigationBar: _practising
+          ? null
+          : SafeArea(
+              child: Padding(
+                padding: const EdgeInsets.fromLTRB(20, 8, 20, 12),
+                child: FilledButton(
+                  key: const Key('lesson-practise'),
+                  onPressed: () => setState(() => _practising = true),
+                  child: Text(
+                      'Practise (${widget.lesson.questions.length} questions)'),
+                ),
+              ),
+            ),
     );
   }
 
@@ -222,48 +222,60 @@ class _GrammarLessonScreenState extends State<GrammarLessonScreen> {
             style: TextStyle(color: AppTheme.muted(context))),
         const SizedBox(height: 16),
         if (lesson.isReading) ..._passage(context, lesson, speaker),
-        if (lesson.isReading || lesson.isWriting) _heading(context, 'TIPS'),
-        for (final rule in lesson.rules)
-          Padding(
-            padding: const EdgeInsets.only(bottom: 10),
-            child: Row(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Icon(Icons.check_rounded,
-                    size: 20, color: _grammarColors.first),
-                const SizedBox(width: 10),
-                Expanded(
-                    child: Text(rule, style: const TextStyle(fontSize: 15.5))),
-              ],
-            ),
-          ),
+        _Panel(
+          title: lesson.isReading || lesson.isWriting ? 'TIPS' : 'THE RULE',
+          children: [
+            for (final rule in lesson.rules)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 10),
+                child: Row(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Padding(
+                      padding: const EdgeInsets.only(top: 2),
+                      child: Icon(Icons.check_circle_rounded,
+                          size: 18, color: _grammarColors.first),
+                    ),
+                    const SizedBox(width: 10),
+                    Expanded(
+                        child: Text(rule,
+                            style:
+                                const TextStyle(fontSize: 15.5, height: 1.4))),
+                  ],
+                ),
+              ),
+          ],
+        ),
         TamilHint(Tamil.lesson(lesson.id), fontSize: 14.5),
         if (lesson.uses.isNotEmpty) ...[
-          const SizedBox(height: 12),
-          Text('WHERE TO USE IT',
-              key: const Key('lesson-uses'),
-              style: TextStyle(
-                  color: AppTheme.muted(context),
-                  fontWeight: FontWeight.w700,
-                  letterSpacing: 0.8,
-                  fontSize: 12)),
-          const SizedBox(height: 6),
-          for (final use in lesson.uses)
-            Padding(
-              padding: const EdgeInsets.only(bottom: 8),
-              child: Row(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Icon(Icons.place_outlined,
-                      size: 18, color: _grammarColors.first),
-                  const SizedBox(width: 10),
-                  Expanded(
-                      child: Text(use, style: const TextStyle(fontSize: 15))),
-                ],
-              ),
-            ),
+          const SizedBox(height: 14),
+          _Panel(
+            title: 'WHERE TO USE IT',
+            titleKey: const Key('lesson-uses'),
+            children: [
+              for (final use in lesson.uses)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 10),
+                  child: Row(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Padding(
+                        padding: const EdgeInsets.only(top: 2),
+                        child: Icon(Icons.place_rounded,
+                            size: 18, color: AppTheme.accent),
+                      ),
+                      const SizedBox(width: 10),
+                      Expanded(
+                          child: Text(use,
+                              style:
+                                  const TextStyle(fontSize: 15, height: 1.4))),
+                    ],
+                  ),
+                ),
+            ],
+          ),
         ],
-        const SizedBox(height: 12),
+        const SizedBox(height: 18),
         Text('EXAMPLES',
             style: TextStyle(
                 color: AppTheme.muted(context),
@@ -272,29 +284,33 @@ class _GrammarLessonScreenState extends State<GrammarLessonScreen> {
                 fontSize: 12)),
         Text('Tap any word to hear it.',
             style: TextStyle(color: AppTheme.muted(context), fontSize: 13)),
-        const SizedBox(height: 6),
+        const SizedBox(height: 8),
         for (final example in lesson.examples)
-          Row(
-            children: [
-              Expanded(
-                child: TapToHearText(example,
-                    style: const TextStyle(
-                        fontStyle: FontStyle.italic, fontSize: 15)),
-              ),
-              IconButton(
-                tooltip: 'Listen to "$example"',
-                onPressed: () => speaker.speak(example),
-                icon: const Icon(Icons.volume_up_rounded),
-                color: _grammarColors.first,
-              ),
-            ],
+          Container(
+            margin: const EdgeInsets.only(bottom: 8),
+            padding: const EdgeInsets.fromLTRB(14, 6, 4, 6),
+            decoration: BoxDecoration(
+              color: _grammarColors.first.withOpacity(0.07),
+              borderRadius: BorderRadius.circular(14),
+            ),
+            child: Row(
+              children: [
+                Expanded(
+                  child: TapToHearText(example,
+                      style: const TextStyle(
+                          fontSize: 17, fontWeight: FontWeight.w500)),
+                ),
+                IconButton(
+                  tooltip: 'Listen to "$example"',
+                  onPressed: () => speaker.speak(example),
+                  icon: const Icon(Icons.volume_up_rounded),
+                  color: _grammarColors.first,
+                ),
+              ],
+            ),
           ),
         if (lesson.isWriting) ..._writingTask(context, lesson, speaker),
-        const SizedBox(height: 20),
-        FilledButton(
-          onPressed: () => setState(() => _practising = true),
-          child: Text('Practise (${lesson.questions.length} questions)'),
-        ),
+        const SizedBox(height: 12),
       ],
     );
   }
@@ -329,7 +345,7 @@ class _GrammarLessonScreenState extends State<GrammarLessonScreen> {
         padding: const EdgeInsets.all(16),
         decoration: BoxDecoration(
           color: AppTheme.card(context),
-          borderRadius: BorderRadius.circular(16),
+          borderRadius: BorderRadius.circular(AppTheme.radius),
         ),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
@@ -391,7 +407,7 @@ class _GrammarLessonScreenState extends State<GrammarLessonScreen> {
           padding: const EdgeInsets.all(16),
           decoration: BoxDecoration(
             color: _grammarColors.first.withOpacity(0.08),
-            borderRadius: BorderRadius.circular(16),
+            borderRadius: BorderRadius.circular(AppTheme.radius),
           ),
           child: Text(lesson.model ?? '',
               style: const TextStyle(fontSize: 15, height: 1.45)),
@@ -519,6 +535,42 @@ class _OptionTile extends StatelessWidget {
               style:
                   const TextStyle(fontSize: 16, fontWeight: FontWeight.w600)),
         ),
+      ),
+    );
+  }
+}
+
+/// A soft card with a small heading, used for a lesson's rules and where
+/// to use them.
+class _Panel extends StatelessWidget {
+  const _Panel({required this.title, required this.children, this.titleKey});
+
+  final String title;
+  final Key? titleKey;
+  final List<Widget> children;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      width: double.infinity,
+      padding: const EdgeInsets.fromLTRB(16, 14, 16, 6),
+      decoration: BoxDecoration(
+        color: AppTheme.card(context),
+        borderRadius: BorderRadius.circular(AppTheme.radius),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(title,
+              key: titleKey,
+              style: TextStyle(
+                  color: AppTheme.muted(context),
+                  fontWeight: FontWeight.w700,
+                  letterSpacing: 0.8,
+                  fontSize: 12)),
+          const SizedBox(height: 10),
+          ...children,
+        ],
       ),
     );
   }

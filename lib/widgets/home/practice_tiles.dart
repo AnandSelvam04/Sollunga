@@ -12,15 +12,18 @@ import '../../screens/quick_reply_screen.dart';
 import '../../screens/reading_screen.dart';
 import '../../screens/sentences_screen.dart';
 import '../../screens/sounds_screen.dart';
-import '../../screens/speak_screen.dart';
 import '../../screens/talk_screen.dart';
 import '../../screens/verbs_screen.dart';
 import '../../screens/work_screen.dart';
 import '../../screens/writing_screen.dart';
+import '../../theme/app_theme.dart';
+import 'practice_card.dart';
+import 'section_title.dart';
 import 'wide_tile.dart';
 
-/// The "Speak, listen and learn" tiles on the home page, each opening one
-/// kind of practice. Speak It uses words from [topic] when one is picked.
+/// The practice on the home page, in groups that each have one colour:
+/// speaking, listening and reading, and lessons. Speak It uses words from
+/// [topic] when one is picked.
 class PracticeTiles extends StatelessWidget {
   const PracticeTiles({super.key, required this.topic, required this.onSpeak});
 
@@ -29,10 +32,28 @@ class PracticeTiles extends StatelessWidget {
   /// Opens Speak It; the home page builds its word list.
   final VoidCallback onSpeak;
 
+  /// The colour of each group.
+  static const Color speakColor = Color(0xFFF97316);
+  static const Color listenColor = Color(0xFF0EA5A4);
+  static const Color lessonsColor = AppTheme.primary;
+
   @override
   Widget build(BuildContext context) {
     final topic = this.topic;
+    void open(Widget screen) => Navigator.of(context)
+        .push(MaterialPageRoute<void>(builder: (_) => screen));
+    PracticeCard card(String key, IconData icon, String title, String subtitle,
+            Color color, VoidCallback onTap) =>
+        PracticeCard(
+          key: Key(key),
+          icon: icon,
+          title: title,
+          subtitle: subtitle,
+          color: color,
+          onTap: onTap,
+        );
     return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         WideTile(
           key: const Key('home-level'),
@@ -40,177 +61,131 @@ class PracticeTiles extends StatelessWidget {
           title: 'Your level',
           subtitle: 'Find where to start, and test yourself at each level',
           colors: LevelScreen.colors,
-          onTap: () => Navigator.of(context).push(
-            MaterialPageRoute<void>(builder: (_) => const LevelScreen()),
-          ),
+          onTap: () => open(const LevelScreen()),
         ),
+        const SizedBox(height: 24),
+        const SectionTitle(title: 'Speak'),
         const SizedBox(height: 12),
-        WideTile(
-          key: const Key('home-speak'),
-          icon: Icons.mic_rounded,
-          title: 'Speak It',
-          subtitle: topic == null
-              ? 'Say new words out loud and use them in your own sentences'
-              : 'Speak with words from ${topic.title}',
-          colors: SpeakScreen.colors,
-          onTap: onSpeak,
-        ),
-        const SizedBox(height: 12),
-        WideTile(
-          key: const Key('home-patterns'),
-          icon: Icons.format_quote_rounded,
-          title: 'Sentence patterns',
-          subtitle: 'Ready-made sentence starts to build your own sentences',
-          colors: PatternsScreen.colors,
-          onTap: () => Navigator.of(context).push(
-            MaterialPageRoute<void>(builder: (_) => const PatternsScreen()),
+        CardGrid(children: [
+          card(
+            'home-speak',
+            Icons.mic_rounded,
+            'Speak It',
+            topic == null
+                ? 'Say new words and use them in your own sentences'
+                : 'Speak with words from ${topic.title}',
+            speakColor,
+            onSpeak,
           ),
-        ),
+          card(
+              'home-quick',
+              Icons.bolt_rounded,
+              'Quick replies',
+              'Answer out loud in a few seconds',
+              speakColor,
+              () => open(const QuickReplyScreen())),
+          card(
+              'home-talk',
+              Icons.record_voice_over_rounded,
+              'Talk for a minute',
+              'Speak about a topic without stopping',
+              speakColor,
+              () => open(const TalkScreen())),
+          card(
+              'home-patterns',
+              Icons.format_quote_rounded,
+              'Sentence patterns',
+              'Ready-made starts for your own sentences',
+              speakColor,
+              () => open(const PatternsScreen())),
+        ]),
+        const SizedBox(height: 24),
+        const SectionTitle(title: 'Listen, read and write'),
         const SizedBox(height: 12),
-        WideTile(
-          key: const Key('home-quick'),
-          icon: Icons.bolt_rounded,
-          title: 'Quick replies',
-          subtitle: 'Answer out loud in a few seconds, without translating',
-          colors: QuickReplyScreen.colors,
-          onTap: () => Navigator.of(context).push(
-            MaterialPageRoute<void>(builder: (_) => const QuickReplyScreen()),
-          ),
-        ),
+        CardGrid(children: [
+          card(
+              'home-listen',
+              Icons.headphones_rounded,
+              'Listen',
+              'Conversations: hear, answer and speak your part',
+              listenColor,
+              () => open(const ListenScreen())),
+          card(
+              'home-reading',
+              Icons.chrome_reader_mode_rounded,
+              'Reading',
+              'Notices, messages and short stories',
+              listenColor,
+              () => open(const ReadingScreen())),
+          card(
+              'home-writing',
+              Icons.edit_note_rounded,
+              'Writing',
+              'Messages and emails, with model answers',
+              listenColor,
+              () => open(const WritingScreen())),
+          card(
+              'home-work',
+              Icons.work_rounded,
+              'English at work',
+              'Calls, meetings and presentations',
+              listenColor,
+              () => open(const WorkScreen())),
+        ]),
+        const SizedBox(height: 24),
+        const SectionTitle(title: 'Lessons'),
         const SizedBox(height: 12),
-        WideTile(
-          key: const Key('home-talk'),
-          icon: Icons.record_voice_over_rounded,
-          title: 'Talk for a minute',
-          subtitle: 'Speak about a topic for one minute without stopping',
-          colors: TalkScreen.colors,
-          onTap: () => Navigator.of(context).push(
-            MaterialPageRoute<void>(builder: (_) => const TalkScreen()),
-          ),
-        ),
-        const SizedBox(height: 12),
-        WideTile(
-          key: const Key('home-listen'),
-          icon: Icons.headphones_rounded,
-          title: 'Listen',
-          subtitle:
-              'Everyday conversations: hear, answer, type and speak your part',
-          colors: ListenScreen.colors,
-          onTap: () => Navigator.of(context).push(
-            MaterialPageRoute<void>(builder: (_) => const ListenScreen()),
-          ),
-        ),
-        const SizedBox(height: 12),
-        WideTile(
-          key: const Key('home-sentences'),
-          icon: Icons.view_week_rounded,
-          title: 'Build a sentence',
-          subtitle: "I eat, I don't eat, do you eat? Present, past and future",
-          colors: SentencesScreen.colors,
-          onTap: () => Navigator.of(context).push(
-            MaterialPageRoute<void>(builder: (_) => const SentencesScreen()),
-          ),
-        ),
-        const SizedBox(height: 12),
-        WideTile(
-          key: const Key('home-reading'),
-          icon: Icons.chrome_reader_mode_rounded,
-          title: 'Reading',
-          subtitle: 'Notices, messages and short stories with questions',
-          colors: ReadingScreen.colors,
-          onTap: () => Navigator.of(context).push(
-            MaterialPageRoute<void>(builder: (_) => const ReadingScreen()),
-          ),
-        ),
-        const SizedBox(height: 12),
-        WideTile(
-          key: const Key('home-writing'),
-          icon: Icons.edit_note_rounded,
-          title: 'Writing',
-          subtitle:
-              'Messages, leave letters and complaints, with model answers',
-          colors: WritingScreen.colors,
-          onTap: () => Navigator.of(context).push(
-            MaterialPageRoute<void>(builder: (_) => const WritingScreen()),
-          ),
-        ),
-        const SizedBox(height: 12),
-        WideTile(
-          key: const Key('home-work'),
-          icon: Icons.work_rounded,
-          title: 'English at work',
-          subtitle: 'Phone calls, video calls, meetings and presentations',
-          colors: WorkScreen.colors,
-          onTap: () => Navigator.of(context).push(
-            MaterialPageRoute<void>(builder: (_) => const WorkScreen()),
-          ),
-        ),
-        const SizedBox(height: 12),
-        WideTile(
-          key: const Key('home-grammar'),
-          icon: Icons.menu_book_rounded,
-          title: 'Grammar',
-          subtitle: 'Short lessons with a practice round each',
-          colors: const [Color(0xFF3D8BFF), Color(0xFF6D5EF6)],
-          onTap: () => Navigator.of(context).push(
-            MaterialPageRoute<void>(builder: (_) => const GrammarScreen()),
-          ),
-        ),
-        const SizedBox(height: 12),
-        WideTile(
-          key: const Key('home-verbs'),
-          icon: Icons.swap_horiz_rounded,
-          title: 'Verbs',
-          subtitle: 'Is or was, have or had, has been, make or do',
-          colors: VerbsScreen.colors,
-          onTap: () => Navigator.of(context).push(
-            MaterialPageRoute<void>(builder: (_) => const VerbsScreen()),
-          ),
-        ),
-        const SizedBox(height: 12),
-        WideTile(
-          key: const Key('home-mistakes'),
-          icon: Icons.spellcheck_rounded,
-          title: 'Common mistakes',
-          subtitle: 'Discuss about, return back, I am having: say it right',
-          colors: MistakesScreen.colors,
-          onTap: () => Navigator.of(context).push(
-            MaterialPageRoute<void>(builder: (_) => const MistakesScreen()),
-          ),
-        ),
-        const SizedBox(height: 12),
-        WideTile(
-          key: const Key('home-linking'),
-          icon: Icons.link_rounded,
-          title: 'Connecting words',
-          subtitle: 'Because, although, unless, however and more',
-          colors: LinkingScreen.colors,
-          onTap: () => Navigator.of(context).push(
-            MaterialPageRoute<void>(builder: (_) => const LinkingScreen()),
-          ),
-        ),
-        const SizedBox(height: 12),
-        WideTile(
-          key: const Key('home-numbers'),
-          icon: Icons.pin_rounded,
-          title: 'Numbers, time and money',
-          subtitle: 'Prices, phone numbers, dates and quarter past four',
-          colors: NumbersScreen.colors,
-          onTap: () => Navigator.of(context).push(
-            MaterialPageRoute<void>(builder: (_) => const NumbersScreen()),
-          ),
-        ),
-        const SizedBox(height: 12),
-        WideTile(
-          key: const Key('home-sounds'),
-          icon: Icons.graphic_eq_rounded,
-          title: 'Sounds',
-          subtitle: 'V and W, Z, TH, F and word stress',
-          colors: SoundsScreen.colors,
-          onTap: () => Navigator.of(context).push(
-            MaterialPageRoute<void>(builder: (_) => const SoundsScreen()),
-          ),
-        ),
+        CardGrid(children: [
+          card(
+              'home-grammar',
+              Icons.menu_book_rounded,
+              'Grammar',
+              'Short lessons with a practice round each',
+              lessonsColor,
+              () => open(const GrammarScreen())),
+          card(
+              'home-verbs',
+              Icons.swap_horiz_rounded,
+              'Verbs',
+              'Is or was, has been, make or do',
+              lessonsColor,
+              () => open(const VerbsScreen())),
+          card(
+              'home-sentences',
+              Icons.view_agenda_rounded,
+              'Build a sentence',
+              "I eat, I don't eat, do you eat?",
+              lessonsColor,
+              () => open(const SentencesScreen())),
+          card(
+              'home-linking',
+              Icons.link_rounded,
+              'Connecting words',
+              'Because, although, however and more',
+              lessonsColor,
+              () => open(const LinkingScreen())),
+          card(
+              'home-mistakes',
+              Icons.spellcheck_rounded,
+              'Common mistakes',
+              'Discuss about, return back: say it right',
+              lessonsColor,
+              () => open(const MistakesScreen())),
+          card(
+              'home-numbers',
+              Icons.pin_rounded,
+              'Numbers and time',
+              'Prices, phone numbers and dates',
+              lessonsColor,
+              () => open(const NumbersScreen())),
+          card(
+              'home-sounds',
+              Icons.graphic_eq_rounded,
+              'Sounds',
+              'V and W, TH, word stress and tone',
+              lessonsColor,
+              () => open(const SoundsScreen())),
+        ]),
       ],
     );
   }

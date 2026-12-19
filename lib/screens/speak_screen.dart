@@ -368,7 +368,7 @@ class _WordCard extends StatelessWidget {
         gradient: LinearGradient(
           colors: SpeakScreen.colors.map((c) => c.withOpacity(0.14)).toList(),
         ),
-        borderRadius: BorderRadius.circular(20),
+        borderRadius: BorderRadius.circular(AppTheme.radius),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,

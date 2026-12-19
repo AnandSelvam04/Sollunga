@@ -14,26 +14,30 @@ class TamilHint extends StatelessWidget {
   Widget build(BuildContext context) {
     final tamil = text;
     if (tamil == null || tamil.isEmpty) return const SizedBox.shrink();
+    const tamilColor = Color(0xFFF59E0B);
     return Padding(
-      padding: const EdgeInsets.only(top: 6),
+      padding: const EdgeInsets.only(top: 10),
       child: Container(
         key: const Key('tamil-hint'),
         width: double.infinity,
-        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+        padding: const EdgeInsets.fromLTRB(14, 10, 14, 10),
         decoration: BoxDecoration(
-          color: AppTheme.primary.withOpacity(0.08),
-          borderRadius: BorderRadius.circular(10),
+          color: tamilColor.withOpacity(0.10),
+          borderRadius: BorderRadius.circular(14),
+          border: Border.all(color: tamilColor.withOpacity(0.35)),
         ),
         child: Text.rich(
           TextSpan(children: [
             TextSpan(
-              text: 'தமிழில்  ',
+              text: 'தமிழில்\n',
               style: TextStyle(
-                  color: AppTheme.muted(context),
+                  color: AppTheme.readable(context, tamilColor),
                   fontSize: fontSize - 2,
-                  fontWeight: FontWeight.w700),
+                  fontWeight: FontWeight.w800),
             ),
-            TextSpan(text: tamil, style: TextStyle(fontSize: fontSize)),
+            TextSpan(
+                text: tamil,
+                style: TextStyle(fontSize: fontSize, height: 1.45)),
           ]),
         ),
       ),

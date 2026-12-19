@@ -32,11 +32,11 @@ class ListenScreen extends StatelessWidget {
           final best = progress.listenBest(dialogue.id);
           return Material(
             color: AppTheme.card(context),
-            borderRadius: BorderRadius.circular(18),
+            borderRadius: BorderRadius.circular(AppTheme.radius),
             child: ListTile(
               key: Key('listen-item-${dialogue.id}'),
               shape: RoundedRectangleBorder(
-                  borderRadius: BorderRadius.circular(18)),
+                  borderRadius: BorderRadius.circular(AppTheme.radius)),
               contentPadding:
                   const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
               leading: CircleAvatar(

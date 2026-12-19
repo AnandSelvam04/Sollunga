@@ -106,14 +106,6 @@ class _HomeScreenState extends State<HomeScreen> {
       children: [
         const HomeHeader(),
         const SizedBox(height: 20),
-        HomeStatsRow(progress: progress),
-        const SizedBox(height: 16),
-        LevelBar(progress: progress),
-        const SizedBox(height: 16),
-        DailyGoalBar(progress: progress),
-        const SizedBox(height: 8),
-        MarkTodayDone(progress: progress),
-        const SizedBox(height: 16),
         Builder(builder: (context) {
           plan.planFor(
             progress,
@@ -135,16 +127,39 @@ class _HomeScreenState extends State<HomeScreen> {
           learned: srs.learnedCount,
           mastered: srs.masteredCount,
           total: _totalWords,
+          roundSize: QuestionGenerator.questionsPerRound,
           onPlay: () => _launchReview(),
         ),
         const LessonMistakesButton(),
+        const SizedBox(height: 16),
+        // Level, XP, streak and the daily goal together in one quiet card.
+        Container(
+          key: const Key('today-stats'),
+          padding: const EdgeInsets.fromLTRB(16, 16, 16, 8),
+          decoration: BoxDecoration(
+            color: AppTheme.card(context),
+            borderRadius: BorderRadius.circular(AppTheme.radius),
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              HomeStatsRow(progress: progress),
+              const SizedBox(height: 16),
+              LevelBar(progress: progress),
+              const SizedBox(height: 14),
+              DailyGoalBar(progress: progress),
+              const SizedBox(height: 4),
+              MarkTodayDone(progress: progress),
+            ],
+          ),
+        ),
         const SizedBox(height: 16),
         OutlinedButton.icon(
           key: const Key('today-more'),
           style: OutlinedButton.styleFrom(
             minimumSize: const Size.fromHeight(52),
-            shape:
-                RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+            shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(AppTheme.radius)),
           ),
           onPressed: () => setState(() => _tab = 1),
           icon: const Icon(Icons.school_rounded),
@@ -176,9 +191,7 @@ class _HomeScreenState extends State<HomeScreen> {
           selected: _topic,
           onSelected: (t) => setState(() => _topic = t),
         ),
-        const SizedBox(height: 24),
-        const SectionTitle(title: 'Speak, listen and learn'),
-        const SizedBox(height: 12),
+        const SizedBox(height: 20),
         PracticeTiles(topic: _topic, onSpeak: _launchSpeak),
         const SizedBox(height: 24),
         const SectionTitle(title: 'Practice games'),

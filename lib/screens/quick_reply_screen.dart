@@ -275,7 +275,7 @@ class _QuickReplyScreenState extends State<QuickReplyScreen> {
                   .map((c) => c.withOpacity(0.14))
                   .toList(),
             ),
-            borderRadius: BorderRadius.circular(20),
+            borderRadius: BorderRadius.circular(AppTheme.radius),
           ),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
