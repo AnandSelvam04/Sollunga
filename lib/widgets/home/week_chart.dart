@@ -33,7 +33,7 @@ class WeekChart extends StatelessWidget {
         padding: const EdgeInsets.fromLTRB(16, 14, 16, 12),
         decoration: BoxDecoration(
           color: AppTheme.card(context),
-          borderRadius: BorderRadius.circular(16),
+          borderRadius: BorderRadius.circular(AppTheme.radius),
         ),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,

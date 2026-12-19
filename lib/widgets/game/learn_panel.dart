@@ -23,7 +23,7 @@ class LearnPanel extends StatelessWidget {
       padding: const EdgeInsets.fromLTRB(18, 12, 8, 14),
       decoration: BoxDecoration(
         color: AppTheme.card(context),
-        borderRadius: BorderRadius.circular(18),
+        borderRadius: BorderRadius.circular(AppTheme.radius),
         border: Border.all(color: AppTheme.divider(context)),
       ),
       child: Column(

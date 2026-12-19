@@ -10,6 +10,9 @@ class AppTheme {
   static const Color wrong = Color(0xFFE74C3C);
   static const Color streakColor = Color(0xFFFF8A3D);
 
+  /// The corner radius of cards and tiles everywhere in the app.
+  static const double radius = 18;
+
   static const Color _lightSurface = Color(0xFFF6F6FB);
   static const Color _darkSurface = Color(0xFF15151F);
   static const Color _darkCard = Color(0xFF20202E);
@@ -58,10 +61,31 @@ class AppTheme {
       brightness: brightness,
       colorScheme: scheme,
       scaffoldBackgroundColor: isDark ? _darkSurface : _lightSurface,
-      appBarTheme: const AppBarTheme(
+      appBarTheme: AppBarTheme(
         backgroundColor: Colors.transparent,
+        surfaceTintColor: Colors.transparent,
         elevation: 0,
-        centerTitle: true,
+        scrolledUnderElevation: 0,
+        centerTitle: false,
+        titleTextStyle:
+            Typography.material2021(platform: TargetPlatform.android)
+                .black
+                .titleLarge!
+                .copyWith(
+                  fontSize: 21,
+                  fontWeight: FontWeight.w800,
+                  color: scheme.onSurface,
+                ),
+      ),
+      outlinedButtonTheme: OutlinedButtonThemeData(
+        style: OutlinedButton.styleFrom(
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(radius),
+          ),
+        ),
+      ),
+      chipTheme: ChipThemeData(
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
       ),
       navigationBarTheme: NavigationBarThemeData(
         backgroundColor: isDark ? _darkCard : Colors.white,
@@ -84,7 +108,8 @@ class AppTheme {
         color: isDark ? _darkCard : Colors.white,
         elevation: 0,
         margin: EdgeInsets.zero,
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+        shape:
+            RoundedRectangleBorder(borderRadius: BorderRadius.circular(radius)),
         clipBehavior: Clip.antiAlias,
       ),
       filledButtonTheme: FilledButtonThemeData(
@@ -95,7 +120,7 @@ class AppTheme {
             fontWeight: FontWeight.w700,
           ),
           shape: RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(16),
+            borderRadius: BorderRadius.circular(radius),
           ),
         ),
       ),

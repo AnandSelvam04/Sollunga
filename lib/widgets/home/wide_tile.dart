@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import '../../theme/app_theme.dart';
+
 /// A full-width coloured tile that opens one kind of practice.
 class WideTile extends StatelessWidget {
   const WideTile({
@@ -24,7 +26,7 @@ class WideTile extends StatelessWidget {
       label: '$title. $subtitle',
       excludeSemantics: true,
       child: Material(
-        borderRadius: BorderRadius.circular(20),
+        borderRadius: BorderRadius.circular(AppTheme.radius),
         clipBehavior: Clip.antiAlias,
         child: Ink(
           decoration: BoxDecoration(gradient: LinearGradient(colors: colors)),
@@ -44,7 +46,7 @@ class WideTile extends StatelessWidget {
                             style: const TextStyle(
                                 color: Colors.white,
                                 fontSize: 17,
-                                fontWeight: FontWeight.w800)),
+                                fontWeight: FontWeight.w700)),
                         const SizedBox(height: 2),
                         Text(subtitle,
                             style: const TextStyle(

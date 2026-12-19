@@ -102,11 +102,11 @@ class _LevelScreenState extends State<LevelScreen> {
             padding: const EdgeInsets.only(bottom: 10),
             child: Material(
               color: AppTheme.card(context),
-              borderRadius: BorderRadius.circular(18),
+              borderRadius: BorderRadius.circular(AppTheme.radius),
               child: ListTile(
                 key: Key('level-test-${entry.key}'),
                 shape: RoundedRectangleBorder(
-                    borderRadius: BorderRadius.circular(18)),
+                    borderRadius: BorderRadius.circular(AppTheme.radius)),
                 leading: Icon(
                   LevelTest.hasPassed(prefs, entry.key)
                       ? Icons.verified_rounded

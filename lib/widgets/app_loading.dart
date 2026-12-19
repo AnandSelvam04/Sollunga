@@ -23,7 +23,7 @@ class AppLoading extends StatelessWidget {
                 gradient: const LinearGradient(
                   colors: [AppTheme.primary, AppTheme.accent],
                 ),
-                borderRadius: BorderRadius.circular(20),
+                borderRadius: BorderRadius.circular(AppTheme.radius),
               ),
               child: const Icon(Icons.auto_awesome_rounded,
                   color: Colors.white, size: 32),

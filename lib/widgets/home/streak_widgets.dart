@@ -89,7 +89,7 @@ class StreakFreezeCard extends StatelessWidget {
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
         color: AppTheme.card(context),
-        borderRadius: BorderRadius.circular(16),
+        borderRadius: BorderRadius.circular(AppTheme.radius),
       ),
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,

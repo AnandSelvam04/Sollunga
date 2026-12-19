@@ -40,11 +40,11 @@ class TalkScreen extends StatelessWidget {
               padding: const EdgeInsets.only(bottom: 8),
               child: Material(
                 color: AppTheme.card(context),
-                borderRadius: BorderRadius.circular(16),
+                borderRadius: BorderRadius.circular(AppTheme.radius),
                 child: ListTile(
                   key: Key('talk-item-${topic.id}'),
                   shape: RoundedRectangleBorder(
-                      borderRadius: BorderRadius.circular(16)),
+                      borderRadius: BorderRadius.circular(AppTheme.radius)),
                   title: Text(topic.title,
                       style: const TextStyle(fontWeight: FontWeight.w700)),
                   subtitle: Text('${topic.levelLabel} · ${topic.prompt}'),
@@ -290,7 +290,7 @@ class _TalkTopicScreenState extends State<TalkTopicScreen> {
             padding: const EdgeInsets.all(16),
             decoration: BoxDecoration(
               color: TalkScreen.colors.first.withOpacity(0.08),
-              borderRadius: BorderRadius.circular(16),
+              borderRadius: BorderRadius.circular(AppTheme.radius),
             ),
             child: Text(topic.model,
                 style: const TextStyle(fontSize: 15, height: 1.45)),

@@ -48,11 +48,11 @@ class SoundsScreen extends StatelessWidget {
           const SizedBox(height: 14),
           Material(
             color: colors.first.withOpacity(0.12),
-            borderRadius: BorderRadius.circular(16),
+            borderRadius: BorderRadius.circular(AppTheme.radius),
             child: ListTile(
               key: const Key('sounds-quiz'),
               shape: RoundedRectangleBorder(
-                  borderRadius: BorderRadius.circular(16)),
+                  borderRadius: BorderRadius.circular(AppTheme.radius)),
               leading: Icon(Icons.hearing_rounded, color: colors.first),
               title: const Text('Mixed listening test',
                   style: TextStyle(fontWeight: FontWeight.w700)),
@@ -74,11 +74,11 @@ class SoundsScreen extends StatelessWidget {
               padding: const EdgeInsets.only(bottom: 8),
               child: Material(
                 color: AppTheme.card(context),
-                borderRadius: BorderRadius.circular(16),
+                borderRadius: BorderRadius.circular(AppTheme.radius),
                 child: ListTile(
                   key: Key('sound-item-${lesson.id}'),
                   shape: RoundedRectangleBorder(
-                      borderRadius: BorderRadius.circular(16)),
+                      borderRadius: BorderRadius.circular(AppTheme.radius)),
                   title: Text(lesson.title,
                       style: const TextStyle(fontWeight: FontWeight.w700)),
                   subtitle: Text(lesson.summary),

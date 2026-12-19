@@ -48,15 +48,15 @@ class TypedAnswer extends StatelessWidget {
             filled: true,
             fillColor: AppTheme.card(context),
             enabledBorder: OutlineInputBorder(
-              borderRadius: BorderRadius.circular(16),
+              borderRadius: BorderRadius.circular(AppTheme.radius),
               borderSide: BorderSide(color: borderColor, width: 1.5),
             ),
             focusedBorder: OutlineInputBorder(
-              borderRadius: BorderRadius.circular(16),
+              borderRadius: BorderRadius.circular(AppTheme.radius),
               borderSide: const BorderSide(color: AppTheme.primary, width: 2),
             ),
             disabledBorder: OutlineInputBorder(
-              borderRadius: BorderRadius.circular(16),
+              borderRadius: BorderRadius.circular(AppTheme.radius),
               borderSide: BorderSide(color: borderColor, width: 2),
             ),
           ),

@@ -56,11 +56,11 @@ class PatternsScreen extends StatelessWidget {
       const SizedBox(height: 14),
       Material(
         color: colors.first.withOpacity(0.12),
-        borderRadius: BorderRadius.circular(18),
+        borderRadius: BorderRadius.circular(AppTheme.radius),
         child: ListTile(
           key: const Key('patterns-mixed'),
-          shape:
-              RoundedRectangleBorder(borderRadius: BorderRadius.circular(18)),
+          shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(AppTheme.radius)),
           leading: Icon(Icons.shuffle_rounded, color: colors.first),
           title: const Text('Mixed practice',
               style: TextStyle(fontWeight: FontWeight.w700)),
@@ -93,11 +93,11 @@ class PatternsScreen extends StatelessWidget {
         children
           ..add(Material(
             color: AppTheme.card(context),
-            borderRadius: BorderRadius.circular(16),
+            borderRadius: BorderRadius.circular(AppTheme.radius),
             child: ListTile(
               key: Key('pattern-item-${pattern.id}'),
               shape: RoundedRectangleBorder(
-                  borderRadius: BorderRadius.circular(16)),
+                  borderRadius: BorderRadius.circular(AppTheme.radius)),
               title: Text(pattern.pattern,
                   style: const TextStyle(fontWeight: FontWeight.w700)),
               subtitle: Text('${pattern.levelLabel} · ${pattern.use}'),
@@ -218,7 +218,7 @@ class _PatternCard extends StatelessWidget {
           colors:
               PatternsScreen.colors.map((c) => c.withOpacity(0.14)).toList(),
         ),
-        borderRadius: BorderRadius.circular(20),
+        borderRadius: BorderRadius.circular(AppTheme.radius),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
