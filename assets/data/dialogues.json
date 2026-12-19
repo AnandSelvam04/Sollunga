@@ -418,6 +418,122 @@
     "dictation": [3, 5]
   },
   {
+    "id": "vegetable-market",
+    "title": "At the vegetable market",
+    "level": 1,
+    "situation": "Meena buys tomatoes and onions.",
+    "lines": [
+      ["Seller", "Fresh tomatoes, madam! Forty rupees a kilo."],
+      ["Meena", "Give me one kilo of tomatoes, please."],
+      ["Seller", "Anything else?"],
+      ["Meena", "Half a kilo of onions. How much is that?"],
+      ["Seller", "That's sixty rupees in all."],
+      ["Meena", "Here you are. Can I have a bag?"]
+    ],
+    "questions": [
+      {
+        "prompt": "How much are the tomatoes?",
+        "options": [
+          "Forty rupees a kilo",
+          "Fourteen rupees a kilo",
+          "Sixty rupees a kilo",
+          "Fifty rupees a kilo"
+        ],
+        "answer": "Forty rupees a kilo"
+      },
+      {
+        "prompt": "How many onions does Meena buy?",
+        "options": ["Half a kilo", "One kilo", "Two kilos", "Five onions"],
+        "answer": "Half a kilo"
+      },
+      {
+        "prompt": "What does Meena ask for at the end?",
+        "options": ["A bag", "A discount", "Change", "A receipt"],
+        "answer": "A bag"
+      }
+    ],
+    "dictation": [1, 3]
+  },
+  {
+    "id": "bus-stop",
+    "title": "At the bus stop",
+    "level": 1,
+    "situation": "Arun asks about a bus.",
+    "lines": [
+      ["Arun", "Excuse me, does this bus go to the railway station?"],
+      ["Woman", "No, take the number 21."],
+      ["Arun", "How often does it come?"],
+      ["Woman", "Every fifteen minutes."],
+      ["Arun", "Thank you so much."],
+      ["Woman", "You're welcome. There it is!"]
+    ],
+    "questions": [
+      {
+        "prompt": "Where does Arun want to go?",
+        "options": ["The railway station", "The airport", "The hospital", "The market"],
+        "answer": "The railway station"
+      },
+      {
+        "prompt": "Which bus should he take?",
+        "options": ["Number 21", "Number 12", "Number 20", "Number 31"],
+        "answer": "Number 21"
+      },
+      {
+        "prompt": "How often does the bus come?",
+        "options": [
+          "Every fifteen minutes",
+          "Every fifty minutes",
+          "Every hour",
+          "Every five minutes"
+        ],
+        "answer": "Every fifteen minutes"
+      }
+    ],
+    "dictation": [2, 4]
+  },
+  {
+    "id": "new-neighbour",
+    "title": "Meeting a new neighbour",
+    "level": 1,
+    "situation": "Priya says hello to a new neighbour.",
+    "lines": [
+      ["Priya", "Hi! Are you new here?"],
+      ["Sam", "Yes, we moved in last week. I'm Sam."],
+      ["Priya", "Nice to meet you. I'm Priya, from the flat upstairs."],
+      ["Sam", "Nice to meet you too. Is there a good shop nearby?"],
+      ["Priya", "Yes, there's a supermarket at the end of the road."],
+      ["Sam", "Great, thanks. See you around!"]
+    ],
+    "questions": [
+      {
+        "prompt": "When did Sam move in?",
+        "options": ["Last week", "Yesterday", "Last month", "Today"],
+        "answer": "Last week"
+      },
+      {
+        "prompt": "Where does Priya live?",
+        "options": [
+          "In the flat upstairs",
+          "Next door",
+          "Downstairs",
+          "Across the road"
+        ],
+        "answer": "In the flat upstairs"
+      },
+      {
+        "prompt": "Where is the supermarket?",
+        "options": [
+          "At the end of the road",
+          "Near the station",
+          "Behind the temple",
+          "Upstairs"
+        ],
+        "answer": "At the end of the road"
+      }
+    ],
+    "dictation": [0, 5]
+  },
+  {
     "id": "doctor-visit",
     "title": "At the doctor",
     "level": 2,
@@ -947,6 +1063,122 @@
     "dictation": [2, 4]
   },
   {
+    "id": "parent-teacher",
+    "title": "Talking to a teacher",
+    "level": 2,
+    "situation": "A father asks about his son's maths.",
+    "lines": [
+      ["Father", "Good morning, ma'am. I'm Karthik's father."],
+      ["Teacher", "Good morning. Please have a seat."],
+      ["Father", "How is he doing in maths?"],
+      ["Teacher", "He's improving, but he makes careless mistakes."],
+      ["Father", "What can we do at home?"],
+      ["Teacher", "Ask him to check his answers twice. That will help a lot."]
+    ],
+    "questions": [
+      {
+        "prompt": "Which subject do they talk about?",
+        "options": ["Maths", "English", "Science", "Tamil"],
+        "answer": "Maths"
+      },
+      {
+        "prompt": "What is Karthik's problem?",
+        "options": [
+          "Careless mistakes",
+          "He's always late",
+          "He doesn't come to school",
+          "He talks in class"
+        ],
+        "answer": "Careless mistakes"
+      },
+      {
+        "prompt": "What does the teacher suggest?",
+        "options": [
+          "Check his answers twice",
+          "Join a tuition class",
+          "Study at night",
+          "Read more books"
+        ],
+        "answer": "Check his answers twice"
+      }
+    ],
+    "dictation": [2, 5]
+  },
+  {
+    "id": "gas-booking",
+    "title": "Booking a gas cylinder",
+    "level": 2,
+    "situation": "Lakshmi calls the gas agency.",
+    "lines": [
+      ["Agent", "Good morning, Indane gas. How can I help?"],
+      ["Lakshmi", "I'd like to book a cylinder, please."],
+      ["Agent", "Can I have your customer number?"],
+      ["Lakshmi", "It's 4 5 7 2 1 9."],
+      ["Agent", "Thank you. It will be delivered in two days."],
+      ["Lakshmi", "Can it come in the morning? I'm out in the afternoon."]
+    ],
+    "questions": [
+      {
+        "prompt": "What does Lakshmi want to book?",
+        "options": ["A gas cylinder", "A taxi", "A doctor's visit", "A water can"],
+        "answer": "A gas cylinder"
+      },
+      {
+        "prompt": "When will it be delivered?",
+        "options": ["In two days", "Tomorrow", "Today", "In a week"],
+        "answer": "In two days"
+      },
+      {
+        "prompt": "Why does she want a morning delivery?",
+        "options": [
+          "She's out in the afternoon",
+          "She works at night",
+          "It's cheaper",
+          "Her son is at home"
+        ],
+        "answer": "She's out in the afternoon"
+      }
+    ],
+    "dictation": [1, 4]
+  },
+  {
+    "id": "lost-phone",
+    "title": "Reporting a lost phone",
+    "level": 2,
+    "situation": "Ravi tells a guard he lost his phone.",
+    "lines": [
+      ["Ravi", "Excuse me, I think I left my phone here."],
+      ["Guard", "What does it look like?"],
+      ["Ravi", "It's a black phone with a blue cover."],
+      ["Guard", "Where were you sitting?"],
+      ["Ravi", "Near the window, about an hour ago."],
+      ["Guard", "Let me check the lost and found box."]
+    ],
+    "questions": [
+      {
+        "prompt": "What colour is the phone?",
+        "options": ["Black", "Blue", "White", "Red"],
+        "answer": "Black"
+      },
+      {
+        "prompt": "Where was Ravi sitting?",
+        "options": ["Near the window", "Near the door", "At the counter", "Outside"],
+        "answer": "Near the window"
+      },
+      {
+        "prompt": "Where will the guard look?",
+        "options": [
+          "The lost and found box",
+          "The police station",
+          "The bin",
+          "Under the seats"
+        ],
+        "answer": "The lost and found box"
+      }
+    ],
+    "dictation": [2, 4]
+  },
+  {
     "id": "flat-rent",
     "title": "Looking for a flat",
     "level": 3,
@@ -1428,5 +1660,151 @@
       }
     ],
     "dictation": [1, 5]
+  },
+  {
+    "id": "insurance-claim",
+    "title": "Asking about an insurance claim",
+    "level": 3,
+    "situation": "Divya calls about her hospital claim.",
+    "lines": [
+      ["Agent", "Thank you for calling. How may I help you?"],
+      [
+        "Divya",
+        "I submitted a claim for my father's hospital bill two weeks ago, and I haven't heard anything."
+      ],
+      ["Agent", "I'm sorry about the delay. Could you give me the claim number?"],
+      ["Divya", "Yes, it's C 3 0 8 8 1."],
+      [
+        "Agent",
+        "I can see it's being processed. One document is missing: the discharge summary."
+      ],
+      [
+        "Divya",
+        "I see. Could you email me the address to send it to? I'd like this settled quickly."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "What is the claim for?",
+        "options": [
+          "Her father's hospital bill",
+          "A car accident",
+          "A lost phone",
+          "Her house"
+        ],
+        "answer": "Her father's hospital bill"
+      },
+      {
+        "prompt": "Why is the claim delayed?",
+        "options": [
+          "A document is missing",
+          "The bill is too high",
+          "The agent is new",
+          "The policy has ended"
+        ],
+        "answer": "A document is missing"
+      },
+      {
+        "prompt": "What does Divya ask for?",
+        "options": [
+          "An email address to send the document",
+          "A refund",
+          "A new policy",
+          "A visit from the agent"
+        ],
+        "answer": "An email address to send the document"
+      }
+    ],
+    "dictation": [2, 5]
+  },
+  {
+    "id": "negotiating-deadline",
+    "title": "Asking for more time",
+    "level": 3,
+    "situation": "Suresh asks his manager to move a deadline.",
+    "lines": [
+      ["Suresh", "Do you have a minute? It's about the client report."],
+      ["Manager", "Sure. Is everything okay?"],
+      [
+        "Suresh",
+        "The data from the sales team came late, so I won't be able to finish by Thursday."
+      ],
+      ["Manager", "I see. When do you think you can send it?"],
+      ["Suresh", "If I get the final numbers today, I can send it by Monday morning."],
+      ["Manager", "All right. Let me know if anything else gets in the way."]
+    ],
+    "questions": [
+      {
+        "prompt": "Why is the report late?",
+        "options": [
+          "The sales data came late",
+          "Suresh was sick",
+          "The client changed it",
+          "The computer broke"
+        ],
+        "answer": "The sales data came late"
+      },
+      {
+        "prompt": "When was the old deadline?",
+        "options": ["Thursday", "Friday", "Monday", "Today"],
+        "answer": "Thursday"
+      },
+      {
+        "prompt": "When can Suresh send it?",
+        "options": [
+          "By Monday morning",
+          "By Thursday",
+          "By Friday evening",
+          "Next week"
+        ],
+        "answer": "By Monday morning"
+      }
+    ],
+    "dictation": [0, 4]
+  },
+  {
+    "id": "house-repair",
+    "title": "Talking to a plumber",
+    "level": 3,
+    "situation": "Anand explains a leak to a plumber.",
+    "lines": [
+      ["Plumber", "So, what seems to be the problem?"],
+      ["Anand", "The pipe under the kitchen sink has been leaking since yesterday."],
+      [
+        "Plumber",
+        "Let me take a look. Ah, the joint is loose and the washer is worn out."
+      ],
+      ["Anand", "Can you fix it today? We can't use the sink like this."],
+      ["Plumber", "Yes, I have a washer with me. It'll take about half an hour."],
+      ["Anand", "Great. And how much will it cost, roughly?"]
+    ],
+    "questions": [
+      {
+        "prompt": "Where is the leak?",
+        "options": [
+          "Under the kitchen sink",
+          "In the bathroom",
+          "On the roof",
+          "In the water tank"
+        ],
+        "answer": "Under the kitchen sink"
+      },
+      {
+        "prompt": "What is wrong?",
+        "options": [
+          "The joint is loose and the washer is worn out",
+          "The pipe is broken in two",
+          "The tap is missing",
+          "The motor is not working"
+        ],
+        "answer": "The joint is loose and the washer is worn out"
+      },
+      {
+        "prompt": "How long will the repair take?",
+        "options": ["About half an hour", "Two hours", "A whole day", "Ten minutes"],
+        "answer": "About half an hour"
+      }
+    ],
+    "dictation": [1, 3]
   }
 ]

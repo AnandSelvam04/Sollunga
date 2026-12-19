@@ -2,6 +2,7 @@
 // replies across the app.
 import 'package:flutter_test/flutter_test.dart';
 
+import 'package:sollunga/data/dialogues.dart';
 import 'package:sollunga/data/fluency_lessons.dart';
 import 'package:sollunga/data/grammar_lessons.dart';
 import 'package:sollunga/data/linking_lessons.dart';
@@ -67,7 +68,7 @@ void main() {
   });
 
   test('the new everyday words are in the bank with Tamil meanings', () {
-    expect(WordBank.words.length, greaterThanOrEqualTo(1700));
+    expect(WordBank.words.length, greaterThanOrEqualTo(1850));
     const sample = [
       'coconut',
       'turmeric',
@@ -79,11 +80,28 @@ void main() {
       'grandson',
       'withdraw',
       'chores',
+      'over the moon',
+      'take notes',
+      'set off',
+      'sustainable',
+      'museum',
+      'forgive',
+      'tearful',
+      'earthquake',
     ];
     final words = WordBank.words.map((w) => w.word.toLowerCase()).toSet();
     for (final w in sample) {
       expect(words, contains(w));
       expect(Tamil.word(w), isNotNull, reason: w);
+    }
+  });
+
+  test('there are more conversations at every level', () {
+    expect(Dialogues.all.length, greaterThanOrEqualTo(40));
+    for (final level in [1, 2, 3]) {
+      expect(Dialogues.all.where((d) => d.level == level).length,
+          greaterThanOrEqualTo(12),
+          reason: 'level $level');
     }
   });
 }

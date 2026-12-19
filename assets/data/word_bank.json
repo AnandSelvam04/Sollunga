@@ -13315,5 +13315,1079 @@
     "synonyms": [],
     "example": "Keep your desk ___.",
     "topic": "everyday"
+  },
+  {
+    "word": "recognise",
+    "meaning": "to know someone or something you have seen before",
+    "synonyms": [],
+    "example": "I didn't ___ you with glasses!",
+    "topic": "mind"
+  },
+  {
+    "word": "get in",
+    "meaning": "to enter a car or auto",
+    "synonyms": [],
+    "example": "___, I'll drop you home.",
+    "topic": "phrasal",
+    "kind": "phrasalVerb"
+  },
+  {
+    "word": "give away",
+    "meaning": "to give something for free",
+    "synonyms": [],
+    "example": "We ___ our old clothes every year.",
+    "topic": "phrasal",
+    "kind": "phrasalVerb",
+    "difficulty": 2
+  },
+  {
+    "word": "look around",
+    "meaning": "to walk around a place to see it",
+    "synonyms": [],
+    "example": "We have an hour to ___ the market.",
+    "topic": "phrasal",
+    "kind": "phrasalVerb"
+  },
+  {
+    "word": "pay back",
+    "meaning": "to give back money you borrowed",
+    "synonyms": [],
+    "example": "I'll ___ the money next week.",
+    "topic": "phrasal",
+    "kind": "phrasalVerb"
+  },
+  {
+    "word": "turn around",
+    "meaning": "to face the other way",
+    "synonyms": [],
+    "example": "___ and look at the camera.",
+    "topic": "phrasal",
+    "kind": "phrasalVerb"
+  },
+  {
+    "word": "set off",
+    "meaning": "to start a journey",
+    "synonyms": [],
+    "example": "We'll ___ early to avoid traffic.",
+    "topic": "phrasal",
+    "kind": "phrasalVerb",
+    "difficulty": 2
+  },
+  {
+    "word": "grow up",
+    "meaning": "to become an adult",
+    "synonyms": [],
+    "example": "I ___ in a small village.",
+    "topic": "phrasal",
+    "kind": "phrasalVerb"
+  },
+  {
+    "word": "take care of",
+    "meaning": "to look after someone",
+    "synonyms": [],
+    "example": "Who will ___ your mother?",
+    "topic": "phrasal",
+    "kind": "phrasalVerb"
+  },
+  {
+    "word": "make out",
+    "meaning": "to see or hear with difficulty",
+    "synonyms": ["discern"],
+    "example": "I can't ___ what he is saying.",
+    "topic": "phrasal",
+    "kind": "phrasalVerb",
+    "difficulty": 3
+  },
+  {
+    "word": "get rid of",
+    "meaning": "to throw away or remove",
+    "synonyms": [],
+    "example": "It's time to ___ this old sofa.",
+    "topic": "phrasal",
+    "kind": "phrasalVerb",
+    "difficulty": 2
+  },
+  {
+    "word": "no thank you",
+    "meaning": "a polite way to say no",
+    "synonyms": [],
+    "example": "Would you like more rice? ___.",
+    "topic": "phrases",
+    "kind": "phrase"
+  },
+  {
+    "word": "see you",
+    "meaning": "a friendly goodbye",
+    "synonyms": ["bye for now"],
+    "example": "___ on Monday!",
+    "topic": "phrases",
+    "kind": "phrase"
+  },
+  {
+    "word": "I'm coming",
+    "meaning": "saying you are on your way",
+    "synonyms": [],
+    "example": "Wait for me. ___!",
+    "topic": "phrases",
+    "kind": "phrase"
+  },
+  {
+    "word": "not bad",
+    "meaning": "fairly good",
+    "synonyms": ["pretty good"],
+    "example": "How was the film? ___.",
+    "topic": "phrases",
+    "kind": "phrase"
+  },
+  {
+    "word": "I'll try",
+    "meaning": "saying you will do your best",
+    "synonyms": ["I'll do my best"],
+    "example": "Can you come early? ___.",
+    "topic": "phrases",
+    "kind": "phrase"
+  },
+  {
+    "word": "what a surprise",
+    "meaning": "saying you did not expect something",
+    "synonyms": [],
+    "example": "___! I didn't know you were in town.",
+    "topic": "phrases",
+    "kind": "phrase"
+  },
+  {
+    "word": "can I get a receipt",
+    "meaning": "asking for a bill after you pay",
+    "synonyms": [],
+    "example": "Excuse me, ___?",
+    "topic": "situations",
+    "kind": "phrase"
+  },
+  {
+    "word": "which platform",
+    "meaning": "asking where your train leaves from",
+    "synonyms": [],
+    "example": "___ does the Chennai train leave from?",
+    "topic": "situations",
+    "kind": "phrase"
+  },
+  {
+    "word": "do you deliver",
+    "meaning": "asking if a shop brings things to your house",
+    "synonyms": [],
+    "example": "___ to Anna Nagar?",
+    "topic": "situations",
+    "kind": "phrase"
+  },
+  {
+    "word": "go by the meter",
+    "meaning": "asking an auto driver to charge the meter fare",
+    "synonyms": [],
+    "example": "Please ___. I don't want a fixed price.",
+    "topic": "situations",
+    "kind": "phrase"
+  },
+  {
+    "word": "I have an appointment",
+    "meaning": "telling the front desk you are expected",
+    "synonyms": [],
+    "example": "Good morning. ___ with Dr Kumar at ten.",
+    "topic": "situations",
+    "kind": "phrase"
+  },
+  {
+    "word": "can I try this on",
+    "meaning": "asking to wear clothes before you buy",
+    "synonyms": [],
+    "example": "I like this shirt. ___?",
+    "topic": "situations",
+    "kind": "phrase"
+  },
+  {
+    "word": "is there a discount",
+    "meaning": "asking if the price can be lower",
+    "synonyms": [],
+    "example": "I'm buying three. ___?",
+    "topic": "situations",
+    "kind": "phrase"
+  },
+  {
+    "word": "the line is busy",
+    "meaning": "saying someone is already on the phone",
+    "synonyms": [],
+    "example": "I called him, but ___.",
+    "topic": "situations",
+    "kind": "phrase"
+  },
+  {
+    "word": "can you pack this",
+    "meaning": "asking a shop or restaurant to wrap food to take away",
+    "synonyms": [],
+    "example": "I can't finish this. ___?",
+    "topic": "situations",
+    "kind": "phrase"
+  },
+  {
+    "word": "where is the washroom",
+    "meaning": "asking politely for the toilet",
+    "synonyms": [],
+    "example": "Excuse me, ___?",
+    "topic": "situations",
+    "kind": "phrase"
+  },
+  {
+    "word": "take a bath",
+    "meaning": "to wash your body in water",
+    "synonyms": [],
+    "example": "I always ___ a bath before breakfast.",
+    "topic": "collocations",
+    "kind": "collocation",
+    "fillAnswer": "take",
+    "distractors": ["make", "do", "have"]
+  },
+  {
+    "word": "make tea",
+    "meaning": "to prepare tea",
+    "synonyms": [],
+    "example": "Shall I ___ tea for everyone?",
+    "topic": "collocations",
+    "kind": "collocation",
+    "fillAnswer": "make",
+    "distractors": ["do", "cook", "take"]
+  },
+  {
+    "word": "do your best",
+    "meaning": "to try as hard as you can",
+    "synonyms": [],
+    "example": "Don't worry. Just ___ your best.",
+    "topic": "collocations",
+    "kind": "collocation",
+    "fillAnswer": "do",
+    "distractors": ["make", "give", "take"]
+  },
+  {
+    "word": "take an exam",
+    "meaning": "to sit a test",
+    "synonyms": [],
+    "example": "I'll ___ the exam next month.",
+    "topic": "collocations",
+    "kind": "collocation",
+    "fillAnswer": "take",
+    "distractors": ["make", "do", "give"]
+  },
+  {
+    "word": "keep a secret",
+    "meaning": "to not tell anyone something",
+    "synonyms": [],
+    "example": "Can you ___ a secret?",
+    "topic": "collocations",
+    "kind": "collocation",
+    "fillAnswer": "keep",
+    "distractors": ["hold", "make", "save"]
+  },
+  {
+    "word": "give advice",
+    "meaning": "to tell someone what you think they should do",
+    "synonyms": [],
+    "example": "My father always ___ good advice.",
+    "topic": "collocations",
+    "kind": "collocation",
+    "fillAnswer": "give",
+    "distractors": ["make", "do", "say"]
+  },
+  {
+    "word": "miss the bus",
+    "meaning": "to be too late to get the bus",
+    "synonyms": [],
+    "example": "Hurry, or you'll ___ the bus.",
+    "topic": "collocations",
+    "kind": "collocation",
+    "fillAnswer": "miss",
+    "distractors": ["lose", "leave", "forget"]
+  },
+  {
+    "word": "break the rules",
+    "meaning": "to not follow the rules",
+    "synonyms": [],
+    "example": "If you ___ the rules, you'll pay a fine.",
+    "topic": "collocations",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "break",
+    "distractors": ["cut", "make", "do"]
+  },
+  {
+    "word": "make a list",
+    "meaning": "to write things down one under another",
+    "synonyms": [],
+    "example": "Let's ___ a list before we go shopping.",
+    "topic": "collocations",
+    "kind": "collocation",
+    "fillAnswer": "make",
+    "distractors": ["do", "write up", "take"]
+  },
+  {
+    "word": "take notes",
+    "meaning": "to write down what someone says",
+    "synonyms": [],
+    "example": "Please ___ notes during the meeting.",
+    "topic": "collocations",
+    "kind": "collocation",
+    "fillAnswer": "take",
+    "distractors": ["make", "do", "write"]
+  },
+  {
+    "word": "lose weight",
+    "meaning": "to become thinner",
+    "synonyms": [],
+    "example": "The doctor told him to ___ weight.",
+    "topic": "collocations",
+    "kind": "collocation",
+    "fillAnswer": "lose",
+    "distractors": ["miss", "drop", "cut"]
+  },
+  {
+    "word": "have a fever",
+    "meaning": "to have a high body temperature",
+    "synonyms": [],
+    "example": "My son ___ a fever today.",
+    "topic": "collocations",
+    "kind": "collocation",
+    "fillAnswer": "has",
+    "distractors": ["is", "gets", "makes"]
+  },
+  {
+    "word": "over the moon",
+    "meaning": "very happy",
+    "synonyms": [],
+    "example": "She was ___ when she got the job.",
+    "topic": "idioms",
+    "kind": "idiom",
+    "difficulty": 2
+  },
+  {
+    "word": "a piece of my mind",
+    "meaning": "angry words telling someone what you think",
+    "synonyms": [],
+    "example": "I gave the shopkeeper ___.",
+    "topic": "idioms",
+    "kind": "idiom",
+    "difficulty": 3
+  },
+  {
+    "word": "all ears",
+    "meaning": "listening carefully and with interest",
+    "synonyms": [],
+    "example": "Tell me the news. I'm ___.",
+    "topic": "idioms",
+    "kind": "idiom",
+    "difficulty": 2
+  },
+  {
+    "word": "ring a bell",
+    "meaning": "to sound familiar",
+    "synonyms": [],
+    "example": "His name doesn't ___.",
+    "topic": "idioms",
+    "kind": "idiom",
+    "difficulty": 2
+  },
+  {
+    "word": "save for a rainy day",
+    "meaning": "to keep money for the future",
+    "synonyms": [],
+    "example": "My mother taught me to ___.",
+    "topic": "idioms",
+    "kind": "idiom",
+    "difficulty": 2
+  },
+  {
+    "word": "feel blue",
+    "meaning": "to feel sad",
+    "synonyms": ["feel down"],
+    "example": "I always ___ on Sunday evenings.",
+    "topic": "idioms",
+    "kind": "idiom",
+    "difficulty": 2
+  },
+  {
+    "word": "a big fish",
+    "meaning": "an important person",
+    "synonyms": ["bigwig"],
+    "example": "He's ___ in the film industry.",
+    "topic": "idioms",
+    "kind": "idiom",
+    "difficulty": 2
+  },
+  {
+    "word": "in no time",
+    "meaning": "very quickly",
+    "synonyms": ["in a flash"],
+    "example": "Don't worry, you'll learn it ___.",
+    "topic": "idioms",
+    "kind": "idiom",
+    "difficulty": 2
+  },
+  {
+    "word": "change your mind",
+    "meaning": "to decide something different",
+    "synonyms": ["reconsider"],
+    "example": "If you ___, call me.",
+    "topic": "idioms",
+    "kind": "idiom"
+  },
+  {
+    "word": "comprehensive",
+    "meaning": "including everything",
+    "synonyms": [],
+    "example": "The report gives a ___ picture of sales.",
+    "topic": "advanced",
+    "difficulty": 3
+  },
+  {
+    "word": "deteriorate",
+    "meaning": "to become worse",
+    "synonyms": ["worsen"],
+    "example": "His health began to ___ last year.",
+    "topic": "advanced",
+    "difficulty": 3
+  },
+  {
+    "word": "enhance",
+    "meaning": "to make better",
+    "synonyms": [],
+    "example": "Reading will ___ your vocabulary.",
+    "topic": "advanced",
+    "difficulty": 3
+  },
+  {
+    "word": "negligible",
+    "meaning": "so small it doesn't matter",
+    "synonyms": ["trivial"],
+    "example": "The difference in price is ___.",
+    "topic": "advanced",
+    "difficulty": 3
+  },
+  {
+    "word": "pertinent",
+    "meaning": "connected to the subject",
+    "synonyms": ["relevant"],
+    "example": "Please ask only ___ questions.",
+    "topic": "advanced",
+    "difficulty": 3
+  },
+  {
+    "word": "election",
+    "meaning": "a time when people vote for leaders",
+    "synonyms": [],
+    "example": "The ___ is next month.",
+    "topic": "society"
+  },
+  {
+    "word": "recycle",
+    "meaning": "to use old things again to make new things",
+    "synonyms": [],
+    "example": "We ___ plastic bottles.",
+    "topic": "society"
+  },
+  {
+    "word": "promotion",
+    "meaning": "moving to a higher job",
+    "synonyms": [],
+    "example": "She got a ___ last month.",
+    "topic": "work"
+  },
+  {
+    "word": "notice period",
+    "meaning": "the time you work after you resign",
+    "synonyms": [],
+    "example": "My ___ is one month.",
+    "topic": "work",
+    "kind": "phrase"
+  },
+  {
+    "word": "team lead",
+    "meaning": "the person who leads a small team",
+    "synonyms": [],
+    "example": "Ask your ___ for leave.",
+    "topic": "work",
+    "kind": "phrase"
+  },
+  {
+    "word": "stadium",
+    "meaning": "a big place for sports",
+    "synonyms": [],
+    "example": "The match is at the ___.",
+    "topic": "places"
+  },
+  {
+    "word": "hostel",
+    "meaning": "a building where students live",
+    "synonyms": [],
+    "example": "He lives in a college ___.",
+    "topic": "places"
+  },
+  {
+    "word": "decade",
+    "meaning": "ten years",
+    "synonyms": [],
+    "example": "I've lived here for a ___.",
+    "topic": "time"
+  },
+  {
+    "word": "annual",
+    "meaning": "happening once a year",
+    "synonyms": [],
+    "example": "The ___ function is in March.",
+    "topic": "time"
+  },
+  {
+    "word": "widow",
+    "meaning": "a woman whose husband has died",
+    "synonyms": [],
+    "example": "She has been a ___ for ten years.",
+    "topic": "people"
+  },
+  {
+    "word": "orphan",
+    "meaning": "a child whose parents have died",
+    "synonyms": [],
+    "example": "He grew up as an ___.",
+    "topic": "people"
+  },
+  {
+    "word": "rainbow",
+    "meaning": "a curve of colours in the sky after rain",
+    "synonyms": [],
+    "example": "Look! There's a ___.",
+    "topic": "nature"
+  },
+  {
+    "word": "hill",
+    "meaning": "a small mountain",
+    "synonyms": [],
+    "example": "We climbed the ___ near the temple.",
+    "topic": "nature"
+  },
+  {
+    "word": "pond",
+    "meaning": "a small area of water",
+    "synonyms": [],
+    "example": "There are fish in the ___.",
+    "topic": "nature"
+  },
+  {
+    "word": "rat",
+    "meaning": "an animal like a big mouse",
+    "synonyms": [],
+    "example": "There's a ___ in the store room.",
+    "topic": "nature"
+  },
+  {
+    "word": "loving",
+    "meaning": "showing love and care",
+    "synonyms": ["affectionate"],
+    "example": "She's a very ___ mother.",
+    "topic": "emotions"
+  },
+  {
+    "word": "hopeless",
+    "meaning": "feeling that nothing good will happen",
+    "synonyms": ["despairing"],
+    "example": "Don't feel ___. You'll find a job.",
+    "topic": "emotions"
+  },
+  {
+    "word": "amused",
+    "meaning": "finding something funny",
+    "synonyms": ["entertained"],
+    "example": "The children were ___ by the clown.",
+    "topic": "emotions"
+  },
+  {
+    "word": "offended",
+    "meaning": "upset because someone was rude",
+    "synonyms": ["insulted"],
+    "example": "I hope you're not ___ by my joke.",
+    "topic": "emotions"
+  },
+  {
+    "word": "insecure",
+    "meaning": "not confident about yourself",
+    "synonyms": ["unsure of yourself"],
+    "example": "He feels ___ about his English.",
+    "topic": "emotions"
+  },
+  {
+    "word": "sensitive",
+    "meaning": "easily upset",
+    "synonyms": ["touchy"],
+    "example": "Be careful what you say. She's very ___.",
+    "topic": "emotions"
+  },
+  {
+    "word": "tearful",
+    "meaning": "almost crying",
+    "synonyms": ["teary"],
+    "example": "She was ___ when she said goodbye.",
+    "topic": "emotions"
+  },
+  {
+    "word": "panicky",
+    "meaning": "feeling sudden fear",
+    "synonyms": [],
+    "example": "I got ___ when I couldn't find my child.",
+    "topic": "emotions"
+  },
+  {
+    "word": "forgive",
+    "meaning": "to stop being angry with someone",
+    "synonyms": [],
+    "example": "Please ___ me. I made a mistake.",
+    "topic": "mind"
+  },
+  {
+    "word": "pretend",
+    "meaning": "to act as if something is true when it isn't",
+    "synonyms": ["fake"],
+    "example": "Don't ___ you didn't see me!",
+    "topic": "mind"
+  },
+  {
+    "word": "disagree",
+    "meaning": "to have a different opinion",
+    "synonyms": [],
+    "example": "I'm sorry, but I ___ with you.",
+    "topic": "mind"
+  },
+  {
+    "word": "admit",
+    "meaning": "to say that something bad is true",
+    "synonyms": ["confess"],
+    "example": "He ___ that he was wrong.",
+    "topic": "mind"
+  },
+  {
+    "word": "deny",
+    "meaning": "to say that something is not true",
+    "synonyms": [],
+    "example": "She didn't ___ taking the money.",
+    "topic": "mind"
+  },
+  {
+    "word": "intend",
+    "meaning": "to plan to do something",
+    "synonyms": ["mean to"],
+    "example": "I ___ to finish this today.",
+    "topic": "mind"
+  },
+  {
+    "word": "translate",
+    "meaning": "to change words into another language",
+    "synonyms": [],
+    "example": "Can you ___ this into Tamil?",
+    "topic": "mind"
+  },
+  {
+    "word": "spell",
+    "meaning": "to say or write the letters of a word",
+    "synonyms": [],
+    "example": "How do you ___ your name?",
+    "topic": "mind"
+  },
+  {
+    "word": "judge",
+    "meaning": "to form an opinion about someone",
+    "synonyms": [],
+    "example": "Don't ___ people by their clothes.",
+    "topic": "mind"
+  },
+  {
+    "word": "prove",
+    "meaning": "to show that something is true",
+    "synonyms": [],
+    "example": "Can you ___ that you paid?",
+    "topic": "mind"
+  },
+  {
+    "word": "concise",
+    "meaning": "short and clear",
+    "synonyms": [],
+    "example": "Keep your email ___.",
+    "topic": "advanced",
+    "difficulty": 3
+  },
+  {
+    "word": "diverse",
+    "meaning": "very different from each other",
+    "synonyms": ["varied"],
+    "example": "India is a ___ country.",
+    "topic": "advanced",
+    "difficulty": 3
+  },
+  {
+    "word": "intricate",
+    "meaning": "with many small parts or details",
+    "synonyms": ["detailed"],
+    "example": "The temple has ___ carvings.",
+    "topic": "advanced",
+    "difficulty": 3
+  },
+  {
+    "word": "rigorous",
+    "meaning": "very careful and strict",
+    "synonyms": ["strict"],
+    "example": "The training is ___.",
+    "topic": "advanced",
+    "difficulty": 3
+  },
+  {
+    "word": "sustainable",
+    "meaning": "able to continue without harming nature",
+    "synonyms": [],
+    "example": "We need ___ ways to use water.",
+    "topic": "advanced",
+    "difficulty": 3
+  },
+  {
+    "word": "unprecedented",
+    "meaning": "never happened before",
+    "synonyms": ["unheard of"],
+    "example": "The rain this year was ___.",
+    "topic": "advanced",
+    "difficulty": 3
+  },
+  {
+    "word": "tangible",
+    "meaning": "real and able to be seen or touched",
+    "synonyms": ["concrete"],
+    "example": "We need ___ results, not promises.",
+    "topic": "advanced",
+    "difficulty": 3
+  },
+  {
+    "word": "lenient",
+    "meaning": "not strict",
+    "synonyms": ["easy-going"],
+    "example": "The teacher was ___ with late students.",
+    "topic": "advanced",
+    "difficulty": 3
+  },
+  {
+    "word": "cheers",
+    "meaning": "an informal way to say thanks or goodbye",
+    "synonyms": [],
+    "example": "Here's your tea. ___!",
+    "topic": "phrases"
+  },
+  {
+    "word": "just kidding",
+    "meaning": "saying you were joking",
+    "synonyms": ["only joking"],
+    "example": "You failed the test. ___! You passed.",
+    "topic": "phrases",
+    "kind": "phrase"
+  },
+  {
+    "word": "so far so good",
+    "meaning": "saying things are going well until now",
+    "synonyms": [],
+    "example": "How's the new job? ___.",
+    "topic": "phrases",
+    "kind": "phrase"
+  },
+  {
+    "word": "tax",
+    "meaning": "money you pay to the government",
+    "synonyms": [],
+    "example": "How much ___ do you pay?",
+    "topic": "society"
+  },
+  {
+    "word": "court",
+    "meaning": "the place where judges decide legal cases",
+    "synonyms": [],
+    "example": "The case is in ___ next week.",
+    "topic": "society"
+  },
+  {
+    "word": "government",
+    "meaning": "the people who run a country or state",
+    "synonyms": [],
+    "example": "The ___ has opened a new hospital.",
+    "topic": "society"
+  },
+  {
+    "word": "culture",
+    "meaning": "the ideas, food, art and customs of a group",
+    "synonyms": [],
+    "example": "I love Tamil ___.",
+    "topic": "society"
+  },
+  {
+    "word": "poverty",
+    "meaning": "being very poor",
+    "synonyms": [],
+    "example": "Many families live in ___.",
+    "topic": "society"
+  },
+  {
+    "word": "unemployment",
+    "meaning": "not having a job",
+    "synonyms": [],
+    "example": "___ is a big problem in towns.",
+    "topic": "society"
+  },
+  {
+    "word": "payslip",
+    "meaning": "a paper that shows your salary",
+    "synonyms": ["salary slip"],
+    "example": "Please send me your last three ___.",
+    "topic": "work"
+  },
+  {
+    "word": "bonus",
+    "meaning": "extra money from your company",
+    "synonyms": [],
+    "example": "We got a Diwali ___.",
+    "topic": "work"
+  },
+  {
+    "word": "increment",
+    "meaning": "an increase in salary",
+    "synonyms": [],
+    "example": "I got a ten percent ___ this year.",
+    "topic": "work"
+  },
+  {
+    "word": "staff",
+    "meaning": "the people who work in a place",
+    "synonyms": ["employees"],
+    "example": "The hotel ___ were very helpful.",
+    "topic": "work"
+  },
+  {
+    "word": "resume",
+    "meaning": "a document about your education and jobs",
+    "synonyms": ["CV"],
+    "example": "Send your ___ to this email.",
+    "topic": "work"
+  },
+  {
+    "word": "meeting room",
+    "meaning": "a room for meetings at work",
+    "synonyms": [],
+    "example": "Let's talk in the ___.",
+    "topic": "work",
+    "kind": "phrase"
+  },
+  {
+    "word": "museum",
+    "meaning": "a building where old and special things are shown",
+    "synonyms": [],
+    "example": "We visited the ___ in Chennai.",
+    "topic": "places"
+  },
+  {
+    "word": "zoo",
+    "meaning": "a place where wild animals are kept for people to see",
+    "synonyms": [],
+    "example": "The children loved the ___.",
+    "topic": "places"
+  },
+  {
+    "word": "cinema",
+    "meaning": "a place where you watch films",
+    "synonyms": ["theatre"],
+    "example": "Let's go to the ___ tonight.",
+    "topic": "places"
+  },
+  {
+    "word": "bakery",
+    "meaning": "a shop that makes and sells bread and cakes",
+    "synonyms": [],
+    "example": "Buy a cake from the ___.",
+    "topic": "places"
+  },
+  {
+    "word": "barber",
+    "meaning": "a person who cuts men's hair",
+    "synonyms": [],
+    "example": "I'm going to the ___ for a haircut.",
+    "topic": "places"
+  },
+  {
+    "word": "railway station",
+    "meaning": "the place where trains stop",
+    "synonyms": [],
+    "example": "Take an auto to the ___.",
+    "topic": "places",
+    "kind": "phrase"
+  },
+  {
+    "word": "century",
+    "meaning": "one hundred years",
+    "synonyms": [],
+    "example": "This temple is a ___ old.",
+    "topic": "time"
+  },
+  {
+    "word": "the other day",
+    "meaning": "a few days ago",
+    "synonyms": [],
+    "example": "I saw your brother ___.",
+    "topic": "time",
+    "kind": "phrase"
+  },
+  {
+    "word": "every other day",
+    "meaning": "on one day, not the next, then again",
+    "synonyms": [],
+    "example": "I go to the gym ___.",
+    "topic": "time",
+    "kind": "phrase"
+  },
+  {
+    "word": "half an hour",
+    "meaning": "thirty minutes",
+    "synonyms": [],
+    "example": "I'll be there in ___.",
+    "topic": "time",
+    "kind": "phrase"
+  },
+  {
+    "word": "at the last minute",
+    "meaning": "just before it is too late",
+    "synonyms": [],
+    "example": "He always pays his bills ___.",
+    "topic": "time",
+    "kind": "phrase"
+  },
+  {
+    "word": "classmate",
+    "meaning": "a person in your class",
+    "synonyms": [],
+    "example": "She was my ___ in school.",
+    "topic": "people"
+  },
+  {
+    "word": "roommate",
+    "meaning": "a person you share a room with",
+    "synonyms": ["flatmate"],
+    "example": "My ___ cooks very well.",
+    "topic": "people"
+  },
+  {
+    "word": "employer",
+    "meaning": "a person or company that gives you a job",
+    "synonyms": [],
+    "example": "My ___ pays for my training.",
+    "topic": "people"
+  },
+  {
+    "word": "teenager",
+    "meaning": "a person between 13 and 19 years old",
+    "synonyms": [],
+    "example": "My son is a ___ now.",
+    "topic": "people"
+  },
+  {
+    "word": "toddler",
+    "meaning": "a young child learning to walk",
+    "synonyms": [],
+    "example": "The ___ is sleeping.",
+    "topic": "people"
+  },
+  {
+    "word": "mother-in-law",
+    "meaning": "the mother of your husband or wife",
+    "synonyms": [],
+    "example": "My ___ makes great sambar.",
+    "topic": "people",
+    "kind": "phrase"
+  },
+  {
+    "word": "sea",
+    "meaning": "the large salty water that covers much of the earth",
+    "synonyms": ["ocean"],
+    "example": "We swam in the ___.",
+    "topic": "nature"
+  },
+  {
+    "word": "lake",
+    "meaning": "a large area of water with land around it",
+    "synonyms": [],
+    "example": "Kodaikanal has a beautiful ___.",
+    "topic": "nature"
+  },
+  {
+    "word": "waterfall",
+    "meaning": "water falling from a high place",
+    "synonyms": [],
+    "example": "Courtallam is famous for its ___.",
+    "topic": "nature"
+  },
+  {
+    "word": "island",
+    "meaning": "land with water all around it",
+    "synonyms": [],
+    "example": "Rameswaram is an ___.",
+    "topic": "nature"
+  },
+  {
+    "word": "mud",
+    "meaning": "wet soft earth",
+    "synonyms": [],
+    "example": "The children came home covered in ___.",
+    "topic": "nature"
+  },
+  {
+    "word": "earthquake",
+    "meaning": "when the ground shakes suddenly",
+    "synonyms": [],
+    "example": "Did you feel the ___ last night?",
+    "topic": "nature"
+  },
+  {
+    "word": "crawl",
+    "meaning": "to move on your hands and knees",
+    "synonyms": [],
+    "example": "The baby has started to ___.",
+    "topic": "actions"
+  },
+  {
+    "word": "kick",
+    "meaning": "to hit with your foot",
+    "synonyms": [],
+    "example": "___ the ball to me!",
+    "topic": "actions"
+  },
+  {
+    "word": "tie",
+    "meaning": "to join with a string or rope",
+    "synonyms": [],
+    "example": "Can you ___ my shoelaces?",
+    "topic": "actions"
+  },
+  {
+    "word": "untie",
+    "meaning": "to open something that is tied",
+    "synonyms": [],
+    "example": "I can't ___ this knot.",
+    "topic": "actions"
+  },
+  {
+    "word": "wave",
+    "meaning": "to move your hand to say hello or goodbye",
+    "synonyms": [],
+    "example": "___ to grandma!",
+    "topic": "actions"
+  },
+  {
+    "word": "clap",
+    "meaning": "to hit your hands together to show you liked something",
+    "synonyms": [],
+    "example": "Everyone started to ___.",
+    "topic": "actions"
   }
 ]
