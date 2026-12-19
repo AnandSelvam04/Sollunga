@@ -1107,6 +1107,104 @@
     "topic": "everyday"
   },
   {
+    "word": "cricket",
+    "meaning": "a game played with a bat and ball by two teams",
+    "synonyms": [],
+    "example": "We play ___ every Sunday.",
+    "topic": "everyday"
+  },
+  {
+    "word": "football",
+    "meaning": "a game in which two teams kick a ball",
+    "synonyms": [],
+    "example": "My son loves ___.",
+    "topic": "everyday"
+  },
+  {
+    "word": "music",
+    "meaning": "sounds of singing or instruments arranged to sound nice",
+    "synonyms": [],
+    "example": "I listen to ___ on the bus.",
+    "topic": "everyday"
+  },
+  {
+    "word": "dance",
+    "meaning": "to move your body to music",
+    "synonyms": [],
+    "example": "She loves to ___ at weddings.",
+    "topic": "everyday"
+  },
+  {
+    "word": "movie",
+    "meaning": "a film you watch at a cinema or at home",
+    "synonyms": [],
+    "example": "Let's watch a ___ tonight.",
+    "topic": "everyday"
+  },
+  {
+    "word": "song",
+    "meaning": "music with words that you sing",
+    "synonyms": [],
+    "example": "This ___ reminds me of college.",
+    "topic": "everyday"
+  },
+  {
+    "word": "game",
+    "meaning": "an activity you play for fun",
+    "synonyms": [],
+    "example": "Let's play a ___ of carrom.",
+    "topic": "everyday"
+  },
+  {
+    "word": "hobby",
+    "meaning": "something you enjoy doing in your free time",
+    "synonyms": [],
+    "example": "Gardening is my ___.",
+    "topic": "everyday"
+  },
+  {
+    "word": "phone",
+    "meaning": "a device you use to call and send messages",
+    "synonyms": [],
+    "example": "My ___ battery is low.",
+    "topic": "everyday"
+  },
+  {
+    "word": "laptop",
+    "meaning": "a small computer you can carry",
+    "synonyms": [],
+    "example": "I left my ___ at the office.",
+    "topic": "everyday"
+  },
+  {
+    "word": "internet",
+    "meaning": "the network that connects computers around the world",
+    "synonyms": [],
+    "example": "The ___ is very slow today.",
+    "topic": "everyday"
+  },
+  {
+    "word": "app",
+    "meaning": "a program on your phone",
+    "synonyms": [],
+    "example": "Download the bank ___ to pay bills.",
+    "topic": "everyday"
+  },
+  {
+    "word": "email",
+    "meaning": "a message sent over the internet",
+    "synonyms": [],
+    "example": "I'll send you an ___ with the details.",
+    "topic": "everyday"
+  },
+  {
+    "word": "website",
+    "meaning": "pages on the internet about one company or topic",
+    "synonyms": [],
+    "example": "You can book tickets on the railway ___.",
+    "topic": "everyday"
+  },
+  {
     "word": "how's it going",
     "meaning": "a friendly way to ask how someone is",
     "synonyms": ["how are you", "what's up", "how are things"],
@@ -2862,6 +2960,132 @@
     "kind": "phrase"
   },
   {
+    "word": "jeans",
+    "meaning": "trousers made of strong blue cotton",
+    "synonyms": [],
+    "example": "I wear ___ on weekends.",
+    "topic": "daily"
+  },
+  {
+    "word": "jacket",
+    "meaning": "a short coat",
+    "synonyms": [],
+    "example": "Take a ___, it's cold outside.",
+    "topic": "daily"
+  },
+  {
+    "word": "belt",
+    "meaning": "a strip of leather worn around the waist",
+    "synonyms": [],
+    "example": "These trousers need a ___.",
+    "topic": "daily"
+  },
+  {
+    "word": "watch",
+    "meaning": "a small clock you wear on your wrist",
+    "synonyms": [],
+    "example": "My ___ stopped, so I was late.",
+    "topic": "daily"
+  },
+  {
+    "word": "glasses",
+    "meaning": "two lenses in a frame that help you see",
+    "synonyms": [],
+    "example": "I can't read without my ___.",
+    "topic": "daily"
+  },
+  {
+    "word": "earrings",
+    "meaning": "jewellery worn on the ears",
+    "synonyms": [],
+    "example": "She wore gold ___ to the wedding.",
+    "topic": "daily"
+  },
+  {
+    "word": "room",
+    "meaning": "a part of a house with walls and a door",
+    "synonyms": [],
+    "example": "This ___ gets a lot of sunlight.",
+    "topic": "daily"
+  },
+  {
+    "word": "bathroom",
+    "meaning": "a room with a toilet and a place to bathe",
+    "synonyms": [],
+    "example": "The ___ is next to the kitchen.",
+    "topic": "daily"
+  },
+  {
+    "word": "hall",
+    "meaning": "the main living room of a house",
+    "synonyms": [],
+    "example": "The guests are sitting in the ___.",
+    "topic": "daily"
+  },
+  {
+    "word": "balcony",
+    "meaning": "a small open area outside a flat, above the ground",
+    "synonyms": [],
+    "example": "I dry my clothes on the ___.",
+    "topic": "daily"
+  },
+  {
+    "word": "roof",
+    "meaning": "the top covering of a building",
+    "synonyms": [],
+    "example": "The rain is leaking through the ___.",
+    "topic": "daily"
+  },
+  {
+    "word": "floor",
+    "meaning": "the surface you walk on inside a room",
+    "synonyms": [],
+    "example": "The ___ is wet, be careful.",
+    "topic": "daily"
+  },
+  {
+    "word": "wall",
+    "meaning": "the side of a room or building",
+    "synonyms": [],
+    "example": "We hung the calendar on the ___.",
+    "topic": "daily"
+  },
+  {
+    "word": "window",
+    "meaning": "an opening in a wall with glass, to let in light and air",
+    "synonyms": [],
+    "example": "Please open the ___. It's hot.",
+    "topic": "daily"
+  },
+  {
+    "word": "door",
+    "meaning": "what you open to go into a room or house",
+    "synonyms": [],
+    "example": "Please close the ___ behind you.",
+    "topic": "daily"
+  },
+  {
+    "word": "table",
+    "meaning": "furniture with a flat top and legs",
+    "synonyms": [],
+    "example": "Dinner is on the ___.",
+    "topic": "daily"
+  },
+  {
+    "word": "chair",
+    "meaning": "a seat for one person",
+    "synonyms": [],
+    "example": "Please take a ___.",
+    "topic": "daily"
+  },
+  {
+    "word": "bed",
+    "meaning": "the furniture you sleep on",
+    "synonyms": [],
+    "example": "I go to ___ at ten.",
+    "topic": "daily"
+  },
+  {
     "word": "how much does it cost",
     "meaning": "asking the price of something",
     "synonyms": ["what's the price", "how much is it", "what does it cost"],
@@ -3883,6 +4107,62 @@
     "kind": "phrase"
   },
   {
+    "word": "plate",
+    "meaning": "a flat dish you eat food from",
+    "synonyms": [],
+    "example": "Put the dosa on my ___.",
+    "topic": "food"
+  },
+  {
+    "word": "cup",
+    "meaning": "a small container with a handle for tea or coffee",
+    "synonyms": [],
+    "example": "Would you like a ___ of tea?",
+    "topic": "food"
+  },
+  {
+    "word": "spoon",
+    "meaning": "a small tool for eating or stirring",
+    "synonyms": [],
+    "example": "Can I have a ___ for the payasam?",
+    "topic": "food"
+  },
+  {
+    "word": "knife",
+    "meaning": "a sharp tool for cutting",
+    "synonyms": [],
+    "example": "Be careful with that ___.",
+    "topic": "food"
+  },
+  {
+    "word": "bowl",
+    "meaning": "a deep round dish",
+    "synonyms": [],
+    "example": "A ___ of curd, please.",
+    "topic": "food"
+  },
+  {
+    "word": "stove",
+    "meaning": "the thing you cook on in a kitchen",
+    "synonyms": [],
+    "example": "The milk is boiling on the ___.",
+    "topic": "food"
+  },
+  {
+    "word": "flour",
+    "meaning": "powder made from grain, used to make chapati or bread",
+    "synonyms": [],
+    "example": "We need wheat ___ for chapatis.",
+    "topic": "food"
+  },
+  {
+    "word": "dal",
+    "meaning": "a dish made from lentils",
+    "synonyms": [],
+    "example": "Rice and ___ is my comfort food.",
+    "topic": "food"
+  },
+  {
     "word": "journey",
     "meaning": "travelling from one place to another",
     "synonyms": ["trip", "voyage", "ride"],
@@ -4209,6 +4489,62 @@
     "meaning": "money you pay to use some roads or bridges",
     "synonyms": ["road charge"],
     "example": "We paid ___ twice on the highway.",
+    "topic": "travel"
+  },
+  {
+    "word": "car",
+    "meaning": "a vehicle with four wheels for a few people",
+    "synonyms": [],
+    "example": "We went to Pondicherry by ___.",
+    "topic": "travel"
+  },
+  {
+    "word": "bike",
+    "meaning": "a motorbike, or a bicycle",
+    "synonyms": [],
+    "example": "I go to work on my ___.",
+    "topic": "travel"
+  },
+  {
+    "word": "scooter",
+    "meaning": "a small motorbike",
+    "synonyms": [],
+    "example": "My mother rides a ___ to the market.",
+    "topic": "travel"
+  },
+  {
+    "word": "train",
+    "meaning": "a line of carriages that runs on a railway",
+    "synonyms": [],
+    "example": "The ___ to Madurai leaves at nine.",
+    "topic": "travel"
+  },
+  {
+    "word": "taxi",
+    "meaning": "a car with a driver that you pay to take you somewhere",
+    "synonyms": [],
+    "example": "Let's take a ___ to the airport.",
+    "topic": "travel"
+  },
+  {
+    "word": "cycle",
+    "meaning": "a bicycle",
+    "synonyms": [],
+    "example": "He goes to school by ___.",
+    "topic": "travel"
+  },
+  {
+    "word": "flight",
+    "meaning": "a journey on a plane",
+    "synonyms": [],
+    "example": "My ___ to Delhi is at six in the morning.",
+    "topic": "travel"
+  },
+  {
+    "word": "airport",
+    "meaning": "a place where planes take off and land",
+    "synonyms": [],
+    "example": "We reached the ___ two hours early.",
     "topic": "travel"
   },
   {
@@ -4729,6 +5065,27 @@
     "kind": "phrase"
   },
   {
+    "word": "rupee",
+    "meaning": "the money used in India",
+    "synonyms": [],
+    "example": "This pen costs ten ___s.",
+    "topic": "work"
+  },
+  {
+    "word": "savings",
+    "meaning": "money you keep for later",
+    "synonyms": [],
+    "example": "I spent all my ___ on the new bike.",
+    "topic": "work"
+  },
+  {
+    "word": "account",
+    "meaning": "an arrangement with a bank to keep your money",
+    "synonyms": [],
+    "example": "I opened a new bank ___.",
+    "topic": "work"
+  },
+  {
     "word": "headache",
     "meaning": "a pain in your head",
     "synonyms": ["head pain", "migraine", "sore head"],
@@ -5090,6 +5447,20 @@
     "example": "Keep a ___ box in the car.",
     "topic": "health",
     "kind": "phrase"
+  },
+  {
+    "word": "chest",
+    "meaning": "the front part of your body between your neck and stomach",
+    "synonyms": [],
+    "example": "I have a pain in my ___.",
+    "topic": "health"
+  },
+  {
+    "word": "skin",
+    "meaning": "the outer covering of your body",
+    "synonyms": [],
+    "example": "Use sunscreen to protect your ___.",
+    "topic": "health"
   },
   {
     "word": "happy",
@@ -5784,6 +6155,62 @@
     "difficulty": 3
   },
   {
+    "word": "engineer",
+    "meaning": "a person who designs or builds machines, roads or software",
+    "synonyms": [],
+    "example": "My cousin is a software ___.",
+    "topic": "people"
+  },
+  {
+    "word": "driver",
+    "meaning": "a person who drives a vehicle",
+    "synonyms": [],
+    "example": "The bus ___ was very careful.",
+    "topic": "people"
+  },
+  {
+    "word": "farmer",
+    "meaning": "a person who grows crops or keeps animals",
+    "synonyms": [],
+    "example": "The ___ is waiting for the rain.",
+    "topic": "people"
+  },
+  {
+    "word": "police",
+    "meaning": "the people whose job is to keep law and order",
+    "synonyms": [],
+    "example": "Call the ___ if you see anything strange.",
+    "topic": "people"
+  },
+  {
+    "word": "lawyer",
+    "meaning": "a person who advises people about the law",
+    "synonyms": [],
+    "example": "You should talk to a ___ about the house.",
+    "topic": "people"
+  },
+  {
+    "word": "shopkeeper",
+    "meaning": "a person who owns or runs a shop",
+    "synonyms": [],
+    "example": "The ___ gave me the wrong change.",
+    "topic": "people"
+  },
+  {
+    "word": "accountant",
+    "meaning": "a person who keeps or checks money records",
+    "synonyms": [],
+    "example": "Our ___ files the tax returns.",
+    "topic": "people"
+  },
+  {
+    "word": "developer",
+    "meaning": "a person who writes software",
+    "synonyms": [],
+    "example": "He works as an app ___ in Chennai.",
+    "topic": "people"
+  },
+  {
     "word": "bright",
     "meaning": "giving out a lot of light",
     "synonyms": ["shiny", "radiant", "luminous"],
@@ -6102,6 +6529,104 @@
     "example": "The green hills made a beautiful ___.",
     "topic": "nature",
     "difficulty": 3
+  },
+  {
+    "word": "dog",
+    "meaning": "an animal kept as a pet or to guard a house",
+    "synonyms": [],
+    "example": "Our ___ barks at strangers.",
+    "topic": "nature"
+  },
+  {
+    "word": "cat",
+    "meaning": "a small furry animal often kept as a pet",
+    "synonyms": [],
+    "example": "The ___ is sleeping on the sofa.",
+    "topic": "nature"
+  },
+  {
+    "word": "cow",
+    "meaning": "a large farm animal that gives milk",
+    "synonyms": [],
+    "example": "The ___ is standing in the middle of the road.",
+    "topic": "nature"
+  },
+  {
+    "word": "goat",
+    "meaning": "a farm animal with horns",
+    "synonyms": [],
+    "example": "The ___ ate all the plants.",
+    "topic": "nature"
+  },
+  {
+    "word": "hen",
+    "meaning": "a female chicken",
+    "synonyms": [],
+    "example": "The ___ laid two eggs.",
+    "topic": "nature"
+  },
+  {
+    "word": "bird",
+    "meaning": "an animal with feathers and wings",
+    "synonyms": [],
+    "example": "A ___ is singing outside my window.",
+    "topic": "nature"
+  },
+  {
+    "word": "monkey",
+    "meaning": "a clever animal that climbs trees",
+    "synonyms": [],
+    "example": "A ___ took my banana at the temple!",
+    "topic": "nature"
+  },
+  {
+    "word": "elephant",
+    "meaning": "a very large grey animal with a long trunk",
+    "synonyms": [],
+    "example": "We saw an ___ at the temple festival.",
+    "topic": "nature"
+  },
+  {
+    "word": "snake",
+    "meaning": "a long animal with no legs",
+    "synonyms": [],
+    "example": "Be careful, there's a ___ in the garden.",
+    "topic": "nature"
+  },
+  {
+    "word": "storm",
+    "meaning": "very bad weather with strong wind and rain",
+    "synonyms": [],
+    "example": "The ___ knocked down many trees.",
+    "topic": "nature"
+  },
+  {
+    "word": "lightning",
+    "meaning": "a bright flash in the sky during a storm",
+    "synonyms": [],
+    "example": "Stay inside when there is ___.",
+    "topic": "nature"
+  },
+  {
+    "word": "fog",
+    "meaning": "thick cloud near the ground that is hard to see through",
+    "synonyms": [],
+    "example": "The flight was late because of ___.",
+    "topic": "nature"
+  },
+  {
+    "word": "winter",
+    "meaning": "the coldest season of the year",
+    "synonyms": [],
+    "example": "Ooty is very cold in ___.",
+    "topic": "nature"
+  },
+  {
+    "word": "summer",
+    "meaning": "the hottest season of the year",
+    "synonyms": [],
+    "example": "Chennai is very hot in ___.",
+    "topic": "nature"
   },
   {
     "word": "quick",
@@ -7296,6 +7821,48 @@
     "difficulty": 3
   },
   {
+    "word": "week",
+    "meaning": "seven days",
+    "synonyms": [],
+    "example": "I'll see you next ___.",
+    "topic": "time"
+  },
+  {
+    "word": "month",
+    "meaning": "about four weeks, like January or May",
+    "synonyms": [],
+    "example": "My salary comes at the end of the ___.",
+    "topic": "time"
+  },
+  {
+    "word": "year",
+    "meaning": "twelve months",
+    "synonyms": [],
+    "example": "We moved here last ___.",
+    "topic": "time"
+  },
+  {
+    "word": "night",
+    "meaning": "the time when it is dark",
+    "synonyms": [],
+    "example": "I study late at ___.",
+    "topic": "time"
+  },
+  {
+    "word": "noon",
+    "meaning": "twelve o'clock in the middle of the day",
+    "synonyms": [],
+    "example": "Let's meet at ___ for lunch.",
+    "topic": "time"
+  },
+  {
+    "word": "midnight",
+    "meaning": "twelve o'clock at night",
+    "synonyms": [],
+    "example": "The party went on until ___.",
+    "topic": "time"
+  },
+  {
     "word": "silent",
     "meaning": "making no sound at all",
     "synonyms": ["quiet", "noiseless", "still"],
@@ -8047,6 +8614,97 @@
     "example": "India is famous for its ___.",
     "topic": "society",
     "difficulty": 3
+  },
+  {
+    "word": "student",
+    "meaning": "a person who is studying",
+    "synonyms": [],
+    "example": "She is a ___ at Anna University.",
+    "topic": "society"
+  },
+  {
+    "word": "class",
+    "meaning": "a group of students taught together, or a lesson",
+    "synonyms": [],
+    "example": "My English ___ starts at nine.",
+    "topic": "society"
+  },
+  {
+    "word": "exam",
+    "meaning": "a test of what you have learned",
+    "synonyms": [],
+    "example": "I have a maths ___ tomorrow.",
+    "topic": "society"
+  },
+  {
+    "word": "homework",
+    "meaning": "school work you do at home",
+    "synonyms": [],
+    "example": "Finish your ___ before you play.",
+    "topic": "society"
+  },
+  {
+    "word": "marks",
+    "meaning": "the score you get in a test",
+    "synonyms": [],
+    "example": "He got good ___ in science.",
+    "topic": "society"
+  },
+  {
+    "word": "subject",
+    "meaning": "something you study, like maths or history",
+    "synonyms": [],
+    "example": "My favourite ___ is history.",
+    "topic": "society"
+  },
+  {
+    "word": "pen",
+    "meaning": "a tool for writing with ink",
+    "synonyms": [],
+    "example": "Can I borrow your ___?",
+    "topic": "society"
+  },
+  {
+    "word": "pencil",
+    "meaning": "a tool for writing or drawing that can be rubbed out",
+    "synonyms": [],
+    "example": "Draw it with a ___ first.",
+    "topic": "society"
+  },
+  {
+    "word": "notebook",
+    "meaning": "a book of empty pages for writing",
+    "synonyms": [],
+    "example": "Write the new words in your ___.",
+    "topic": "society"
+  },
+  {
+    "word": "college",
+    "meaning": "a place where people study after school",
+    "synonyms": [],
+    "example": "My brother is in his final year of ___.",
+    "topic": "society"
+  },
+  {
+    "word": "degree",
+    "meaning": "a qualification you get after finishing college",
+    "synonyms": [],
+    "example": "She has a ___ in commerce.",
+    "topic": "society"
+  },
+  {
+    "word": "birthday",
+    "meaning": "the day each year when you were born",
+    "synonyms": [],
+    "example": "Today is my mother's ___.",
+    "topic": "society"
+  },
+  {
+    "word": "gift",
+    "meaning": "something you give to someone, like a present",
+    "synonyms": [],
+    "example": "I bought a ___ for my sister.",
+    "topic": "society"
   },
   {
     "word": "ubiquitous",
