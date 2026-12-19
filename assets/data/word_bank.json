@@ -1035,6 +1035,78 @@
     "difficulty": 3
   },
   {
+    "word": "hotspot",
+    "meaning": "sharing your phone's internet with another device",
+    "synonyms": ["mobile hotspot"],
+    "example": "Can you turn on your ___? My data is over.",
+    "topic": "everyday"
+  },
+  {
+    "word": "selfie",
+    "meaning": "a photo you take of yourself with your phone",
+    "synonyms": ["self-portrait photo"],
+    "example": "Let's take a ___ in front of the temple.",
+    "topic": "everyday"
+  },
+  {
+    "word": "ringtone",
+    "meaning": "the sound your phone makes when someone calls",
+    "synonyms": ["ring sound"],
+    "example": "I love your new ___.",
+    "topic": "everyday"
+  },
+  {
+    "word": "notification",
+    "meaning": "a message on your phone that tells you about something new",
+    "synonyms": ["pop-up message"],
+    "example": "I got a ___ that my parcel has arrived.",
+    "topic": "everyday"
+  },
+  {
+    "word": "unmute",
+    "meaning": "to turn your microphone back on in a call",
+    "synonyms": ["turn the mic on"],
+    "example": "Please ___ yourself so we can hear you.",
+    "topic": "everyday"
+  },
+  {
+    "word": "typo",
+    "meaning": "a small mistake when typing",
+    "synonyms": ["typing mistake", "misprint"],
+    "example": "Sorry, that was a ___. I meant Tuesday.",
+    "topic": "everyday"
+  },
+  {
+    "word": "emoji",
+    "meaning": "a small picture you add to a message, like a smiley",
+    "synonyms": ["smiley"],
+    "example": "She replied with a laughing ___.",
+    "topic": "everyday"
+  },
+  {
+    "word": "voice note",
+    "meaning": "a short recorded message you send on a chat app",
+    "synonyms": ["audio message", "voice message"],
+    "example": "I can't type now. I'll send you a ___.",
+    "topic": "everyday",
+    "kind": "phrase"
+  },
+  {
+    "word": "group chat",
+    "meaning": "a chat where many people send messages together",
+    "synonyms": ["chat group"],
+    "example": "I'll share the photos in the family ___.",
+    "topic": "everyday",
+    "kind": "phrase"
+  },
+  {
+    "word": "upload",
+    "meaning": "to send a photo or file from your phone to the internet",
+    "synonyms": ["post online"],
+    "example": "I'll ___ the photos tonight.",
+    "topic": "everyday"
+  },
+  {
     "word": "how's it going",
     "meaning": "a friendly way to ask how someone is",
     "synonyms": ["how are you", "what's up", "how are things"],
@@ -1931,6 +2003,70 @@
     "difficulty": 3
   },
   {
+    "word": "you're right",
+    "meaning": "saying you agree that someone is correct",
+    "synonyms": ["you've got a point", "that's true"],
+    "example": "___. We should leave early.",
+    "topic": "phrases",
+    "kind": "phrase"
+  },
+  {
+    "word": "anything else",
+    "meaning": "asking if someone needs more",
+    "synonyms": ["something more"],
+    "example": "Two coffees. ___?",
+    "topic": "phrases",
+    "kind": "phrase"
+  },
+  {
+    "word": "is that okay",
+    "meaning": "asking if something is acceptable",
+    "synonyms": ["is that alright"],
+    "example": "I'll come at six. ___?",
+    "topic": "phrases",
+    "kind": "phrase"
+  },
+  {
+    "word": "bless you",
+    "meaning": "what you say when someone sneezes",
+    "synonyms": ["God bless you"],
+    "example": "Achoo! Oh, ___.",
+    "topic": "phrases",
+    "kind": "phrase"
+  },
+  {
+    "word": "same to you",
+    "meaning": "wishing someone the same good thing they wished you",
+    "synonyms": ["and you too", "you too"],
+    "example": "Happy Diwali! ___!",
+    "topic": "phrases",
+    "kind": "phrase"
+  },
+  {
+    "word": "I'm good",
+    "meaning": "saying no thank you, or that you are fine",
+    "synonyms": ["I'm fine", "no thanks"],
+    "example": "More rice? No, ___, thanks.",
+    "topic": "phrases",
+    "kind": "phrase"
+  },
+  {
+    "word": "nice try",
+    "meaning": "saying someone did well even though it didn't work",
+    "synonyms": ["good effort"],
+    "example": "___! You'll get it next time.",
+    "topic": "phrases",
+    "kind": "phrase"
+  },
+  {
+    "word": "I'm done",
+    "meaning": "saying you have finished",
+    "synonyms": ["I've finished", "all done"],
+    "example": "___ with my work. Shall we go?",
+    "topic": "phrases",
+    "kind": "phrase"
+  },
+  {
     "word": "wake",
     "meaning": "to stop sleeping",
     "synonyms": ["get up", "awaken", "rise"],
@@ -2610,6 +2746,122 @@
     "difficulty": 2
   },
   {
+    "word": "electricity",
+    "meaning": "the power that makes lights, fans and machines work",
+    "synonyms": ["electric power", "current"],
+    "example": "The ___ bill is higher this month because of the AC.",
+    "topic": "daily"
+  },
+  {
+    "word": "plumber",
+    "meaning": "a person who fixes water pipes and taps",
+    "synonyms": ["pipe fitter"],
+    "example": "The tap is leaking, so I called a ___.",
+    "topic": "daily"
+  },
+  {
+    "word": "electrician",
+    "meaning": "a person who fixes lights, wires and switches",
+    "synonyms": ["wireman"],
+    "example": "The ___ is coming to fix the fan.",
+    "topic": "daily"
+  },
+  {
+    "word": "mop",
+    "meaning": "to clean the floor with a wet cloth on a stick",
+    "synonyms": ["wipe the floor", "swab"],
+    "example": "Please ___ the floor after the kids spill juice.",
+    "topic": "daily"
+  },
+  {
+    "word": "cupboard",
+    "meaning": "a piece of furniture with doors where you keep things",
+    "synonyms": ["cabinet", "almirah"],
+    "example": "Your shirts are in the ___.",
+    "topic": "daily"
+  },
+  {
+    "word": "doorbell",
+    "meaning": "a bell outside a door that visitors ring",
+    "synonyms": ["door buzzer"],
+    "example": "The ___ rang while I was in the shower.",
+    "topic": "daily"
+  },
+  {
+    "word": "upstairs",
+    "meaning": "on or to a higher floor",
+    "synonyms": ["on the floor above"],
+    "example": "My room is ___.",
+    "topic": "daily"
+  },
+  {
+    "word": "downstairs",
+    "meaning": "on or to a lower floor",
+    "synonyms": ["on the floor below"],
+    "example": "Come ___, dinner is ready.",
+    "topic": "daily"
+  },
+  {
+    "word": "mosquito",
+    "meaning": "a small flying insect that bites",
+    "synonyms": ["bug that bites"],
+    "example": "Close the window or a ___ will come in.",
+    "topic": "daily"
+  },
+  {
+    "word": "mirror",
+    "meaning": "glass in which you can see yourself",
+    "synonyms": ["looking glass"],
+    "example": "She checked her hair in the ___.",
+    "topic": "daily"
+  },
+  {
+    "word": "power cut",
+    "meaning": "a time when the electricity stops",
+    "synonyms": ["blackout", "outage"],
+    "example": "There was a two-hour ___ last night.",
+    "topic": "daily",
+    "kind": "phrase"
+  },
+  {
+    "word": "pressure cooker",
+    "meaning": "a closed pot that cooks food fast with steam",
+    "synonyms": ["cooker"],
+    "example": "Put the dal in the ___ for three whistles.",
+    "topic": "daily",
+    "kind": "phrase"
+  },
+  {
+    "word": "dustbin",
+    "meaning": "a container for rubbish",
+    "synonyms": ["rubbish bin", "trash can"],
+    "example": "Please throw the wrapper in the ___.",
+    "topic": "daily"
+  },
+  {
+    "word": "geyser",
+    "meaning": "a machine that heats water for a bath",
+    "synonyms": ["water heater"],
+    "example": "Switch on the ___ ten minutes before your bath.",
+    "topic": "daily"
+  },
+  {
+    "word": "water tank",
+    "meaning": "a big container on the roof that stores water",
+    "synonyms": ["overhead tank"],
+    "example": "The ___ is empty. Switch on the motor.",
+    "topic": "daily",
+    "kind": "phrase"
+  },
+  {
+    "word": "house help",
+    "meaning": "a person paid to clean or cook in your home",
+    "synonyms": ["domestic help", "housemaid"],
+    "example": "Our ___ comes at seven every morning.",
+    "topic": "daily",
+    "kind": "phrase"
+  },
+  {
     "word": "how much does it cost",
     "meaning": "asking the price of something",
     "synonyms": ["what's the price", "how much is it", "what does it cost"],
@@ -3188,6 +3440,53 @@
     "difficulty": 3
   },
   {
+    "word": "cashback",
+    "meaning": "money you get back after paying with an app or card",
+    "synonyms": ["money returned"],
+    "example": "I got fifty rupees ___ on my phone bill.",
+    "topic": "situations"
+  },
+  {
+    "word": "loose change",
+    "meaning": "coins or small notes",
+    "synonyms": ["small change", "coins"],
+    "example": "Do you have ___ for the auto?",
+    "topic": "situations",
+    "kind": "phrase"
+  },
+  {
+    "word": "out of stock",
+    "meaning": "not available in the shop right now",
+    "synonyms": ["sold out", "not in stock"],
+    "example": "Sorry, that phone is ___.",
+    "topic": "situations",
+    "kind": "phrase"
+  },
+  {
+    "word": "cash on delivery",
+    "meaning": "paying when the parcel arrives, not before",
+    "synonyms": ["pay on delivery"],
+    "example": "I chose ___ because I don't trust that website.",
+    "topic": "situations",
+    "kind": "phrase"
+  },
+  {
+    "word": "what's the total",
+    "meaning": "asking how much you have to pay altogether",
+    "synonyms": ["how much altogether"],
+    "example": "___? Can I pay by UPI?",
+    "topic": "situations",
+    "kind": "phrase"
+  },
+  {
+    "word": "can you reduce the price",
+    "meaning": "asking the seller for a lower price",
+    "synonyms": ["any discount"],
+    "example": "___ a little? It's my third shirt.",
+    "topic": "situations",
+    "kind": "phrase"
+  },
+  {
     "word": "boil",
     "meaning": "to heat a liquid until it bubbles",
     "synonyms": ["heat", "simmer", "bubble"],
@@ -3539,6 +3838,51 @@
     "difficulty": 3
   },
   {
+    "word": "dessert",
+    "meaning": "sweet food eaten at the end of a meal",
+    "synonyms": ["pudding", "afters"],
+    "example": "We had payasam for ___.",
+    "topic": "food"
+  },
+  {
+    "word": "juice",
+    "meaning": "a drink made from fruit",
+    "synonyms": ["fruit drink"],
+    "example": "A glass of orange ___, please.",
+    "topic": "food"
+  },
+  {
+    "word": "takeaway",
+    "meaning": "food you buy from a restaurant to eat at home",
+    "synonyms": ["takeout", "food parcel"],
+    "example": "Let's get a ___ tonight. I'm too tired to cook.",
+    "topic": "food"
+  },
+  {
+    "word": "second helping",
+    "meaning": "another serving of the same food",
+    "synonyms": ["more food", "another serving"],
+    "example": "The biryani was so good that I had a ___.",
+    "topic": "food",
+    "kind": "phrase"
+  },
+  {
+    "word": "tea break",
+    "meaning": "a short rest at work for tea or coffee",
+    "synonyms": ["coffee break"],
+    "example": "Let's discuss it during the ___.",
+    "topic": "food",
+    "kind": "phrase"
+  },
+  {
+    "word": "filter coffee",
+    "meaning": "strong South Indian coffee made with milk",
+    "synonyms": ["kaapi"],
+    "example": "Nothing beats a hot ___ in the morning.",
+    "topic": "food",
+    "kind": "phrase"
+  },
+  {
     "word": "journey",
     "meaning": "travelling from one place to another",
     "synonyms": ["trip", "voyage", "ride"],
@@ -3799,6 +4143,73 @@
     "example": "We waited an hour at ___.",
     "topic": "travel",
     "difficulty": 3
+  },
+  {
+    "word": "bus shelter",
+    "meaning": "a covered place where people wait for a bus",
+    "synonyms": ["bus stand shelter"],
+    "example": "Let's wait in the ___ until the rain stops.",
+    "topic": "travel",
+    "kind": "phrase"
+  },
+  {
+    "word": "window seat",
+    "meaning": "a seat next to the window in a bus, train or plane",
+    "synonyms": ["seat by the window"],
+    "example": "Can I have a ___, please?",
+    "topic": "travel",
+    "kind": "phrase"
+  },
+  {
+    "word": "shortcut",
+    "meaning": "a quicker way to get somewhere",
+    "synonyms": ["quicker route", "short way"],
+    "example": "Take this ___ through the market.",
+    "topic": "travel"
+  },
+  {
+    "word": "petrol",
+    "meaning": "the fuel used in cars and bikes",
+    "synonyms": ["fuel"],
+    "example": "I need to fill ___ before the trip.",
+    "topic": "travel"
+  },
+  {
+    "word": "pothole",
+    "meaning": "a hole in the road",
+    "synonyms": ["hole in the road"],
+    "example": "Drive slowly. There's a big ___ ahead.",
+    "topic": "travel"
+  },
+  {
+    "word": "flyover",
+    "meaning": "a road built over another road",
+    "synonyms": ["overpass"],
+    "example": "Take the ___ to avoid the traffic signal.",
+    "topic": "travel"
+  },
+  {
+    "word": "traffic jam",
+    "meaning": "a long line of vehicles that can't move",
+    "synonyms": ["gridlock", "heavy traffic"],
+    "example": "We were stuck in a ___ for an hour.",
+    "topic": "travel",
+    "kind": "phrase"
+  },
+  {
+    "word": "share auto",
+    "meaning": "an auto rickshaw that carries several passengers on one route",
+    "synonyms": ["shared auto"],
+    "example": "I take a ___ to the station every day.",
+    "topic": "travel",
+    "kind": "phrase"
+  },
+  {
+    "word": "toll",
+    "meaning": "money you pay to use some roads or bridges",
+    "synonyms": ["road charge"],
+    "example": "We paid ___ twice on the highway.",
+    "topic": "travel"
   },
   {
     "word": "office",
@@ -4397,6 +4808,60 @@
     "difficulty": 3
   },
   {
+    "word": "sneeze",
+    "meaning": "to push air out of your nose suddenly, as when you have a cold",
+    "synonyms": ["achoo"],
+    "example": "Cover your mouth when you ___.",
+    "topic": "health"
+  },
+  {
+    "word": "yawn",
+    "meaning": "to open your mouth wide because you are tired",
+    "synonyms": ["gape"],
+    "example": "Try not to ___ in the meeting!",
+    "topic": "health"
+  },
+  {
+    "word": "stomach ache",
+    "meaning": "a pain in your stomach",
+    "synonyms": ["tummy ache", "stomach pain"],
+    "example": "I have a ___. I think I ate too much.",
+    "topic": "health",
+    "kind": "phrase"
+  },
+  {
+    "word": "sore throat",
+    "meaning": "pain in your throat, often with a cold",
+    "synonyms": ["painful throat"],
+    "example": "I can't talk much. I have a ___.",
+    "topic": "health",
+    "kind": "phrase"
+  },
+  {
+    "word": "runny nose",
+    "meaning": "a nose with liquid coming out, as when you have a cold",
+    "synonyms": ["dripping nose"],
+    "example": "I have a cold and a ___.",
+    "topic": "health",
+    "kind": "phrase"
+  },
+  {
+    "word": "blood test",
+    "meaning": "a test of your blood done by a lab",
+    "synonyms": ["lab test"],
+    "example": "The doctor asked me to get a ___.",
+    "topic": "health",
+    "kind": "phrase"
+  },
+  {
+    "word": "first aid",
+    "meaning": "quick, simple help given to someone who is hurt",
+    "synonyms": ["emergency help"],
+    "example": "Keep a ___ box in the car.",
+    "topic": "health",
+    "kind": "phrase"
+  },
+  {
     "word": "happy",
     "meaning": "feeling or showing pleasure and joy",
     "synonyms": ["glad", "cheerful", "joyful"],
@@ -4723,6 +5188,27 @@
     "example": "The teacher was ___ by the noise.",
     "topic": "emotions",
     "difficulty": 3
+  },
+  {
+    "word": "heartbroken",
+    "meaning": "very sad, often because of losing someone",
+    "synonyms": ["crushed", "devastated"],
+    "example": "She was ___ when her dog died.",
+    "topic": "emotions"
+  },
+  {
+    "word": "speechless",
+    "meaning": "so surprised that you can't speak",
+    "synonyms": ["lost for words"],
+    "example": "When they gave me the award, I was ___.",
+    "topic": "emotions"
+  },
+  {
+    "word": "impatient",
+    "meaning": "not able to wait calmly",
+    "synonyms": ["restless", "fidgety"],
+    "example": "The children were ___ for the cake.",
+    "topic": "emotions"
   },
   {
     "word": "brave",
@@ -6941,6 +7427,50 @@
     "example": "Mumbai is a huge ___.",
     "topic": "places",
     "difficulty": 3
+  },
+  {
+    "word": "canteen",
+    "meaning": "a place at work or school where you buy and eat food",
+    "synonyms": ["cafeteria"],
+    "example": "Let's have tea in the ___.",
+    "topic": "places"
+  },
+  {
+    "word": "salon",
+    "meaning": "a shop where you get your hair cut",
+    "synonyms": ["barber shop", "hair parlour"],
+    "example": "I'm going to the ___ for a haircut.",
+    "topic": "places"
+  },
+  {
+    "word": "tailor",
+    "meaning": "a person who makes or fixes clothes",
+    "synonyms": ["dressmaker"],
+    "example": "My ___ will stitch the blouse by Friday.",
+    "topic": "places"
+  },
+  {
+    "word": "gym",
+    "meaning": "a place where you do exercise",
+    "synonyms": ["fitness centre"],
+    "example": "I go to the ___ three times a week.",
+    "topic": "places"
+  },
+  {
+    "word": "post office",
+    "meaning": "a place where you send letters and parcels",
+    "synonyms": ["mail office"],
+    "example": "I need to go to the ___ to send this letter.",
+    "topic": "places",
+    "kind": "phrase"
+  },
+  {
+    "word": "petrol bunk",
+    "meaning": "a place where you buy petrol",
+    "synonyms": ["petrol pump", "fuel station"],
+    "example": "Stop at the next ___. We're nearly empty.",
+    "topic": "places",
+    "kind": "phrase"
   },
   {
     "word": "polite",
