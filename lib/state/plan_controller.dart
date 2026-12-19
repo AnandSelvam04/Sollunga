@@ -3,6 +3,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../data/dialogues.dart';
 import '../data/grammar_lessons.dart';
+import '../data/level_test.dart';
 import '../data/linking_lessons.dart';
 import '../data/mistake_lessons.dart';
 import '../data/sentence_patterns.dart';
@@ -41,7 +42,7 @@ extension PlanStepInfo on PlanStep {
 
 /// The ways of using English that take turns as the last step of the path,
 /// one a day.
-enum PracticeKind { reply, listen, pattern, speak }
+enum PracticeKind { reply, listen, pattern, speak, rolePlay }
 
 extension PracticeKindInfo on PracticeKind {
   String get title {
@@ -54,6 +55,8 @@ extension PracticeKindInfo on PracticeKind {
         return 'Sentence pattern';
       case PracticeKind.speak:
         return 'Speak It';
+      case PracticeKind.rolePlay:
+        return 'Speak your part';
     }
   }
 }
@@ -78,7 +81,7 @@ class DailyPlan {
   /// What the last step ([PlanStep.practice]) is today.
   final PracticeKind practice;
 
-  /// The conversation, when [practice] is listening.
+  /// The conversation, when [practice] is listening or speaking a part.
   final Dialogue? dialogue;
 
   /// The pattern, when [practice] is a sentence pattern.
@@ -246,7 +249,7 @@ class PlanController extends ChangeNotifier {
     Dialogue? dialogue;
     SentencePattern? pattern;
     var practice = _practice;
-    if (practice == PracticeKind.listen) {
+    if (practice == PracticeKind.listen || practice == PracticeKind.rolePlay) {
       dialogue = _byId(Dialogues.all, (d) => d.id);
       if (dialogue == null) practice = PracticeKind.reply;
     } else if (practice == PracticeKind.pattern) {
@@ -291,9 +294,17 @@ class PlanController extends ChangeNotifier {
     ];
     final lessons = lessonOrder;
     final day = _dayNumber;
+    bool notPassed(GrammarLesson l) =>
+        progress.grammarBest(l.id) < l.questions.length;
+    // Start at the learner's level: the one the level check suggested, or
+    // the one after the highest level test passed, whichever is higher.
+    final start = startLevel;
     final lesson = lessons.firstWhere(
-      (l) => progress.grammarBest(l.id) < l.questions.length,
-      orElse: () => lessons[day % lessons.length],
+      (l) => l.level >= start && notPassed(l),
+      orElse: () => lessons.firstWhere(
+        notPassed,
+        orElse: () => lessons[day % lessons.length],
+      ),
     );
     final sounds = SoundLessons.all;
     final sound = sounds.firstWhere(
@@ -304,7 +315,16 @@ class PlanController extends ChangeNotifier {
     _soundId = sound.id;
     _practice = practiceForDay(day);
     _practiceItem = null;
-    if (_practice == PracticeKind.listen && Dialogues.all.isNotEmpty) {
+    if (_practice == PracticeKind.rolePlay && Dialogues.all.isNotEmpty) {
+      // Speak a part in a conversation at the learner's level, one they
+      // have already listened to where there is one.
+      final all = Dialogues.all;
+      final atLevel = all.where((d) => d.level <= startLevel).toList();
+      final pool = atLevel.isEmpty ? all : atLevel;
+      final heard = pool.where((d) => progress.listenBest(d.id) > 0).toList();
+      final from = heard.isEmpty ? pool : heard;
+      _practiceItem = from[day % from.length].id;
+    } else if (_practice == PracticeKind.listen && Dialogues.all.isNotEmpty) {
       final all = Dialogues.all;
       _practiceItem = all
           .firstWhere((d) => progress.listenBest(d.id) < d.total,
@@ -319,6 +339,19 @@ class PlanController extends ChangeNotifier {
           .id;
     }
     _save();
+  }
+
+  /// The level the plan's lessons start at, from 1 to 3: the one the level
+  /// check suggested, or the one after the highest level test passed,
+  /// whichever is higher.
+  int get startLevel {
+    final p = _prefs;
+    if (p == null) return 1;
+    final placed = LevelTest.placed(p) ?? 1;
+    final passed = LevelTest.highestPassed(p);
+    final next = passed >= 3 ? 3 : passed + 1;
+    final level = placed > next ? placed : next;
+    return level.clamp(1, 3);
   }
 
   /// Whether [step] is done today.

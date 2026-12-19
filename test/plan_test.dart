@@ -154,21 +154,63 @@ void main() {
 
     test('the last step takes turns from day to day', () async {
       final kinds = <PracticeKind>{};
-      for (var day = 0; day < 4; day++) {
+      for (var day = 0; day < PracticeKind.values.length; day++) {
         kinds.add(PlanController.practiceForDay(day));
       }
       expect(kinds, PracticeKind.values.toSet());
 
-      for (var d = 12; d < 16; d++) {
+      for (var d = 12; d < 12 + PracticeKind.values.length; d++) {
         final (plan, progress, _) = await _make(() => DateTime(2026, 12, d));
         final today = plan.planFor(progress);
-        if (today.practice == PracticeKind.listen) {
+        if (today.practice == PracticeKind.listen ||
+            today.practice == PracticeKind.rolePlay) {
           expect(today.dialogue, isNotNull);
         }
         if (today.practice == PracticeKind.pattern) {
           expect(today.pattern, isNotNull);
         }
       }
+    });
+
+    test('the lesson starts at the level from the level check', () async {
+      final (plan, progress, _) =
+          await _make(() => DateTime(2026, 12, 12), prefs: {'level_placed': 2});
+      expect(plan.startLevel, 2);
+      expect(plan.planFor(progress).lesson.level, greaterThanOrEqualTo(2));
+    });
+
+    test('passing a level test moves the plan to the next level', () async {
+      final (plan, progress, _) = await _make(() => DateTime(2026, 12, 12),
+          prefs: {
+            'level_placed': 1,
+            'level_passed_1': true,
+            'level_passed_2': true
+          });
+      expect(plan.startLevel, 3);
+      expect(plan.planFor(progress).lesson.level, 3);
+    });
+
+    test('without a level test the plan starts at the beginning', () async {
+      final (plan, progress, _) = await _make(() => DateTime(2026, 12, 12));
+      expect(plan.startLevel, 1);
+      expect(plan.planFor(progress).lesson.id,
+          PlanController.lessonOrder.first.id);
+    });
+
+    test('speak your part picks a conversation at your level', () async {
+      // Find a day whose last step is speaking a part.
+      var d = 1;
+      while (PlanController.practiceForDay(DateTime.utc(2026, 12, d)
+              .difference(DateTime.utc(2024))
+              .inDays) !=
+          PracticeKind.rolePlay) {
+        d++;
+      }
+      final (plan, progress, _) = await _make(() => DateTime(2026, 12, d));
+      final today = plan.planFor(progress);
+      expect(today.practice, PracticeKind.rolePlay);
+      expect(today.dialogue, isNotNull);
+      expect(today.dialogue!.level, 1);
     });
 
     test("an old saved 'reply' counts as the last step", () async {

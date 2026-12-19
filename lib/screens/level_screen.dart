@@ -3,6 +3,7 @@ import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../data/level_test.dart';
+import '../state/lesson_mistakes.dart';
 import '../state/progress_controller.dart';
 import '../theme/app_theme.dart';
 import '../widgets/mic_button.dart';
@@ -165,12 +166,20 @@ class _LevelTestScreenState extends State<LevelTestScreen> {
 
   void _choose(String option) {
     if (_chosen != null) return;
+    final right = option == _q.question.answer;
     setState(() {
       _chosen = option;
-      if (option == _q.question.answer) {
+      if (right) {
         _correctByLevel[_q.level] = (_correctByLevel[_q.level] ?? 0) + 1;
       }
     });
+    // Missed questions come back in Daily Review, like lesson mistakes.
+    final mistakes = context.read<LessonMistakes?>();
+    mistakes?.record(
+      _q.question,
+      from: mistakes.fromFor(_q.question) ?? _q.lesson.title,
+      correct: right,
+    );
   }
 
   Future<void> _next() async {
@@ -300,7 +309,8 @@ class _LevelTestScreenState extends State<LevelTestScreen> {
     } else {
       headline = 'Not passed yet';
       detail = 'You need ${LevelTest.testPassMark} of $total. Go over the '
-          'lessons named in the answers you missed, then try again.';
+          'lessons named in the answers you missed, then try again. '
+          'The questions you missed will come back in Daily Review.';
     }
     return ListView(
       padding: const EdgeInsets.fromLTRB(20, 24, 20, 28),
