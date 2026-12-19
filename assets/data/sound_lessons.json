@@ -27,7 +27,11 @@
       "river",
       "water",
       "window",
-      "between"
+      "between",
+      "vegetable",
+      "van",
+      "wedding",
+      "work"
     ]
   },
   {
@@ -58,7 +62,11 @@
       "often",
       "laugh",
       "breakfast",
-      "different"
+      "different",
+      "food",
+      "fever",
+      "paper",
+      "people"
     ]
   },
   {
@@ -89,7 +97,11 @@
       "busy",
       "because",
       "cousin",
-      "visit"
+      "visit",
+      "zone",
+      "lazy",
+      "his",
+      "news"
     ]
   },
   {
@@ -120,7 +132,11 @@
       "birthday",
       "teeth",
       "nothing",
-      "healthy"
+      "healthy",
+      "three",
+      "bath",
+      "throw",
+      "thousand"
     ]
   },
   {
@@ -151,7 +167,11 @@
       "brother",
       "weather",
       "together",
-      "without"
+      "without",
+      "the",
+      "there",
+      "other",
+      "clothes"
     ]
   },
   {
@@ -182,7 +202,11 @@
       "wash",
       "special",
       "sure",
-      "machine"
+      "machine",
+      "sun",
+      "sister",
+      "shoe",
+      "fish"
     ]
   },
   {
@@ -205,7 +229,20 @@
       ["heat", "hit"],
       ["steal", "still"]
     ],
-    "words": ["meeting", "people", "week", "green", "food", "school", "room", "soon"]
+    "words": [
+      "meeting",
+      "people",
+      "week",
+      "green",
+      "food",
+      "school",
+      "room",
+      "soon",
+      "sleep",
+      "ship",
+      "pull",
+      "need"
+    ]
   },
   {
     "id": "sound-a-e",
@@ -227,7 +264,20 @@
       ["sad", "said"],
       ["lag", "leg"]
     ],
-    "words": ["cat", "black", "happy", "thanks", "apple", "bread", "friend", "again"]
+    "words": [
+      "cat",
+      "black",
+      "happy",
+      "thanks",
+      "apple",
+      "bread",
+      "friend",
+      "again",
+      "bad",
+      "map",
+      "bed",
+      "pen"
+    ]
   },
   {
     "id": "sound-s-start",
@@ -251,7 +301,11 @@
       "smile",
       "study",
       "spring",
-      "screen"
+      "screen",
+      "sky",
+      "star",
+      "stone",
+      "snake"
     ]
   },
   {
@@ -346,7 +400,10 @@
       "cleaned",
       "needed",
       "asked",
-      "visited"
+      "visited",
+      "jumped",
+      "started",
+      "called"
     ]
   },
   {
@@ -441,7 +498,9 @@
       "photography",
       "economy",
       "important",
-      "engineer"
+      "engineer",
+      "police",
+      "family"
     ]
   },
   {
@@ -524,7 +583,11 @@
       "listen",
       "island",
       "Wednesday",
-      "lamb"
+      "lamb",
+      "knee",
+      "talk",
+      "half",
+      "climb"
     ]
   },
   {
@@ -617,7 +680,11 @@
       "turn it off",
       "I want to go home",
       "What time is it?",
-      "Can you help me?"
+      "Can you help me?",
+      "Are you ready?",
+      "Where do you live?",
+      "I'm not hungry.",
+      "That's a great idea!"
     ]
   }
 ]

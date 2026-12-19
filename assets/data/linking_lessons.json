@@ -13,7 +13,10 @@
     "examples": [
       "I was tired, so I went to bed early.",
       "He is rich, but he isn't happy.",
-      "Do you want to walk or take the bus?"
+      "Do you want to walk or take the bus?",
+      "I called him, but he didn't answer.",
+      "It was raining, so we took an auto.",
+      "She cooked, and I washed the dishes."
     ],
     "uses": [
       "Adding: I bought rice and dal.",
@@ -74,7 +77,10 @@
     "examples": [
       "I'm late because the bus didn't come.",
       "Since it's Sunday, the bank is closed.",
-      "The match was cancelled because of the rain."
+      "The match was cancelled because of the rain.",
+      "As it was late, we took a taxi.",
+      "I'm learning English because I want a better job.",
+      "Since you're here, can you help me?"
     ],
     "uses": [
       "Explaining why you are late: I'm late because the bus didn't come.",
@@ -139,7 +145,10 @@
     "examples": [
       "Although she was tired, she finished the work.",
       "I enjoyed the film, though it was long.",
-      "Even though he lives near, he is always late."
+      "Even though he lives near, he is always late.",
+      "Although it was expensive, I bought it.",
+      "Even though I was sick, I went to the exam.",
+      "The house is small. I like it, though."
     ],
     "uses": [
       "Two things that don't match: Although it was raining, we went out.",
@@ -203,7 +212,10 @@
     "examples": [
       "Despite the traffic, we arrived on time.",
       "In spite of feeling sick, she came to work.",
-      "I wanted to go. However, I had no time."
+      "I wanted to go. However, I had no time.",
+      "Despite being tired, he kept working.",
+      "She studied hard. However, she didn't pass.",
+      "In spite of the rain, the match went on."
     ],
     "uses": [
       "With a noun or -ing: Despite the traffic, we reached on time.",
@@ -268,7 +280,10 @@
     "examples": [
       "Call me when you get home.",
       "She fell asleep while she was reading.",
-      "I'll wait until you finish."
+      "I'll wait until you finish.",
+      "Wash your hands before you eat.",
+      "After the meeting, we had lunch.",
+      "I lived in Salem until I was ten."
     ],
     "uses": [
       "Instructions: Call me when you reach.",
@@ -329,7 +344,10 @@
     "examples": [
       "I came here to meet you.",
       "Speak slowly so that everyone can understand.",
-      "We left early in order to avoid traffic."
+      "We left early in order to avoid traffic.",
+      "I saved money to buy a bike.",
+      "She wrote it down so that she wouldn't forget.",
+      "He joined a class in order to improve his English."
     ],
     "uses": [
       "Saying why you went somewhere: I went to the bank to open an account.",
@@ -394,7 +412,10 @@
     "examples": [
       "If you need help, call me.",
       "I won't go unless you come with me.",
-      "Keep some cash in case the shop doesn't take cards."
+      "Keep some cash in case the shop doesn't take cards.",
+      "Unless it rains, we'll play cricket.",
+      "Take a jacket in case it gets cold.",
+      "Hurry up, otherwise we'll miss the train."
     ],
     "uses": [
       "Conditions: If you're free, come for dinner.",
@@ -459,7 +480,10 @@
     "examples": [
       "She sings and she also dances.",
       "I'm hungry too.",
-      "The flat is cheap. Besides, it's close to my office."
+      "The flat is cheap. Besides, it's close to my office.",
+      "He's a good teacher. He's also very kind.",
+      "I'd like a coffee as well, please.",
+      "The room is big. Moreover, it has a balcony."
     ],
     "uses": [
       "Adding in speech: I like dosa. I like idli too.",
@@ -520,7 +544,10 @@
     "examples": [
       "Both the food and the service were great.",
       "We can go either today or tomorrow.",
-      "He neither smokes nor drinks."
+      "He neither smokes nor drinks.",
+      "Both my parents are teachers.",
+      "You can pay either by cash or by card.",
+      "Not only did he come late, but he also forgot the cake."
     ],
     "uses": [
       "Saying both things are true: Both my sons work in Chennai.",
@@ -581,7 +608,10 @@
     "examples": [
       "I have a friend who lives in London.",
       "This is the book that I told you about.",
-      "The town where I grew up is very small."
+      "The town where I grew up is very small.",
+      "That's the man whose car was stolen.",
+      "I lost the watch that my father gave me.",
+      "Chennai is the city where I was born."
     ],
     "uses": [
       "Describing a person: My friend who lives in Dubai is coming next week.",
@@ -642,7 +672,10 @@
     "examples": [
       "He works as a teacher.",
       "It looks like rain.",
-      "I play sports such as cricket and football."
+      "I play sports such as cricket and football.",
+      "She sings like a professional.",
+      "Do it as I showed you.",
+      "We need things such as rice, oil and salt."
     ],
     "uses": [
       "Giving examples: I like fruits such as mango and banana.",
@@ -703,7 +736,10 @@
     "examples": [
       "First, I had a bath. Then I had breakfast.",
       "After that, I took the bus to work.",
-      "Finally, I reached the office at ten."
+      "Finally, I reached the office at ten.",
+      "At first, I didn't like the city.",
+      "Then, one day, I met a friend there.",
+      "In the end, I was sad to leave."
     ],
     "uses": [
       "Telling what happened: First we went to the temple. Then we had lunch.",
@@ -764,7 +800,10 @@
     "examples": [
       "Actually, I've already eaten.",
       "By the way, happy birthday!",
-      "Anyway, let's talk tomorrow."
+      "Anyway, let's talk tomorrow.",
+      "I mean, it's not a big problem.",
+      "Well, I'm not sure.",
+      "So, what happened next?"
     ],
     "uses": [
       "Correcting someone politely: Actually, the meeting is at four, not three.",
@@ -825,7 +864,10 @@
     "examples": [
       "Prices went up. As a result, people bought less.",
       "He didn't study. That's why he failed.",
-      "The data was wrong. Therefore, the report must be changed."
+      "The data was wrong. Therefore, the report must be changed.",
+      "It rained all night, so the roads were flooded.",
+      "He worked hard. As a result, he got a promotion.",
+      "I missed the bus. That's why I'm late."
     ],
     "uses": [
       "Explaining in speech: I had a fever. That's why I didn't come.",
@@ -890,7 +932,10 @@
     "examples": [
       "Rice grows in wet places, whereas wheat needs less water.",
       "Buses are cheap. On the other hand, they are slow.",
-      "Last year sales were low. In contrast, this year they are high."
+      "Last year sales were low. In contrast, this year they are high.",
+      "My brother loves sweets, whereas I prefer spicy food.",
+      "The job pays well. On the other hand, the hours are long.",
+      "Village life is quiet. City life, in contrast, is busy."
     ],
     "uses": [
       "Comparing two things: Trains are cheap, whereas flights are fast.",
@@ -955,7 +1000,10 @@
     "examples": [
       "We were late because of the traffic.",
       "The flight was cancelled due to fog.",
-      "Thanks to your help, I finished on time."
+      "Thanks to your help, I finished on time.",
+      "The school is closed due to heavy rain.",
+      "Thanks to the doctor, my father is better now.",
+      "We couldn't sleep because of the noise."
     ],
     "uses": [
       "Everyday reasons: I couldn't sleep because of the noise.",
@@ -1020,7 +1068,10 @@
     "examples": [
       "Let's eat at home instead of going out.",
       "I'd rather stay home than go to the party.",
-      "I like all vegetables except bitter gourd."
+      "I like all vegetables except bitter gourd.",
+      "Drink water instead of soft drinks.",
+      "I'd rather walk than wait for the bus.",
+      "Apart from Sunday, the shop is open every day."
     ],
     "uses": [
       "Changing a plan: Let's meet on Monday instead of Sunday.",
@@ -1081,7 +1132,10 @@
     "examples": [
       "Firstly, exercise keeps you healthy. Secondly, it reduces stress.",
       "In my opinion, children should learn to cook.",
-      "To sum up, the plan is good but needs more money."
+      "To sum up, the plan is good but needs more money.",
+      "In my view, the city needs more buses.",
+      "On the whole, the trip was very good.",
+      "Finally, I want to thank my teachers."
     ],
     "uses": [
       "Essays and exam answers: Firstly, ... Secondly, ... In conclusion, ...",
@@ -1148,7 +1202,10 @@
       "The test was difficult. Nevertheless, most students passed.",
       "I know he's busy. Even so, he should reply.",
       "Admittedly, the hotel was small, but the food was excellent.",
-      "Even if it rains, the match will go on."
+      "Even if it rains, the match will go on.",
+      "He was ill. Even so, he came to the wedding.",
+      "I didn't find it boring. On the contrary, I loved it.",
+      "The flat is old. Nevertheless, it's in a good area."
     ],
     "uses": [
       "Reports and essays: Costs went up. Nevertheless, profits were higher.",

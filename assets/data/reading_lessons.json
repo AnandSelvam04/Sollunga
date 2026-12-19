@@ -20,7 +20,10 @@
     "examples": [
       "There will be no water supply on Saturday.",
       "Please store enough water on Friday night.",
-      "For any help, call the watchman."
+      "For any help, call the watchman.",
+      "The lift will not work from ten to two.",
+      "Please keep the gate closed at all times.",
+      "Residents are requested not to park near the gate."
     ],
     "uses": [
       "Reading notices in your apartment, office or school",
@@ -86,7 +89,10 @@
     "examples": [
       "Are you free this Sunday?",
       "We'll meet at Meena's house at 4:30.",
-      "Let me know by Saturday."
+      "Let me know by Saturday.",
+      "Running late, will be there in ten mins.",
+      "Can you bring the cake on your way?",
+      "Happy birthday! Have a great day."
     ],
     "uses": [
       "Reading messages from friends and family groups",
@@ -153,7 +159,10 @@
     "examples": [
       "Take one or two tablets every four to six hours.",
       "Do not take more than eight tablets in 24 hours.",
-      "Store in a cool, dry place."
+      "Store in a cool, dry place.",
+      "Take after food, twice a day.",
+      "Keep out of reach of children.",
+      "Do not use after the expiry date."
     ],
     "uses": [
       "Reading medicine labels and doctor's notes",
@@ -222,7 +231,10 @@
     "examples": [
       "Our weekly team meeting will move from Wednesday to Thursday.",
       "Please update your task status by Wednesday evening.",
-      "If you can't come, reply to this email."
+      "If you can't come, reply to this email.",
+      "Please find the report attached.",
+      "The office will be closed on Monday for Pongal.",
+      "Let me know if you have any questions."
     ],
     "uses": [
       "Reading office emails quickly and correctly",
@@ -289,7 +301,10 @@
     "examples": [
       "We are looking for a friendly person.",
       "One year of experience is preferred but not required.",
-      "Email your CV before 30th June."
+      "Email your CV before 30th June.",
+      "Salary: 25,000 to 30,000 rupees a month.",
+      "Freshers may also apply.",
+      "Candidates must speak Tamil and English."
     ],
     "uses": [
       "Reading job ads online and in newspapers",
@@ -356,7 +371,10 @@
     "examples": [
       "When he got off, he put his hand in his pocket.",
       "I found your wallet under a seat.",
-      "Just be careful next time."
+      "Just be careful next time.",
+      "He searched the whole bus, but he couldn't find it.",
+      "That evening, his phone rang.",
+      "He thanked the man and offered him some money."
     ],
     "uses": [
       "Reading stories in books and newspapers",
@@ -423,7 +441,10 @@
     "examples": [
       "First, heat two spoons of oil in a pan.",
       "Add the mustard seeds and wait until they pop.",
-      "Finally, squeeze the lemon on top and mix well."
+      "Finally, squeeze the lemon on top and mix well.",
+      "Cook the rice and let it cool.",
+      "Add a pinch of turmeric and some salt.",
+      "Serve hot with papad."
     ],
     "uses": [
       "Following recipes, manuals and set-up guides",
@@ -490,7 +511,10 @@
     "examples": [
       "Schools will remain closed on Tuesday.",
       "Trains were delayed by up to an hour.",
-      "The weather department has warned of more rain."
+      "The weather department has warned of more rain.",
+      "Many roads in the city were flooded.",
+      "Residents in low areas were moved to safer places.",
+      "People are advised to stay indoors."
     ],
     "uses": [
       "Reading English newspapers and news apps",
@@ -557,7 +581,10 @@
     "examples": [
       "These messages are not from your bank.",
       "A real bank will never ask for your OTP.",
-      "The sooner you report it, the better."
+      "The sooner you report it, the better.",
+      "Never click on links in messages from unknown numbers.",
+      "Your account will be blocked today is a common lie.",
+      "Call your bank on the number printed on your card."
     ],
     "uses": [
       "Staying safe from fake SMS and calls",
@@ -624,7 +651,10 @@
     "examples": [
       "However, I believe young children should not have their own smartphones.",
       "In my opinion, a simple phone for calls is enough.",
-      "Of course, every family is different."
+      "Of course, every family is different.",
+      "Some parents say phones help children learn.",
+      "On the other hand, too much screen time is bad for the eyes.",
+      "I think children should play outside more."
     ],
     "uses": [
       "Reading editorials and opinion posts",

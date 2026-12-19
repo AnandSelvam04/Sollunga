@@ -1,0 +1,576 @@
+[
+  {
+    "id": "fluency-word-order",
+    "title": "Move the verb up: I ate food",
+    "level": 1,
+    "summary": "Tamil puts the verb last; English puts it second",
+    "rules": [
+      "Tamil order is person, thing, action: Naan saapaadu saapitten. English order is person, action, thing: I ate food.",
+      "So when you think of a sentence, say the person first, the action right after, then the rest: who, does what, what, where, when.",
+      "Where and when go at the end: I met Ravi at the station yesterday. Not: Yesterday station Ravi I met.",
+      "Short trick: find the doing word and move it up to second place."
+    ],
+    "examples": [
+      "Naan office-ukku poren → I'm going to the office.",
+      "Avan enakku phone pannaan → He called me.",
+      "Amma kadaiyil kaai vaanginaanga → My mother bought vegetables at the shop.",
+      "Naan nethu padam paathen → I watched a film yesterday.",
+      "Appa car-a wash pannaaru → My father washed the car.",
+      "Naanga Ooty-ku poga porom → We're going to Ooty.",
+      "Aval enakku oru gift kuduthaa → She gave me a gift.",
+      "Naan kaalaiyila tea kudippen → I drink tea in the morning.",
+      "Thambi kitchen-la saapaadu senjaan → My brother cooked food in the kitchen."
+    ],
+    "uses": [
+      "Every sentence you say: who, action, then the rest.",
+      "Telling what happened: I lost my wallet on the bus.",
+      "Saying plans: We are visiting my uncle on Sunday.",
+      "Answering at work: I sent the report this morning."
+    ],
+    "questions": [
+      {
+        "prompt": "Which is the English order?",
+        "options": ["I tea drank.", "I drank tea.", "Tea I drank."],
+        "answer": "I drank tea.",
+        "why": "Person, action, then the thing."
+      },
+      {
+        "prompt": "Which is the English order?",
+        "options": ["She to Chennai went yesterday.", "She went to Chennai yesterday.", "Yesterday Chennai she went."],
+        "answer": "She went to Chennai yesterday.",
+        "why": "Person, action, place, then time."
+      },
+      {
+        "prompt": "Naan unakku help pannuven. In English:",
+        "options": ["I you will help.", "I will help you.", "You I will help."],
+        "answer": "I will help you.",
+        "why": "The action comes right after I."
+      },
+      {
+        "prompt": "Which is the English order?",
+        "options": ["My brother works in a bank.", "My brother in a bank works.", "In a bank my brother works."],
+        "answer": "My brother works in a bank.",
+        "why": "Person, action, then the place."
+      },
+      {
+        "prompt": "They ___ a new house last year.",
+        "options": ["bought", "a new house bought", "last year bought"],
+        "answer": "bought",
+        "why": "The action comes second, right after they."
+      },
+      {
+        "prompt": "Which is the English order?",
+        "options": ["I every day walk in the park.", "I walk in the park every day.", "Every day park I walk."],
+        "answer": "I walk in the park every day.",
+        "why": "Person, action, place, then how often."
+      }
+    ]
+  },
+  {
+    "id": "fluency-openers",
+    "title": "Start with a ready opener",
+    "level": 1,
+    "summary": "Learn the first few words by heart, then fill in the end",
+    "rules": [
+      "Most sentences start with the same few openers. Learn them by heart so you only need to think about the end.",
+      "Wants and plans: I want to..., I'd like to..., I'm going to..., I'm planning to...",
+      "Needs and duties: I have to..., I need to..., I should...",
+      "Asking: Can you...? Could you please...? Do you know...? Can I...?",
+      "Opinions: I think..., I feel..., In my opinion..., I'm not sure if..."
+    ],
+    "examples": [
+      "I want to learn swimming.",
+      "I have to finish this today.",
+      "Could you please send me the details?",
+      "I think we should leave now.",
+      "I'm going to call him tonight.",
+      "I'd like to book a table for four.",
+      "Can you help me with this?",
+      "Do you know where the bank is?",
+      "I'm looking for a pharmacy.",
+      "I need to talk to you.",
+      "I'm planning to visit my village.",
+      "I'm not sure, but I think it's Tuesday.",
+      "Is it okay if I leave early today?",
+      "How about going for a walk?",
+      "I was wondering if you could help me.",
+      "The problem is, I don't have time."
+    ],
+    "uses": [
+      "At a shop: Can I see that one? I'd like to try it.",
+      "At work: I need to check with my manager. I'm going to call the client.",
+      "With friends: I think the film was too long.",
+      "Asking for help: Do you know where the bank is?"
+    ],
+    "questions": [
+      {
+        "prompt": "___ to buy a new phone.",
+        "options": ["I want", "I want that", "I am want"],
+        "answer": "I want",
+        "why": "The opener is I want to + verb."
+      },
+      {
+        "prompt": "___ please close the window?",
+        "options": ["Could you", "You could", "Can"],
+        "answer": "Could you",
+        "why": "Could you please...? is a polite request."
+      },
+      {
+        "prompt": "I ___ finish this report today.",
+        "options": ["have to", "have", "must to"],
+        "answer": "have to",
+        "why": "I have to + verb for a duty."
+      },
+      {
+        "prompt": "___ it will rain today.",
+        "options": ["I think", "I am thinking", "Think"],
+        "answer": "I think",
+        "why": "I think + sentence gives an opinion."
+      },
+      {
+        "prompt": "Which opener is best for a plan?",
+        "options": ["I'm going to", "I was", "I can't"],
+        "answer": "I'm going to",
+        "why": "I'm going to + verb is for plans."
+      },
+      {
+        "prompt": "___ where the post office is?",
+        "options": ["Do you know", "You know", "Are you know"],
+        "answer": "Do you know",
+        "why": "Do you know + where/what...? asks politely."
+      }
+    ]
+  },
+  {
+    "id": "fluency-short-sentences",
+    "title": "Keep it short: two small sentences",
+    "level": 1,
+    "summary": "Two short sentences are better than one long, broken one",
+    "rules": [
+      "When a sentence gets long, stop and start a new one. I'm late. The bus didn't come. That is perfect English.",
+      "Join short ideas with and, but and so: It was raining, so I took an auto.",
+      "Say the main point first, then the reason: I can't come. I have a fever.",
+      "Listeners understand short sentences better, and you make fewer mistakes."
+    ],
+    "examples": [
+      "I'm sorry. I forgot your birthday.",
+      "The shop was closed. I'll go tomorrow.",
+      "I like the job. The people are nice, but the hours are long.",
+      "I called you. You didn't answer.",
+      "It was raining. We stayed at home.",
+      "My phone is old. It's very slow. I need a new one.",
+      "The food was good. The service was slow.",
+      "I'm free on Sunday. Let's meet.",
+      "He's new here. Please help him."
+    ],
+    "uses": [
+      "Explaining a problem: My phone isn't working. The screen is black.",
+      "Giving a reason: I can't come today. My mother is not well.",
+      "Telling a story: I went to the market. I met an old friend. We had tea.",
+      "Interviews: I worked in sales for three years. Then I moved to marketing."
+    ],
+    "questions": [
+      {
+        "prompt": "Which is easier to say and understand?",
+        "options": ["I'm late. The bus didn't come.", "The reason for my coming late is the bus which did not come."],
+        "answer": "I'm late. The bus didn't come.",
+        "why": "Two short sentences are clear and natural."
+      },
+      {
+        "prompt": "It was very hot, ___ I stayed at home.",
+        "options": ["so", "but", "or"],
+        "answer": "so",
+        "why": "So joins a result."
+      },
+      {
+        "prompt": "I like the food, ___ it's too spicy.",
+        "options": ["but", "so", "because"],
+        "answer": "but",
+        "why": "But joins a contrast."
+      },
+      {
+        "prompt": "Which says the main point first?",
+        "options": ["I can't come. I have a fever.", "Because of fever, so I can't come."],
+        "answer": "I can't come. I have a fever.",
+        "why": "Main point first, then the reason."
+      },
+      {
+        "prompt": "Which is correct?",
+        "options": ["Because it was raining, so I stayed home.", "It was raining, so I stayed home."],
+        "answer": "It was raining, so I stayed home.",
+        "why": "Use because or so, not both."
+      },
+      {
+        "prompt": "I called him. He didn't answer. ___ I sent a message.",
+        "options": ["So", "But", "Because"],
+        "answer": "So",
+        "why": "So shows what you did next as a result."
+      }
+    ]
+  },
+  {
+    "id": "fluency-tamil-thoughts",
+    "title": "Tamil thoughts in natural English",
+    "level": 1,
+    "summary": "What we say in Tamil, and how English speakers really say it",
+    "rules": [
+      "Don't translate word by word. Learn the whole English phrase for each common Tamil expression.",
+      "Saapteengala? → Have you eaten? (or: Did you have lunch?). Enna panreenga? → What are you doing?",
+      "Paravaayillai → It's okay. / Never mind. / No problem. Sari → Okay. / Fine. / Sure.",
+      "Theriyala → I don't know. Puriyala → I don't understand. Marandhutten → I forgot.",
+      "Poittu varen → See you. / Bye, see you later. (Not: I'll go and come.) Konjam irunga → Just a minute. / Hold on."
+    ],
+    "examples": [
+      "Romba nandri → Thank you so much.",
+      "Enna aachu? → What happened?",
+      "Seri, paakalaam → Okay, let's see.",
+      "Onnum illa → It's nothing. / Nothing much.",
+      "Saapteengala? → Have you eaten?",
+      "Poittu varen → See you. / I'll be back.",
+      "Enna vishayam? → What's up? / What's the matter?",
+      "Paravaalla → It's okay. / Never mind.",
+      "Konjam wait pannunga → Please wait a moment.",
+      "Sollunga → Go ahead. / Tell me.",
+      "Enakku theriyaadhu → I don't know.",
+      "Seekiram vaa → Come quickly. / Hurry up.",
+      "Adhu sari → That's right.",
+      "Romba kashtama irukku → It's really hard.",
+      "Edhukku? → Why? / What for?",
+      "Kandippa → Sure. / Definitely.",
+      "Pesaama iru → Please be quiet.",
+      "Ennaala mudiyaadhu → I can't do it.",
+      "Neenga sonna maadhiri → As you said.",
+      "Nalla irukeengala? → How are you?",
+      "Paathu po → Take care. / Go safely.",
+      "Seri, apparam pesalaam → Okay, let's talk later."
+    ],
+    "uses": [
+      "Greeting relatives: Have you eaten? How is everyone at home?",
+      "On the phone: Hold on, just a minute.",
+      "Leaving: Okay, see you. Take care.",
+      "When you don't understand: Sorry, I didn't understand. Can you explain again?"
+    ],
+    "questions": [
+      {
+        "prompt": "Saapteengala? In natural English:",
+        "options": ["Have you eaten?", "You ate?", "Eating finished?"],
+        "answer": "Have you eaten?",
+        "why": "Have you eaten? is the natural question."
+      },
+      {
+        "prompt": "Poittu varen. In natural English:",
+        "options": ["See you later.", "I'll go and come.", "Going and coming."],
+        "answer": "See you later.",
+        "why": "English speakers just say see you or bye."
+      },
+      {
+        "prompt": "Paravaayillai, after someone says sorry:",
+        "options": ["It's okay.", "No problem is not there.", "Not a problem is."],
+        "answer": "It's okay.",
+        "why": "It's okay or never mind."
+      },
+      {
+        "prompt": "Puriyala. In natural English:",
+        "options": ["I don't understand.", "Not understanding.", "Understand no."],
+        "answer": "I don't understand.",
+        "why": "I don't understand is the full sentence."
+      },
+      {
+        "prompt": "Konjam irunga, on the phone:",
+        "options": ["Hold on, please.", "Be a little.", "Little wait."],
+        "answer": "Hold on, please.",
+        "why": "Hold on or just a minute."
+      },
+      {
+        "prompt": "Enna aachu? In natural English:",
+        "options": ["What happened?", "What became?", "What is it happened?"],
+        "answer": "What happened?",
+        "why": "What happened? is the natural question."
+      }
+    ]
+  },
+  {
+    "id": "fluency-change-one-word",
+    "title": "One sentence, many sentences",
+    "level": 1,
+    "summary": "Copy a sentence you know and change one word to make new ones",
+    "rules": [
+      "Take one correct sentence you know well, and change one word at a time to make many new ones.",
+      "I'm going to the market. → I'm going to the office. → I'm going to the bank.",
+      "Change the person: I like tea. → She likes tea. → They like tea. (Remember -s with he, she and it.)",
+      "Change the time: I play cricket. → I played cricket yesterday. → I will play cricket tomorrow.",
+      "Do this every day with one sentence you heard. In a month you will have hundreds of sentences ready."
+    ],
+    "examples": [
+      "Can I have some water? → Can I have some tea? → Can I have the bill?",
+      "I have to call my mother. → I have to finish my work.",
+      "She works in Chennai. → She lives in Chennai. → She studied in Chennai.",
+      "I'm going to the shop. → I'm going to the office. → I'm going to the doctor.",
+      "Can you send me the file? → Can you send me the photo? → Can you send me the address?",
+      "I want to buy a phone. → I want to buy a bike. → I want to buy a house.",
+      "Did you call Ravi? → Did you meet Ravi? → Did you pay Ravi?",
+      "It's too hot. → It's too cold. → It's too late."
+    ],
+    "uses": [
+      "Ordering food: Can I have a dosa? Can I have a coffee?",
+      "Daily routine: I wake up at six. I leave at eight. I reach home at seven.",
+      "Talking about family: My brother works in Dubai. My sister works in Pune.",
+      "Practice on the bus: pick one sentence and change it five times."
+    ],
+    "questions": [
+      {
+        "prompt": "I like tea. → She ___ tea.",
+        "options": ["likes", "like", "liking"],
+        "answer": "likes",
+        "why": "With she, add -s."
+      },
+      {
+        "prompt": "I play cricket. → Yesterday I ___ cricket.",
+        "options": ["played", "play", "playing"],
+        "answer": "played",
+        "why": "Change the time: past simple."
+      },
+      {
+        "prompt": "I'm going to the market. → I'm going ___ the office.",
+        "options": ["to", "at", "in"],
+        "answer": "to",
+        "why": "Only the place changes; to stays."
+      },
+      {
+        "prompt": "Can I have some water? → ___ I have the bill?",
+        "options": ["Can", "Do", "Am"],
+        "answer": "Can",
+        "why": "Keep the same opener and change the end."
+      },
+      {
+        "prompt": "They live in Madurai. → He ___ in Madurai.",
+        "options": ["lives", "live", "living"],
+        "answer": "lives",
+        "why": "With he, add -s."
+      },
+      {
+        "prompt": "I will call you. → I ___ call you yesterday.",
+        "options": ["called", "will called", "call"],
+        "answer": "called",
+        "why": "Change to the past: called."
+      }
+    ]
+  },
+  {
+    "id": "fluency-easy-words",
+    "title": "Can't find the word? Use an easy one",
+    "level": 2,
+    "summary": "Describe it, or say it another way, and keep talking",
+    "rules": [
+      "If a hard word won't come, use simple words: move it to tomorrow instead of postpone.",
+      "Describe it: It's a thing you use to... It's a kind of... It's like a... but...",
+      "Use the opposite with not: not expensive instead of affordable, not happy instead of upset.",
+      "Use general words: thing, place, person, stuff: the place where you get your hair cut.",
+      "Don't stop or switch to Tamil. Keep going in simple English, and the listener will help you."
+    ],
+    "examples": [
+      "It's the thing you use to open a bottle.",
+      "Can we move the meeting to Friday?",
+      "It's a kind of sweet, made with milk and rice.",
+      "The food was not good. (instead of: The food was mediocre.)",
+      "The person who fixes pipes. (a plumber)",
+      "The place where you keep cars. (a garage)",
+      "The machine that washes clothes. (a washing machine)",
+      "Very, very tired. (exhausted)",
+      "Not expensive. (cheap, affordable)",
+      "The day after tomorrow."
+    ],
+    "uses": [
+      "At a shop: I need the thing for charging my phone, the cable.",
+      "At the doctor: It's a pain that comes and goes.",
+      "At work: Can we do it later? (instead of: Can we defer it?)",
+      "Explaining Indian things: Pongal is a harvest festival, a bit like Thanksgiving."
+    ],
+    "questions": [
+      {
+        "prompt": "You forgot the word scissors. What can you say?",
+        "options": ["The thing you use to cut paper.", "I don't know English.", "Nothing."],
+        "answer": "The thing you use to cut paper.",
+        "why": "Describe what it does."
+      },
+      {
+        "prompt": "Easy way to say postpone the meeting:",
+        "options": ["move the meeting to later", "stop the meeting", "start the meeting"],
+        "answer": "move the meeting to later",
+        "why": "Postpone means move to a later time."
+      },
+      {
+        "prompt": "Easy way to say affordable:",
+        "options": ["not expensive", "not cheap", "very costly"],
+        "answer": "not expensive",
+        "why": "Use not + the opposite."
+      },
+      {
+        "prompt": "Describe a salon:",
+        "options": ["the place where you get your hair cut", "the place where you buy food", "the person who cuts hair"],
+        "answer": "the place where you get your hair cut",
+        "why": "the place where you + action."
+      },
+      {
+        "prompt": "You forget a word in a meeting. What's best?",
+        "options": ["Keep going with simple words", "Stop talking", "Switch to Tamil"],
+        "answer": "Keep going with simple words",
+        "why": "Simple English keeps the conversation going."
+      },
+      {
+        "prompt": "It's a ___ of bread, round and flat.",
+        "options": ["kind", "sort of kind", "type of a"],
+        "answer": "kind",
+        "why": "It's a kind of + thing."
+      }
+    ]
+  },
+  {
+    "id": "fluency-buy-time",
+    "title": "Words that give you time to think",
+    "level": 2,
+    "summary": "Natural phrases to use instead of silence or umm",
+    "rules": [
+      "Everyone needs time to think. Use a phrase instead of a long silence or umm: Let me think. Well, ... That's a good question.",
+      "To find the words: How can I put it? What's the word? I mean...",
+      "To start an answer: Actually, ... To be honest, ... Basically, ...",
+      "To repeat or explain: What I mean is... In other words...",
+      "Use one or two, not one in every sentence."
+    ],
+    "examples": [
+      "Let me think... I'd say about five years.",
+      "That's a good question. Well, I think it depends on the price.",
+      "How can I put it? He's not very easy to work with.",
+      "What I mean is, we need more time.",
+      "Hmm, give me a second.",
+      "Let me see...",
+      "Good question. I'm not sure, but I think so.",
+      "Well, it's hard to say.",
+      "You know, I've never thought about that.",
+      "Let me put it this way: it's not easy.",
+      "What's the word... oh yes, a receipt.",
+      "To be honest, I don't remember.",
+      "Can I get back to you on that?",
+      "That's interesting. Let me think about it.",
+      "Basically, we need more people.",
+      "I mean, it's possible, but it's difficult."
+    ],
+    "uses": [
+      "Interviews: That's a good question. Let me think for a second.",
+      "Meetings: Well, to be honest, I'm not sure about the date.",
+      "Explaining: Basically, the app helps you learn English.",
+      "Fixing your words: What I mean is, we should start early."
+    ],
+    "questions": [
+      {
+        "prompt": "An interviewer asks a hard question. What can you say first?",
+        "options": ["That's a good question.", "Umm umm umm.", "No."],
+        "answer": "That's a good question.",
+        "why": "It gives you time and sounds polite."
+      },
+      {
+        "prompt": "___ me think for a moment.",
+        "options": ["Let", "Make", "Allow"],
+        "answer": "Let",
+        "why": "The phrase is let me think."
+      },
+      {
+        "prompt": "How can I ___ it? He's a bit lazy.",
+        "options": ["put", "keep", "make"],
+        "answer": "put",
+        "why": "How can I put it? helps you find words."
+      },
+      {
+        "prompt": "What I ___ is, we need a bigger room.",
+        "options": ["mean", "said", "telling"],
+        "answer": "mean",
+        "why": "What I mean is... explains your point again."
+      },
+      {
+        "prompt": "___ honest, I didn't like the food.",
+        "options": ["To be", "For be", "Being"],
+        "answer": "To be",
+        "why": "To be honest gives an honest opinion."
+      },
+      {
+        "prompt": "Which is best to fill a pause?",
+        "options": ["Well, ...", "Silence for ten seconds", "Saying sorry again and again"],
+        "answer": "Well, ...",
+        "why": "Well gives you a natural moment to think."
+      }
+    ]
+  },
+  {
+    "id": "fluency-repair",
+    "title": "Made a mistake? Fix it and go on",
+    "level": 2,
+    "summary": "Correcting yourself and asking for help, without stopping",
+    "rules": [
+      "Mistakes are normal. Fix them quickly with Sorry, I mean... and keep going: He goes, sorry, he went home.",
+      "Ask for a word: What's the word for...? How do you say kuzhambu in English?",
+      "Check you were understood: Do you know what I mean? Does that make sense?",
+      "Ask the listener to repeat or slow down: Sorry, could you say that again? Could you speak a little slower?",
+      "Don't apologise for your English again and again. Just fix the word and carry on."
+    ],
+    "examples": [
+      "I'll meet you on Monday, sorry, I mean Tuesday.",
+      "What's the word for the thing you hang clothes on?",
+      "Sorry, could you speak a little slower?",
+      "Does that make sense?",
+      "Sorry, I said Monday. I meant Tuesday.",
+      "Let me say that again.",
+      "Sorry, I don't know the word in English. It's a kind of tool.",
+      "Did I say that right?",
+      "Sorry, what does that mean?",
+      "Could you write it down for me?",
+      "Sorry, I didn't catch that.",
+      "In other words, we need more time.",
+      "Wait, let me start again.",
+      "Is that the right word?"
+    ],
+    "uses": [
+      "Phone calls: Sorry, could you repeat the number?",
+      "Meetings: Sorry, I mean the March report, not April.",
+      "With friends: How do you say vadai in English?",
+      "Explaining: Do you know what I mean?"
+    ],
+    "questions": [
+      {
+        "prompt": "You said Monday but meant Tuesday. Fix it:",
+        "options": ["Monday, sorry, I mean Tuesday.", "Monday. Sorry sorry sorry.", "Stop and say nothing."],
+        "answer": "Monday, sorry, I mean Tuesday.",
+        "why": "Fix the word and keep going."
+      },
+      {
+        "prompt": "What's the ___ for this in English?",
+        "options": ["word", "meaning word", "say"],
+        "answer": "word",
+        "why": "What's the word for...? asks for a word."
+      },
+      {
+        "prompt": "How do you ___ payasam in English?",
+        "options": ["say", "tell", "speak"],
+        "answer": "say",
+        "why": "How do you say...? asks for a translation."
+      },
+      {
+        "prompt": "Does that make ___?",
+        "options": ["sense", "meaning", "clear"],
+        "answer": "sense",
+        "why": "Does that make sense? checks understanding."
+      },
+      {
+        "prompt": "Could you speak a little ___?",
+        "options": ["slower", "slowly more", "less fast more"],
+        "answer": "slower",
+        "why": "Speak slower asks someone to slow down."
+      },
+      {
+        "prompt": "What's the best way to handle a small mistake?",
+        "options": ["Fix it and continue", "Say sorry for your English many times", "Stop speaking"],
+        "answer": "Fix it and continue",
+        "why": "Quick fixes keep you fluent."
+      }
+    ]
+  }
+]
