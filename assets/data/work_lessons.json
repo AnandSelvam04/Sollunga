@@ -1,0 +1,379 @@
+[
+  {
+    "id": "work-phone-calls",
+    "title": "Making and taking phone calls",
+    "level": 1,
+    "summary": "Answering, asking for someone and taking a message",
+    "rules": [
+      "Answer with a greeting and your name or company: Hello, Sundar speaking. Good morning, ABC Traders, how can I help you?",
+      "Say who you are with this is, not I am: Hi, this is Priya from the accounts team.",
+      "Ask for someone politely: Could I speak to Mr Kumar, please? Is Anitha there?",
+      "Ask the caller to wait with hold on or one moment, please. Say I'll put you through when you connect them.",
+      "If the person isn't there: I'm afraid he's not at his desk. Can I take a message? I'll ask him to call you back."
+    ],
+    "examples": [
+      "Hello, this is Arun from Sun Software.",
+      "Could I speak to the manager, please?",
+      "One moment, please. I'll put you through.",
+      "She's in a meeting. Can I take a message?"
+    ],
+    "uses": [
+      "Calling an office: Hi, this is Ravi. Could I speak to Meena, please?",
+      "Answering at work: Good morning, Sri Agencies, Divya speaking.",
+      "When the person is busy: He's on another call. Can he call you back?",
+      "When the line is bad: Sorry, could you speak a little louder?"
+    ],
+    "questions": [
+      {
+        "prompt": "Hello, ___ Ramesh from the bank.",
+        "options": ["this is", "I am", "here is"],
+        "answer": "this is",
+        "why": "On the phone, say this is, not I am."
+      },
+      {
+        "prompt": "___ I speak to Mrs Latha, please?",
+        "options": ["Could", "Will", "Shall"],
+        "answer": "Could",
+        "why": "Could I speak to ...? is the polite way to ask."
+      },
+      {
+        "prompt": "One moment, please. I'll put you ___.",
+        "options": ["through", "across", "over"],
+        "answer": "through",
+        "why": "Put someone through means connect the call."
+      },
+      {
+        "prompt": "She isn't here right now. Can I ___ a message?",
+        "options": ["take", "make", "do"],
+        "answer": "take",
+        "why": "You take a message for someone."
+      },
+      {
+        "prompt": "Which is the best way to answer a work call?",
+        "options": ["Hello, who is this?", "Good morning, Kumar speaking.", "Yes, tell me."],
+        "answer": "Good morning, Kumar speaking.",
+        "why": "A greeting and your name sounds polite and clear."
+      },
+      {
+        "prompt": "I'll ask him to call you ___ in an hour.",
+        "options": ["back", "again back", "return"],
+        "answer": "back",
+        "why": "Call back means return a call."
+      }
+    ]
+  },
+  {
+    "id": "work-voice-messages",
+    "title": "Leaving a voice message",
+    "level": 1,
+    "summary": "Who you are, why you called and how to reach you",
+    "rules": [
+      "Start with a greeting and your name: Hi, this is Karthik from Green Builders.",
+      "Say why you are calling in one sentence: I'm calling about the meeting on Friday.",
+      "Say what you want them to do: Could you call me back when you're free?",
+      "Give your number slowly, in groups, and say it twice: 98401 23456. Again, 98401 23456.",
+      "End politely: Thanks a lot. Bye. Keep the whole message under 30 seconds."
+    ],
+    "examples": [
+      "Hi Meena, this is Sathish. I'm calling about tomorrow's delivery.",
+      "Please call me back on 98765 43210.",
+      "If I don't hear from you, I'll call again in the afternoon."
+    ],
+    "uses": [
+      "When nobody answers: Hi, this is Deepa. Please call me back when you can.",
+      "Following up on work: I'm calling about the quote you sent last week.",
+      "Changing a plan: I'm calling to say I'll be ten minutes late.",
+      "WhatsApp voice notes: the same order works: who, why, what next."
+    ],
+    "questions": [
+      {
+        "prompt": "Hi, this is Anand. I'm calling ___ the invoice you sent.",
+        "options": ["about", "for to", "regarding about"],
+        "answer": "about",
+        "why": "I'm calling about ... gives the reason for the call."
+      },
+      {
+        "prompt": "Could you call me ___ when you're free?",
+        "options": ["back", "again", "return"],
+        "answer": "back",
+        "why": "Call me back means return my call."
+      },
+      {
+        "prompt": "What should come first in a voice message?",
+        "options": ["Your phone number", "Your name and a greeting", "Thank you and bye"],
+        "answer": "Your name and a greeting",
+        "why": "Say who you are first, so they know who is calling."
+      },
+      {
+        "prompt": "How should you say your phone number?",
+        "options": ["Very fast, once", "Slowly, in groups, twice", "Only the last four digits"],
+        "answer": "Slowly, in groups, twice",
+        "why": "Slow groups, said twice, are easy to write down."
+      },
+      {
+        "prompt": "I'm calling ___ say I'll be late today.",
+        "options": ["to", "for", "that"],
+        "answer": "to",
+        "why": "I'm calling to + verb gives the purpose."
+      },
+      {
+        "prompt": "If I don't hear from you, I'll ___ again tomorrow.",
+        "options": ["call", "calling", "called"],
+        "answer": "call",
+        "why": "After I'll, use the base verb."
+      }
+    ]
+  },
+  {
+    "id": "work-video-calls",
+    "title": "Video calls and online meetings",
+    "level": 2,
+    "summary": "Sound problems, sharing a screen and joining late",
+    "rules": [
+      "Check sound and video: Can you hear me? Can you see my screen?",
+      "Tell someone politely about a problem: I think you're on mute. Your video is frozen. You're breaking up.",
+      "Ask them to repeat: Sorry, you broke up for a second. Could you say that again?",
+      "Share your screen: Let me share my screen. Can everyone see it now?",
+      "Join late or leave early politely: Sorry I'm late, I had trouble joining. I'm afraid I have to drop off at four."
+    ],
+    "examples": [
+      "Hi everyone, can you all hear me?",
+      "Ravi, I think you're on mute.",
+      "Let me share my screen.",
+      "Sorry, I need to drop off now. I'll catch up on the notes."
+    ],
+    "uses": [
+      "Starting a meeting: Good morning, everyone. Can you hear me clearly?",
+      "Fixing problems: Your voice is breaking up. Could you turn off your video?",
+      "Showing work: Let me share my screen and walk you through it.",
+      "Leaving: I have another call at three, so I'll drop off now. Thanks, everyone."
+    ],
+    "questions": [
+      {
+        "prompt": "Can you ___ me? I'm not sure my microphone is working.",
+        "options": ["hear", "listen", "listen to"],
+        "answer": "hear",
+        "why": "Can you hear me? checks if your sound is working."
+      },
+      {
+        "prompt": "Ravi, I think you're on ___. We can't hear you.",
+        "options": ["mute", "silent", "quiet"],
+        "answer": "mute",
+        "why": "On mute means the microphone is switched off."
+      },
+      {
+        "prompt": "Sorry, you broke ___. Could you say that again?",
+        "options": ["up", "down", "off"],
+        "answer": "up",
+        "why": "Break up means the sound keeps cutting out."
+      },
+      {
+        "prompt": "Let me ___ my screen so you can see the report.",
+        "options": ["share", "show off", "give"],
+        "answer": "share",
+        "why": "In video calls, you share your screen."
+      },
+      {
+        "prompt": "I'm afraid I have to ___ off at four for another call.",
+        "options": ["drop", "fall", "go"],
+        "answer": "drop",
+        "why": "Drop off means leave a call."
+      },
+      {
+        "prompt": "Which is the most polite way to say someone is on mute?",
+        "options": ["You are mute!", "I think you're on mute.", "Why are you on mute?"],
+        "answer": "I think you're on mute.",
+        "why": "I think ... is gentle and polite."
+      }
+    ]
+  },
+  {
+    "id": "work-meetings",
+    "title": "Speaking up in meetings",
+    "level": 2,
+    "summary": "Interrupting politely, asking to repeat, agreeing and disagreeing",
+    "rules": [
+      "Interrupt politely: Sorry to interrupt, but ... Can I add something here?",
+      "Ask someone to repeat or explain: Sorry, could you repeat that? What do you mean by ...?",
+      "Agree: I agree with Priya. That's a good point.",
+      "Disagree politely with a soft start: I see your point, but ... I'm not sure I agree.",
+      "Check you understood: So, if I understand correctly, we're moving the deadline to Monday?"
+    ],
+    "examples": [
+      "Sorry to interrupt, but I think the budget is too low.",
+      "Could you explain what you mean by phase two?",
+      "I see your point, but I think we need more time.",
+      "So, just to check, I'll send the report by Friday?"
+    ],
+    "uses": [
+      "Adding your idea: Can I add something? We could ask the client first.",
+      "When you didn't catch something: Sorry, could you go over that again?",
+      "Disagreeing with your manager: I understand, but I'm worried the date is too close.",
+      "Ending with clear actions: So, to sum up, Ravi will call the client and I'll update the plan."
+    ],
+    "questions": [
+      {
+        "prompt": "___ to interrupt, but can I add something?",
+        "options": ["Sorry", "Excuse", "Wait"],
+        "answer": "Sorry",
+        "why": "Sorry to interrupt, but ... is polite."
+      },
+      {
+        "prompt": "Could you ___ that, please? I missed the last part.",
+        "options": ["repeat", "repeat again", "say back"],
+        "answer": "repeat",
+        "why": "Repeat already means say again, so don't add again."
+      },
+      {
+        "prompt": "I see your ___, but I think it will cost too much.",
+        "options": ["point", "idea point", "meaning"],
+        "answer": "point",
+        "why": "I see your point, but ... disagrees politely."
+      },
+      {
+        "prompt": "Which is a polite way to disagree?",
+        "options": ["You are wrong.", "No, that's not correct.", "I'm not sure I agree with that."],
+        "answer": "I'm not sure I agree with that.",
+        "why": "A soft start keeps the meeting friendly."
+      },
+      {
+        "prompt": "So, if I understand ___, the meeting is moved to Tuesday?",
+        "options": ["correctly", "correct", "rightly"],
+        "answer": "correctly",
+        "why": "If I understand correctly checks what you heard."
+      },
+      {
+        "prompt": "That's a good ___. I agree with Meena.",
+        "options": ["point", "talk", "saying"],
+        "answer": "point",
+        "why": "That's a good point shows you agree."
+      }
+    ]
+  },
+  {
+    "id": "work-small-talk",
+    "title": "Small talk with colleagues",
+    "level": 2,
+    "summary": "Easy chats before meetings, at lunch and at the end of the day",
+    "rules": [
+      "Start with easy topics: the weekend, the weather, lunch, travel, festivals. Avoid salary, religion and politics at first.",
+      "Ask open questions that need more than yes or no: How was your weekend? What did you do?",
+      "Give a little more than a one-word answer, then ask back: It was good, I went to my cousin's wedding. How about you?",
+      "Show interest: Oh, really? That sounds fun. How was it?",
+      "End a chat politely: Anyway, I'd better get back to work. Nice talking to you."
+    ],
+    "examples": [
+      "How was your weekend?",
+      "It was nice, thanks. I went to Mahabalipuram with my family. What about you?",
+      "Are you going home for Pongal?",
+      "Anyway, I'd better get going. See you tomorrow."
+    ],
+    "uses": [
+      "Before a meeting starts: How's your week going so far?",
+      "At lunch: What are you having today? That looks good.",
+      "Meeting a new colleague: Which team are you in? How long have you been here?",
+      "Leaving: I'd better get back to work. Talk to you later."
+    ],
+    "questions": [
+      {
+        "prompt": "How ___ your weekend?",
+        "options": ["was", "did", "were"],
+        "answer": "was",
+        "why": "How was your weekend? is the usual question."
+      },
+      {
+        "prompt": "It was good, thanks. What ___ you?",
+        "options": ["about", "for", "with"],
+        "answer": "about",
+        "why": "What about you? asks the same question back."
+      },
+      {
+        "prompt": "Which question keeps the chat going best?",
+        "options": ["Did you have a good weekend?", "What did you do at the weekend?", "Weekend okay?"],
+        "answer": "What did you do at the weekend?",
+        "why": "An open question needs more than yes or no."
+      },
+      {
+        "prompt": "Anyway, I'd ___ get back to work.",
+        "options": ["better", "best", "rather to"],
+        "answer": "better",
+        "why": "I'd better ... ends a chat politely."
+      },
+      {
+        "prompt": "Oh, really? That ___ fun!",
+        "options": ["sounds", "listens", "hears"],
+        "answer": "sounds",
+        "why": "That sounds fun shows interest."
+      },
+      {
+        "prompt": "Which topic is best for small talk with a new colleague?",
+        "options": ["Their salary", "The weekend", "Their religion"],
+        "answer": "The weekend",
+        "why": "Easy, friendly topics are best at first."
+      }
+    ]
+  },
+  {
+    "id": "work-presentations",
+    "title": "Giving a short presentation",
+    "level": 3,
+    "summary": "Starting, moving between parts, showing a chart and ending",
+    "rules": [
+      "Start by saying what you'll talk about: Today I'd like to talk about our sales this year.",
+      "Give the plan: First, I'll show the numbers. Then I'll explain the reasons. Finally, I'll suggest next steps.",
+      "Move on clearly: Let's move on to the next point. Now let's look at the costs.",
+      "Point to a chart: As you can see, sales went up in March. This chart shows ...",
+      "End and invite questions: To sum up, ... Thank you for listening. Are there any questions?"
+    ],
+    "examples": [
+      "Good morning. Today I'd like to talk about our new app.",
+      "Let's move on to the budget.",
+      "As you can see from this chart, costs went down by ten percent.",
+      "Thank you for listening. I'm happy to take any questions."
+    ],
+    "uses": [
+      "Team updates: Today I'll give a quick update on the project.",
+      "College or training seminars: First, I'll explain the idea, then show an example.",
+      "Showing results to a manager: As you can see, we finished two weeks early.",
+      "Answering questions: That's a good question. Let me check and get back to you."
+    ],
+    "questions": [
+      {
+        "prompt": "Today I'd like to ___ about our plans for next year.",
+        "options": ["talk", "tell", "say"],
+        "answer": "talk",
+        "why": "Talk about a topic; tell needs a person after it."
+      },
+      {
+        "prompt": "Let's move ___ to the next point.",
+        "options": ["on", "in", "up"],
+        "answer": "on",
+        "why": "Move on means go to the next part."
+      },
+      {
+        "prompt": "As you can ___, sales went up in June.",
+        "options": ["see", "look", "watch"],
+        "answer": "see",
+        "why": "As you can see points to a chart or slide."
+      },
+      {
+        "prompt": "Thank you for ___. Are there any questions?",
+        "options": ["listening", "hearing", "listen"],
+        "answer": "listening",
+        "why": "Thank you for + -ing."
+      },
+      {
+        "prompt": "A listener asks something you don't know. What is a good answer?",
+        "options": ["I don't know.", "That's a good question. Let me check and get back to you.", "That's not important."],
+        "answer": "That's a good question. Let me check and get back to you.",
+        "why": "It is honest and polite, and promises an answer."
+      },
+      {
+        "prompt": "To ___ up, the project is on time and within budget.",
+        "options": ["sum", "end", "finish"],
+        "answer": "sum",
+        "why": "To sum up starts the ending."
+      }
+    ]
+  }
+]

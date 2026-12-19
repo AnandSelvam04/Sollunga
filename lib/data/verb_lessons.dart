@@ -21,7 +21,13 @@ class VerbLessons {
   /// Verbs that are easy to mix up, like make and do.
   static List<GrammarLesson> get pairs => _pairs;
 
-  static List<GrammarLesson> get all => [...helpers, ...tenses, ...pairs];
+  static List<GrammarLesson> _phrasal = const [];
+
+  /// Phrasal verbs, like turn off and give up.
+  static List<GrammarLesson> get phrasal => _phrasal;
+
+  static List<GrammarLesson> get all =>
+      [...helpers, ...tenses, ...pairs, ...phrasal];
 
   /// Replaces the lessons with those in [json], from
   /// `assets/data/verb_lessons.json`.
@@ -33,5 +39,6 @@ class VerbLessons {
     _helpers = read('helpers');
     _tenses = read('tenses');
     _pairs = read('pairs');
+    _phrasal = read('phrasal');
   }
 }
