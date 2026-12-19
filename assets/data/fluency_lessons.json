@@ -13,7 +13,13 @@
     "examples": [
       "Naan office-ukku poren → I'm going to the office.",
       "Avan enakku phone pannaan → He called me.",
-      "Amma kadaiyil kaai vaanginaanga → My mother bought vegetables at the shop."
+      "Amma kadaiyil kaai vaanginaanga → My mother bought vegetables at the shop.",
+      "Naan nethu padam paathen → I watched a film yesterday.",
+      "Appa car-a wash pannaaru → My father washed the car.",
+      "Naanga Ooty-ku poga porom → We're going to Ooty.",
+      "Aval enakku oru gift kuduthaa → She gave me a gift.",
+      "Naan kaalaiyila tea kudippen → I drink tea in the morning.",
+      "Thambi kitchen-la saapaadu senjaan → My brother cooked food in the kitchen."
     ],
     "uses": [
       "Every sentence you say: who, action, then the rest.",
@@ -76,7 +82,19 @@
       "I want to learn swimming.",
       "I have to finish this today.",
       "Could you please send me the details?",
-      "I think we should leave now."
+      "I think we should leave now.",
+      "I'm going to call him tonight.",
+      "I'd like to book a table for four.",
+      "Can you help me with this?",
+      "Do you know where the bank is?",
+      "I'm looking for a pharmacy.",
+      "I need to talk to you.",
+      "I'm planning to visit my village.",
+      "I'm not sure, but I think it's Tuesday.",
+      "Is it okay if I leave early today?",
+      "How about going for a walk?",
+      "I was wondering if you could help me.",
+      "The problem is, I don't have time."
     ],
     "uses": [
       "At a shop: Can I see that one? I'd like to try it.",
@@ -137,7 +155,13 @@
     "examples": [
       "I'm sorry. I forgot your birthday.",
       "The shop was closed. I'll go tomorrow.",
-      "I like the job. The people are nice, but the hours are long."
+      "I like the job. The people are nice, but the hours are long.",
+      "I called you. You didn't answer.",
+      "It was raining. We stayed at home.",
+      "My phone is old. It's very slow. I need a new one.",
+      "The food was good. The service was slow.",
+      "I'm free on Sunday. Let's meet.",
+      "He's new here. Please help him."
     ],
     "uses": [
       "Explaining a problem: My phone isn't working. The screen is black.",
@@ -200,7 +224,25 @@
       "Romba nandri → Thank you so much.",
       "Enna aachu? → What happened?",
       "Seri, paakalaam → Okay, let's see.",
-      "Onnum illa → It's nothing. / Nothing much."
+      "Onnum illa → It's nothing. / Nothing much.",
+      "Saapteengala? → Have you eaten?",
+      "Poittu varen → See you. / I'll be back.",
+      "Enna vishayam? → What's up? / What's the matter?",
+      "Paravaalla → It's okay. / Never mind.",
+      "Konjam wait pannunga → Please wait a moment.",
+      "Sollunga → Go ahead. / Tell me.",
+      "Enakku theriyaadhu → I don't know.",
+      "Seekiram vaa → Come quickly. / Hurry up.",
+      "Adhu sari → That's right.",
+      "Romba kashtama irukku → It's really hard.",
+      "Edhukku? → Why? / What for?",
+      "Kandippa → Sure. / Definitely.",
+      "Pesaama iru → Please be quiet.",
+      "Ennaala mudiyaadhu → I can't do it.",
+      "Neenga sonna maadhiri → As you said.",
+      "Nalla irukeengala? → How are you?",
+      "Paathu po → Take care. / Go safely.",
+      "Seri, apparam pesalaam → Okay, let's talk later."
     ],
     "uses": [
       "Greeting relatives: Have you eaten? How is everyone at home?",
@@ -262,7 +304,12 @@
     "examples": [
       "Can I have some water? → Can I have some tea? → Can I have the bill?",
       "I have to call my mother. → I have to finish my work.",
-      "She works in Chennai. → She lives in Chennai. → She studied in Chennai."
+      "She works in Chennai. → She lives in Chennai. → She studied in Chennai.",
+      "I'm going to the shop. → I'm going to the office. → I'm going to the doctor.",
+      "Can you send me the file? → Can you send me the photo? → Can you send me the address?",
+      "I want to buy a phone. → I want to buy a bike. → I want to buy a house.",
+      "Did you call Ravi? → Did you meet Ravi? → Did you pay Ravi?",
+      "It's too hot. → It's too cold. → It's too late."
     ],
     "uses": [
       "Ordering food: Can I have a dosa? Can I have a coffee?",
@@ -325,7 +372,13 @@
       "It's the thing you use to open a bottle.",
       "Can we move the meeting to Friday?",
       "It's a kind of sweet, made with milk and rice.",
-      "The food was not good. (instead of: The food was mediocre.)"
+      "The food was not good. (instead of: The food was mediocre.)",
+      "The person who fixes pipes. (a plumber)",
+      "The place where you keep cars. (a garage)",
+      "The machine that washes clothes. (a washing machine)",
+      "Very, very tired. (exhausted)",
+      "Not expensive. (cheap, affordable)",
+      "The day after tomorrow."
     ],
     "uses": [
       "At a shop: I need the thing for charging my phone, the cable.",
@@ -388,7 +441,19 @@
       "Let me think... I'd say about five years.",
       "That's a good question. Well, I think it depends on the price.",
       "How can I put it? He's not very easy to work with.",
-      "What I mean is, we need more time."
+      "What I mean is, we need more time.",
+      "Hmm, give me a second.",
+      "Let me see...",
+      "Good question. I'm not sure, but I think so.",
+      "Well, it's hard to say.",
+      "You know, I've never thought about that.",
+      "Let me put it this way: it's not easy.",
+      "What's the word... oh yes, a receipt.",
+      "To be honest, I don't remember.",
+      "Can I get back to you on that?",
+      "That's interesting. Let me think about it.",
+      "Basically, we need more people.",
+      "I mean, it's possible, but it's difficult."
     ],
     "uses": [
       "Interviews: That's a good question. Let me think for a second.",
@@ -451,7 +516,17 @@
       "I'll meet you on Monday, sorry, I mean Tuesday.",
       "What's the word for the thing you hang clothes on?",
       "Sorry, could you speak a little slower?",
-      "Does that make sense?"
+      "Does that make sense?",
+      "Sorry, I said Monday. I meant Tuesday.",
+      "Let me say that again.",
+      "Sorry, I don't know the word in English. It's a kind of tool.",
+      "Did I say that right?",
+      "Sorry, what does that mean?",
+      "Could you write it down for me?",
+      "Sorry, I didn't catch that.",
+      "In other words, we need more time.",
+      "Wait, let me start again.",
+      "Is that the right word?"
     ],
     "uses": [
       "Phone calls: Sorry, could you repeat the number?",

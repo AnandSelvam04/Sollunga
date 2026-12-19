@@ -388,5 +388,165 @@
       "How about the dosa place on Anna Nagar main road?",
       "It depends. Do you want veg or non veg?"
     ]
+  },
+  {
+    "id": "where-live",
+    "where": "Someone new",
+    "say": "Where do you live?",
+    "answers": [
+      "I live in Anna Nagar, near the park.",
+      "I live in Madurai, but I'm working in Chennai.",
+      "Not far from here, about ten minutes away."
+    ]
+  },
+  {
+    "id": "married",
+    "where": "Someone new",
+    "say": "Are you married?",
+    "answers": [
+      "Yes, I am. We have one son.",
+      "No, not yet.",
+      "Yes, I got married last year."
+    ]
+  },
+  {
+    "id": "family",
+    "where": "Someone new",
+    "say": "Do you have any brothers or sisters?",
+    "answers": [
+      "Yes, I have one elder sister.",
+      "No, I'm the only child.",
+      "I have two brothers. Both are younger than me."
+    ]
+  },
+  {
+    "id": "hobbies",
+    "where": "Someone new",
+    "say": "What do you do in your free time?",
+    "answers": [
+      "I like watching cricket and reading.",
+      "I usually spend time with my family.",
+      "I go for a walk and listen to music."
+    ]
+  },
+  {
+    "id": "doctor-problem",
+    "where": "At the doctor",
+    "say": "What's the problem?",
+    "answers": [
+      "I've had a fever for two days.",
+      "I have a bad headache since morning.",
+      "My throat hurts and I'm coughing a lot."
+    ]
+  },
+  {
+    "id": "pharmacy",
+    "where": "At a pharmacy",
+    "say": "Do you have a prescription?",
+    "answers": [
+      "Yes, here it is.",
+      "No, I just need something for a cold.",
+      "The doctor gave it to me. One moment."
+    ]
+  },
+  {
+    "id": "auto-fare",
+    "where": "An auto driver",
+    "say": "Where do you want to go?",
+    "answers": [
+      "To the railway station, please. How much?",
+      "To the bus stand. Will you go by meter?",
+      "Near the temple, in the main road."
+    ]
+  },
+  {
+    "id": "ticket",
+    "where": "At the ticket counter",
+    "say": "One way or return?",
+    "answers": [
+      "A return ticket, please.",
+      "Just one way, please.",
+      "Return, coming back on Sunday."
+    ]
+  },
+  {
+    "id": "pay-how",
+    "where": "At a shop",
+    "say": "Cash or card?",
+    "answers": [
+      "Can I pay by UPI?",
+      "By card, please.",
+      "Cash. Do you have change for five hundred?"
+    ]
+  },
+  {
+    "id": "size",
+    "where": "At a clothes shop",
+    "say": "What size do you need?",
+    "answers": [
+      "Medium, I think. Can I try it?",
+      "Do you have this in a larger size?",
+      "I'm not sure. Can you help me?"
+    ]
+  },
+  {
+    "id": "why-late-reply",
+    "where": "A friend",
+    "say": "Why didn't you reply to my message?",
+    "answers": [
+      "Sorry, I was busy. I just saw it.",
+      "My phone was switched off. Sorry!",
+      "I'm so sorry, I forgot. What's up?"
+    ]
+  },
+  {
+    "id": "ready-meeting",
+    "where": "Your manager",
+    "say": "Are you ready for the meeting?",
+    "answers": [
+      "Yes, I've prepared the slides.",
+      "Almost. I need five more minutes.",
+      "Yes. Should I start with the update?"
+    ]
+  },
+  {
+    "id": "deadline",
+    "where": "Your manager",
+    "say": "Can you finish this by Friday?",
+    "answers": [
+      "Yes, I'll send it by Thursday evening.",
+      "I'll try my best. Can I have till Monday if needed?",
+      "It's a bit tight, but I'll manage."
+    ]
+  },
+  {
+    "id": "sorry-wrong",
+    "where": "A stranger",
+    "say": "Sorry, I think you're in my seat.",
+    "answers": [
+      "Oh, sorry! Let me check my ticket.",
+      "I'm sorry, I'll move.",
+      "Are you sure? My ticket says 24."
+    ]
+  },
+  {
+    "id": "nice-to-meet",
+    "where": "Someone new",
+    "say": "Nice to meet you.",
+    "answers": [
+      "Nice to meet you too.",
+      "Same here. I've heard a lot about you.",
+      "Nice to meet you. I'm Anand."
+    ]
+  },
+  {
+    "id": "how-much-rent",
+    "where": "A house owner",
+    "say": "Do you have any questions about the house?",
+    "answers": [
+      "How much is the rent?",
+      "Is water included in the rent?",
+      "When can we move in?"
+    ]
   }
 ]

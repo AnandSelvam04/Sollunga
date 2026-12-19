@@ -19,7 +19,9 @@
       "examples": [
         "I'm planning to visit my aunt on Sunday.",
         "We're planning to buy a new fridge this month.",
-        "I'm planning to start walking every morning."
+        "I'm planning to start walking every morning.",
+        "I'm planning to learn driving this year.",
+        "Are you planning to come for the wedding?"
       ],
       "prompts": [
         "Say what you are planning to do this weekend.",
@@ -37,7 +39,9 @@
       "examples": [
         "I'm thinking of changing my job.",
         "I'm thinking of going to Ooty in May.",
-        "We're thinking of getting a dog."
+        "We're thinking of getting a dog.",
+        "I'm thinking of joining a gym.",
+        "She's thinking about moving to Bengaluru."
       ],
       "prompts": [
         "Say something you are thinking of doing this year.",
@@ -55,7 +59,9 @@
       "examples": [
         "I'd like to order a masala dosa, please.",
         "I'd like to book a table for four.",
-        "I'd like to learn how to swim."
+        "I'd like to learn how to swim.",
+        "I'd like to open a bank account.",
+        "We'd like to see the menu, please."
       ],
       "prompts": [
         "Say what you'd like to order at a restaurant.",
@@ -73,7 +79,9 @@
       "examples": [
         "I'm looking forward to the weekend.",
         "I'm looking forward to meeting your family.",
-        "We're looking forward to the holidays."
+        "We're looking forward to the holidays.",
+        "I'm looking forward to my sister's wedding.",
+        "I'm looking forward to hearing from you."
       ],
       "prompts": [
         "Say something you are looking forward to this week.",
@@ -91,7 +99,9 @@
       "examples": [
         "I've decided to save some money every month.",
         "I've decided to stop drinking cold drinks.",
-        "She has decided to study abroad."
+        "She has decided to study abroad.",
+        "We've decided to move to a bigger house.",
+        "He decided to take the night bus."
       ],
       "prompts": [
         "Say something you have decided to do differently.",
@@ -109,7 +119,9 @@
       "examples": [
         "Could you please close the window?",
         "Could you please speak a little slowly?",
-        "Could you send me the photos?"
+        "Could you send me the photos?",
+        "Could you check my bill, please?",
+        "Can you please call me back in ten minutes?"
       ],
       "prompts": [
         "Ask a shopkeeper to show you a bigger size.",
@@ -127,7 +139,9 @@
       "examples": [
         "Do you mind if I sit here?",
         "Do you mind if I open the window?",
-        "Do you mind if I call you later?"
+        "Do you mind if I call you later?",
+        "Do you mind if I turn on the fan?",
+        "Do you mind if I bring my son?"
       ],
       "prompts": [
         "Ask a stranger if you can sit next to them.",
@@ -150,7 +164,9 @@
       "examples": [
         "Is it okay if I come a little late?",
         "Is it okay if I pay by card?",
-        "Is it okay if I take a photo?"
+        "Is it okay if I take a photo?",
+        "Is it okay if I sit here?",
+        "Is it alright if I call you tonight?"
       ],
       "prompts": [
         "Ask if you can pay by phone.",
@@ -168,7 +184,9 @@
       "examples": [
         "Would you like some tea?",
         "Would you like to come for dinner on Friday?",
-        "Would you like me to help you?"
+        "Would you like me to help you?",
+        "Would you like some more rice?",
+        "Would you like to sit down?"
       ],
       "prompts": [
         "Offer your guest something to drink.",
@@ -186,7 +204,9 @@
       "examples": [
         "Can you tell me where the bus stand is?",
         "Could you tell me what time the shop opens?",
-        "Can you tell me how to get to the station?"
+        "Can you tell me how to get to the station?",
+        "Can you tell me how much this costs?",
+        "Could you tell me where the toilet is?"
       ],
       "prompts": [
         "Ask a stranger for directions to a hospital.",
@@ -204,7 +224,9 @@
       "examples": [
         "In my opinion, Chennai is the best city for food.",
         "In my opinion, children should play outside more.",
-        "In my opinion, this phone is too expensive."
+        "In my opinion, this phone is too expensive.",
+        "In my opinion, walking is the best exercise.",
+        "In my opinion, the new rule is good for everyone."
       ],
       "prompts": [
         "Give your opinion about the best festival.",
@@ -222,7 +244,9 @@
       "examples": [
         "I think it's better to leave early.",
         "I think it's better to call him than to send a message.",
-        "It's better to book the tickets now."
+        "It's better to book the tickets now.",
+        "It's better to eat at home.",
+        "I think it's better to ask the doctor."
       ],
       "prompts": [
         "Say why it's better to take the train or the bus.",
@@ -240,7 +264,9 @@
       "examples": [
         "I'm not sure whether I can come tomorrow.",
         "I'm not sure if the shop is open today.",
-        "I'm not sure whether this is the right bus."
+        "I'm not sure whether this is the right bus.",
+        "I'm not sure whether he got my message.",
+        "I'm not sure if I locked the door."
       ],
       "prompts": [
         "Say you don't know if you can join a party.",
@@ -258,7 +284,9 @@
       "examples": [
         "I agree with you, but it's too far.",
         "I agree with you about the food.",
-        "I agree, but we need more time."
+        "I agree, but we need more time.",
+        "I agree with Priya on this.",
+        "I agree, it's a good idea."
       ],
       "prompts": [
         "Agree with a friend but add a small problem.",
@@ -276,7 +304,9 @@
       "examples": [
         "It depends on the weather.",
         "It depends on how much it costs.",
-        "It depends on my manager."
+        "It depends on my manager.",
+        "The price depends on the size.",
+        "It depends on what time I finish work."
       ],
       "prompts": [
         "Someone asks if you will travel next week. Answer with it depends on.",
@@ -294,7 +324,9 @@
       "examples": [
         "I'm worried about my exam.",
         "She's worried about her mother's health.",
-        "I'm worried about the traffic."
+        "I'm worried about the traffic.",
+        "I'm worried about my son's health.",
+        "Are you worried about the interview?"
       ],
       "prompts": [
         "Say something you are worried about at work.",
@@ -312,7 +344,9 @@
       "examples": [
         "I'm having trouble with my laptop.",
         "I'm having trouble sleeping these days.",
-        "There's a problem with my bill."
+        "There's a problem with my bill.",
+        "I'm having trouble with my internet connection.",
+        "I'm having trouble finding your house."
       ],
       "prompts": [
         "Tell the shop you are having trouble with your new phone.",
@@ -330,7 +364,9 @@
       "examples": [
         "I'm tired of waiting.",
         "I'm tired of eating outside every day.",
-        "He's tired of the noise."
+        "He's tired of the noise.",
+        "I'm tired of the traffic every day.",
+        "She's tired of cooking every night."
       ],
       "prompts": [
         "Say something you are tired of doing every day.",
@@ -348,7 +384,9 @@
       "examples": [
         "I feel like eating biryani tonight.",
         "I don't feel like going out today.",
-        "I feel like watching a film."
+        "I feel like watching a film.",
+        "I feel like having some ice cream.",
+        "Do you feel like going for a walk?"
       ],
       "prompts": [
         "Say what you feel like eating today.",
@@ -366,7 +404,9 @@
       "examples": [
         "I'm really happy that you came.",
         "I'm glad that the rain stopped.",
-        "I'm happy that I passed the test."
+        "I'm happy that I passed the test.",
+        "I'm happy that you got the job.",
+        "I'm glad that you called."
       ],
       "prompts": [
         "Tell a friend you're happy that they visited.",
@@ -384,7 +424,9 @@
       "examples": [
         "The reason is that the bus was late.",
         "The reason is that I had a fever.",
-        "That's the reason why I called you."
+        "That's the reason why I called you.",
+        "The reason is that I missed the bus.",
+        "The reason is that I want to ask about Sunday."
       ],
       "prompts": [
         "Explain why you were late for work.",
@@ -402,7 +444,9 @@
       "examples": [
         "It was raining. That's why I stayed home.",
         "I love cooking. That's why I bought a new pan.",
-        "He was tired. That's why he slept early."
+        "He was tired. That's why he slept early.",
+        "I had a headache. That's why I didn't come.",
+        "She loves music. That's why she sings every day."
       ],
       "prompts": [
         "Say what happened and use that's why for the result.",
@@ -420,7 +464,9 @@
       "examples": [
         "Because of the traffic, I was late.",
         "The match was stopped because of the rain.",
-        "Because of you, I finished on time."
+        "Because of you, I finished on time.",
+        "We stayed home because of the rain.",
+        "Because of the strike, there were no buses."
       ],
       "prompts": [
         "Say something that happened because of the weather.",
@@ -438,7 +484,9 @@
       "examples": [
         "I'll call you as soon as I reach home.",
         "As soon as I saw her, I smiled.",
-        "Send me the file as soon as you can."
+        "Send me the file as soon as you can.",
+        "Call me as soon as you get the results.",
+        "As soon as I got home, I went to sleep."
       ],
       "prompts": [
         "Say what you will do as soon as you reach home.",
@@ -456,7 +504,9 @@
       "examples": [
         "Even though it was raining, we went out.",
         "Even though I was tired, I finished the work.",
-        "She came to work even though she had a cold."
+        "She came to work even though she had a cold.",
+        "Even though the shop was busy, they were very polite.",
+        "Although it was late, she called me."
       ],
       "prompts": [
         "Say something you did even though you were tired.",
@@ -474,7 +524,9 @@
       "examples": [
         "I used to live in Madurai.",
         "I used to play cricket every evening.",
-        "We used to visit our grandmother every summer."
+        "We used to visit our grandmother every summer.",
+        "I used to drink a lot of coffee.",
+        "My father used to work in a mill."
       ],
       "prompts": [
         "Say something you used to do as a child.",
@@ -492,7 +544,9 @@
       "examples": [
         "I've never been to Delhi.",
         "I've never eaten sushi.",
-        "I have never seen snow."
+        "I have never seen snow.",
+        "I've never been on a plane.",
+        "I have never eaten Chinese food."
       ],
       "prompts": [
         "Say a place you have never visited.",
@@ -510,7 +564,9 @@
       "examples": [
         "Last time I went there, it was closed.",
         "Last time I saw him, he looked happy.",
-        "The last time we met was in June."
+        "The last time we met was in June.",
+        "The last time I went to Chennai was in March.",
+        "When was the last time you saw a film?"
       ],
       "prompts": [
         "Say what happened the last time you went to the beach.",
@@ -528,7 +584,9 @@
       "examples": [
         "Why don't we eat out tonight?",
         "Why don't we take the train?",
-        "Why don't you call her?"
+        "Why don't you call her?",
+        "Why don't we leave a little early?",
+        "Why don't you ask your manager?"
       ],
       "prompts": [
         "Suggest a place to go with your friends.",
@@ -546,7 +604,9 @@
       "examples": [
         "How about some coffee?",
         "How about meeting at six?",
-        "What about Sunday morning?"
+        "What about Sunday morning?",
+        "How about going to the beach?",
+        "What about your brother? Is he coming?"
       ],
       "prompts": [
         "Suggest a time to meet.",
@@ -564,7 +624,9 @@
       "examples": [
         "You should drink more water.",
         "You should see a doctor.",
-        "You could try the new shop."
+        "You could try the new shop.",
+        "You should take an umbrella.",
+        "You shouldn't eat too much sugar."
       ],
       "prompts": [
         "Give advice to a friend who has a headache.",
@@ -582,7 +644,9 @@
       "examples": [
         "If I were you, I'd take the job.",
         "If I were you, I'd leave now.",
-        "If I were you, I wouldn't buy it."
+        "If I were you, I wouldn't buy it.",
+        "If I were you, I'd talk to him.",
+        "If I were you, I'd take the train."
       ],
       "prompts": [
         "Give advice to a friend who can't decide between two phones.",

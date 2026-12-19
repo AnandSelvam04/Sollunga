@@ -15,7 +15,10 @@
       "Hello, this is Arun from Sun Software.",
       "Could I speak to the manager, please?",
       "One moment, please. I'll put you through.",
-      "She's in a meeting. Can I take a message?"
+      "She's in a meeting. Can I take a message?",
+      "Who's calling, please?",
+      "Sorry, the line is not clear. Could you repeat that?",
+      "Thanks for calling. Have a nice day."
     ],
     "uses": [
       "Calling an office: Hi, this is Ravi. Could I speak to Meena, please?",
@@ -77,7 +80,10 @@
     "examples": [
       "Hi Meena, this is Sathish. I'm calling about tomorrow's delivery.",
       "Please call me back on 98765 43210.",
-      "If I don't hear from you, I'll call again in the afternoon."
+      "If I don't hear from you, I'll call again in the afternoon.",
+      "Hi, it's Priya from accounts. It's about your invoice.",
+      "My number again is 98765 43210.",
+      "Thanks, bye."
     ],
     "uses": [
       "When nobody answers: Hi, this is Deepa. Please call me back when you can.",
@@ -140,7 +146,10 @@
       "Hi everyone, can you all hear me?",
       "Ravi, I think you're on mute.",
       "Let me share my screen.",
-      "Sorry, I need to drop off now. I'll catch up on the notes."
+      "Sorry, I need to drop off now. I'll catch up on the notes.",
+      "Can everyone see my screen?",
+      "Sorry, you're breaking up. Could you say that again?",
+      "I'll send the link in the chat."
     ],
     "uses": [
       "Starting a meeting: Good morning, everyone. Can you hear me clearly?",
@@ -203,7 +212,10 @@
       "Sorry to interrupt, but I think the budget is too low.",
       "Could you explain what you mean by phase two?",
       "I see your point, but I think we need more time.",
-      "So, just to check, I'll send the report by Friday?"
+      "So, just to check, I'll send the report by Friday?",
+      "Can I add something here?",
+      "I agree with Meena on this.",
+      "Let's take this offline and discuss it later."
     ],
     "uses": [
       "Adding your idea: Can I add something? We could ask the client first.",
@@ -266,7 +278,10 @@
       "How was your weekend?",
       "It was nice, thanks. I went to Mahabalipuram with my family. What about you?",
       "Are you going home for Pongal?",
-      "Anyway, I'd better get going. See you tomorrow."
+      "Anyway, I'd better get going. See you tomorrow.",
+      "Did you have lunch?",
+      "It's so hot today, isn't it?",
+      "Have a good weekend!"
     ],
     "uses": [
       "Before a meeting starts: How's your week going so far?",
@@ -329,7 +344,10 @@
       "Good morning. Today I'd like to talk about our new app.",
       "Let's move on to the budget.",
       "As you can see from this chart, costs went down by ten percent.",
-      "Thank you for listening. I'm happy to take any questions."
+      "Thank you for listening. I'm happy to take any questions.",
+      "First, I'll talk about our sales. Then I'll show our plans.",
+      "This slide shows our customers by city.",
+      "To sum up, we need two more people in the team."
     ],
     "uses": [
       "Team updates: Today I'll give a quick update on the project.",

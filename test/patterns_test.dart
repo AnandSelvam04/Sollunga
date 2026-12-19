@@ -18,7 +18,7 @@ void main() {
       for (final p in SentencePatterns.all) {
         expect(SentencePatterns.groups, contains(p.group));
         expect(p.level, inInclusiveRange(1, 3));
-        expect(p.examples, hasLength(3));
+        expect(p.examples, hasLength(5));
         expect(p.prompts, hasLength(3));
         expect(p.keys, isNotEmpty);
       }

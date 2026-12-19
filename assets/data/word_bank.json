@@ -12337,5 +12337,983 @@
     "synonyms": [],
     "example": "Heat the ___ before you add the mustard seeds.",
     "topic": "basics"
+  },
+  {
+    "word": "rash",
+    "meaning": "red spots on the skin",
+    "synonyms": [],
+    "example": "The baby has a ___ on her arm.",
+    "topic": "health"
+  },
+  {
+    "word": "injection",
+    "meaning": "medicine put into the body with a needle",
+    "synonyms": ["jab", "shot"],
+    "example": "The nurse gave me an ___.",
+    "topic": "health"
+  },
+  {
+    "word": "bandage",
+    "meaning": "a piece of cloth tied over a cut",
+    "synonyms": ["dressing"],
+    "example": "Put a ___ on that cut.",
+    "topic": "health"
+  },
+  {
+    "word": "allergic",
+    "meaning": "made ill by something, like a food",
+    "synonyms": [],
+    "example": "I'm ___ to peanuts.",
+    "topic": "health"
+  },
+  {
+    "word": "berth",
+    "meaning": "a bed on a train",
+    "synonyms": ["bunk"],
+    "example": "I booked a lower ___ for my mother.",
+    "topic": "travel"
+  },
+  {
+    "word": "waiting list",
+    "meaning": "a list of people who will get a ticket if one is free",
+    "synonyms": [],
+    "example": "My ticket is still on the ___.",
+    "topic": "travel",
+    "kind": "phrase"
+  },
+  {
+    "word": "departure",
+    "meaning": "the time when a bus, train or plane leaves",
+    "synonyms": [],
+    "example": "Our ___ is at six in the morning.",
+    "topic": "travel"
+  },
+  {
+    "word": "boarding pass",
+    "meaning": "the card you need to get on a plane",
+    "synonyms": [],
+    "example": "Please show your ___ at the gate.",
+    "topic": "travel",
+    "kind": "phrase"
+  },
+  {
+    "word": "fortnight",
+    "meaning": "two weeks",
+    "synonyms": [],
+    "example": "I'll be away for a ___.",
+    "topic": "time"
+  },
+  {
+    "word": "in advance",
+    "meaning": "before something happens",
+    "synonyms": ["beforehand"],
+    "example": "Book your tickets ___.",
+    "topic": "time",
+    "kind": "phrase"
+  },
+  {
+    "word": "weekday",
+    "meaning": "any day from Monday to Friday",
+    "synonyms": [],
+    "example": "The shop closes at eight on a ___.",
+    "topic": "time"
+  },
+  {
+    "word": "in-laws",
+    "meaning": "your husband's or wife's family",
+    "synonyms": [],
+    "example": "We're visiting my ___ this weekend.",
+    "topic": "people",
+    "kind": "phrase"
+  },
+  {
+    "word": "ration shop",
+    "meaning": "a shop that sells rice and sugar at low prices",
+    "synonyms": [],
+    "example": "My mother buys rice from the ___.",
+    "topic": "places",
+    "kind": "phrase"
+  },
+  {
+    "word": "junction",
+    "meaning": "a place where roads meet",
+    "synonyms": ["crossroads"],
+    "example": "Turn left at the next ___.",
+    "topic": "places"
+  },
+  {
+    "word": "terrace",
+    "meaning": "the flat roof of a house",
+    "synonyms": ["rooftop"],
+    "example": "We dry clothes on the ___.",
+    "topic": "places"
+  },
+  {
+    "word": "donate",
+    "meaning": "to give money or things to help others",
+    "synonyms": ["contribute"],
+    "example": "We ___ old clothes every year.",
+    "topic": "society"
+  },
+  {
+    "word": "errand",
+    "meaning": "a short trip to do a small job",
+    "synonyms": [],
+    "example": "I have to run an ___ at the bank.",
+    "topic": "daily"
+  },
+  {
+    "word": "chores",
+    "meaning": "small jobs you do at home",
+    "synonyms": ["housework"],
+    "example": "We share the ___ at home.",
+    "topic": "daily"
+  },
+  {
+    "word": "installment",
+    "meaning": "one part of a payment paid over time",
+    "synonyms": [],
+    "example": "I pay the phone in twelve monthly ___s.",
+    "topic": "everyday"
+  },
+  {
+    "word": "pension",
+    "meaning": "money paid every month after you stop working",
+    "synonyms": [],
+    "example": "My grandfather lives on his ___.",
+    "topic": "everyday"
+  },
+  {
+    "word": "insurance",
+    "meaning": "a plan that pays you if something bad happens",
+    "synonyms": [],
+    "example": "Do you have health ___?",
+    "topic": "everyday"
+  },
+  {
+    "word": "raincoat",
+    "meaning": "a coat that keeps you dry in the rain",
+    "synonyms": [],
+    "example": "Take your ___. It's going to rain.",
+    "topic": "daily"
+  },
+  {
+    "word": "sandals",
+    "meaning": "open shoes for hot weather",
+    "synonyms": [],
+    "example": "She bought new ___ for the wedding.",
+    "topic": "daily"
+  },
+  {
+    "word": "collar",
+    "meaning": "the part of a shirt around the neck",
+    "synonyms": [],
+    "example": "The ___ of this shirt is too tight.",
+    "topic": "daily"
+  },
+  {
+    "word": "sleeve",
+    "meaning": "the part of a shirt that covers the arm",
+    "synonyms": [],
+    "example": "I like shirts with short ___s.",
+    "topic": "daily"
+  },
+  {
+    "word": "button",
+    "meaning": "a small round thing that closes a shirt",
+    "synonyms": [],
+    "example": "A ___ came off my shirt.",
+    "topic": "daily"
+  },
+  {
+    "word": "jewellery",
+    "meaning": "rings, chains and other things you wear to look nice",
+    "synonyms": [],
+    "example": "She wore gold ___ to the wedding.",
+    "topic": "daily"
+  },
+  {
+    "word": "bangle",
+    "meaning": "a round band worn on the wrist",
+    "synonyms": [],
+    "example": "She bought glass ___s at the temple fair.",
+    "topic": "daily"
+  },
+  {
+    "word": "necklace",
+    "meaning": "jewellery worn around the neck",
+    "synonyms": [],
+    "example": "My mother gave me her gold ___.",
+    "topic": "daily"
+  },
+  {
+    "word": "earring",
+    "meaning": "jewellery worn on the ear",
+    "synonyms": [],
+    "example": "I lost one ___ at the party.",
+    "topic": "daily"
+  },
+  {
+    "word": "mixer",
+    "meaning": "a machine that mixes or grinds food",
+    "synonyms": [],
+    "example": "Grind the chutney in the ___.",
+    "topic": "daily"
+  },
+  {
+    "word": "grinder",
+    "meaning": "a machine for making dosa batter",
+    "synonyms": [],
+    "example": "Put the soaked rice in the ___.",
+    "topic": "daily"
+  },
+  {
+    "word": "sink",
+    "meaning": "the basin in the kitchen where you wash dishes",
+    "synonyms": [],
+    "example": "Leave the plates in the ___.",
+    "topic": "daily"
+  },
+  {
+    "word": "mug",
+    "meaning": "a big cup with a handle",
+    "synonyms": [],
+    "example": "I drink coffee in a big ___.",
+    "topic": "daily"
+  },
+  {
+    "word": "broom",
+    "meaning": "a brush with a long handle for sweeping",
+    "synonyms": [],
+    "example": "The ___ is behind the door.",
+    "topic": "daily"
+  },
+  {
+    "word": "garbage",
+    "meaning": "things you throw away",
+    "synonyms": [],
+    "example": "The ___ truck comes at seven.",
+    "topic": "daily"
+  },
+  {
+    "word": "mattress",
+    "meaning": "the soft part of a bed you sleep on",
+    "synonyms": [],
+    "example": "This ___ is too hard.",
+    "topic": "daily"
+  },
+  {
+    "word": "curtain",
+    "meaning": "cloth that covers a window",
+    "synonyms": [],
+    "example": "Close the ___s. The sun is too bright.",
+    "topic": "daily"
+  },
+  {
+    "word": "bulb",
+    "meaning": "the glass part of a light that glows",
+    "synonyms": [],
+    "example": "The ___ in the bathroom has gone.",
+    "topic": "daily"
+  },
+  {
+    "word": "inverter",
+    "meaning": "a machine that gives power when the current goes",
+    "synonyms": [],
+    "example": "The ___ keeps the fan running during power cuts.",
+    "topic": "daily"
+  },
+  {
+    "word": "meter",
+    "meaning": "a machine that measures how much you use",
+    "synonyms": [],
+    "example": "The man came to read the electricity ___.",
+    "topic": "everyday"
+  },
+  {
+    "word": "pipe",
+    "meaning": "a tube that carries water or gas",
+    "synonyms": [],
+    "example": "The water ___ is leaking.",
+    "topic": "daily"
+  },
+  {
+    "word": "drain",
+    "meaning": "a pipe that takes away dirty water",
+    "synonyms": [],
+    "example": "The ___ is blocked again.",
+    "topic": "daily"
+  },
+  {
+    "word": "tank",
+    "meaning": "a big container for water",
+    "synonyms": [],
+    "example": "The water ___ on the roof is full.",
+    "topic": "daily"
+  },
+  {
+    "word": "motor",
+    "meaning": "a machine that pumps water up",
+    "synonyms": [],
+    "example": "Switch on the ___ for ten minutes.",
+    "topic": "daily"
+  },
+  {
+    "word": "scissors",
+    "meaning": "a tool with two blades for cutting",
+    "synonyms": [],
+    "example": "Can I borrow your ___?",
+    "topic": "basics"
+  },
+  {
+    "word": "needle",
+    "meaning": "a thin pointed tool for sewing",
+    "synonyms": [],
+    "example": "I need a ___ and thread to fix my button.",
+    "topic": "basics"
+  },
+  {
+    "word": "thread",
+    "meaning": "thin string used for sewing",
+    "synonyms": [],
+    "example": "Do you have black ___?",
+    "topic": "basics"
+  },
+  {
+    "word": "glue",
+    "meaning": "a sticky liquid that joins things",
+    "synonyms": [],
+    "example": "Stick the photo with ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "tape",
+    "meaning": "a sticky strip for closing boxes",
+    "synonyms": [],
+    "example": "Put some ___ on the parcel.",
+    "topic": "basics"
+  },
+  {
+    "word": "stapler",
+    "meaning": "a tool that joins papers with metal pins",
+    "synonyms": [],
+    "example": "Pass me the ___, please.",
+    "topic": "work"
+  },
+  {
+    "word": "envelope",
+    "meaning": "a paper cover for a letter",
+    "synonyms": [],
+    "example": "Put the letter in the ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "stamp",
+    "meaning": "a small paper you stick on a letter before posting",
+    "synonyms": [],
+    "example": "How much is a ___ for this letter?",
+    "topic": "basics"
+  },
+  {
+    "word": "parcel",
+    "meaning": "a packet sent by post or courier",
+    "synonyms": [],
+    "example": "A ___ came for you today.",
+    "topic": "everyday"
+  },
+  {
+    "word": "courier",
+    "meaning": "a company that delivers parcels",
+    "synonyms": [],
+    "example": "I'll send the documents by ___.",
+    "topic": "everyday"
+  },
+  {
+    "word": "pincode",
+    "meaning": "the number for an area, used in addresses",
+    "synonyms": [],
+    "example": "What's the ___ of your area?",
+    "topic": "everyday"
+  },
+  {
+    "word": "toothbrush",
+    "meaning": "a small brush for cleaning teeth",
+    "synonyms": [],
+    "example": "Don't forget to pack your ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "toothpaste",
+    "meaning": "the paste you use to clean teeth",
+    "synonyms": [],
+    "example": "We've run out of ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "shampoo",
+    "meaning": "liquid soap for washing hair",
+    "synonyms": [],
+    "example": "This ___ smells nice.",
+    "topic": "basics"
+  },
+  {
+    "word": "comb",
+    "meaning": "a tool for making your hair tidy",
+    "synonyms": [],
+    "example": "Where's my ___?",
+    "topic": "basics"
+  },
+  {
+    "word": "razor",
+    "meaning": "a tool for shaving",
+    "synonyms": [],
+    "example": "He cut himself with a new ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "cockroach",
+    "meaning": "a brown insect found in kitchens",
+    "synonyms": [],
+    "example": "There's a ___ in the kitchen!",
+    "topic": "nature"
+  },
+  {
+    "word": "lizard",
+    "meaning": "a small animal that climbs walls",
+    "synonyms": [],
+    "example": "A ___ fell from the ceiling.",
+    "topic": "nature"
+  },
+  {
+    "word": "crow",
+    "meaning": "a black bird with a loud call",
+    "synonyms": [],
+    "example": "We give rice to the ___s every morning.",
+    "topic": "nature"
+  },
+  {
+    "word": "sparrow",
+    "meaning": "a small brown bird",
+    "synonyms": [],
+    "example": "A ___ built a nest on our balcony.",
+    "topic": "nature"
+  },
+  {
+    "word": "parrot",
+    "meaning": "a green bird that can copy words",
+    "synonyms": [],
+    "example": "Our ___ can say hello.",
+    "topic": "nature"
+  },
+  {
+    "word": "buffalo",
+    "meaning": "a big black animal that gives milk",
+    "synonyms": [],
+    "example": "The ___ is standing in the middle of the road.",
+    "topic": "nature"
+  },
+  {
+    "word": "coconut",
+    "meaning": "a big hard fruit with water inside",
+    "synonyms": [],
+    "example": "Add some grated ___ to the curry.",
+    "topic": "food"
+  },
+  {
+    "word": "jackfruit",
+    "meaning": "a very big fruit with sweet yellow pieces",
+    "synonyms": [],
+    "example": "___ is my favourite summer fruit.",
+    "topic": "food"
+  },
+  {
+    "word": "guava",
+    "meaning": "a green fruit with small seeds",
+    "synonyms": [],
+    "example": "She ate a ___ with salt and chilli.",
+    "topic": "food"
+  },
+  {
+    "word": "papaya",
+    "meaning": "a soft orange fruit",
+    "synonyms": [],
+    "example": "___ is good for your stomach.",
+    "topic": "food"
+  },
+  {
+    "word": "grapes",
+    "meaning": "small round fruits that grow in bunches",
+    "synonyms": [],
+    "example": "Can I have a kilo of ___?",
+    "topic": "food"
+  },
+  {
+    "word": "lemon",
+    "meaning": "a sour yellow fruit",
+    "synonyms": [],
+    "example": "Squeeze some ___ on the rice.",
+    "topic": "food"
+  },
+  {
+    "word": "brinjal",
+    "meaning": "a purple vegetable",
+    "synonyms": [],
+    "example": "Amma made ___ curry today.",
+    "topic": "food"
+  },
+  {
+    "word": "okra",
+    "meaning": "a long green vegetable, also called lady's finger",
+    "synonyms": [],
+    "example": "Fried ___ goes well with sambar.",
+    "topic": "food"
+  },
+  {
+    "word": "cabbage",
+    "meaning": "a big round green vegetable with leaves",
+    "synonyms": [],
+    "example": "Cut the ___ into thin pieces.",
+    "topic": "food"
+  },
+  {
+    "word": "carrot",
+    "meaning": "a long orange vegetable",
+    "synonyms": [],
+    "example": "She grated a ___ for the salad.",
+    "topic": "food"
+  },
+  {
+    "word": "beans",
+    "meaning": "long green vegetables",
+    "synonyms": [],
+    "example": "Can you cut the ___ for the poriyal?",
+    "topic": "food"
+  },
+  {
+    "word": "spinach",
+    "meaning": "a green leafy vegetable",
+    "synonyms": [],
+    "example": "___ is full of iron.",
+    "topic": "food"
+  },
+  {
+    "word": "coriander",
+    "meaning": "fresh green leaves used on top of food",
+    "synonyms": [],
+    "example": "Put some ___ on the rasam.",
+    "topic": "food"
+  },
+  {
+    "word": "ginger",
+    "meaning": "a root with a strong hot taste",
+    "synonyms": [],
+    "example": "Add ___ to the tea.",
+    "topic": "food"
+  },
+  {
+    "word": "garlic",
+    "meaning": "a small white bulb with a strong smell",
+    "synonyms": [],
+    "example": "This chutney has a lot of ___.",
+    "topic": "food"
+  },
+  {
+    "word": "chilli",
+    "meaning": "a small hot red or green vegetable",
+    "synonyms": [],
+    "example": "This curry has too much ___.",
+    "topic": "food"
+  },
+  {
+    "word": "pepper",
+    "meaning": "small black seeds with a hot taste",
+    "synonyms": [],
+    "example": "Add some ___ to the soup.",
+    "topic": "food"
+  },
+  {
+    "word": "turmeric",
+    "meaning": "a yellow powder used in cooking",
+    "synonyms": [],
+    "example": "Add a pinch of ___ to the dal.",
+    "topic": "food"
+  },
+  {
+    "word": "cumin",
+    "meaning": "small seeds used in cooking",
+    "synonyms": [],
+    "example": "Fry the ___ in oil first.",
+    "topic": "food"
+  },
+  {
+    "word": "mustard",
+    "meaning": "small round seeds used in cooking",
+    "synonyms": [],
+    "example": "Wait till the ___ seeds pop.",
+    "topic": "food"
+  },
+  {
+    "word": "wheat",
+    "meaning": "a grain used to make chapati",
+    "synonyms": [],
+    "example": "Chapati is made from ___ flour.",
+    "topic": "food"
+  },
+  {
+    "word": "ghee",
+    "meaning": "butter that is cooked and made clear",
+    "synonyms": [],
+    "example": "Pour a little ___ on the hot rice.",
+    "topic": "food"
+  },
+  {
+    "word": "butter",
+    "meaning": "a soft yellow food made from milk",
+    "synonyms": [],
+    "example": "Spread some ___ on the bread.",
+    "topic": "food"
+  },
+  {
+    "word": "buttermilk",
+    "meaning": "a thin drink made from curd and water",
+    "synonyms": [],
+    "example": "Have some cold ___ after lunch.",
+    "topic": "food"
+  },
+  {
+    "word": "jaggery",
+    "meaning": "brown sugar made from sugarcane",
+    "synonyms": [],
+    "example": "We use ___ to make pongal.",
+    "topic": "food"
+  },
+  {
+    "word": "fork",
+    "meaning": "a tool with points for eating",
+    "synonyms": [],
+    "example": "Do you want a spoon or a ___?",
+    "topic": "basics"
+  },
+  {
+    "word": "tumbler",
+    "meaning": "a steel cup for drinking",
+    "synonyms": [],
+    "example": "Give me a ___ of water, please.",
+    "topic": "basics"
+  },
+  {
+    "word": "stomachache",
+    "meaning": "a pain in your stomach",
+    "synonyms": [],
+    "example": "I have a ___ after eating outside.",
+    "topic": "health"
+  },
+  {
+    "word": "toothache",
+    "meaning": "a pain in your tooth",
+    "synonyms": [],
+    "example": "I've had a ___ since last night.",
+    "topic": "health"
+  },
+  {
+    "word": "vomit",
+    "meaning": "to bring food back up from your stomach",
+    "synonyms": [],
+    "example": "Stop the car! I think I'm going to ___.",
+    "topic": "health"
+  },
+  {
+    "word": "diabetes",
+    "meaning": "an illness where the blood has too much sugar",
+    "synonyms": [],
+    "example": "My father has ___, so he doesn't eat sweets.",
+    "topic": "health"
+  },
+  {
+    "word": "tablet",
+    "meaning": "a small hard piece of medicine",
+    "synonyms": [],
+    "example": "Take one ___ after dinner.",
+    "topic": "health"
+  },
+  {
+    "word": "syrup",
+    "meaning": "thick liquid medicine",
+    "synonyms": [],
+    "example": "Give the child two spoons of ___.",
+    "topic": "health"
+  },
+  {
+    "word": "ointment",
+    "meaning": "a cream you put on the skin as medicine",
+    "synonyms": [],
+    "example": "Put this ___ on the burn.",
+    "topic": "health"
+  },
+  {
+    "word": "dose",
+    "meaning": "the amount of medicine you take at one time",
+    "synonyms": [],
+    "example": "Don't take more than one ___.",
+    "topic": "health"
+  },
+  {
+    "word": "operation",
+    "meaning": "when a doctor cuts the body to fix something",
+    "synonyms": [],
+    "example": "My uncle had an ___ on his knee.",
+    "topic": "health"
+  },
+  {
+    "word": "ward",
+    "meaning": "a room in a hospital with many beds",
+    "synonyms": [],
+    "example": "She's in the women's ___ on the second floor.",
+    "topic": "health"
+  },
+  {
+    "word": "bicycle",
+    "meaning": "a vehicle with two wheels that you pedal",
+    "synonyms": [],
+    "example": "I go to school by ___.",
+    "topic": "travel"
+  },
+  {
+    "word": "van",
+    "meaning": "a small vehicle for carrying things or people",
+    "synonyms": [],
+    "example": "The school ___ comes at eight.",
+    "topic": "travel"
+  },
+  {
+    "word": "lorry",
+    "meaning": "a big vehicle for carrying goods",
+    "synonyms": [],
+    "example": "A ___ was blocking the road.",
+    "topic": "travel"
+  },
+  {
+    "word": "seat",
+    "meaning": "a place to sit",
+    "synonyms": [],
+    "example": "Is this ___ free?",
+    "topic": "travel"
+  },
+  {
+    "word": "aisle",
+    "meaning": "the path between rows of seats",
+    "synonyms": [],
+    "example": "I'd like an ___ seat, please.",
+    "topic": "travel"
+  },
+  {
+    "word": "conductor",
+    "meaning": "the person who sells tickets on a bus",
+    "synonyms": [],
+    "example": "Ask the ___ where to get off.",
+    "topic": "travel"
+  },
+  {
+    "word": "highway",
+    "meaning": "a big main road between cities",
+    "synonyms": [],
+    "example": "We stopped for tea on the ___.",
+    "topic": "travel"
+  },
+  {
+    "word": "bridge",
+    "meaning": "a road over a river or another road",
+    "synonyms": [],
+    "example": "The ___ is closed for repairs.",
+    "topic": "travel"
+  },
+  {
+    "word": "tunnel",
+    "meaning": "a road that goes under the ground or a hill",
+    "synonyms": [],
+    "example": "The train went through a long ___.",
+    "topic": "travel"
+  },
+  {
+    "word": "footpath",
+    "meaning": "the side of the road for people walking",
+    "synonyms": [],
+    "example": "Walk on the ___, not on the road.",
+    "topic": "travel"
+  },
+  {
+    "word": "elbow",
+    "meaning": "the middle part of your arm where it bends",
+    "synonyms": [],
+    "example": "I hit my ___ on the door.",
+    "topic": "health"
+  },
+  {
+    "word": "wrist",
+    "meaning": "the part between your hand and your arm",
+    "synonyms": [],
+    "example": "He wears a watch on his left ___.",
+    "topic": "health"
+  },
+  {
+    "word": "ankle",
+    "meaning": "the part between your foot and your leg",
+    "synonyms": [],
+    "example": "I twisted my ___ playing football.",
+    "topic": "health"
+  },
+  {
+    "word": "throat",
+    "meaning": "the inside of your neck",
+    "synonyms": [],
+    "example": "My ___ hurts when I swallow.",
+    "topic": "health"
+  },
+  {
+    "word": "forehead",
+    "meaning": "the part of your face above your eyes",
+    "synonyms": [],
+    "example": "She put a bindi on her ___.",
+    "topic": "basics"
+  },
+  {
+    "word": "thumb",
+    "meaning": "the short thick finger",
+    "synonyms": [],
+    "example": "I cut my ___ while cooking.",
+    "topic": "basics"
+  },
+  {
+    "word": "nail",
+    "meaning": "the hard part at the end of your finger",
+    "synonyms": [],
+    "example": "Don't bite your ___s.",
+    "topic": "basics"
+  },
+  {
+    "word": "grandson",
+    "meaning": "the son of your son or daughter",
+    "synonyms": [],
+    "example": "My ___ is three years old.",
+    "topic": "people"
+  },
+  {
+    "word": "granddaughter",
+    "meaning": "the daughter of your son or daughter",
+    "synonyms": [],
+    "example": "Her ___ won a prize at school.",
+    "topic": "people"
+  },
+  {
+    "word": "twins",
+    "meaning": "two children born at the same time to the same mother",
+    "synonyms": [],
+    "example": "They're ___, but they don't look alike.",
+    "topic": "people"
+  },
+  {
+    "word": "bride",
+    "meaning": "a woman on her wedding day",
+    "synonyms": [],
+    "example": "The ___ wore a red silk saree.",
+    "topic": "people"
+  },
+  {
+    "word": "groom",
+    "meaning": "a man on his wedding day",
+    "synonyms": [],
+    "example": "The ___ arrived on a horse.",
+    "topic": "people"
+  },
+  {
+    "word": "careless",
+    "meaning": "not careful",
+    "synonyms": [],
+    "example": "It was ___ of me to leave the door open.",
+    "topic": "everyday"
+  },
+  {
+    "word": "owe",
+    "meaning": "to need to pay back money",
+    "synonyms": [],
+    "example": "I ___ you five hundred rupees.",
+    "topic": "everyday"
+  },
+  {
+    "word": "deposit",
+    "meaning": "to put money into a bank",
+    "synonyms": [],
+    "example": "I need to ___ this cheque.",
+    "topic": "everyday"
+  },
+  {
+    "word": "withdraw",
+    "meaning": "to take money out of a bank",
+    "synonyms": [],
+    "example": "I'll ___ some cash from the ATM.",
+    "topic": "everyday"
+  },
+  {
+    "word": "wipe",
+    "meaning": "to clean with a cloth",
+    "synonyms": [],
+    "example": "Please ___ the table.",
+    "topic": "actions"
+  },
+  {
+    "word": "grate",
+    "meaning": "to cut food into very small pieces with a tool",
+    "synonyms": [],
+    "example": "___ the coconut for the chutney.",
+    "topic": "actions"
+  },
+  {
+    "word": "knead",
+    "meaning": "to press dough with your hands",
+    "synonyms": [],
+    "example": "___ the dough for ten minutes.",
+    "topic": "actions"
+  },
+  {
+    "word": "mumble",
+    "meaning": "to speak quietly and not clearly",
+    "synonyms": [],
+    "example": "Don't ___. Speak clearly.",
+    "topic": "actions"
+  },
+  {
+    "word": "snore",
+    "meaning": "to make a noise while you sleep",
+    "synonyms": [],
+    "example": "Does your brother ___ at night?",
+    "topic": "actions"
+  },
+  {
+    "word": "blink",
+    "meaning": "to close and open your eyes quickly",
+    "synonyms": [],
+    "example": "The light made me ___.",
+    "topic": "actions"
+  },
+  {
+    "word": "nod",
+    "meaning": "to move your head up and down to say yes",
+    "synonyms": [],
+    "example": "Just ___ if you can hear me.",
+    "topic": "actions"
+  },
+  {
+    "word": "shrug",
+    "meaning": "to lift your shoulders to show you don't know",
+    "synonyms": [],
+    "example": "Don't just ___. Tell me what you think.",
+    "topic": "actions"
+  },
+  {
+    "word": "neat",
+    "meaning": "clean and in order",
+    "synonyms": [],
+    "example": "Keep your desk ___.",
+    "topic": "everyday"
   }
 ]
