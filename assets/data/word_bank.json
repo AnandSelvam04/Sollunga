@@ -1205,6 +1205,342 @@
     "topic": "everyday"
   },
   {
+    "word": "good",
+    "meaning": "of high quality, or nice",
+    "synonyms": [],
+    "example": "This is a ___ restaurant.",
+    "topic": "everyday"
+  },
+  {
+    "word": "bad",
+    "meaning": "not good",
+    "synonyms": [],
+    "example": "The traffic is ___ today.",
+    "topic": "everyday"
+  },
+  {
+    "word": "big",
+    "meaning": "large in size",
+    "synonyms": [],
+    "example": "They live in a ___ house.",
+    "topic": "everyday"
+  },
+  {
+    "word": "small",
+    "meaning": "little in size",
+    "synonyms": [],
+    "example": "I have a ___ car.",
+    "topic": "everyday"
+  },
+  {
+    "word": "new",
+    "meaning": "recently made or bought",
+    "synonyms": [],
+    "example": "I bought a ___ phone.",
+    "topic": "everyday"
+  },
+  {
+    "word": "long",
+    "meaning": "measuring a lot from one end to the other",
+    "synonyms": [],
+    "example": "It was a ___ journey.",
+    "topic": "everyday"
+  },
+  {
+    "word": "fast",
+    "meaning": "moving quickly",
+    "synonyms": [],
+    "example": "The Vande Bharat is a very ___ train.",
+    "topic": "everyday"
+  },
+  {
+    "word": "hard",
+    "meaning": "difficult, or firm to touch",
+    "synonyms": [],
+    "example": "The exam was really ___.",
+    "topic": "everyday"
+  },
+  {
+    "word": "soft",
+    "meaning": "not hard, gentle to touch",
+    "synonyms": [],
+    "example": "This pillow is very ___.",
+    "topic": "everyday"
+  },
+  {
+    "word": "heavy",
+    "meaning": "weighing a lot",
+    "synonyms": [],
+    "example": "This box is too ___ to lift.",
+    "topic": "everyday"
+  },
+  {
+    "word": "light",
+    "meaning": "not heavy",
+    "synonyms": [],
+    "example": "This bag is very ___.",
+    "topic": "everyday"
+  },
+  {
+    "word": "strong",
+    "meaning": "having a lot of power",
+    "synonyms": [],
+    "example": "He is ___ enough to carry it.",
+    "topic": "everyday"
+  },
+  {
+    "word": "high",
+    "meaning": "a long way above the ground",
+    "synonyms": [],
+    "example": "The wall is very ___.",
+    "topic": "everyday"
+  },
+  {
+    "word": "low",
+    "meaning": "close to the ground, or small in amount",
+    "synonyms": [],
+    "example": "Prices are ___ this week.",
+    "topic": "everyday"
+  },
+  {
+    "word": "deep",
+    "meaning": "going a long way down",
+    "synonyms": [],
+    "example": "The well is very ___.",
+    "topic": "everyday"
+  },
+  {
+    "word": "wide",
+    "meaning": "measuring a lot from side to side",
+    "synonyms": [],
+    "example": "The road is ___ here.",
+    "topic": "everyday"
+  },
+  {
+    "word": "dark",
+    "meaning": "with little or no light",
+    "synonyms": [],
+    "example": "It gets ___ at six in winter.",
+    "topic": "everyday"
+  },
+  {
+    "word": "dry",
+    "meaning": "not wet",
+    "synonyms": [],
+    "example": "Are the clothes ___ yet?",
+    "topic": "everyday"
+  },
+  {
+    "word": "cool",
+    "meaning": "a little cold, in a pleasant way",
+    "synonyms": [],
+    "example": "The evening breeze is ___.",
+    "topic": "everyday"
+  },
+  {
+    "word": "rich",
+    "meaning": "having a lot of money",
+    "synonyms": [],
+    "example": "He became ___ from his business.",
+    "topic": "everyday"
+  },
+  {
+    "word": "poor",
+    "meaning": "having very little money",
+    "synonyms": [],
+    "example": "They help ___ families with school fees.",
+    "topic": "everyday"
+  },
+  {
+    "word": "safe",
+    "meaning": "not in danger",
+    "synonyms": [],
+    "example": "Is it ___ to walk here at night?",
+    "topic": "everyday"
+  },
+  {
+    "word": "dangerous",
+    "meaning": "able to hurt you",
+    "synonyms": [],
+    "example": "It's ___ to use your phone while driving.",
+    "topic": "everyday"
+  },
+  {
+    "word": "same",
+    "meaning": "exactly like another, not different",
+    "synonyms": [],
+    "example": "We studied in the ___ school.",
+    "topic": "everyday"
+  },
+  {
+    "word": "different",
+    "meaning": "not the same",
+    "synonyms": [],
+    "example": "My brother and I are very ___.",
+    "topic": "everyday"
+  },
+  {
+    "word": "simple",
+    "meaning": "easy to understand or do",
+    "synonyms": [],
+    "example": "The recipe is very ___.",
+    "topic": "everyday"
+  },
+  {
+    "word": "clear",
+    "meaning": "easy to see or understand",
+    "synonyms": [],
+    "example": "Is that ___ to everyone?",
+    "topic": "everyday"
+  },
+  {
+    "word": "correct",
+    "meaning": "right, without mistakes",
+    "synonyms": [],
+    "example": "Your answer is ___.",
+    "topic": "everyday"
+  },
+  {
+    "word": "true",
+    "meaning": "real, not false",
+    "synonyms": [],
+    "example": "Is it ___ that you're moving?",
+    "topic": "everyday"
+  },
+  {
+    "word": "real",
+    "meaning": "actually existing, not imagined",
+    "synonyms": [],
+    "example": "Is that a ___ diamond?",
+    "topic": "everyday"
+  },
+  {
+    "word": "serious",
+    "meaning": "important, not joking",
+    "synonyms": [],
+    "example": "Are you ___ about leaving your job?",
+    "topic": "everyday"
+  },
+  {
+    "word": "sharp",
+    "meaning": "able to cut easily",
+    "synonyms": [],
+    "example": "Be careful, the knife is ___.",
+    "topic": "everyday"
+  },
+  {
+    "word": "thin",
+    "meaning": "not thick, or not fat",
+    "synonyms": [],
+    "example": "She is tall and ___.",
+    "topic": "everyday"
+  },
+  {
+    "word": "fine",
+    "meaning": "well, or okay",
+    "synonyms": [],
+    "example": "I'm ___, thank you.",
+    "topic": "everyday"
+  },
+  {
+    "word": "very",
+    "meaning": "to a great degree",
+    "synonyms": [],
+    "example": "It's ___ hot today.",
+    "topic": "everyday"
+  },
+  {
+    "word": "too",
+    "meaning": "more than is good, or also",
+    "synonyms": [],
+    "example": "This tea is ___ sweet.",
+    "topic": "everyday"
+  },
+  {
+    "word": "also",
+    "meaning": "in addition",
+    "synonyms": [],
+    "example": "She speaks Tamil and ___ Hindi.",
+    "topic": "everyday"
+  },
+  {
+    "word": "only",
+    "meaning": "no more than",
+    "synonyms": [],
+    "example": "I have ___ ten rupees.",
+    "topic": "everyday"
+  },
+  {
+    "word": "again",
+    "meaning": "one more time",
+    "synonyms": [],
+    "example": "Can you say that ___?",
+    "topic": "everyday"
+  },
+  {
+    "word": "now",
+    "meaning": "at this moment",
+    "synonyms": [],
+    "example": "I'm busy ___. Call me later.",
+    "topic": "everyday"
+  },
+  {
+    "word": "then",
+    "meaning": "after that, or at that time",
+    "synonyms": [],
+    "example": "First boil the water, ___ add the rice.",
+    "topic": "everyday"
+  },
+  {
+    "word": "here",
+    "meaning": "in or to this place",
+    "synonyms": [],
+    "example": "Come ___ and sit with me.",
+    "topic": "everyday"
+  },
+  {
+    "word": "there",
+    "meaning": "in or to that place",
+    "synonyms": [],
+    "example": "Put the bag over ___.",
+    "topic": "everyday"
+  },
+  {
+    "word": "quickly",
+    "meaning": "fast",
+    "synonyms": [],
+    "example": "Finish your food ___. We're late.",
+    "topic": "everyday"
+  },
+  {
+    "word": "slowly",
+    "meaning": "not fast",
+    "synonyms": [],
+    "example": "Please speak ___.",
+    "topic": "everyday"
+  },
+  {
+    "word": "carefully",
+    "meaning": "with care, to avoid mistakes",
+    "synonyms": [],
+    "example": "Read the form ___ before you sign.",
+    "topic": "everyday"
+  },
+  {
+    "word": "loudly",
+    "meaning": "with a lot of sound",
+    "synonyms": [],
+    "example": "Don't talk so ___. The baby is sleeping.",
+    "topic": "everyday"
+  },
+  {
+    "word": "quietly",
+    "meaning": "without much sound",
+    "synonyms": [],
+    "example": "He closed the door ___.",
+    "topic": "everyday"
+  },
+  {
     "word": "how's it going",
     "meaning": "a friendly way to ask how someone is",
     "synonyms": ["how are you", "what's up", "how are things"],
@@ -7116,6 +7452,377 @@
     "example": "I tried to ___ past the sleeping baby.",
     "topic": "actions",
     "difficulty": 3
+  },
+  {
+    "word": "go",
+    "meaning": "to move to another place",
+    "synonyms": [],
+    "example": "I ___ to the temple every Friday.",
+    "topic": "actions"
+  },
+  {
+    "word": "come",
+    "meaning": "to move towards here",
+    "synonyms": [],
+    "example": "Please ___ to my house for dinner.",
+    "topic": "actions"
+  },
+  {
+    "word": "do",
+    "meaning": "to carry out an action or a task",
+    "synonyms": [],
+    "example": "What do you ___ on Sundays?",
+    "topic": "actions"
+  },
+  {
+    "word": "get",
+    "meaning": "to receive, buy or become",
+    "synonyms": [],
+    "example": "Did you ___ my message?",
+    "topic": "actions"
+  },
+  {
+    "word": "make",
+    "meaning": "to create or prepare something",
+    "synonyms": [],
+    "example": "Let me ___ some tea.",
+    "topic": "actions"
+  },
+  {
+    "word": "take",
+    "meaning": "to carry or move something with you",
+    "synonyms": [],
+    "example": "___ an umbrella with you.",
+    "topic": "actions"
+  },
+  {
+    "word": "put",
+    "meaning": "to place something somewhere",
+    "synonyms": [],
+    "example": "___ the keys on the table.",
+    "topic": "actions"
+  },
+  {
+    "word": "say",
+    "meaning": "to speak words",
+    "synonyms": [],
+    "example": "What did she ___?",
+    "topic": "actions"
+  },
+  {
+    "word": "tell",
+    "meaning": "to give information to someone",
+    "synonyms": [],
+    "example": "Please ___ me the truth.",
+    "topic": "actions"
+  },
+  {
+    "word": "speak",
+    "meaning": "to use your voice to say words, or use a language",
+    "synonyms": [],
+    "example": "Do you ___ Hindi?",
+    "topic": "actions"
+  },
+  {
+    "word": "talk",
+    "meaning": "to have a conversation",
+    "synonyms": [],
+    "example": "Can we ___ after lunch?",
+    "topic": "actions"
+  },
+  {
+    "word": "listen",
+    "meaning": "to pay attention to sounds",
+    "synonyms": [],
+    "example": "___ carefully to the teacher.",
+    "topic": "actions"
+  },
+  {
+    "word": "hear",
+    "meaning": "to notice sounds with your ears",
+    "synonyms": [],
+    "example": "Can you ___ the music?",
+    "topic": "actions"
+  },
+  {
+    "word": "see",
+    "meaning": "to notice with your eyes",
+    "synonyms": [],
+    "example": "I can ___ the sea from my window.",
+    "topic": "actions"
+  },
+  {
+    "word": "look",
+    "meaning": "to turn your eyes towards something",
+    "synonyms": [],
+    "example": "___ at that beautiful bird!",
+    "topic": "actions"
+  },
+  {
+    "word": "feel",
+    "meaning": "to have an emotion or a sense in your body",
+    "synonyms": [],
+    "example": "I ___ much better today.",
+    "topic": "actions"
+  },
+  {
+    "word": "want",
+    "meaning": "to wish to have or do something",
+    "synonyms": [],
+    "example": "I ___ a cup of coffee.",
+    "topic": "actions"
+  },
+  {
+    "word": "need",
+    "meaning": "to have to have something",
+    "synonyms": [],
+    "example": "I ___ your help.",
+    "topic": "actions"
+  },
+  {
+    "word": "like",
+    "meaning": "to enjoy something",
+    "synonyms": [],
+    "example": "I ___ spicy food.",
+    "topic": "actions"
+  },
+  {
+    "word": "love",
+    "meaning": "to like someone or something very much",
+    "synonyms": [],
+    "example": "I ___ my family.",
+    "topic": "actions"
+  },
+  {
+    "word": "hope",
+    "meaning": "to want something to happen",
+    "synonyms": [],
+    "example": "I ___ you feel better soon.",
+    "topic": "actions"
+  },
+  {
+    "word": "believe",
+    "meaning": "to think something is true",
+    "synonyms": [],
+    "example": "I don't ___ that story.",
+    "topic": "actions"
+  },
+  {
+    "word": "help",
+    "meaning": "to make something easier for someone",
+    "synonyms": [],
+    "example": "Can you ___ me with this bag?",
+    "topic": "actions"
+  },
+  {
+    "word": "work",
+    "meaning": "to do a job",
+    "synonyms": [],
+    "example": "I ___ in a bank.",
+    "topic": "actions"
+  },
+  {
+    "word": "play",
+    "meaning": "to have fun with a game or sport",
+    "synonyms": [],
+    "example": "The children ___ in the park every evening.",
+    "topic": "actions"
+  },
+  {
+    "word": "live",
+    "meaning": "to have your home somewhere",
+    "synonyms": [],
+    "example": "We ___ in Coimbatore.",
+    "topic": "actions"
+  },
+  {
+    "word": "sleep",
+    "meaning": "to rest with your eyes closed",
+    "synonyms": [],
+    "example": "I ___ for eight hours.",
+    "topic": "actions"
+  },
+  {
+    "word": "stand",
+    "meaning": "to be on your feet",
+    "synonyms": [],
+    "example": "Please ___ in the queue.",
+    "topic": "actions"
+  },
+  {
+    "word": "stay",
+    "meaning": "to remain in a place",
+    "synonyms": [],
+    "example": "We'll ___ at my uncle's house.",
+    "topic": "actions"
+  },
+  {
+    "word": "move",
+    "meaning": "to change place or position",
+    "synonyms": [],
+    "example": "We'll ___ to a new flat next month.",
+    "topic": "actions"
+  },
+  {
+    "word": "change",
+    "meaning": "to make or become different",
+    "synonyms": [],
+    "example": "I want to ___ my phone number.",
+    "topic": "actions"
+  },
+  {
+    "word": "begin",
+    "meaning": "to start",
+    "synonyms": [],
+    "example": "The class will ___ at nine.",
+    "topic": "actions"
+  },
+  {
+    "word": "happen",
+    "meaning": "to take place",
+    "synonyms": [],
+    "example": "What will ___ if it rains?",
+    "topic": "actions"
+  },
+  {
+    "word": "become",
+    "meaning": "to start to be",
+    "synonyms": [],
+    "example": "She wants to ___ a doctor.",
+    "topic": "actions"
+  },
+  {
+    "word": "show",
+    "meaning": "to let someone see something",
+    "synonyms": [],
+    "example": "Can you ___ me the photos?",
+    "topic": "actions"
+  },
+  {
+    "word": "use",
+    "meaning": "to do something with a tool or thing",
+    "synonyms": [],
+    "example": "Can I ___ your phone?",
+    "topic": "actions"
+  },
+  {
+    "word": "drive",
+    "meaning": "to control a car or other vehicle",
+    "synonyms": [],
+    "example": "Can you ___ a car?",
+    "topic": "actions"
+  },
+  {
+    "word": "travel",
+    "meaning": "to go from one place to another, often far",
+    "synonyms": [],
+    "example": "I love to ___ by train.",
+    "topic": "actions"
+  },
+  {
+    "word": "follow",
+    "meaning": "to go after someone, or do as told",
+    "synonyms": [],
+    "example": "___ me, I'll show you the way.",
+    "topic": "actions"
+  },
+  {
+    "word": "allow",
+    "meaning": "to let someone do something",
+    "synonyms": [],
+    "example": "My parents ___ me to go out at night.",
+    "topic": "actions"
+  },
+  {
+    "word": "lose",
+    "meaning": "to not be able to find something, or to be beaten",
+    "synonyms": [],
+    "example": "Don't ___ your ticket.",
+    "topic": "actions"
+  },
+  {
+    "word": "win",
+    "meaning": "to be the best in a game or contest",
+    "synonyms": [],
+    "example": "I hope our team will ___.",
+    "topic": "actions"
+  },
+  {
+    "word": "pass",
+    "meaning": "to succeed in an exam",
+    "synonyms": [],
+    "example": "I hope I ___ the exam.",
+    "topic": "actions"
+  },
+  {
+    "word": "fail",
+    "meaning": "to not succeed",
+    "synonyms": [],
+    "example": "Don't worry if you ___ the first time.",
+    "topic": "actions"
+  },
+  {
+    "word": "grow",
+    "meaning": "to get bigger, or to plant and look after",
+    "synonyms": [],
+    "example": "We ___ tomatoes in our garden.",
+    "topic": "actions"
+  },
+  {
+    "word": "build",
+    "meaning": "to make something by putting parts together",
+    "synonyms": [],
+    "example": "They will ___ a new bridge here.",
+    "topic": "actions"
+  },
+  {
+    "word": "cut",
+    "meaning": "to divide something with a knife or scissors",
+    "synonyms": [],
+    "example": "___ the onions into small pieces.",
+    "topic": "actions"
+  },
+  {
+    "word": "fall",
+    "meaning": "to drop down to the ground",
+    "synonyms": [],
+    "example": "Be careful, don't ___!",
+    "topic": "actions"
+  },
+  {
+    "word": "sing",
+    "meaning": "to make music with your voice",
+    "synonyms": [],
+    "example": "She loves to ___ old film songs.",
+    "topic": "actions"
+  },
+  {
+    "word": "swim",
+    "meaning": "to move through water using your arms and legs",
+    "synonyms": [],
+    "example": "I learned to ___ in a pond.",
+    "topic": "actions"
+  },
+  {
+    "word": "fly",
+    "meaning": "to move through the air",
+    "synonyms": [],
+    "example": "Birds ___ south in winter.",
+    "topic": "actions"
+  },
+  {
+    "word": "touch",
+    "meaning": "to put your hand on something",
+    "synonyms": [],
+    "example": "Don't ___ the hot pan.",
+    "topic": "actions"
+  },
+  {
+    "word": "wish",
+    "meaning": "to want something that may not happen",
+    "synonyms": [],
+    "example": "I ___ I could go with you.",
+    "topic": "actions"
   },
   {
     "word": "curious",
