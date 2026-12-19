@@ -1131,5 +1131,68 @@
         "why": "The last point in the list, so finally."
       }
     ]
+  },
+  {
+    "id": "link-advanced-contrast",
+    "title": "Nevertheless, even so, on the contrary",
+    "level": 3,
+    "summary": "Formal ways to show contrast and surprise",
+    "rules": [
+      "Nevertheless and nonetheless mean but even so. They start a new sentence: The plan is risky. Nevertheless, we will try it.",
+      "Even so is the same in everyday speech: It was raining. Even so, we went out.",
+      "On the contrary disagrees and says the opposite is true: A: You must be bored. B: On the contrary, I'm enjoying it.",
+      "Even though and even if are different: even though is a fact (Even though it was late, he called). Even if is imagined (Even if you call, he won't answer).",
+      "Admittedly and granted accept a point before you argue back: Admittedly, it's expensive, but it lasts for years."
+    ],
+    "examples": [
+      "The test was difficult. Nevertheless, most students passed.",
+      "I know he's busy. Even so, he should reply.",
+      "Admittedly, the hotel was small, but the food was excellent.",
+      "Even if it rains, the match will go on."
+    ],
+    "uses": [
+      "Reports and essays: Costs went up. Nevertheless, profits were higher.",
+      "Disagreeing strongly but politely: On the contrary, I think it's a great idea.",
+      "Balanced arguments: Granted, phones are useful, but children use them too much.",
+      "Firm plans: Even if the train is late, I'll be there."
+    ],
+    "questions": [
+      {
+        "prompt": "The road was blocked. ___, we reached on time.",
+        "options": ["Nevertheless", "Because", "Unless"],
+        "answer": "Nevertheless",
+        "why": "A surprising result after a problem: nevertheless."
+      },
+      {
+        "prompt": "A: Was the film boring? B: On the ___, it was brilliant.",
+        "options": ["contrary", "opposite", "other side"],
+        "answer": "contrary",
+        "why": "On the contrary says the opposite is true."
+      },
+      {
+        "prompt": "___ you apologise, she won't forgive you.",
+        "options": ["Even if", "Even though", "Even so"],
+        "answer": "Even if",
+        "why": "An imagined situation: even if."
+      },
+      {
+        "prompt": "___ he was tired, he finished the work.",
+        "options": ["Even though", "Even if", "Even so"],
+        "answer": "Even though",
+        "why": "A real fact: even though."
+      },
+      {
+        "prompt": "___, the phone is expensive, but it has the best camera.",
+        "options": ["Admittedly", "Therefore", "Moreover"],
+        "answer": "Admittedly",
+        "why": "Admittedly accepts a point before arguing back."
+      },
+      {
+        "prompt": "It was very cold. Even ___, we went for a swim.",
+        "options": ["so", "though", "if"],
+        "answer": "so",
+        "why": "Even so starts a new sentence: but despite that."
+      }
+    ]
   }
 ]

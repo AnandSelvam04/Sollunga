@@ -972,5 +972,69 @@
         "why": "Clock times take at."
       }
     ]
+  },
+  {
+    "id": "mistake-word-choice",
+    "title": "Affect or effect? Fewer or less?",
+    "level": 3,
+    "summary": "Advanced word pairs that even good speakers mix up",
+    "rules": [
+      "Affect is a verb: The rain affected the match. Effect is usually a noun: The rain had an effect on the match.",
+      "Fewer is for things you can count: fewer people, fewer mistakes. Less is for things you can't count: less water, less time.",
+      "Economic is about the economy: economic growth. Economical means saving money: an economical car.",
+      "Lose is the opposite of find: Don't lose your keys. Loose means not tight: These trousers are loose.",
+      "Advice is a noun, advise is a verb: Can you give me some advice? I advise you to rest.",
+      "Principal means main or the head of a school. Principle means a rule or belief: It's against my principles."
+    ],
+    "examples": [
+      "The new rule will affect everyone.",
+      "There were fewer cars on the road today.",
+      "A bicycle is the most economical way to travel.",
+      "My doctor advised me to walk every day."
+    ],
+    "uses": [
+      "Emails and reports: This will affect our sales. The effect was small.",
+      "Talking about amounts: We have fewer staff and less money this year.",
+      "Shopping: This scooter is very economical on petrol.",
+      "Giving advice: I'd advise you to check twice. Thanks for the advice."
+    ],
+    "questions": [
+      {
+        "prompt": "The strike will ___ thousands of travellers.",
+        "options": ["affect", "effect", "effects"],
+        "answer": "affect",
+        "why": "Affect is the verb."
+      },
+      {
+        "prompt": "The medicine had no ___ on me.",
+        "options": ["effect", "affect", "affects"],
+        "answer": "effect",
+        "why": "Effect is the noun."
+      },
+      {
+        "prompt": "There are ___ students in the class this year.",
+        "options": ["fewer", "less", "lesser"],
+        "answer": "fewer",
+        "why": "Students can be counted: fewer."
+      },
+      {
+        "prompt": "I spend ___ time on my phone now.",
+        "options": ["less", "fewer", "lesser"],
+        "answer": "less",
+        "why": "Time can't be counted: less."
+      },
+      {
+        "prompt": "Be careful not to ___ your passport.",
+        "options": ["lose", "loose", "losing"],
+        "answer": "lose",
+        "why": "Lose is the opposite of find."
+      },
+      {
+        "prompt": "I ___ you to book early.",
+        "options": ["advise", "advice", "advising"],
+        "answer": "advise",
+        "why": "Advise is the verb."
+      }
+    ]
   }
 ]

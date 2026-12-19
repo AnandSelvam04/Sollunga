@@ -1271,5 +1271,162 @@
       }
     ],
     "dictation": [1, 5]
+  },
+  {
+    "id": "salary-talk",
+    "title": "Talking about a pay rise",
+    "level": 3,
+    "situation": "Divya asks her manager for a pay rise.",
+    "lines": [
+      ["Divya", "Thanks for making time for me. I'd like to talk about my salary."],
+      ["Manager", "Of course. What's on your mind?"],
+      [
+        "Divya",
+        "Over the past year, I've led two projects and both finished ahead of schedule."
+      ],
+      ["Divya", "Given that, I was hoping we could discuss a ten percent increase."],
+      [
+        "Manager",
+        "I appreciate your work. Ten percent is difficult, but I could offer seven now and review it in six months."
+      ],
+      ["Divya", "That sounds fair, provided the review is in writing."],
+      ["Manager", "Agreed. I'll send you an email today."]
+    ],
+    "questions": [
+      {
+        "prompt": "Why does Divya think she deserves more?",
+        "options": [
+          "She led two successful projects",
+          "She has worked there ten years",
+          "Her friend earns more",
+          "She is moving house"
+        ],
+        "answer": "She led two successful projects"
+      },
+      {
+        "prompt": "What does the manager offer?",
+        "options": [
+          "Seven percent now and a review later",
+          "Ten percent now",
+          "Nothing",
+          "A new job title"
+        ],
+        "answer": "Seven percent now and a review later"
+      },
+      {
+        "prompt": "What does Divya ask for?",
+        "options": [
+          "The review in writing",
+          "More holidays",
+          "A new laptop",
+          "A bonus"
+        ],
+        "answer": "The review in writing"
+      }
+    ],
+    "dictation": [3, 5]
+  },
+  {
+    "id": "giving-feedback",
+    "title": "Giving feedback to a colleague",
+    "level": 3,
+    "situation": "Suresh gives feedback on Kavya's presentation.",
+    "lines": [
+      ["Kavya", "Could I get your honest feedback on my presentation?"],
+      [
+        "Suresh",
+        "Sure. Overall, it was very clear, and your charts were excellent."
+      ],
+      [
+        "Suresh",
+        "One thing you could improve is the timing. You spent too long on the first part."
+      ],
+      ["Kavya", "That's fair. I did feel rushed at the end."],
+      [
+        "Suresh",
+        "Maybe you could cut a few slides and leave more time for questions."
+      ],
+      ["Kavya", "Good idea. Thanks, I really appreciate it."]
+    ],
+    "questions": [
+      {
+        "prompt": "What did Suresh like?",
+        "options": [
+          "Her charts and how clear it was",
+          "Her jokes",
+          "The length",
+          "The room"
+        ],
+        "answer": "Her charts and how clear it was"
+      },
+      {
+        "prompt": "What does he think she should improve?",
+        "options": ["The timing", "Her voice", "The colours", "Her English"],
+        "answer": "The timing"
+      },
+      {
+        "prompt": "What does he suggest?",
+        "options": [
+          "Cutting a few slides",
+          "Adding more slides",
+          "Speaking faster",
+          "Starting later"
+        ],
+        "answer": "Cutting a few slides"
+      }
+    ],
+    "dictation": [2, 4]
+  },
+  {
+    "id": "handling-complaint",
+    "title": "Handling an angry customer",
+    "level": 3,
+    "situation": "A customer calls a shop about a late delivery, and Ramya answers.",
+    "lines": [
+      [
+        "Customer",
+        "This is the third time I'm calling. My sofa was supposed to arrive last week!"
+      ],
+      [
+        "Ramya",
+        "I'm really sorry about that. I completely understand how frustrating this must be."
+      ],
+      ["Ramya", "Could you give me your order number so I can check what happened?"],
+      ["Customer", "It's 4 5 7 1 2."],
+      [
+        "Ramya",
+        "Thank you. I can see it was delayed at the warehouse. It will be delivered tomorrow morning."
+      ],
+      ["Ramya", "To make up for it, we'll refund the delivery charge."],
+      ["Customer", "Alright. Thank you for sorting it out."]
+    ],
+    "questions": [
+      {
+        "prompt": "Why is the customer angry?",
+        "options": [
+          "The sofa is late",
+          "The sofa is broken",
+          "The price went up",
+          "The shop was closed"
+        ],
+        "answer": "The sofa is late"
+      },
+      {
+        "prompt": "When will the sofa arrive?",
+        "options": ["Tomorrow morning", "Next week", "Tonight", "In a month"],
+        "answer": "Tomorrow morning"
+      },
+      {
+        "prompt": "What does Ramya offer?",
+        "options": [
+          "A refund of the delivery charge",
+          "A free chair",
+          "A discount on the sofa",
+          "Nothing"
+        ],
+        "answer": "A refund of the delivery charge"
+      }
+    ],
+    "dictation": [1, 5]
   }
 ]

@@ -1646,5 +1646,382 @@
         "why": "Finished by a future date."
       }
     ]
+  },
+  {
+    "id": "mixed-conditional",
+    "title": "If I had studied, I would be a doctor now",
+    "level": 3,
+    "summary": "Mixed conditionals: a past cause with a present result, and the other way round",
+    "rules": [
+      "A mixed conditional joins two different times in one if sentence.",
+      "Past cause, present result: If + past perfect, would + verb. If I had taken that job, I would be in Bangalore now.",
+      "Present cause, past result: If + past simple, would have + past participle. If I were braver, I would have spoken up yesterday.",
+      "Use it to talk about how something in the past changed your life today, or how who you are changed what you did."
+    ],
+    "examples": [
+      "If I had saved more money, I would have my own house now.",
+      "If she hadn't missed the train, she would be here with us.",
+      "If I spoke Hindi, I would have understood the film.",
+      "If he weren't so shy, he would have asked her."
+    ],
+    "uses": [
+      "Regrets about the past that affect today: If I had studied harder, I would have a better job now.",
+      "Interviews: If I hadn't changed careers, I wouldn't have these skills today.",
+      "Explaining people: If he weren't so careful, he would have made mistakes.",
+      "Telling stories: If we had left earlier, we would be home by now."
+    ],
+    "questions": [
+      {
+        "prompt": "If I had taken the bus, I ___ home now.",
+        "options": ["would be", "would have been", "will be"],
+        "answer": "would be",
+        "why": "Past cause, present result: would + verb."
+      },
+      {
+        "prompt": "If she ___ harder at school, she would have a better job today.",
+        "options": ["had worked", "worked", "would work"],
+        "answer": "had worked",
+        "why": "The cause is in the past: past perfect."
+      },
+      {
+        "prompt": "If I ___ so tired, I would have come to the party last night.",
+        "options": ["weren't", "hadn't been", "won't be"],
+        "answer": "weren't",
+        "why": "A present fact (I'm always tired) caused the past result."
+      },
+      {
+        "prompt": "If we had booked earlier, we ___ these tickets now.",
+        "options": ["wouldn't need", "wouldn't have needed", "don't need"],
+        "answer": "wouldn't need",
+        "why": "Past cause, present result: would + verb."
+      },
+      {
+        "prompt": "If he spoke English well, he ___ the job last year.",
+        "options": ["would have got", "would get", "had got"],
+        "answer": "would have got",
+        "why": "Present cause, past result: would have + past participle."
+      },
+      {
+        "prompt": "If I ___ that mistake, I would still be working there.",
+        "options": ["hadn't made", "didn't make", "wouldn't make"],
+        "answer": "hadn't made",
+        "why": "Past cause: past perfect."
+      }
+    ]
+  },
+  {
+    "id": "advanced-passive",
+    "title": "It is said that, and have something done",
+    "level": 3,
+    "summary": "Formal passives for news and reports, and getting things done by others",
+    "rules": [
+      "It is said / believed / reported that ... is a formal way to share what people say: It is said that the temple is 1,000 years old.",
+      "Another pattern: He is said to be very rich. The minister is believed to have resigned.",
+      "Use to have + past participle for the past: She is thought to have left the country.",
+      "Have or get + thing + past participle means someone does it for you: I had my phone repaired. We're getting the house painted.",
+      "Being + past participle after a preposition or some verbs: I don't like being told what to do."
+    ],
+    "examples": [
+      "It is reported that ten people were injured.",
+      "The company is expected to announce results tomorrow.",
+      "I'm having my eyes tested on Saturday.",
+      "She hates being interrupted."
+    ],
+    "uses": [
+      "News and reports: It is believed that the fire started in the kitchen.",
+      "Formal writing at work: The project is expected to finish in March.",
+      "Services: I need to get my bike serviced. I had my hair cut.",
+      "Talking about feelings: Nobody likes being ignored."
+    ],
+    "questions": [
+      {
+        "prompt": "It ___ that the bridge will open next month.",
+        "options": ["is said", "says", "is saying"],
+        "answer": "is said",
+        "why": "It is said that ... is the formal passive."
+      },
+      {
+        "prompt": "He is believed ___ the money last year.",
+        "options": ["to have taken", "to take", "taking"],
+        "answer": "to have taken",
+        "why": "For the past, use to have + past participle."
+      },
+      {
+        "prompt": "I'm going to have my car ___ tomorrow.",
+        "options": ["washed", "wash", "washing"],
+        "answer": "washed",
+        "why": "Have + thing + past participle: someone else does it."
+      },
+      {
+        "prompt": "She doesn't like ___ what to do.",
+        "options": ["being told", "telling", "be told"],
+        "answer": "being told",
+        "why": "Like + being + past participle."
+      },
+      {
+        "prompt": "The prime minister is expected ___ the city today.",
+        "options": ["to visit", "visiting", "visited"],
+        "answer": "to visit",
+        "why": "Is expected to + verb for a future plan."
+      },
+      {
+        "prompt": "Where did you get your hair ___?",
+        "options": ["cut", "cutting", "to cut"],
+        "answer": "cut",
+        "why": "Get + thing + past participle."
+      }
+    ]
+  },
+  {
+    "id": "reported-questions",
+    "title": "She asked where I lived",
+    "level": 3,
+    "summary": "Reporting questions and requests politely",
+    "rules": [
+      "In a reported question, use normal sentence order, not question order: Where do you live? → She asked where I lived.",
+      "Don't use do, does or did: He asked what I wanted. Not: what did I want.",
+      "For yes/no questions, use if or whether: Are you ready? → He asked if I was ready.",
+      "Move the tense back one step after asked, as in reported speech: is → was, can → could, will → would.",
+      "Report requests with asked + person + to: Please wait. → She asked me to wait. Don't wait. → She asked me not to wait."
+    ],
+    "examples": [
+      "The officer asked what my name was.",
+      "My boss asked whether I could stay late.",
+      "She wanted to know when the train left.",
+      "He asked me not to tell anyone."
+    ],
+    "uses": [
+      "Telling someone about an interview: They asked why I wanted to leave my last job.",
+      "Passing on messages at work: The client asked if we could send the report today.",
+      "Polite questions: Could you tell me where the station is?",
+      "Telling stories: The policeman asked where I was going."
+    ],
+    "questions": [
+      {
+        "prompt": "She asked me where I ___.",
+        "options": ["lived", "did live", "do I live"],
+        "answer": "lived",
+        "why": "Reported questions use normal order and move the tense back."
+      },
+      {
+        "prompt": "He asked ___ I was free on Sunday.",
+        "options": ["if", "that", "what"],
+        "answer": "if",
+        "why": "A yes/no question is reported with if or whether."
+      },
+      {
+        "prompt": "The teacher asked us ___ quiet.",
+        "options": ["to be", "be", "being"],
+        "answer": "to be",
+        "why": "Report a request with asked + person + to."
+      },
+      {
+        "prompt": "They asked what time the meeting ___.",
+        "options": ["started", "did start", "does it start"],
+        "answer": "started",
+        "why": "No did in a reported question."
+      },
+      {
+        "prompt": "Could you tell me where the bank ___?",
+        "options": ["is", "is it", "does"],
+        "answer": "is",
+        "why": "After could you tell me, use normal order."
+      },
+      {
+        "prompt": "My mother asked me ___ late again.",
+        "options": ["not to come", "don't come", "to not coming"],
+        "answer": "not to come",
+        "why": "A negative request: asked + person + not to."
+      }
+    ]
+  },
+  {
+    "id": "cleft-emphasis",
+    "title": "What I need is..., It was Ravi who...",
+    "level": 3,
+    "summary": "Making one part of a sentence stand out",
+    "rules": [
+      "Start with What ... is/was to put focus on the important part: I need a holiday. → What I need is a holiday.",
+      "Use It is/was ... who/that ... to stress who or what: Ravi broke the window. → It was Ravi who broke the window.",
+      "The thing / The reason / The problem is that ... also adds focus: The problem is that we have no time.",
+      "Do, does and did can add strong emphasis before a verb: I did call you! She does look tired.",
+      "Use these in speech to correct someone or to make your point clear."
+    ],
+    "examples": [
+      "What I like about Chennai is the beach.",
+      "It was my sister who told me the news.",
+      "The reason I'm late is that the bus broke down.",
+      "I do understand, but I can't agree."
+    ],
+    "uses": [
+      "Correcting someone: It wasn't me who lost the keys, it was Arun.",
+      "Making your point in meetings: What we need is a clear plan.",
+      "Explaining: The reason I called is that I need your help.",
+      "Showing you really mean it: I did send the email yesterday."
+    ],
+    "questions": [
+      {
+        "prompt": "___ I need is a cup of tea.",
+        "options": ["What", "That", "Which"],
+        "answer": "What",
+        "why": "What ... is puts focus on the thing you need."
+      },
+      {
+        "prompt": "It was Meena ___ found my phone.",
+        "options": ["who", "which", "what"],
+        "answer": "who",
+        "why": "It was + person + who."
+      },
+      {
+        "prompt": "The reason I'm late ___ that the road was closed.",
+        "options": ["is", "because", "was because"],
+        "answer": "is",
+        "why": "The reason ... is that ... Don't add because."
+      },
+      {
+        "prompt": "I ___ lock the door. I'm sure!",
+        "options": ["did", "do did", "was"],
+        "answer": "did",
+        "why": "Did + verb adds strong emphasis in the past."
+      },
+      {
+        "prompt": "What I don't understand ___ why he left.",
+        "options": ["is", "it", "that"],
+        "answer": "is",
+        "why": "What ... is ..."
+      },
+      {
+        "prompt": "It ___ in 2015 that we moved to Coimbatore.",
+        "options": ["was", "is", "has"],
+        "answer": "was",
+        "why": "It was + time + that, for something in the past."
+      }
+    ]
+  },
+  {
+    "id": "inversion",
+    "title": "Never have I..., Not only did...",
+    "level": 3,
+    "summary": "Formal ways to start with a negative word for strong effect",
+    "rules": [
+      "After a negative word at the start, put the helping verb before the subject, like a question: I have never seen ... → Never have I seen ...",
+      "Common starters: Never, Rarely, Seldom, Not only, Hardly ... when, No sooner ... than, Under no circumstances.",
+      "Not only ... but also: Not only did he finish early, but he also helped others.",
+      "Hardly had ... when and No sooner had ... than show one thing happened just after another: No sooner had I sat down than the phone rang.",
+      "This is formal. Use it in speeches, writing and presentations, not in everyday chat."
+    ],
+    "examples": [
+      "Never have I seen such a beautiful sunset.",
+      "Not only is she clever, but she is also kind.",
+      "Hardly had we started when it began to rain.",
+      "Under no circumstances should you share your OTP."
+    ],
+    "uses": [
+      "Speeches and presentations: Never before have we had such good results.",
+      "Formal warnings and notices: Under no circumstances should the door be left open.",
+      "Essays: Not only does pollution harm health, but it also damages crops.",
+      "Telling a story with drama: No sooner had I left than it started to pour."
+    ],
+    "questions": [
+      {
+        "prompt": "Never ___ such a big crowd.",
+        "options": ["have I seen", "I have seen", "I saw"],
+        "answer": "have I seen",
+        "why": "After never at the start, the helping verb comes before I."
+      },
+      {
+        "prompt": "Not only ___ late, but he also forgot the files.",
+        "options": ["was he", "he was", "he is"],
+        "answer": "was he",
+        "why": "Not only + helping verb + subject."
+      },
+      {
+        "prompt": "No sooner had I arrived ___ the meeting started.",
+        "options": ["than", "when", "then"],
+        "answer": "than",
+        "why": "The pair is no sooner ... than."
+      },
+      {
+        "prompt": "Hardly had we sat down ___ the lights went off.",
+        "options": ["when", "than", "then"],
+        "answer": "when",
+        "why": "The pair is hardly ... when."
+      },
+      {
+        "prompt": "Under no circumstances ___ open this box.",
+        "options": ["should you", "you should", "you"],
+        "answer": "should you",
+        "why": "Under no circumstances + should + subject."
+      },
+      {
+        "prompt": "Rarely ___ he eat outside.",
+        "options": ["does", "do", "he does"],
+        "answer": "does",
+        "why": "Rarely + does + he + verb."
+      }
+    ]
+  },
+  {
+    "id": "participle-clauses",
+    "title": "Walking home, I saw...; Having finished...",
+    "level": 3,
+    "summary": "Shorter, smoother sentences with -ing and -ed words",
+    "rules": [
+      "An -ing clause can replace when, while or because when both parts have the same subject: While I was walking home, I saw Ravi. → Walking home, I saw Ravi.",
+      "Having + past participle shows one action finished before the next: Having finished my work, I went home.",
+      "A past participle clause has a passive meaning: Built in 1850, the bridge is still strong.",
+      "Not goes before the -ing word: Not knowing the way, I asked a policeman.",
+      "Check that the subject is the same in both parts. Wrong: Walking home, the rain started. (The rain wasn't walking.)"
+    ],
+    "examples": [
+      "Feeling tired, she went to bed early.",
+      "Having lived in Delhi, he knows Hindi well.",
+      "Made in India, these phones are cheap and strong.",
+      "Not wanting to be late, I took an auto."
+    ],
+    "uses": [
+      "Writing reports: Having checked the data, we found three errors.",
+      "Telling stories: Opening the door, I saw a snake.",
+      "Describing things: Written in simple English, the book is easy to read.",
+      "Giving reasons: Being a doctor, she knew what to do."
+    ],
+    "questions": [
+      {
+        "prompt": "___ the news, she started to cry.",
+        "options": ["Hearing", "Heard", "To hear"],
+        "answer": "Hearing",
+        "why": "An -ing clause for something happening at the same time."
+      },
+      {
+        "prompt": "___ my homework, I went out to play.",
+        "options": ["Having finished", "Finished", "Have finished"],
+        "answer": "Having finished",
+        "why": "Having + past participle: finished first, then the next action."
+      },
+      {
+        "prompt": "___ in 1920, the school is very old.",
+        "options": ["Built", "Building", "Having built"],
+        "answer": "Built",
+        "why": "The school was built: a past participle for a passive meaning."
+      },
+      {
+        "prompt": "___ what to say, he kept quiet.",
+        "options": ["Not knowing", "Knowing not", "Didn't know"],
+        "answer": "Not knowing",
+        "why": "Not goes before the -ing word."
+      },
+      {
+        "prompt": "Walking to work, ___ an old friend.",
+        "options": ["I saw", "the bus passed", "it was"],
+        "answer": "I saw",
+        "why": "The person walking must be the subject: I."
+      },
+      {
+        "prompt": "___ a teacher, my mother is very patient.",
+        "options": ["Being", "Been", "Be"],
+        "answer": "Being",
+        "why": "Being gives a reason: because she is a teacher."
+      }
+    ]
   }
 ]

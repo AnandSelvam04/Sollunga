@@ -260,5 +260,57 @@
       "Speeches at school or office events",
       "Describing people in detail"
     ]
+  },
+  {
+    "id": "talk-work-from-home",
+    "title": "Working from home: good or bad?",
+    "level": 3,
+    "prompt": "Should more people work from home? Give both sides and your opinion.",
+    "ideas": [
+      "Good points: no travel, more time with family",
+      "Bad points: loneliness, harder to switch off",
+      "How it affects companies and cities",
+      "Your own experience",
+      "Your final opinion"
+    ],
+    "phrases": [
+      "On the one hand,…",
+      "On the other hand,…",
+      "Admittedly,…",
+      "Having tried both, I think…",
+      "All things considered,…"
+    ],
+    "model": "Working from home has become very common, and it has clear advantages and disadvantages. On the one hand, people save hours of travel every day, and they can spend more time with their families. It also reduces traffic and pollution in big cities like Chennai and Bangalore. On the other hand, many people feel lonely, and it can be harder to stop working in the evening. Admittedly, some jobs simply cannot be done from home. Having tried both, I think a mix is best: two or three days at home and the rest in the office. All things considered, working from home should be a choice, not a rule.",
+    "uses": [
+      "Group discussions in interviews",
+      "Debates and essays",
+      "Giving a balanced opinion at work"
+    ]
+  },
+  {
+    "id": "talk-problem-solved",
+    "title": "A problem I solved",
+    "level": 3,
+    "prompt": "Describe a difficult problem you solved, at work or in life.",
+    "ideas": [
+      "What the problem was",
+      "Why it was difficult",
+      "What you tried first",
+      "What finally worked",
+      "What you learned"
+    ],
+    "phrases": [
+      "The problem was that…",
+      "What made it difficult was…",
+      "At first, I tried…",
+      "Having done that,…",
+      "Looking back, I learned that…"
+    ],
+    "model": "Last year, our team had a serious problem with a customer who was unhappy with our software. The problem was that their reports kept showing the wrong totals, and they were threatening to cancel the contract. What made it difficult was that the error only happened on some days. At first, I tried to check every report by hand, but it took too long. Then I noticed that the wrong totals only appeared at the end of each month. Having found that pattern, I discovered a small date error in the code, and we fixed it in one day. The customer was so pleased that they signed for another two years. Looking back, I learned that staying calm and looking for patterns is more useful than working harder.",
+    "uses": [
+      "Interview questions like Tell me about a challenge you faced",
+      "Performance reviews",
+      "Telling stories with a clear structure"
+    ]
   }
 ]

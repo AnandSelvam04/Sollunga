@@ -29,6 +29,7 @@ class LinkingScreen extends StatelessWidget {
       'link-although-though',
       'link-despite-however',
       'link-whereas-other-hand',
+      'link-advanced-contrast',
       'link-if-unless',
     ],
     'Reasons and results': [
