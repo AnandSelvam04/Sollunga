@@ -12,6 +12,7 @@ import 'grammar_screen.dart';
 import 'listen_screen.dart';
 import 'patterns_screen.dart';
 import 'quick_reply_screen.dart';
+import 'role_play_screen.dart';
 import 'sounds_screen.dart';
 import 'speak_screen.dart';
 
@@ -49,6 +50,9 @@ class TodayPlanScreen extends StatelessWidget {
                 '${today.pattern?.pattern ?? 'make sentences'}';
           case PracticeKind.speak:
             return 'Speak It: say ${SpeakScreen.wordsPerRound} words out loud';
+          case PracticeKind.rolePlay:
+            return 'Speak your part: '
+                '${today.dialogue?.title ?? 'a conversation'}';
         }
     }
   }
@@ -107,6 +111,8 @@ class TodayPlanScreen extends StatelessWidget {
           return const QuickReplyScreen();
         case PracticeKind.listen:
           return ListenDialogueScreen(dialogue: today.dialogue!);
+        case PracticeKind.rolePlay:
+          return RolePlayScreen(dialogue: today.dialogue!);
         case PracticeKind.pattern:
           return PatternLessonScreen(pattern: today.pattern!);
         case PracticeKind.speak:

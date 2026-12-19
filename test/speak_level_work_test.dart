@@ -17,6 +17,7 @@ import 'package:sollunga/screens/role_play_screen.dart';
 import 'package:sollunga/screens/work_screen.dart';
 import 'package:sollunga/services/listener.dart';
 import 'package:sollunga/services/speaker.dart';
+import 'package:sollunga/state/lesson_mistakes.dart';
 import 'package:sollunga/state/progress_controller.dart';
 
 import 'fake_listener.dart';
@@ -151,6 +152,30 @@ void main() {
       expect(find.text('Start with Intermediate'), findsOneWidget);
       final prefs = await SharedPreferences.getInstance();
       expect(LevelTest.placed(prefs), 2);
+    });
+
+    testWidgets('missed level test questions come back in Daily Review',
+        (tester) async {
+      SharedPreferences.setMockInitialValues({});
+      tester.view.physicalSize = const Size(800, 2400);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
+      final mistakes = LessonMistakes();
+      final questions = LevelTest.levelTest(2, Random(6)).take(2).toList();
+      await tester.pumpWidget(MultiProvider(
+        providers: [
+          ChangeNotifierProvider(create: (_) => ProgressController()),
+          ChangeNotifierProvider<LessonMistakes?>.value(value: mistakes),
+          Provider<Speaker>.value(value: FakeSpeaker()),
+        ],
+        child:
+            MaterialApp(home: LevelTestScreen.level(2, questions: questions)),
+      ));
+      await tester.pumpAndSettle();
+      final q = questions.first.question;
+      final wrong = q.options.indexWhere((o) => o != q.answer);
+      await _tap(tester, Key('level-option-$wrong'));
+      expect(mistakes.dueCount, 1);
     });
 
     testWidgets('the level page lists the check and three tests',
