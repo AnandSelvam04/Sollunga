@@ -983,6 +983,132 @@
           "why": "For a yes or no question, use asked if."
         }
       ]
+    },
+    {
+      "id": "verb-causative",
+      "title": "Have it done, make him do, let me go",
+      "level": 3,
+      "summary": "Getting others to do things: have, get, make and let",
+      "rules": [
+        "Have / get + thing + past participle: someone does a job for you. I had my phone repaired. I'm getting my suit stitched.",
+        "Make + person + verb (no to): force someone. My boss made me work on Sunday.",
+        "Let + person + verb (no to): allow someone. My parents let me travel alone.",
+        "Get + person + to + verb: persuade someone. I got my brother to drive me to the airport.",
+        "Have + person + verb: ask someone, often as part of their job. I'll have my assistant call you."
+      ],
+      "examples": [
+        "We had the house painted last month.",
+        "The teacher made us rewrite the essay.",
+        "Let me help you.",
+        "I finally got him to agree."
+      ],
+      "uses": [
+        "Services: I need to get my AC serviced before summer.",
+        "Rules and pressure: The doctor made me stop eating sweets.",
+        "Permission: Will your manager let you leave early?",
+        "Persuading: Can you get Ravi to send the report?"
+      ],
+      "questions": [
+        {
+          "prompt": "I had my car ___ yesterday.",
+          "options": ["washed", "wash", "to wash"],
+          "answer": "washed",
+          "why": "Have + thing + past participle."
+        },
+        {
+          "prompt": "My father made me ___ my room.",
+          "options": ["clean", "to clean", "cleaning"],
+          "answer": "clean",
+          "why": "Make + person + verb, with no to."
+        },
+        {
+          "prompt": "Will you let me ___ your bike?",
+          "options": ["use", "to use", "using"],
+          "answer": "use",
+          "why": "Let + person + verb, with no to."
+        },
+        {
+          "prompt": "I got my friend ___ me with the move.",
+          "options": ["to help", "help", "helped"],
+          "answer": "to help",
+          "why": "Get + person + to + verb."
+        },
+        {
+          "prompt": "She's getting her hair ___ for the wedding.",
+          "options": ["done", "do", "doing"],
+          "answer": "done",
+          "why": "Get + thing + past participle."
+        },
+        {
+          "prompt": "I'll have my secretary ___ you the details.",
+          "options": ["send", "to send", "sent"],
+          "answer": "send",
+          "why": "Have + person + verb, with no to."
+        }
+      ]
+    },
+    {
+      "id": "verb-gerund-infinitive-meaning",
+      "title": "Stop to smoke or stop smoking?",
+      "level": 3,
+      "summary": "Verbs that change meaning with -ing or to",
+      "rules": [
+        "Stop doing means you no longer do it: I stopped smoking. Stop to do means you stop in order to do something: I stopped to buy tea.",
+        "Remember doing is a memory of the past: I remember meeting her. Remember to do is not forgetting a task: Remember to lock the door.",
+        "Forget doing: I'll never forget seeing the Taj Mahal. Forget to do: I forgot to call him.",
+        "Try doing is an experiment: Try drinking warm water. Try to do is making an effort: I tried to lift the box, but it was too heavy.",
+        "Regret to tell is formal bad news: We regret to inform you ... Regret doing is being sorry about the past: I regret leaving school early."
+      ],
+      "examples": [
+        "He stopped talking when the teacher came in.",
+        "On the way, we stopped to have lunch.",
+        "Did you remember to bring your ID card?",
+        "I regret not learning English earlier."
+      ],
+      "uses": [
+        "Health and habits: I stopped eating sugar last year.",
+        "Reminders: Please remember to sign the form.",
+        "Advice: If you can't sleep, try reading a book.",
+        "Formal letters: We regret to inform you that the flight is cancelled."
+      ],
+      "questions": [
+        {
+          "prompt": "I stopped ___ tea on the way to work.",
+          "options": ["to buy", "buying", "buy"],
+          "answer": "to buy",
+          "why": "Stopped in order to buy: stop to do."
+        },
+        {
+          "prompt": "My grandfather stopped ___ ten years ago.",
+          "options": ["smoking", "to smoke", "smoke"],
+          "answer": "smoking",
+          "why": "He doesn't smoke now: stop doing."
+        },
+        {
+          "prompt": "Please remember ___ the lights before you leave.",
+          "options": ["to switch off", "switching off", "switch off"],
+          "answer": "to switch off",
+          "why": "A task not to forget: remember to do."
+        },
+        {
+          "prompt": "I remember ___ to this beach as a child.",
+          "options": ["coming", "to come", "come"],
+          "answer": "coming",
+          "why": "A memory: remember doing."
+        },
+        {
+          "prompt": "If your phone is slow, try ___ it.",
+          "options": ["restarting", "to restart", "restart"],
+          "answer": "restarting",
+          "why": "An experiment: try doing."
+        },
+        {
+          "prompt": "We regret ___ you that your application was not successful.",
+          "options": ["to inform", "informing", "inform"],
+          "answer": "to inform",
+          "why": "Formal bad news: regret to inform."
+        }
+      ]
     }
   ],
   "pairs": [

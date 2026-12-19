@@ -1448,6 +1448,18 @@
     "work-presentations": "Today I'd like to talk about ... என்று தொடங்குங்கள், Let's move on to ... என்று அடுத்ததற்குச் செல்லுங்கள், To sum up ... Thank you என்று முடியுங்கள்.",
     "work-small-talk": "சக ஊழியர்களுடன் வார இறுதி, வானிலை, உணவு பற்றிப் பேசுங்கள். ஒரு சொல்லில் பதில் சொல்லாமல் கொஞ்சம் விளக்கி, What about you? என்று திருப்பிக் கேளுங்கள்.",
     "verb-phrasal-how": "phrasal verb = வினை + up, off, on, out போன்ற சிறு சொல். it, them, him வந்தால் சிறு சொல் கடைசியில்: turn it off, turn off it அல்ல.",
-    "verb-phrasal-everyday": "give up = கைவிடு, put off = தள்ளிவை, call off = ரத்து செய், find out = கண்டுபிடி, fill in = நிரப்பு, get along with = நன்றாகப் பழகு."
+    "verb-phrasal-everyday": "give up = கைவிடு, put off = தள்ளிவை, call off = ரத்து செய், find out = கண்டுபிடி, fill in = நிரப்பு, get along with = நன்றாகப் பழகு.",
+    "mixed-conditional": "இரண்டு காலங்களை இணைக்கும் if வாக்கியம்: கடந்த காரணம் + இன்றைய விளைவு (If I had studied, I would be ...), அல்லது இன்றைய காரணம் + கடந்த விளைவு (If I were braver, I would have ...).",
+    "advanced-passive": "It is said that ... = ... என்று சொல்லப்படுகிறது. have/get + பொருள் + past participle = வேறொருவர் நமக்காகச் செய்வது: I had my phone repaired.",
+    "reported-questions": "கேள்வியை மற்றவருக்குச் சொல்லும்போது கேள்வி வரிசை வேண்டாம், do/did வேண்டாம்: She asked where I lived. ஆம்/இல்லை கேள்விக்கு if அல்லது whether.",
+    "cleft-emphasis": "ஒரு பகுதியை அழுத்திச் சொல்ல: What I need is ... (எனக்குத் தேவையானது ...), It was Ravi who ... (... செய்தது ரவிதான்).",
+    "inversion": "Never, Not only, Hardly போன்ற எதிர்மறைச் சொல்லில் தொடங்கினால் உதவி வினை முதலில் வரும்: Never have I seen ... இது முறையான (formal) நடை.",
+    "participle-clauses": "ஒரே எழுவாய் இருந்தால் வாக்கியத்தைச் சுருக்கலாம்: Walking home, I saw Ravi (வீட்டுக்கு நடக்கும்போது). Having finished = முடித்த பிறகு.",
+    "verb-causative": "have/get + பொருள் + past participle = வேறொருவர் செய்து தருவது. make + ஆள் + வினை = கட்டாயப்படுத்து, let + ஆள் + வினை = அனுமதி.",
+    "verb-gerund-infinitive-meaning": "stop smoking = புகைப்பதை நிறுத்து, stop to smoke = புகைக்க நின்று. remember doing = நினைவு, remember to do = மறக்காமல் செய்.",
+    "link-advanced-contrast": "nevertheless / even so = இருந்தபோதிலும், on the contrary = மாறாக (எதிர்மாறானதே உண்மை), even though = உண்மை நிலை, even if = கற்பனை நிலை.",
+    "mistake-word-choice": "affect = வினை (பாதி), effect = பெயர் (விளைவு). fewer = எண்ணக்கூடியவை, less = எண்ண முடியாதவை. lose = இழ, loose = தளர்வான. advice = அறிவுரை, advise = அறிவுரை கூறு.",
+    "talk-work-from-home": "இரு பக்கங்களையும் சொல்லி உங்கள் கருத்தைக் கூறுங்கள்: On the one hand ..., On the other hand ..., All things considered ...",
+    "talk-problem-solved": "பிரச்சினை என்ன, ஏன் கடினம், என்ன முயன்றீர்கள், எது வேலை செய்தது, என்ன கற்றீர்கள் என்ற வரிசையில் சொல்லுங்கள்."
   }
 }

@@ -38,6 +38,7 @@ class MistakesScreen extends StatelessWidget {
       'mistake-comparing-mistakes',
       'mistake-ed-ing',
       'mistake-polite-english',
+      'mistake-word-choice',
     ],
   };
 
