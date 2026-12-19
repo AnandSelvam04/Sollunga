@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../models/topic.dart';
+import '../../screens/fluency_screen.dart';
 import '../../screens/grammar_screen.dart';
 import '../../screens/level_screen.dart';
 import '../../screens/linking_screen.dart';
@@ -67,6 +68,13 @@ class PracticeTiles extends StatelessWidget {
         const SectionTitle(title: 'Speak'),
         const SizedBox(height: 12),
         CardGrid(children: [
+          card(
+              'home-fluency',
+              Icons.auto_awesome_rounded,
+              'Speak without struggle',
+              'Tricks to make sentences easily',
+              speakColor,
+              () => open(const FluencyScreen())),
           card(
             'home-speak',
             Icons.mic_rounded,

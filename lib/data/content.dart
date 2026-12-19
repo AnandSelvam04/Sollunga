@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:flutter/services.dart';
 
 import 'dialogues.dart';
+import 'fluency_lessons.dart';
 import 'grammar_lessons.dart';
 import 'linking_lessons.dart';
 import 'mistake_lessons.dart';
@@ -50,6 +51,7 @@ class Content {
     'talk_topics': (j) => TalkTopics.load(j as List<dynamic>),
     'sentence_lessons': (j) => SentenceLessons.load(j as List<dynamic>),
     'work_lessons': (j) => WorkLessons.load(j as List<dynamic>),
+    'fluency_lessons': (j) => FluencyLessons.load(j as List<dynamic>),
   };
 
   /// The names of the content files, without `.json`.

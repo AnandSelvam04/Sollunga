@@ -1460,6 +1460,14 @@
     "link-advanced-contrast": "nevertheless / even so = இருந்தபோதிலும், on the contrary = மாறாக (எதிர்மாறானதே உண்மை), even though = உண்மை நிலை, even if = கற்பனை நிலை.",
     "mistake-word-choice": "affect = வினை (பாதி), effect = பெயர் (விளைவு). fewer = எண்ணக்கூடியவை, less = எண்ண முடியாதவை. lose = இழ, loose = தளர்வான. advice = அறிவுரை, advise = அறிவுரை கூறு.",
     "talk-work-from-home": "இரு பக்கங்களையும் சொல்லி உங்கள் கருத்தைக் கூறுங்கள்: On the one hand ..., On the other hand ..., All things considered ...",
-    "talk-problem-solved": "பிரச்சினை என்ன, ஏன் கடினம், என்ன முயன்றீர்கள், எது வேலை செய்தது, என்ன கற்றீர்கள் என்ற வரிசையில் சொல்லுங்கள்."
+    "talk-problem-solved": "பிரச்சினை என்ன, ஏன் கடினம், என்ன முயன்றீர்கள், எது வேலை செய்தது, என்ன கற்றீர்கள் என்ற வரிசையில் சொல்லுங்கள்.",
+    "fluency-word-order": "தமிழில் வினைச்சொல் கடைசியில் வரும்; ஆங்கிலத்தில் இரண்டாவதாக வரும். யார் → என்ன செய்தார் → என்ன → எங்கே → எப்போது: I ate food.",
+    "fluency-openers": "I want to, I have to, Can you, I think, I'm going to போன்ற தொடக்கங்களை மனப்பாடம் செய்யுங்கள். பிறகு மீதியை மட்டும் யோசித்தால் போதும்.",
+    "fluency-short-sentences": "நீண்ட வாக்கியம் வேண்டாம். இரண்டு சிறிய வாக்கியங்கள் சொல்லுங்கள்: I'm late. The bus didn't come. because, so இரண்டையும் சேர்த்துப் பயன்படுத்த வேண்டாம்.",
+    "fluency-easy-words": "கடினமான சொல் நினைவுக்கு வரவில்லை என்றால் எளிய சொற்களால் விளக்குங்கள்: the thing you use to ..., not expensive. தமிழுக்கு மாற வேண்டாம்.",
+    "fluency-buy-time": "யோசிக்க நேரம் வேண்டுமானால் உம்ம் என்பதற்குப் பதில் Let me think, Well, That's a good question என்று சொல்லுங்கள்.",
+    "fluency-repair": "தவறு செய்தால் Sorry, I mean ... என்று திருத்திக்கொண்டு தொடருங்கள். How do you say ... in English? என்று சொல் கேட்கலாம்.",
+    "fluency-tamil-thoughts": "சொல்லுக்குச் சொல் மொழிபெயர்க்க வேண்டாம். சாப்டீங்களா? = Have you eaten?, போயிட்டு வரேன் = See you, பரவாயில்லை = It's okay, புரியலை = I don't understand.",
+    "fluency-change-one-word": "தெரிந்த ஒரு சரியான வாக்கியத்தை எடுத்து ஒரு சொல்லை மட்டும் மாற்றுங்கள்: I'm going to the market → office → bank. தினமும் செய்தால் நூற்றுக்கணக்கான வாக்கியங்கள் தயார்."
   }
 }

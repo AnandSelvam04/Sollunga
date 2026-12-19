@@ -1,6 +1,7 @@
 import 'dart:math';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:sollunga/data/fluency_lessons.dart';
 import 'package:sollunga/data/grammar_lessons.dart';
 import 'package:sollunga/data/linking_lessons.dart';
 import 'package:sollunga/data/mistake_lessons.dart';
@@ -44,6 +45,7 @@ void main() {
         for (final t in TalkTopics.all) t.id,
         for (final l in SentenceLessons.all) l.id,
         for (final l in WorkLessons.all) l.id,
+        for (final l in FluencyLessons.all) l.id,
       ];
       for (final id in ids) {
         expect(Tamil.lesson(id), isNotNull, reason: id);
