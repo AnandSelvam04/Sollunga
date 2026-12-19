@@ -4499,6 +4499,236 @@
     "difficulty": 3
   },
   {
+    "word": "minutes",
+    "meaning": "a written record of what was said in a meeting",
+    "synonyms": ["meeting notes"],
+    "example": "Who is taking the ___ today?",
+    "topic": "work"
+  },
+  {
+    "word": "attachment",
+    "meaning": "a file sent with an email",
+    "synonyms": ["attached file", "enclosure"],
+    "example": "Please check the ___ and reply.",
+    "topic": "work"
+  },
+  {
+    "word": "priority",
+    "meaning": "the most important thing to do first",
+    "synonyms": ["top task", "first concern"],
+    "example": "Fixing this bug is our ___ today.",
+    "topic": "work"
+  },
+  {
+    "word": "approval",
+    "meaning": "permission from someone in charge",
+    "synonyms": ["sign-off", "go-ahead"],
+    "example": "We need the manager's ___ before we start.",
+    "topic": "work"
+  },
+  {
+    "word": "target",
+    "meaning": "a result you are trying to reach",
+    "synonyms": ["aim", "quota"],
+    "example": "We met our sales ___ this month.",
+    "topic": "work"
+  },
+  {
+    "word": "presentation",
+    "meaning": "a talk with slides to show information",
+    "synonyms": ["talk with slides"],
+    "example": "I have a ___ for the client at three.",
+    "topic": "work"
+  },
+  {
+    "word": "follow-up email",
+    "meaning": "an email sent after a meeting to continue the work",
+    "synonyms": ["next-step email"],
+    "example": "I'll send a ___ after the call.",
+    "topic": "work",
+    "kind": "phrase"
+  },
+  {
+    "word": "update",
+    "meaning": "the latest news about how work is going",
+    "synonyms": ["status report", "progress report"],
+    "example": "Can you give us a quick ___ on the project?",
+    "topic": "work"
+  },
+  {
+    "word": "workload",
+    "meaning": "the amount of work a person has to do",
+    "synonyms": ["amount of work"],
+    "example": "My ___ is very heavy this month.",
+    "topic": "work"
+  },
+  {
+    "word": "onboarding",
+    "meaning": "helping a new employee learn the job",
+    "synonyms": ["induction", "orientation"],
+    "example": "Her ___ will take one week.",
+    "topic": "work"
+  },
+  {
+    "word": "escalate",
+    "meaning": "to send a problem to someone more senior",
+    "synonyms": ["raise higher", "refer up"],
+    "example": "If the client isn't happy, ___ it to the manager.",
+    "topic": "work"
+  },
+  {
+    "word": "let's get started",
+    "meaning": "a way to begin a meeting",
+    "synonyms": ["shall we begin"],
+    "example": "Okay everyone, ___.",
+    "topic": "work",
+    "kind": "phrase"
+  },
+  {
+    "word": "can you hear me",
+    "meaning": "checking your sound works in a call",
+    "synonyms": ["am I audible"],
+    "example": "Hello? ___?",
+    "topic": "work",
+    "kind": "phrase"
+  },
+  {
+    "word": "you're on mute",
+    "meaning": "telling someone their microphone is off",
+    "synonyms": ["your mic is off"],
+    "example": "Ravi, ___. We can't hear you.",
+    "topic": "work",
+    "kind": "phrase"
+  },
+  {
+    "word": "share your screen",
+    "meaning": "asking someone to show their screen in a video call",
+    "synonyms": ["show your screen"],
+    "example": "Could you ___ so we can see the report?",
+    "topic": "work",
+    "kind": "phrase"
+  },
+  {
+    "word": "let's take this offline",
+    "meaning": "let's discuss this later, outside the meeting",
+    "synonyms": ["discuss separately"],
+    "example": "This needs more time. ___.",
+    "topic": "work",
+    "kind": "phrase"
+  },
+  {
+    "word": "to be on the same page",
+    "meaning": "to agree and understand the same thing",
+    "synonyms": ["to be aligned"],
+    "example": "Let's recap so we're all ___.",
+    "topic": "work",
+    "kind": "phrase"
+  },
+  {
+    "word": "action items",
+    "meaning": "the tasks people must do after a meeting",
+    "synonyms": ["to-dos", "next steps"],
+    "example": "Let's go over the ___ before we finish.",
+    "topic": "work",
+    "kind": "phrase"
+  },
+  {
+    "word": "any questions",
+    "meaning": "asking if people want to ask something",
+    "synonyms": ["questions, anyone"],
+    "example": "That's all from me. ___?",
+    "topic": "work",
+    "kind": "phrase"
+  },
+  {
+    "word": "I'd like to add",
+    "meaning": "a polite way to add your point",
+    "synonyms": ["can I add something"],
+    "example": "___ that the budget is also tight.",
+    "topic": "work",
+    "kind": "phrase"
+  },
+  {
+    "word": "sorry to interrupt",
+    "meaning": "a polite way to break in while someone is talking",
+    "synonyms": ["excuse the interruption"],
+    "example": "___, but we have five minutes left.",
+    "topic": "work",
+    "kind": "phrase"
+  },
+  {
+    "word": "let's wrap up",
+    "meaning": "a way to say the meeting is ending",
+    "synonyms": ["let's finish here"],
+    "example": "We're out of time, so ___.",
+    "topic": "work",
+    "kind": "phrase"
+  },
+  {
+    "word": "please find attached",
+    "meaning": "the formal way to say a file is with the email",
+    "synonyms": ["attached is", "I've attached"],
+    "example": "___ the report for March.",
+    "topic": "work",
+    "kind": "phrase"
+  },
+  {
+    "word": "looking forward to hearing from you",
+    "meaning": "a polite way to end an email when you want a reply",
+    "synonyms": ["awaiting your reply"],
+    "example": "Thank you for your time. ___.",
+    "topic": "work",
+    "kind": "phrase"
+  },
+  {
+    "word": "as discussed",
+    "meaning": "referring to something already talked about",
+    "synonyms": ["as we talked about", "as agreed"],
+    "example": "___, I'm sending the updated plan.",
+    "topic": "work",
+    "kind": "phrase"
+  },
+  {
+    "word": "work from home",
+    "meaning": "doing your job from your house",
+    "synonyms": ["remote work", "WFH"],
+    "example": "I'll ___ tomorrow because of the rain.",
+    "topic": "work",
+    "kind": "phrase"
+  },
+  {
+    "word": "on leave",
+    "meaning": "away from work with permission",
+    "synonyms": ["off work", "on holiday"],
+    "example": "Priya is ___ until Monday.",
+    "topic": "work",
+    "kind": "phrase"
+  },
+  {
+    "word": "in a meeting",
+    "meaning": "busy in a meeting right now",
+    "synonyms": ["tied up in a meeting"],
+    "example": "Sorry, I can't talk. I'm ___.",
+    "topic": "work",
+    "kind": "phrase"
+  },
+  {
+    "word": "end of day",
+    "meaning": "by the time work finishes today",
+    "synonyms": ["EOD", "close of business"],
+    "example": "I'll send it by ___.",
+    "topic": "work",
+    "kind": "phrase"
+  },
+  {
+    "word": "touch base",
+    "meaning": "to talk briefly to check how things are",
+    "synonyms": ["catch up briefly"],
+    "example": "Let's ___ on Monday about the plan.",
+    "topic": "work",
+    "kind": "phrase"
+  },
+  {
     "word": "headache",
     "meaning": "a pain in your head",
     "synonyms": ["head pain", "migraine", "sore head"],

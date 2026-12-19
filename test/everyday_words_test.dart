@@ -6,7 +6,7 @@ import 'package:sollunga/data/word_bank.dart';
 
 void main() {
   test('the everyday words are in the bank with Tamil meanings', () {
-    expect(WordBank.words.length, greaterThanOrEqualTo(1350));
+    expect(WordBank.words.length, greaterThanOrEqualTo(1380));
     const sample = [
       'electricity',
       'power cut',
@@ -16,6 +16,9 @@ void main() {
       'petrol bunk',
       'sore throat',
       'same to you',
+      'action items',
+      'share your screen',
+      'please find attached',
     ];
     final words = WordBank.words.map((w) => w.word.toLowerCase()).toSet();
     for (final w in sample) {
