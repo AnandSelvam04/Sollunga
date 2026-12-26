@@ -1,0 +1,45 @@
+// Can, could, will, would, shall, should, have and had in detail.
+import 'package:flutter_test/flutter_test.dart';
+
+import 'package:sollunga/data/tamil.dart';
+import 'package:sollunga/data/verb_lessons.dart';
+
+void main() {
+  test('the modal verb lessons are complete, with Tamil help', () {
+    final ids = VerbLessons.modals.map((l) => l.id).toList();
+    expect(ids, [
+      'verb-can-could',
+      'verb-will-would',
+      'verb-shall-should',
+      'verb-would-could-should',
+    ]);
+    final all = [
+      ...VerbLessons.modals,
+      VerbLessons.helpers.firstWhere((l) => l.id == 'verb-have-had-uses'),
+    ];
+    for (final l in all) {
+      expect(l.rules.length, greaterThanOrEqualTo(7), reason: l.id);
+      expect(l.examples.length, greaterThanOrEqualTo(8), reason: l.id);
+      expect(l.uses.length, greaterThanOrEqualTo(4), reason: l.id);
+      expect(l.questions, hasLength(6), reason: l.id);
+      expect(Tamil.lesson(l.id), isNotNull, reason: l.id);
+      for (final q in l.questions) {
+        expect(q.options, contains(q.answer), reason: q.prompt);
+      }
+    }
+    expect(VerbLessons.all, containsAll(all));
+  });
+
+  test('the gaps are taught: past habits, would rather, could for ideas', () {
+    String text(String id) {
+      final l = VerbLessons.all.firstWhere((l) => l.id == id);
+      return [...l.rules, ...l.examples].join(' ');
+    }
+
+    expect(text('verb-will-would'), contains('would play cricket'));
+    expect(text('verb-will-would'), contains("I'd rather"));
+    expect(text('verb-can-could'), contains('You could try'));
+    expect(text('verb-would-could-should'), contains('Will or would?'));
+    expect(text('verb-have-had-uses'), contains('had better'));
+  });
+}

@@ -33,7 +33,8 @@ class VerbsScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return LessonBook(
       title: 'Verbs',
-      intro: 'Is or was? Have or had? Make or do? Learn which verb fits, '
+      intro: 'Is or was? Have or had? Can or could? Make or do? Learn which '
+          'verb fits, '
           'then practise.',
       colors: colors,
       extras: [
@@ -41,7 +42,7 @@ class VerbsScreen extends StatelessWidget {
           key: const Key('verbs-chart'),
           icon: Icons.table_chart_rounded,
           title: 'Verb chart',
-          subtitle: 'Every form of be and have, and all the tenses',
+          subtitle: 'Be, have, can, will, shall, and all the tenses',
           builder: (_) => const VerbChartScreen(),
         ),
         LessonBookAction(
@@ -56,6 +57,8 @@ class VerbsScreen extends StatelessWidget {
       sections: [
         LessonBookSection(
             'Helping verbs: is, was, have, been', VerbLessons.helpers),
+        LessonBookSection(
+            'Can, could, will, would, shall, should', VerbLessons.modals),
         LessonBookSection('Which tense?', VerbLessons.tenses),
         LessonBookSection('Verbs people mix up', VerbLessons.pairs),
         LessonBookSection(
@@ -142,6 +145,26 @@ const List<_ChartSection> _chart = [
           'I will be working at 10 tomorrow.'),
       _ChartRow('Future perfect', 'I will have worked',
           'By June I will have worked here for five years.'),
+    ],
+  ),
+  _ChartSection(
+    'Can, will, shall and their softer forms',
+    'Same form for everyone, then the base verb: she can go, not she can goes.',
+    [
+      _ChartRow(
+          'can', 'able, allowed, possible', 'I can swim. Can I sit here?'),
+      _ChartRow('could', 'past of can, polite, possible, an idea',
+          'Could you help me? It could rain.'),
+      _ChartRow(
+          'will', 'future, promise, quick decision', "I'll call you tonight."),
+      _ChartRow('would', 'polite, imagined, past habit, would rather',
+          "Would you like tea? I'd rather walk."),
+      _ChartRow('shall', 'offers and ideas with I and we',
+          'Shall I open the window?'),
+      _ChartRow('should', 'advice, what you expect',
+          'You should rest. It should be here soon.'),
+      _ChartRow('the past', 'could have, would have, should have + third form',
+          'I should have called you.'),
     ],
   ),
 ];

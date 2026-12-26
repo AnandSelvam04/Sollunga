@@ -11,6 +11,11 @@ class VerbLessons {
   /// Helping verbs: is, was, have, had, has been and the rest.
   static List<GrammarLesson> get helpers => _helpers;
 
+  static List<GrammarLesson> _modals = const [];
+
+  /// Can, could, will, would, shall and should: every use.
+  static List<GrammarLesson> get modals => _modals;
+
   static List<GrammarLesson> _tenses = const [];
 
   /// Which tense or verb form to use.
@@ -27,7 +32,7 @@ class VerbLessons {
   static List<GrammarLesson> get phrasal => _phrasal;
 
   static List<GrammarLesson> get all =>
-      [...helpers, ...tenses, ...pairs, ...phrasal];
+      [...helpers, ...modals, ...tenses, ...pairs, ...phrasal];
 
   /// Replaces the lessons with those in [json], from
   /// `assets/data/verb_lessons.json`.
@@ -37,6 +42,7 @@ class VerbLessons {
             GrammarLesson.fromJson(x as Map<String, dynamic>),
         ]);
     _helpers = read('helpers');
+    _modals = read('modals');
     _tenses = read('tenses');
     _pairs = read('pairs');
     _phrasal = read('phrasal');

@@ -197,6 +197,77 @@
       ]
     },
     {
+      "id": "verb-have-had-uses",
+      "title": "Have and had: every use",
+      "level": 2,
+      "summary": "Own, eat, do, must, had better, and have something done",
+      "rules": [
+        "Own or hold: I have two brothers. She has a scooter. In speech, have got means the same: I've got a cold.",
+        "Actions and events: have lunch, have a bath, have a meeting, have fun, have a baby. Here have works like a normal verb: I'm having lunch. Did you have breakfast?",
+        "Have to means must, because of a rule or need: I have to work on Saturday. She has to take her medicine. Past: had to. (More in the have to lesson.)",
+        "Don't have to means it isn't needed: You don't have to come. It does not mean you must not.",
+        "Had better is strong advice: You'd better leave now, or you'll miss the bus. After had better, use the base verb.",
+        "Have something done means someone does it for you: I had my phone repaired. I'm having my hair cut tomorrow.",
+        "As a helping verb with the third form: I have finished (present perfect). I had finished before he came (past perfect).",
+        "Short forms: I've = I have. He's = he has or he is. I'd = I had or I would. Questions: Do you have a pen? Have you finished?"
+      ],
+      "examples": [
+        "I have a meeting at ten.",
+        "We had dosa and coffee for breakfast.",
+        "I've got a bad headache.",
+        "I have to submit the form by Friday.",
+        "You don't have to pay. It's free.",
+        "You'd better take an umbrella.",
+        "We're having the house painted next week.",
+        "Have you ever been to Kerala?",
+        "By the time I arrived, the film had started."
+      ],
+      "uses": [
+        "Talking about family and things you own: I have a sister.",
+        "Meals and activities: Let's have lunch. We had a great time.",
+        "Rules and needs: I have to wear a uniform. You don't have to wait.",
+        "Getting a service done: I need to have my bike serviced."
+      ],
+      "questions": [
+        {
+          "prompt": "She ___ two children, a boy and a girl.",
+          "options": ["has", "have", "is having"],
+          "answer": "has",
+          "why": "Owning or having, with she: has. Not is having."
+        },
+        {
+          "prompt": "We ___ lunch when the guests arrived.",
+          "options": ["were having", "had having", "have"],
+          "answer": "were having",
+          "why": "Have lunch is an action, so it can be continuous: were having."
+        },
+        {
+          "prompt": "You ___ bring anything. We have plenty of food.",
+          "options": ["don't have to", "mustn't", "haven't to"],
+          "answer": "don't have to",
+          "why": "It isn't needed: don't have to."
+        },
+        {
+          "prompt": "It's late. You ___ go home now.",
+          "options": ["had better", "had better to", "have better"],
+          "answer": "had better",
+          "why": "Strong advice: had better + base verb."
+        },
+        {
+          "prompt": "I ___ my eyes tested last week.",
+          "options": ["had", "have", "was"],
+          "answer": "had",
+          "why": "Have something done, in the past: had my eyes tested."
+        },
+        {
+          "prompt": "When I reached the station, the train ___ already left.",
+          "options": ["had", "has", "have"],
+          "answer": "had",
+          "why": "Past perfect: had + third form, for the earlier past action."
+        }
+      ]
+    },
+    {
       "id": "verb-has-been-have-been",
       "title": "Has been, have been",
       "level": 2,
@@ -386,6 +457,292 @@
           "options": ["Is", "Are", "Was"],
           "answer": "Are",
           "why": "More than one restaurant, present, so are."
+        }
+      ]
+    }
+  ],
+  "modals": [
+    {
+      "id": "verb-can-could",
+      "title": "Can and could: every use",
+      "level": 1,
+      "summary": "Ability, permission, requests and things that are possible",
+      "rules": [
+        "Can is for now and the future. Could is the past of can, and also a softer, more polite can.",
+        "Ability: I can swim. She can speak three languages. Past ability: I could read when I was four.",
+        "Permission: Can I sit here? You can use my phone. More polite: Could I use your phone?",
+        "Requests: Can you help me? More polite: Could you help me, please?",
+        "Possibility: Anyone can make a mistake. It could rain later. (Could means maybe.)",
+        "Suggestions: You could try the new shop. We could take the train. (Could here means it's one idea.)",
+        "One time in the past, use was able to or managed to, not could: The road was closed, but we were able to find another way.",
+        "After can and could, use the base verb with no to and no -s: She can drive. Not: She can drives. Not: She can to drive."
+      ],
+      "examples": [
+        "I can cook, but I can't bake.",
+        "Can I pay by UPI?",
+        "Could you speak a little slower, please?",
+        "When I was young, I could run very fast.",
+        "You could ask your manager for help.",
+        "It could be your battery. Try charging it.",
+        "I couldn't sleep last night because of the noise.",
+        "Can you hear me now?",
+        "We were able to catch the last bus."
+      ],
+      "uses": [
+        "Saying what you are able to do: I can drive. I can't swim.",
+        "Asking for something politely: Could I have some water, please?",
+        "Offering an idea: We could meet on Sunday.",
+        "Saying something is possible but not sure: It could be traffic."
+      ],
+      "questions": [
+        {
+          "prompt": "My grandmother ___ read without glasses.",
+          "options": ["can", "cans", "can to"],
+          "answer": "can",
+          "why": "After he, she or it, can stays can. No -s."
+        },
+        {
+          "prompt": "When I was ten, I ___ climb trees easily.",
+          "options": ["can", "could", "will"],
+          "answer": "could",
+          "why": "Ability in the past: could."
+        },
+        {
+          "prompt": "___ you pass the salt, please?",
+          "options": ["Could", "Should", "Shall"],
+          "answer": "Could",
+          "why": "Could you is a polite request."
+        },
+        {
+          "prompt": "You ___ try calling him again later.",
+          "options": ["could", "can't", "would"],
+          "answer": "could",
+          "why": "Could gives a suggestion: one idea you can try."
+        },
+        {
+          "prompt": "The bus was full, but we ___ get two seats at the back.",
+          "options": ["could", "were able to", "can"],
+          "answer": "were able to",
+          "why": "One time in the past that worked: were able to, not could."
+        },
+        {
+          "prompt": "Sorry, I ___ come tomorrow. I have an exam.",
+          "options": ["can't", "couldn't to", "can not to"],
+          "answer": "can't",
+          "why": "Not able in the future: can't, with the base verb come."
+        }
+      ]
+    },
+    {
+      "id": "verb-will-would",
+      "title": "Will and would: every use",
+      "level": 2,
+      "summary": "The future, promises, polite offers, imagined situations and past habits",
+      "rules": [
+        "Will is for the future, decisions made now, promises and offers: I'll call you tonight. I'll carry that for you.",
+        "Would is softer and more polite than will: Would you like some tea? Would you close the door, please?",
+        "Use would for imagined situations: I would buy a house if I had the money. (More in the If sentences lessons.)",
+        "Would like means want, but politely: I'd like a coffee. I'd like to book a table.",
+        "Would rather means prefer: I'd rather walk than take an auto. I'd rather not say.",
+        "Would for past habits, things you did again and again: When I was a child, we would play cricket every evening. (Used to works too.)",
+        "In reported speech, will becomes would: He said, \"I will come.\" He said he would come.",
+        "I'll = I will. I'd = I would or I had. After would, use the base verb: She would come. Not: She would comes."
+      ],
+      "examples": [
+        "Don't worry, I'll help you.",
+        "It will be hot tomorrow.",
+        "Would you like some more rice?",
+        "I'd like to open a bank account.",
+        "I'd rather stay home tonight.",
+        "Every summer, my grandmother would make mango pickle.",
+        "She said she would call me back.",
+        "If I lived near the sea, I would swim every day.",
+        "Will you marry me?"
+      ],
+      "uses": [
+        "Promises and quick decisions: I'll send it now.",
+        "Polite offers and requests: Would you like to join us?",
+        "Saying what you prefer: I'd rather have tea.",
+        "Talking about your childhood: We would visit the temple every Friday."
+      ],
+      "questions": [
+        {
+          "prompt": "Wait, I ___ open the door for you.",
+          "options": ["will", "would", "am"],
+          "answer": "will",
+          "why": "A quick decision to help, made now: will (I'll)."
+        },
+        {
+          "prompt": "___ you like to come for dinner on Sunday?",
+          "options": ["Will", "Would", "Do"],
+          "answer": "Would",
+          "why": "Would you like is the polite way to invite."
+        },
+        {
+          "prompt": "I'd rather ___ the train. It's faster.",
+          "options": ["take", "to take", "taking"],
+          "answer": "take",
+          "why": "After would rather, use the base verb."
+        },
+        {
+          "prompt": "When we were children, we ___ swim in the river every Sunday.",
+          "options": ["will", "would", "would to"],
+          "answer": "would",
+          "why": "Would can show something you did again and again in the past."
+        },
+        {
+          "prompt": "He said he ___ be late.",
+          "options": ["will", "would", "was"],
+          "answer": "would",
+          "why": "In reported speech, will becomes would."
+        },
+        {
+          "prompt": "If I had more time, I ___ learn the guitar.",
+          "options": ["will", "would", "am"],
+          "answer": "would",
+          "why": "Imagined situation: if + past, would + verb."
+        }
+      ]
+    },
+    {
+      "id": "verb-shall-should",
+      "title": "Shall and should: every use",
+      "level": 2,
+      "summary": "Offers and suggestions with shall, advice and expectations with should",
+      "rules": [
+        "Today, shall is mostly used in questions with I and we, to offer or suggest: Shall I open the window? Shall we go?",
+        "In formal rules and documents, shall means must: The tenant shall pay the rent by the 5th.",
+        "Should gives advice: You should see a doctor. You shouldn't eat so late.",
+        "Should says what is right or expected: The bus should be here soon. It should take ten minutes.",
+        "Ask for advice with should: What should I do? Should I call him?",
+        "Should have + third form is for the past: I should have left earlier. (More in Should have, could have, must have.)",
+        "Should is softer than must: You should wear a helmet (good advice). You must wear a helmet (it's the rule).",
+        "After shall and should, use the base verb: He should rest. Not: He should rests. Not: He should to rest."
+      ],
+      "examples": [
+        "Shall I make some tea?",
+        "Shall we meet at six?",
+        "You should drink more water.",
+        "You shouldn't drive when you're tired.",
+        "The parcel should arrive tomorrow.",
+        "What should I wear to the interview?",
+        "Should I bring anything?",
+        "I should have called you yesterday.",
+        "Students should keep their phones switched off."
+      ],
+      "uses": [
+        "Offering help: Shall I carry your bag?",
+        "Making a plan with someone: Shall we order now?",
+        "Giving and asking for advice: You should rest. What should I do?",
+        "Saying what you expect: The results should come out on Monday."
+      ],
+      "questions": [
+        {
+          "prompt": "___ I help you with your bags?",
+          "options": ["Shall", "Should I to", "Will I"],
+          "answer": "Shall",
+          "why": "Shall I is the natural way to offer help."
+        },
+        {
+          "prompt": "You look tired. You ___ go to bed early.",
+          "options": ["should", "shall", "would"],
+          "answer": "should",
+          "why": "Should gives advice."
+        },
+        {
+          "prompt": "___ we go for a walk after dinner?",
+          "options": ["Shall", "Should we to", "Would we"],
+          "answer": "Shall",
+          "why": "Shall we makes a suggestion."
+        },
+        {
+          "prompt": "The train ___ be here in five minutes. It's never late.",
+          "options": ["should", "shall", "would"],
+          "answer": "should",
+          "why": "Should can say what you expect."
+        },
+        {
+          "prompt": "She ___ eat so much sugar. It's bad for her.",
+          "options": ["shouldn't", "shall not", "should not to"],
+          "answer": "shouldn't",
+          "why": "Advice not to do something: shouldn't."
+        },
+        {
+          "prompt": "I missed the bus. I ___ left earlier.",
+          "options": ["should have", "should", "shall have"],
+          "answer": "should have",
+          "why": "A regret about the past: should have + third form."
+        }
+      ]
+    },
+    {
+      "id": "verb-would-could-should",
+      "title": "Would, could or should? Which one?",
+      "level": 2,
+      "summary": "Choosing between the three, and between can and could, will and would",
+      "rules": [
+        "Would is about wanting and imagining: I would like tea. I would help if I could.",
+        "Could is about being able and possible: I could help you on Sunday. (It is possible for me.)",
+        "Should is about what is right or best: You should help your brother. (It is a good idea.)",
+        "Compare: I would go (I want to, if I could). I could go (it's possible). I should go (it's the right thing).",
+        "Can or could? Can is direct and for now. Could is softer, more polite, or past: Can you call me? Could you call me? I could call when I was in Chennai.",
+        "Will or would? Will is sure and direct. Would is softer, polite or imagined: I will come. I would come, but I'm busy.",
+        "In polite requests, could and would are both fine: Could you help me? Would you help me? Would you mind helping me?",
+        "All three take the base verb, and all three have a past with have + third form: would have gone, could have gone, should have gone. (More in the If sentences lessons and Should have, could have, must have.)"
+      ],
+      "examples": [
+        "I would come to the wedding, but I'm out of town.",
+        "I could come on Saturday, if that suits you.",
+        "I should come to the wedding. She's my cousin.",
+        "Could you lend me your charger?",
+        "Would you mind waiting for a minute?",
+        "You should take an umbrella. It could rain.",
+        "If I were you, I would talk to him.",
+        "Can you swim? I could swim when I was young, but I've forgotten.",
+        "He would have helped if he had known."
+      ],
+      "uses": [
+        "Asking politely: Could you, Would you, Would you mind.",
+        "Giving advice: You should, If I were you, I would.",
+        "Saying what is possible: We could go on Friday.",
+        "Saying what you would like: I'd like to, I'd rather."
+      ],
+      "questions": [
+        {
+          "prompt": "If I had a car, I ___ drive you to the station.",
+          "options": ["would", "should", "shall"],
+          "answer": "would",
+          "why": "An imagined situation: would."
+        },
+        {
+          "prompt": "You ___ see a doctor about that cough.",
+          "options": ["should", "would", "could to"],
+          "answer": "should",
+          "why": "Advice about what is best: should."
+        },
+        {
+          "prompt": "I'm free on Sunday, so I ___ help you move.",
+          "options": ["could", "should have", "would have"],
+          "answer": "could",
+          "why": "It's possible for you: could."
+        },
+        {
+          "prompt": "___ you mind closing the door?",
+          "options": ["Would", "Should", "Could"],
+          "answer": "Would",
+          "why": "The phrase is Would you mind + -ing."
+        },
+        {
+          "prompt": "I ___ love to visit Kashmir one day.",
+          "options": ["would", "should", "could have"],
+          "answer": "would",
+          "why": "A wish or something you'd like: would love to."
+        },
+        {
+          "prompt": "It ___ rain later, so take an umbrella.",
+          "options": ["could", "should have", "would have"],
+          "answer": "could",
+          "why": "Something possible but not sure: could."
         }
       ]
     }
