@@ -745,6 +745,77 @@
           "why": "Something possible but not sure: could."
         }
       ]
+    },
+    {
+      "id": "verb-let",
+      "title": "Let: let me, let's, let him",
+      "level": 1,
+      "summary": "Offering, suggesting, allowing, and phrases like let go and let me know",
+      "rules": [
+        "Let me + verb offers to do something, or asks for a moment: Let me help you. Let me check. Let me think.",
+        "Let's (let us) + verb makes a suggestion for you and others: Let's go. Let's eat out tonight. Negative: Let's not wait.",
+        "Let + person + verb means allow: My father let me drive his car. Let him speak. Let them play.",
+        "After let, use the base verb, with no to: Let me go. Not: Let me to go. Not: Let me going.",
+        "Let is the same in the present and the past: Please let me in. Yesterday she let me in. Past participle: let.",
+        "Allow and permit need to: They allowed me to go. They let me go. Both mean the same.",
+        "Common phrases: let me know (tell me), let go (stop holding), let down (disappoint), let it be (leave it), let's see (we'll find out), let alone (and certainly not).",
+        "Polite ways to allow or offer: Let me get the door. Let me know if you need anything. (More in Have it done, make him do, let me go.)"
+      ],
+      "examples": [
+        "Let me carry that for you.",
+        "Let me check my calendar.",
+        "Let's meet at the bus stand at six.",
+        "Let's not argue about it.",
+        "My manager let me leave early yesterday.",
+        "Don't let the children play near the road.",
+        "Let me know when you reach home.",
+        "Hold the rope and don't let go.",
+        "I can't even ride a bike, let alone drive a car."
+      ],
+      "uses": [
+        "Offering help: Let me help you with that.",
+        "Making plans with friends: Let's go for a walk.",
+        "Asking to be told: Let me know by Friday.",
+        "Saying you allowed something: She let me use her laptop."
+      ],
+      "questions": [
+        {
+          "prompt": "___ go to the beach this evening.",
+          "options": ["Let's", "Let", "Lets to"],
+          "answer": "Let's",
+          "why": "A suggestion for us: Let's + verb."
+        },
+        {
+          "prompt": "Let me ___ you with your bag.",
+          "options": ["help", "to help", "helping"],
+          "answer": "help",
+          "why": "After let, use the base verb, with no to."
+        },
+        {
+          "prompt": "My parents ___ me go to the trip last week.",
+          "options": ["let", "letted", "allowed"],
+          "answer": "let",
+          "why": "Let has the same past form: let. Allowed would need to: allowed me to go."
+        },
+        {
+          "prompt": "Please let me ___ if you need anything.",
+          "options": ["know", "to know", "knowing"],
+          "answer": "know",
+          "why": "The phrase is let me know."
+        },
+        {
+          "prompt": "Hold my hand and don't ___ go.",
+          "options": ["let", "leave", "make"],
+          "answer": "let",
+          "why": "Let go means stop holding."
+        },
+        {
+          "prompt": "Let's ___ late again. The teacher was angry.",
+          "options": ["not be", "don't be", "no be"],
+          "answer": "not be",
+          "why": "Negative suggestion: Let's not + verb."
+        }
+      ]
     }
   ],
   "tenses": [

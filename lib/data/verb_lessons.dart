@@ -13,7 +13,7 @@ class VerbLessons {
 
   static List<GrammarLesson> _modals = const [];
 
-  /// Can, could, will, would, shall and should: every use.
+  /// Can, could, will, would, shall, should and let: every use.
   static List<GrammarLesson> get modals => _modals;
 
   static List<GrammarLesson> _tenses = const [];

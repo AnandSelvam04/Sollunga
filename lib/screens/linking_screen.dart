@@ -46,6 +46,8 @@ class LinkingScreen extends StatelessWidget {
     ],
     'Speaking and writing well': [
       'link-speaking-linkers',
+      'link-keep-talking',
+      'link-steer-talk',
       'link-opinions-conclusions',
     ],
   };

@@ -1,6 +1,7 @@
 // Can, could, will, would, shall, should, have and had in detail.
 import 'package:flutter_test/flutter_test.dart';
 
+import 'package:sollunga/data/linking_lessons.dart';
 import 'package:sollunga/data/tamil.dart';
 import 'package:sollunga/data/verb_lessons.dart';
 
@@ -12,6 +13,7 @@ void main() {
       'verb-will-would',
       'verb-shall-should',
       'verb-would-could-should',
+      'verb-let',
     ]);
     final all = [
       ...VerbLessons.modals,
@@ -41,5 +43,17 @@ void main() {
     expect(text('verb-can-could'), contains('You could try'));
     expect(text('verb-would-could-should'), contains('Will or would?'));
     expect(text('verb-have-had-uses'), contains('had better'));
+  });
+
+  test('connecting words for speaking without stopping are taught', () {
+    for (final id in ['link-keep-talking', 'link-steer-talk']) {
+      final l = LinkingLessons.all.firstWhere((l) => l.id == id);
+      expect(l.examples.length, greaterThanOrEqualTo(8), reason: id);
+      expect(l.questions, hasLength(6), reason: id);
+      expect(Tamil.lesson(id), isNotNull, reason: id);
+    }
+    final let = VerbLessons.modals.firstWhere((l) => l.id == 'verb-let');
+    expect(let.rules.join(' '), contains("Let's"));
+    expect(let.examples, contains('Let me know when you reach home.'));
   });
 }
