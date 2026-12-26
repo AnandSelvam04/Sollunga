@@ -851,6 +851,148 @@
     ]
   },
   {
+    "id": "link-keep-talking",
+    "title": "And then, plus, the thing is: keep talking",
+    "level": 2,
+    "summary": "Connecting words that join your sentences so you speak without stopping",
+    "rules": [
+      "When you speak, join short sentences with easy linkers instead of stopping: and then, so, but, plus, also.",
+      "And then and after that carry a story forward: We reached the station, and then we found the train was late.",
+      "Plus and on top of that add one more point: The flat is cheap. Plus, it's near my office. On top of that, it has parking.",
+      "The thing is and the problem is bring in the main point: I like the job. The thing is, the hours are long.",
+      "So and so basically pick up and sum up: So basically, we need two more days.",
+      "Because and that's why keep reasons flowing: I left early because of the traffic. That's why I'm on time.",
+      "You know and you see bring the listener in, but use them a little: It was, you know, a very long day.",
+      "Use these while speaking. In writing, use the linkers in Adding ideas, Telling a story and Results. (See also Actually, by the way, anyway.)"
+    ],
+    "examples": [
+      "I woke up late, and then I missed the bus.",
+      "So I took an auto, but it got stuck in traffic.",
+      "The phone is cheap. Plus, the battery lasts two days.",
+      "The thing is, I don't have enough time.",
+      "On top of that, it started raining.",
+      "So basically, the plan is to leave at six.",
+      "I like my job. The only problem is the travel.",
+      "You see, my mother isn't well, so I need to stay home.",
+      "And the best part is, the food was free!"
+    ],
+    "uses": [
+      "Telling a friend what happened today, without long pauses",
+      "Answering an interview question in a few joined sentences",
+      "Explaining a problem at work: The thing is, ... So basically, ...",
+      "Giving more reasons: Plus, ... On top of that, ..."
+    ],
+    "questions": [
+      {
+        "prompt": "We had lunch, ___ we went shopping.",
+        "options": ["and then", "plus", "the thing is"],
+        "answer": "and then",
+        "why": "One event after another: and then."
+      },
+      {
+        "prompt": "The hotel is clean. ___, it's close to the beach.",
+        "options": ["Plus", "And then", "So basically"],
+        "answer": "Plus",
+        "why": "Adding one more good point: plus."
+      },
+      {
+        "prompt": "I want to come. ___, I have an exam tomorrow.",
+        "options": ["The thing is", "Plus", "And then"],
+        "answer": "The thing is",
+        "why": "The thing is brings in the real problem."
+      },
+      {
+        "prompt": "___, we need to finish by Friday. That's the main point.",
+        "options": ["So basically", "Plus", "On top of that"],
+        "answer": "So basically",
+        "why": "So basically sums up what you mean."
+      },
+      {
+        "prompt": "The bus was late. ___, it was very crowded.",
+        "options": ["On top of that", "So basically", "The thing is"],
+        "answer": "On top of that",
+        "why": "Adding a second problem: on top of that."
+      },
+      {
+        "prompt": "The roads were flooded. ___ I stayed at home.",
+        "options": ["That's why", "Plus", "The thing is"],
+        "answer": "That's why",
+        "why": "A result: that's why."
+      }
+    ]
+  },
+  {
+    "id": "link-steer-talk",
+    "title": "Speaking of, as I was saying: steer the talk",
+    "level": 2,
+    "summary": "Words to change the topic, go back to it, add a thought and finish talking",
+    "rules": [
+      "Speaking of or talking about moves to a connected topic: Speaking of food, have you tried the new hotel?",
+      "As I was saying or coming back to goes back to your topic after a break: As I was saying, the meeting is on Monday.",
+      "Like I said or as I said repeats a point: Like I said, we need more time.",
+      "Apart from that and other than that add or close a list: The room was small. Apart from that, it was perfect.",
+      "In fact and actually add something stronger or surprising: It's not far. In fact, it's only five minutes away.",
+      "Anyway, so yeah and that's it end your turn or the chat: So yeah, that's what happened. Anyway, I'll let you go.",
+      "Wait, one more thing and oh, before I forget add a last point: Oh, before I forget, bring your ID card.",
+      "These keep a conversation moving. They work best with the fillers in Words that give you time to think."
+    ],
+    "examples": [
+      "Speaking of cricket, did you watch the match?",
+      "Talking about holidays, where are you going this year?",
+      "Sorry, as I was saying, the price is too high.",
+      "Coming back to your question, yes, we deliver on Sundays.",
+      "Like I said, I can't come before ten.",
+      "The trip was tiring. Other than that, it was great.",
+      "It's not expensive. In fact, it's the cheapest one.",
+      "Oh, before I forget, happy birthday!",
+      "So yeah, that's my plan. What do you think?"
+    ],
+    "uses": [
+      "Moving to a new topic in a chat: Speaking of..., talking about...",
+      "Getting back after someone interrupts: As I was saying...",
+      "Adding a last point: Oh, before I forget...",
+      "Ending your turn: So yeah, that's it. Anyway, see you!"
+    ],
+    "questions": [
+      {
+        "prompt": "___ movies, have you seen the new Rajini film?",
+        "options": ["Speaking of", "As I was saying", "In fact"],
+        "answer": "Speaking of",
+        "why": "Moving to a connected topic: speaking of."
+      },
+      {
+        "prompt": "Sorry about that. ___, the bill is too high.",
+        "options": ["As I was saying", "Speaking of", "Other than that"],
+        "answer": "As I was saying",
+        "why": "Going back to your topic after a break."
+      },
+      {
+        "prompt": "The food was cold. ___, the party was fun.",
+        "options": ["Other than that", "Speaking of", "Like I said"],
+        "answer": "Other than that",
+        "why": "Except for that one problem: other than that."
+      },
+      {
+        "prompt": "He's not lazy. ___, he works on Sundays too.",
+        "options": ["In fact", "Speaking of", "So yeah"],
+        "answer": "In fact",
+        "why": "Adding a stronger point: in fact."
+      },
+      {
+        "prompt": "___, I can't come before ten. I told you yesterday.",
+        "options": ["Like I said", "Speaking of", "In fact"],
+        "answer": "Like I said",
+        "why": "Repeating a point: like I said."
+      },
+      {
+        "prompt": "Oh, ___, your mother called.",
+        "options": ["before I forget", "speaking of", "other than that"],
+        "answer": "before I forget",
+        "why": "Adding a last thing you just remembered."
+      }
+    ]
+  },
+  {
     "id": "link-results",
     "title": "Therefore, as a result, that's why",
     "level": 2,
