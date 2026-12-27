@@ -14,6 +14,7 @@ import '../theme/app_theme.dart';
 import '../widgets/app_loading.dart';
 import '../widgets/game_mode_card.dart';
 import '../widgets/home/daily_review_card.dart';
+import '../widgets/home/fun_cards.dart';
 import '../widgets/home/home_header.dart';
 import '../widgets/home/mistakes_button.dart';
 import '../widgets/home/practice_tiles.dart';
@@ -24,6 +25,7 @@ import '../widgets/home/streak_widgets.dart';
 import '../widgets/home/today_plan_card.dart';
 import '../widgets/home/topic_chips.dart';
 import '../widgets/home/version_footer.dart';
+import '../widgets/home/word_of_day_card.dart';
 import 'game_screen.dart';
 import 'speak_screen.dart';
 import 'today_plan_screen.dart';
@@ -105,7 +107,9 @@ class _HomeScreenState extends State<HomeScreen> {
       padding: const EdgeInsets.fromLTRB(20, 12, 20, 24),
       children: [
         const HomeHeader(),
-        const SizedBox(height: 20),
+        const SizedBox(height: 16),
+        WordOfDayCard(day: progress.now),
+        const SizedBox(height: 16),
         Builder(builder: (context) {
           plan.planFor(
             progress,
@@ -121,6 +125,8 @@ class _HomeScreenState extends State<HomeScreen> {
             ),
           );
         }),
+        const SizedBox(height: 16),
+        StoryCard(progress: progress),
         const SizedBox(height: 16),
         DailyReviewCard(
           dueCount: srs.dueCount(),
@@ -153,6 +159,8 @@ class _HomeScreenState extends State<HomeScreen> {
             ],
           ),
         ),
+        const SizedBox(height: 16),
+        WeeklyChallengeCard(progress: progress),
         const SizedBox(height: 16),
         OutlinedButton.icon(
           key: const Key('today-more'),

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import 'data/word_of_day.dart';
 import 'screens/home_screen.dart';
 import 'services/cloud_backup.dart';
 import 'services/listener.dart';
@@ -46,8 +47,9 @@ class SollungaApp extends StatelessWidget {
         ChangeNotifierProvider(create: (_) => ProgressController()),
         ChangeNotifierProvider(create: (_) => SrsController()),
         ChangeNotifierProvider(
-          create: (_) =>
-              PlanController(reminders: reminders ?? DeviceReminders()),
+          create: (_) => PlanController(
+              reminders: reminders ??
+                  DeviceReminders(bodyFor: WordOfDay.reminderBody)),
         ),
         ChangeNotifierProvider(create: (_) => LessonMistakes()),
         Provider<Speaker>(create: (_) => speaker ?? DeviceSpeaker()),

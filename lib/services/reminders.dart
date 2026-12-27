@@ -29,10 +29,18 @@ class NoReminders implements Reminders {
 
 /// [Reminders] backed by the phone's own notifications.
 class DeviceReminders implements Reminders {
-  DeviceReminders({FlutterLocalNotificationsPlugin? plugin})
+  DeviceReminders({FlutterLocalNotificationsPlugin? plugin, this.bodyFor})
       : _plugin = plugin ?? FlutterLocalNotificationsPlugin();
 
   final FlutterLocalNotificationsPlugin _plugin;
+
+  /// The text for the reminder on a given day, such as that day's word.
+  /// When set, the next [daysAhead] reminders each get their own text, and
+  /// the plain daily reminder takes over after them.
+  final String Function(DateTime day)? bodyFor;
+
+  /// How many days of reminders get their own text.
+  static const int daysAhead = 14;
   bool _ready = false;
 
   static const int _id = 7;
@@ -86,8 +94,26 @@ class DeviceReminders implements Reminders {
           AndroidFlutterLocalNotificationsPlugin>();
       final allowed = await android?.requestNotificationsPermission() ?? true;
       if (!allowed) return false;
-      await _plugin.cancel(id: _id);
-      final at = nextFire(DateTime.now(), hour, minute);
+      await _cancelAll();
+      var at = nextFire(DateTime.now(), hour, minute);
+      final textFor = bodyFor;
+      if (textFor != null) {
+        // One reminder for each of the next days, each with its own word.
+        // The app sets them again every time it opens.
+        for (var i = 0; i < daysAhead; i++) {
+          final day = at.toLocal();
+          await _plugin.zonedSchedule(
+            id: _id + 1 + i,
+            title: title,
+            body: textFor(day),
+            scheduledDate: tz.TZDateTime.from(at, tz.UTC),
+            notificationDetails: _details,
+            androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
+          );
+          at = at.add(const Duration(days: 1));
+        }
+      }
+      // The plain reminder repeats every day after those.
       await _plugin.zonedSchedule(
         id: _id,
         title: title,
@@ -104,11 +130,17 @@ class DeviceReminders implements Reminders {
     }
   }
 
+  Future<void> _cancelAll() async {
+    for (var i = 0; i <= daysAhead; i++) {
+      await _plugin.cancel(id: _id + i);
+    }
+  }
+
   @override
   Future<void> cancel() async {
     if (!await _init()) return;
     try {
-      await _plugin.cancel(id: _id);
+      await _cancelAll();
     } catch (e) {
       debugPrint('Could not cancel the reminder: $e');
     }

@@ -13,6 +13,7 @@ import 'reading_lessons.dart';
 import 'sentence_lessons.dart';
 import 'sentence_patterns.dart';
 import 'sound_lessons.dart';
+import 'story.dart';
 import 'talk_topics.dart';
 import 'tamil.dart';
 import 'verb_lessons.dart';
@@ -37,6 +38,7 @@ class Content {
     'word_bank': (j) => WordBank.load(j as List<dynamic>),
     'tamil': (j) => Tamil.load(j as Map<String, dynamic>),
     'dialogues': (j) => Dialogues.load(j as List<dynamic>),
+    'story': (j) => Story.load(j as List<dynamic>),
     'sentence_patterns': (j) =>
         SentencePatterns.load(j as Map<String, dynamic>),
     'quick_replies': (j) => QuickReplies.load(j as List<dynamic>),

@@ -5,6 +5,7 @@ import '../../app_version.dart';
 import '../../models/game_mode.dart';
 import '../../models/badge.dart';
 import '../../screens/backup_screen.dart';
+import '../../screens/badges_screen.dart';
 import '../../screens/tricky_words_screen.dart';
 import '../../services/speaker.dart';
 import '../../state/progress_controller.dart';
@@ -14,6 +15,7 @@ import '../../state/voice_settings.dart';
 import '../../theme/app_theme.dart';
 import 'progress_summary.dart';
 import 'badges_card.dart';
+import 'fun_cards.dart';
 import 'section_title.dart';
 import 'streak_widgets.dart';
 import 'week_chart.dart';
@@ -72,6 +74,10 @@ class ProgressTab extends StatelessWidget {
           ),
         ),
         const SizedBox(height: 24),
+        const SectionTitle(title: 'Last week'),
+        const SizedBox(height: 10),
+        WeeklyRecapCard(progress: progress),
+        const SizedBox(height: 24),
         const SectionTitle(title: 'Your words'),
         const SizedBox(height: 10),
         _Tile(
@@ -91,7 +97,16 @@ class ProgressTab extends StatelessWidget {
           trailing: '$earned of ${AppBadge.all.length}',
         ),
         const SizedBox(height: 10),
-        BadgesCard(progress: progress, srs: srs),
+        BadgesCard(progress: progress, srs: srs, limit: 6),
+        const SizedBox(height: 8),
+        TextButton.icon(
+          key: const Key('badges-all'),
+          onPressed: () => Navigator.of(context).push(
+            MaterialPageRoute<void>(builder: (_) => const BadgesScreen()),
+          ),
+          icon: const Icon(Icons.emoji_events_rounded),
+          label: Text('See all ${AppBadge.all.length} badges'),
+        ),
         const SizedBox(height: 24),
         const SectionTitle(title: 'Best scores'),
         const SizedBox(height: 10),

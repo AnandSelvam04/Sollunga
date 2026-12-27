@@ -8,6 +8,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'package:sollunga/models/badge.dart';
 import 'package:sollunga/app_version.dart';
 import 'package:sollunga/data/word_bank.dart';
 import 'package:sollunga/models/game_mode.dart';
@@ -207,7 +208,9 @@ void main() {
       expect(find.text('Sollunga version ${AppVersion.name}'), findsOneWidget);
 
       await _openTab(tester, 'progress');
-      await tester.ensureVisible(find.byKey(const Key('about-version')));
+      await tester.scrollUntilVisible(
+          find.byKey(const Key('about-version')), 300,
+          scrollable: find.byType(Scrollable).first);
       expect(
           find.text('Version ${AppVersion.name} (build ${AppVersion.build})'),
           findsOneWidget);
@@ -717,7 +720,7 @@ void main() {
           prefs: {'xp': 900, 'best_day_streak': 4});
       await _openTab(tester, 'progress');
       // First round, 3-day streak and level 5 are earned.
-      expect(find.text('3 of 9'), findsOneWidget);
+      expect(find.text('3 of ${AppBadge.all.length}'), findsOneWidget);
       await tester.ensureVisible(find.byKey(const Key('badge-streak-7')));
       expect(find.text('Keep a 7-day streak: 4 of 7'), findsOneWidget);
     });

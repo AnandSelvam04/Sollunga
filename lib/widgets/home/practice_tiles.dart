@@ -13,6 +13,8 @@ import '../../screens/quick_reply_screen.dart';
 import '../../screens/reading_screen.dart';
 import '../../screens/sentences_screen.dart';
 import '../../screens/sounds_screen.dart';
+import '../../screens/speed_round_screen.dart';
+import '../../screens/story_screen.dart';
 import '../../screens/talk_screen.dart';
 import '../../screens/verbs_screen.dart';
 import '../../screens/work_screen.dart';
@@ -63,6 +65,24 @@ class PracticeTiles extends StatelessWidget {
           subtitle: 'Find where to start, and test yourself at each level',
           colors: LevelScreen.colors,
           onTap: () => open(const LevelScreen()),
+        ),
+        const SizedBox(height: 12),
+        WideTile(
+          key: const Key('home-story-tile'),
+          icon: Icons.auto_stories_rounded,
+          title: 'Story: Ravi in Chennai',
+          subtitle: 'A new chapter to listen to every day',
+          colors: StoryScreen.colors,
+          onTap: () => open(const StoryScreen()),
+        ),
+        const SizedBox(height: 12),
+        WideTile(
+          key: const Key('home-speed'),
+          icon: Icons.timer_rounded,
+          title: '60-second speed round',
+          subtitle: 'Pick as many meanings as you can, and beat your best',
+          colors: SpeedRoundScreen.colors,
+          onTap: () => open(const SpeedRoundScreen()),
         ),
         const SizedBox(height: 24),
         const SectionTitle(title: 'Speak'),

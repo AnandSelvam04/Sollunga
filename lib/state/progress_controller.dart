@@ -1,8 +1,10 @@
 import 'dart:convert';
+import 'dart:math';
 
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../data/weekly_challenge.dart';
 import '../models/game_mode.dart';
 
 /// Holds the player's persistent progress — XP, level, the daily streak and
@@ -36,6 +38,9 @@ class ProgressController extends ChangeNotifier {
   static const _kDailyGoal = 'daily_goal';
   static const _kXpHistory = 'xp_history';
   static const _kFrozenDay = 'streak_frozen_day';
+  static const _kSpeedBest = 'speed_best';
+  static const _kStoryPrefix = 'story_done_';
+  static const _kChallengesDone = 'weekly_challenges_done';
 
   /// Streak freezes given each week (Monday to Sunday). One is used by
   /// itself when a single day is missed, so the day streak carries on.
@@ -60,6 +65,9 @@ class ProgressController extends ChangeNotifier {
   String? _todayXpDay;
   int _dailyGoal = defaultDailyGoal;
   Map<String, int> _xpHistory = {}; // day key -> XP earned that day
+  int _speedBest = 0;
+  final Map<String, String> _storyDone = {}; // chapter id -> day finished
+  Set<String> _challengesDone = {}; // week keys whose challenge was met
   String? _freezeWeek; // the week whose freeze was used
   String? _frozenDay; // the last day a freeze covered
   final Map<GameMode, int> _bestScores = {};
@@ -287,6 +295,86 @@ class ProgressController extends ChangeNotifier {
   /// Best number of own sentences said with a sentence pattern.
   int patternBest(String patternId) => _patternBest[patternId] ?? 0;
 
+  /// Right answers in a speed round that earn XP.
+  static const int speedXpCap = 12;
+
+  /// The most right answers in one 60-second speed round.
+  int get speedBest => _speedBest;
+
+  /// The day a story chapter was finished, as a [dayKey], or null.
+  String? storyDoneDay(String chapterId) => _storyDone[chapterId];
+
+  /// How many story chapters are finished.
+  int get storyChaptersDone => _storyDone.length;
+
+  /// Story chapters finished on the days from [from] to [to], both included.
+  int storyChaptersBetween(DateTime from, DateTime to) {
+    final a = dayKey(from), b = dayKey(to);
+    return _storyDone.values
+        .where((d) => d.compareTo(a) >= 0 && d.compareTo(b) <= 0)
+        .length;
+  }
+
+  /// How many weeks' challenges have been met.
+  int get weeklyChallengesDone => _challengesDone.length;
+
+  /// Whether this week's challenge has been met.
+  bool get weeklyChallengeDoneThisWeek =>
+      _challengesDone.contains(weekKey(_clock()));
+
+  /// Today, from the controller's clock.
+  DateTime get now => _clock();
+
+  /// XP earned on one calendar day.
+  int xpOn(DateTime day) {
+    final key = dayKey(day);
+    final xp = _xpHistory[key] ?? 0;
+    if (key == dayKey(_clock()) && todayXp > xp) return todayXp;
+    return xp;
+  }
+
+  /// Marks a story chapter as finished today. Finishing it again keeps the
+  /// first day.
+  Future<void> finishStoryChapter(String chapterId) async {
+    _prefs ??= await SharedPreferences.getInstance();
+    if (_storyDone.containsKey(chapterId)) return;
+    final today = dayKey(_clock());
+    _storyDone[chapterId] = today;
+    await _prefs!.setString('$_kStoryPrefix$chapterId', today);
+    await checkWeeklyChallenge();
+    notifyListeners();
+  }
+
+  /// Records a finished speed round: [correct] right out of [answered]. It
+  /// gives XP like any other round and keeps the best score. Returns the XP
+  /// earned.
+  Future<int> recordSpeedRound({
+    required int correct,
+    required int answered,
+  }) async {
+    _prefs ??= await SharedPreferences.getInstance();
+    if (correct > _speedBest) {
+      _speedBest = correct;
+      await _prefs!.setInt(_kSpeedBest, correct);
+    }
+    // XP counts up to [speedXpCap] right answers, so one fast minute can't
+    // outweigh a day's practice. A wrong answer still ends a perfect run.
+    return recordRound(correct: min(correct, speedXpCap), total: answered);
+  }
+
+  /// Notes that this week's challenge is met, once it is.
+  Future<void> checkWeeklyChallenge() async {
+    final now = _clock();
+    final week = weekKey(now);
+    if (_challengesDone.contains(week) || !WeeklyChallenge.met(this, now)) {
+      return;
+    }
+    _prefs ??= await SharedPreferences.getInstance();
+    _challengesDone = {..._challengesDone, week};
+    await _prefs!
+        .setStringList(_kChallengesDone, _challengesDone.toList()..sort());
+  }
+
   /// Reads the saved progress again, for example after a backup was
   /// restored.
   Future<void> reload() async {
@@ -294,6 +382,7 @@ class ProgressController extends ChangeNotifier {
     _grammarBest.clear();
     _listenBest.clear();
     _patternBest.clear();
+    _storyDone.clear();
     await _load();
   }
 
@@ -312,6 +401,8 @@ class ProgressController extends ChangeNotifier {
     final goal = p.getInt(_kDailyGoal);
     _dailyGoal = dailyGoalChoices.contains(goal) ? goal! : defaultDailyGoal;
     _xpHistory = _readHistory(p.getString(_kXpHistory));
+    _speedBest = p.getInt(_kSpeedBest) ?? 0;
+    _challengesDone = (p.getStringList(_kChallengesDone) ?? const []).toSet();
     // A missed day is covered as soon as the app opens, so the freeze shows
     // as used straight away.
     if (_useFreezeIfNeeded(_clock())) await _saveFreeze();
@@ -327,6 +418,9 @@ class ProgressController extends ChangeNotifier {
       } else if (key.startsWith(_kPatternPrefix)) {
         _patternBest[key.substring(_kPatternPrefix.length)] =
             p.getInt(key) ?? 0;
+      } else if (key.startsWith(_kStoryPrefix)) {
+        final day = p.getString(key);
+        if (day != null) _storyDone[key.substring(_kStoryPrefix.length)] = day;
       }
     }
     _ready = true;
@@ -379,6 +473,7 @@ class ProgressController extends ChangeNotifier {
     await p.setInt(_kTodayXp, _todayXp);
     await p.setString(_kTodayXpDay, today);
     await p.setString(_kXpHistory, jsonEncode(_xpHistory));
+    await checkWeeklyChallenge();
     notifyListeners();
     return earned;
   }
@@ -441,6 +536,9 @@ class ProgressController extends ChangeNotifier {
     _freezeWeek = null;
     _frozenDay = null;
     _xpHistory = {};
+    _speedBest = 0;
+    _storyDone.clear();
+    _challengesDone = {};
     for (final mode in GameMode.values) {
       _bestScores[mode] = 0;
       await p.remove('$_kBestPrefix${mode.name}');
@@ -451,7 +549,8 @@ class ProgressController extends ChangeNotifier {
     for (final key in p.getKeys().toList()) {
       if (key.startsWith(_kGrammarPrefix) ||
           key.startsWith(_kListenPrefix) ||
-          key.startsWith(_kPatternPrefix)) {
+          key.startsWith(_kPatternPrefix) ||
+          key.startsWith(_kStoryPrefix)) {
         await p.remove(key);
       }
     }
@@ -466,6 +565,8 @@ class ProgressController extends ChangeNotifier {
       _kFreezeWeek,
       _kFrozenDay,
       _kXpHistory,
+      _kSpeedBest,
+      _kChallengesDone,
     ]) {
       await p.remove(key);
     }
