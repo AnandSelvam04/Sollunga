@@ -1409,6 +1409,159 @@
     "dictation": [1, 10]
   },
   {
+    "id": "long-house-hunting",
+    "title": "Longer talk: looking at a flat",
+    "level": 2,
+    "situation": "Ramesh and his wife Geetha look at a flat to rent with the agent.",
+    "lines": [
+      ["Agent", "This is the flat. Two bedrooms, a hall, a kitchen and a balcony."],
+      ["Geetha", "It's bright. Which way does the balcony face?"],
+      ["Agent", "East, so you get the morning sun."],
+      ["Ramesh", "How much is the rent?"],
+      ["Agent", "Eighteen thousand a month, and the maintenance is two thousand more."],
+      ["Ramesh", "That's a bit high. Is there any flexibility?"],
+      ["Agent", "The owner might agree to seventeen if you sign for two years."],
+      [
+        "Geetha",
+        "Is there water all day? In our current flat, it comes only in the morning."
+      ],
+      ["Agent", "Yes, there's a big tank and a borewell, so water is never a problem."],
+      ["Ramesh", "And parking? We have a car and a scooter."],
+      ["Agent", "One covered car park. The scooter can go near the gate."],
+      ["Geetha", "Can we think about it and call you tomorrow?"],
+      ["Agent", "Of course, but two other families are coming this evening."]
+    ],
+    "questions": [
+      {
+        "prompt": "What are they doing?",
+        "options": [
+          "Looking at a flat to rent",
+          "Buying a car",
+          "Meeting a doctor",
+          "Booking a hotel"
+        ],
+        "answer": "Looking at a flat to rent"
+      },
+      {
+        "prompt": "Which way does the balcony face?",
+        "options": ["East", "West", "North", "South"],
+        "answer": "East"
+      },
+      {
+        "prompt": "How much is the rent plus maintenance?",
+        "options": [
+          "Twenty thousand",
+          "Eighteen thousand",
+          "Seventeen thousand",
+          "Two thousand"
+        ],
+        "answer": "Twenty thousand"
+      },
+      {
+        "prompt": "When might the owner agree to seventeen?",
+        "options": [
+          "If they sign for two years",
+          "If they pay cash",
+          "If they move in today",
+          "If they don't have a car"
+        ],
+        "answer": "If they sign for two years"
+      },
+      {
+        "prompt": "Why does the agent say they should decide soon?",
+        "options": [
+          "Other families are coming",
+          "The owner is leaving",
+          "The rent will go up tomorrow",
+          "The flat is being painted"
+        ],
+        "answer": "Other families are coming"
+      }
+    ],
+    "dictation": [5, 11]
+  },
+  {
+    "id": "long-wedding-plans",
+    "title": "Longer talk: planning a wedding reception",
+    "level": 2,
+    "situation": "Divya and her mother plan the reception with a caterer.",
+    "lines": [
+      ["Caterer", "So, how many guests are you expecting?"],
+      ["Mother", "About four hundred for dinner."],
+      ["Caterer", "Would you like a buffet or a sit-down meal on banana leaves?"],
+      ["Divya", "Banana leaves, please. It feels more traditional."],
+      [
+        "Caterer",
+        "Good choice. For the menu, I suggest two sweets, three curries, sambar, rasam, curd and payasam."
+      ],
+      ["Mother", "Can we have one less sweet and add vegetable biryani instead?"],
+      [
+        "Caterer",
+        "Of course. The cost will be four hundred and fifty rupees per plate."
+      ],
+      ["Divya", "Does that include serving staff and water?"],
+      [
+        "Caterer",
+        "Yes, staff, water and cleaning are all included. Only the hall rent is separate."
+      ],
+      [
+        "Mother",
+        "We'll need to confirm the final number of guests. When should we tell you?"
+      ],
+      ["Caterer", "At least five days before the function, please."],
+      ["Divya", "Perfect. Can we taste a few dishes next week?"],
+      ["Caterer", "Yes, come on Saturday afternoon."]
+    ],
+    "questions": [
+      {
+        "prompt": "How many guests are expected?",
+        "options": [
+          "About four hundred",
+          "About forty",
+          "About one thousand",
+          "About two hundred"
+        ],
+        "answer": "About four hundred"
+      },
+      {
+        "prompt": "How will the food be served?",
+        "options": [
+          "On banana leaves",
+          "As a buffet",
+          "In boxes",
+          "In plates at tables"
+        ],
+        "answer": "On banana leaves"
+      },
+      {
+        "prompt": "What does the mother change in the menu?",
+        "options": [
+          "One less sweet, add vegetable biryani",
+          "Add fish",
+          "Remove rasam",
+          "Add ice cream"
+        ],
+        "answer": "One less sweet, add vegetable biryani"
+      },
+      {
+        "prompt": "What is NOT included in the price?",
+        "options": ["The hall rent", "Serving staff", "Water", "Cleaning"],
+        "answer": "The hall rent"
+      },
+      {
+        "prompt": "When can they taste the dishes?",
+        "options": [
+          "Saturday afternoon",
+          "Tomorrow morning",
+          "On the wedding day",
+          "Next month"
+        ],
+        "answer": "Saturday afternoon"
+      }
+    ],
+    "dictation": [3, 10]
+  },
+  {
     "id": "flat-rent",
     "title": "Looking for a flat",
     "level": 3,
@@ -2305,5 +2458,183 @@
       }
     ],
     "dictation": [5, 8]
+  },
+  {
+    "id": "long-bank-loan",
+    "title": "Longer talk: asking about an education loan",
+    "level": 3,
+    "situation": "Mrs. Selvi asks a bank officer about a loan for her son's engineering course.",
+    "lines": [
+      ["Officer", "Good morning, madam. How can I help you?"],
+      [
+        "Selvi",
+        "I'd like some information about education loans. My son has got a seat in an engineering college."
+      ],
+      [
+        "Officer",
+        "Congratulations! For courses in India, we give up to ten lakh rupees."
+      ],
+      [
+        "Selvi",
+        "The total fees are about six lakhs for four years. What documents do we need?"
+      ],
+      [
+        "Officer",
+        "His admission letter, the fee structure from the college, your income proof, and ID and address proof for both of you."
+      ],
+      ["Selvi", "What is the interest rate?"],
+      [
+        "Officer",
+        "It's currently around ten percent a year, but it can change. Girls and some government schemes get a lower rate."
+      ],
+      ["Selvi", "When do we have to start paying back?"],
+      [
+        "Officer",
+        "Repayment starts one year after he finishes the course, or six months after he gets a job, whichever is earlier."
+      ],
+      ["Selvi", "Is there anything we should be careful about?"],
+      [
+        "Officer",
+        "Read the agreement carefully, and check whether interest is charged during the study period. Some families are surprised by that later."
+      ],
+      ["Selvi", "Thank you. I'll come back with the documents next week."]
+    ],
+    "questions": [
+      {
+        "prompt": "What is the conversation about?",
+        "options": [
+          "An education loan",
+          "A car loan",
+          "Opening a savings account",
+          "A credit card"
+        ],
+        "answer": "An education loan"
+      },
+      {
+        "prompt": "How much are the total fees?",
+        "options": ["About six lakhs", "Ten lakhs", "Four lakhs", "One lakh"],
+        "answer": "About six lakhs"
+      },
+      {
+        "prompt": "Which document is NOT mentioned?",
+        "options": [
+          "A medical certificate",
+          "The admission letter",
+          "Income proof",
+          "ID proof"
+        ],
+        "answer": "A medical certificate"
+      },
+      {
+        "prompt": "When does repayment start?",
+        "options": [
+          "One year after the course, or six months after a job, whichever is earlier",
+          "Next month",
+          "After ten years",
+          "Before the course starts"
+        ],
+        "answer": "One year after the course, or six months after a job, whichever is earlier"
+      },
+      {
+        "prompt": "What does the officer warn about?",
+        "options": [
+          "Interest during the study period",
+          "The college being far",
+          "Exam results",
+          "The weather"
+        ],
+        "answer": "Interest during the study period"
+      }
+    ],
+    "dictation": [1, 10]
+  },
+  {
+    "id": "long-job-interview-2",
+    "title": "Longer talk: a job interview",
+    "level": 3,
+    "situation": "Karthik is interviewed for a customer support team leader job.",
+    "lines": [
+      [
+        "Interviewer",
+        "Thanks for coming, Karthik. Could you tell us a little about your current role?"
+      ],
+      [
+        "Karthik",
+        "Sure. I've worked in customer support at a telecom company for four years. For the last year, I've trained new team members."
+      ],
+      ["Interviewer", "Why do you want to move into a team leader role?"],
+      [
+        "Karthik",
+        "I enjoy helping people solve problems, and I've realised I like helping my colleagues even more. I'm ready for more responsibility."
+      ],
+      ["Interviewer", "Tell us about a time you handled a very angry customer."],
+      [
+        "Karthik",
+        "Last month, a customer had been charged twice and had already called three times. I listened without interrupting, apologised, and fixed the charge while he was on the call. I also called him the next day to check. He later gave us five stars."
+      ],
+      ["Interviewer", "What's your biggest weakness?"],
+      [
+        "Karthik",
+        "I used to find it hard to say no, so I took on too much. Now I plan my week and tell my manager early if something won't fit."
+      ],
+      ["Interviewer", "Do you have any questions for us?"],
+      [
+        "Karthik",
+        "Yes. How do you measure success for a team leader in the first six months?"
+      ],
+      [
+        "Interviewer",
+        "Good question. Mainly customer satisfaction scores and how quickly new staff become confident."
+      ],
+      ["Karthik", "Thank you. That sounds like work I'd really enjoy."]
+    ],
+    "questions": [
+      {
+        "prompt": "What job is Karthik applying for?",
+        "options": [
+          "Customer support team leader",
+          "Sales manager",
+          "Software engineer",
+          "Bank officer"
+        ],
+        "answer": "Customer support team leader"
+      },
+      {
+        "prompt": "How long has he worked in customer support?",
+        "options": ["Four years", "One year", "Ten years", "Six months"],
+        "answer": "Four years"
+      },
+      {
+        "prompt": "What did he do for the angry customer?",
+        "options": [
+          "Listened, apologised and fixed the charge on the call",
+          "Transferred him to a manager",
+          "Ended the call",
+          "Asked him to email"
+        ],
+        "answer": "Listened, apologised and fixed the charge on the call"
+      },
+      {
+        "prompt": "What is his weakness?",
+        "options": [
+          "Finding it hard to say no",
+          "Being late",
+          "Not liking people",
+          "Poor English"
+        ],
+        "answer": "Finding it hard to say no"
+      },
+      {
+        "prompt": "How is a team leader's success measured?",
+        "options": [
+          "Satisfaction scores and how fast new staff become confident",
+          "Number of calls only",
+          "Hours worked",
+          "Sales"
+        ],
+        "answer": "Satisfaction scores and how fast new staff become confident"
+      }
+    ],
+    "dictation": [3, 9]
   }
 ]

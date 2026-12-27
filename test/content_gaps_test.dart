@@ -18,7 +18,7 @@ import 'package:sollunga/models/topic.dart';
 
 void main() {
   test('reading has more passages, and longer ones at level 3', () {
-    expect(ReadingLessons.all.length, greaterThanOrEqualTo(26));
+    expect(ReadingLessons.all.length, greaterThanOrEqualTo(34));
     final long = ReadingLessons.all.where(
         (l) => l.level == 3 && l.passage.join(' ').split(' ').length >= 150);
     expect(long.length, greaterThanOrEqualTo(6));
@@ -29,15 +29,15 @@ void main() {
 
   test('listening has longer talks', () {
     final long = Dialogues.all.where((d) => d.lines.length >= 12).toList();
-    expect(long.length, greaterThanOrEqualTo(6));
+    expect(long.length, greaterThanOrEqualTo(10));
     for (final d in long) {
       expect(d.questions.length, greaterThanOrEqualTo(5), reason: d.id);
     }
   });
 
   test('writing and speaking have more tasks and topics', () {
-    expect(WritingLessons.all.length, greaterThanOrEqualTo(16));
-    expect(TalkTopics.all.length, greaterThanOrEqualTo(20));
+    expect(WritingLessons.all.length, greaterThanOrEqualTo(20));
+    expect(TalkTopics.all.length, greaterThanOrEqualTo(26));
   });
 
   test('pronunciation covers sounds Tamil speakers find hard', () {
@@ -55,8 +55,12 @@ void main() {
   });
 
   test('vocabulary has B2 words and word families', () {
-    expect(WordBank.words.length, greaterThanOrEqualTo(1950));
-    expect(WordBank.byTopic(Topic.stronger).length, greaterThanOrEqualTo(50));
+    expect(WordBank.words.length, greaterThanOrEqualTo(2180));
+    final stronger = WordBank.byTopic(Topic.stronger);
+    expect(stronger.length, greaterThanOrEqualTo(280));
+    for (final w in stronger) {
+      expect(Tamil.word(w.word), isNotNull, reason: w.word);
+    }
     final families = WordBank.byTopic(Topic.wordFamilies);
     expect(families.length, greaterThanOrEqualTo(40));
     final decision = families.firstWhere((w) => w.word == 'decision (noun)');

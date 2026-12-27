@@ -396,6 +396,71 @@
     ]
   },
   {
+    "id": "writing-sorry-friend",
+    "title": "Saying sorry to a friend",
+    "level": 1,
+    "summary": "Apologise warmly in a short message",
+    "task": "You forgot your friend Kavya's housewarming yesterday. Write a WhatsApp message to say sorry, give a short reason, and suggest meeting soon.",
+    "model": "Hi Kavya, I'm so sorry I missed your housewarming yesterday. My son had a fever, and I completely forgot to message you. I feel really bad. Can I come and see your new home this weekend? I'll bring sweets!",
+    "rules": [
+      "Say sorry clearly at the start: I'm so sorry I missed...",
+      "Give a short, honest reason. Don't make long excuses.",
+      "Show you care: I feel really bad.",
+      "Offer to make it up: Can I come this weekend?"
+    ],
+    "examples": [
+      "I'm so sorry I missed your housewarming.",
+      "My son had a fever.",
+      "I completely forgot to message you.",
+      "I feel really bad.",
+      "Can I come and see your new home this weekend?",
+      "I'll make it up to you."
+    ],
+    "uses": [
+      "Saying sorry to friends and family",
+      "Fixing a small mistake quickly",
+      "Keeping friendships strong"
+    ],
+    "questions": [
+      {
+        "prompt": "Which opening is best?",
+        "options": ["I'm so sorry I missed your housewarming.", "Sorry. Busy.", "Housewarming was yesterday?"],
+        "answer": "I'm so sorry I missed your housewarming.",
+        "why": "Clear and warm."
+      },
+      {
+        "prompt": "How long should the reason be?",
+        "options": ["Short and honest", "Very long with every detail", "No reason at all"],
+        "answer": "Short and honest",
+        "why": "Long excuses sound false."
+      },
+      {
+        "prompt": "I ___ forgot to message you.",
+        "options": ["completely", "complete", "completed"],
+        "answer": "completely",
+        "why": "Use the adverb before forgot."
+      },
+      {
+        "prompt": "Which line shows you care?",
+        "options": ["I feel really bad.", "It's not my problem.", "Whatever."],
+        "answer": "I feel really bad.",
+        "why": "It shows feeling."
+      },
+      {
+        "prompt": "I'll ___ it up to you.",
+        "options": ["make", "do", "take"],
+        "answer": "make",
+        "why": "Make it up to someone means do something nice to fix it."
+      },
+      {
+        "prompt": "Which ending is friendly?",
+        "options": ["I'll bring sweets!", "Regards, Anand.", "Yours faithfully."],
+        "answer": "I'll bring sweets!",
+        "why": "Friendly and warm."
+      }
+    ]
+  },
+  {
     "id": "writing-leave-email",
     "title": "A leave email to your manager",
     "level": 2,
@@ -794,6 +859,72 @@
     ]
   },
   {
+    "id": "writing-order-problem",
+    "title": "A message to customer care",
+    "level": 2,
+    "summary": "Report a wrong delivery and ask for a fix",
+    "task": "You ordered a blue shirt in size M, but got a red one in size L. Write a message to the online shop's customer care. Give the order number 58213, say what is wrong, and ask for an exchange.",
+    "model": "Hello, I'm writing about order number 58213, delivered yesterday. I ordered a blue shirt in size M, but I received a red shirt in size L. I have attached a photo of the shirt and the label. Could you please arrange an exchange for the correct shirt? I can hand back the wrong one when the new one is delivered. Thank you, Anand",
+    "rules": [
+      "Give the order number and date first.",
+      "Say what you ordered and what you received.",
+      "Mention proof: I have attached a photo.",
+      "Ask clearly for what you want: an exchange or a refund.",
+      "Keep it polite and short."
+    ],
+    "examples": [
+      "I'm writing about order number 58213.",
+      "I ordered a blue shirt in size M.",
+      "But I received a red shirt in size L.",
+      "I have attached a photo of the label.",
+      "Could you please arrange an exchange?",
+      "Please let me know when it will be picked up."
+    ],
+    "uses": [
+      "Writing to online shops",
+      "Getting refunds and exchanges",
+      "Complaining clearly and politely"
+    ],
+    "questions": [
+      {
+        "prompt": "What should come first?",
+        "options": ["The order number and date", "Your life story", "Your bank details"],
+        "answer": "The order number and date",
+        "why": "It helps them find your order."
+      },
+      {
+        "prompt": "I ordered a blue shirt, ___ I received a red one.",
+        "options": ["but", "so", "because"],
+        "answer": "but",
+        "why": "But shows a difference."
+      },
+      {
+        "prompt": "Why attach a photo?",
+        "options": ["As proof", "To show your house", "It is not needed"],
+        "answer": "As proof",
+        "why": "Proof helps them act quickly."
+      },
+      {
+        "prompt": "Which request is clear?",
+        "options": ["Could you please arrange an exchange?", "Do something.", "Very bad service."],
+        "answer": "Could you please arrange an exchange?",
+        "why": "Polite and specific."
+      },
+      {
+        "prompt": "What should you never send to customer care?",
+        "options": ["Your OTP or card PIN", "Your order number", "A photo of the product"],
+        "answer": "Your OTP or card PIN",
+        "why": "Real customer care never needs these."
+      },
+      {
+        "prompt": "What tone is best?",
+        "options": ["Polite and clear", "Angry and rude", "Very long"],
+        "answer": "Polite and clear",
+        "why": "Polite messages get faster help."
+      }
+    ]
+  },
+  {
     "id": "writing-job-email",
     "title": "Applying for a job by email",
     "level": 3,
@@ -1057,6 +1188,138 @@
         "options": ["What job you are looking for next", "Your salary", "Your hobbies only"],
         "answer": "What job you are looking for next",
         "why": "It tells employers what you want."
+      }
+    ]
+  },
+  {
+    "id": "writing-recommend-friend",
+    "title": "Recommending a friend for a job",
+    "level": 3,
+    "summary": "Write a short, strong recommendation",
+    "task": "Your friend Arjun is applying for a sales job at your company. Write a short email to your manager, Ms. Rao, recommending him. Say how you know him and give two reasons with examples.",
+    "model": "Subject: Recommendation for Arjun Kumar (Sales Executive)\n\nDear Ms. Rao,\n\nI'd like to recommend my friend Arjun Kumar for the Sales Executive role. I have known him for eight years, since we studied together in Trichy.\n\nArjun is excellent with customers. In his current job at a phone shop, he was the top seller for six months in a row. He is also very reliable: in eight years, I have never known him to miss a promise.\n\nI think he would be a great fit for our team. His CV is attached, and he is available for an interview any day next week.\n\nThank you for considering him.\n\nRegards,\nPriya",
+    "rules": [
+      "Say who you are recommending and for which job in the first line.",
+      "Say how you know them and for how long.",
+      "Give two strengths, each with a real example.",
+      "End with an offer: his CV is attached, he is available.",
+      "Be honest. Only recommend someone you trust."
+    ],
+    "examples": [
+      "I'd like to recommend Arjun Kumar for the Sales Executive role.",
+      "I have known him for eight years.",
+      "He was the top seller for six months in a row.",
+      "He is also very reliable.",
+      "I think he would be a great fit for our team.",
+      "Thank you for considering him."
+    ],
+    "uses": [
+      "Recommending friends or colleagues",
+      "Writing references",
+      "Speaking well of someone at work"
+    ],
+    "questions": [
+      {
+        "prompt": "What should the first line say?",
+        "options": ["Who and which job", "Your salary", "The weather"],
+        "answer": "Who and which job",
+        "why": "Be clear at once."
+      },
+      {
+        "prompt": "I have known him ___ eight years.",
+        "options": ["for", "since", "from"],
+        "answer": "for",
+        "why": "For + a length of time."
+      },
+      {
+        "prompt": "Which strength is strongest?",
+        "options": ["He was the top seller for six months in a row.", "He is nice.", "He is good."],
+        "answer": "He was the top seller for six months in a row.",
+        "why": "A real example with numbers."
+      },
+      {
+        "prompt": "He would be a great ___ for our team.",
+        "options": ["fit", "fix", "feet"],
+        "answer": "fit",
+        "why": "A good fit means suitable."
+      },
+      {
+        "prompt": "Which ending is polite?",
+        "options": ["Thank you for considering him.", "Hire him now.", "He is my friend, so take him."],
+        "answer": "Thank you for considering him.",
+        "why": "Polite and professional."
+      },
+      {
+        "prompt": "Why should you be honest?",
+        "options": ["Your own name depends on it", "It's shorter", "It isn't important"],
+        "answer": "Your own name depends on it",
+        "why": "A false recommendation hurts your reputation."
+      }
+    ]
+  },
+  {
+    "id": "writing-short-essay",
+    "title": "A short opinion paragraph",
+    "level": 3,
+    "summary": "Give your view with reasons and an example",
+    "task": "Write one paragraph (about 100 words) answering: Should schools teach cooking? Give your opinion, two reasons, an example, and a conclusion.",
+    "model": "In my opinion, every school should teach basic cooking. Firstly, it is an important life skill. Many young people move to cities for work and end up eating unhealthy food because they can't cook. Secondly, cooking teaches other useful things, like measuring, planning and working as a team. For example, my nephew's school started a weekly cooking class, and now he makes breakfast for the family on Sundays and even plans the shopping list. Of course, schools have limited time, but even one hour a week would help. Overall, cooking classes would make students healthier and more independent.",
+    "rules": [
+      "Give your opinion in the first sentence: In my opinion,...",
+      "Give two reasons with firstly and secondly.",
+      "Add one real example: For example,...",
+      "Show the other side briefly: Of course,... but...",
+      "End with overall or to sum up."
+    ],
+    "examples": [
+      "In my opinion, every school should teach basic cooking.",
+      "Firstly, it is an important life skill.",
+      "Secondly, cooking teaches other useful things.",
+      "For example, my nephew now makes breakfast on Sundays.",
+      "Of course, schools have limited time.",
+      "Overall, cooking classes would make students more independent."
+    ],
+    "uses": [
+      "Writing answers in exams and interviews",
+      "Giving opinions in emails and posts",
+      "Planning a short speech"
+    ],
+    "questions": [
+      {
+        "prompt": "Where should your opinion go?",
+        "options": ["In the first sentence", "At the very end only", "Nowhere"],
+        "answer": "In the first sentence",
+        "why": "Readers should know your view at once."
+      },
+      {
+        "prompt": "Which words list reasons?",
+        "options": ["Firstly, secondly", "However, but", "Suddenly, then"],
+        "answer": "Firstly, secondly",
+        "why": "They put reasons in order."
+      },
+      {
+        "prompt": "Why add an example?",
+        "options": ["It makes your reason real", "It makes it longer", "It is a rule"],
+        "answer": "It makes your reason real",
+        "why": "Examples support reasons."
+      },
+      {
+        "prompt": "Of course, schools have limited time, ___ even one hour would help.",
+        "options": ["but", "so", "because"],
+        "answer": "but",
+        "why": "But answers the other side."
+      },
+      {
+        "prompt": "Which conclusion fits?",
+        "options": ["Overall, cooking classes would help students.", "The end.", "That's all, bye."],
+        "answer": "Overall, cooking classes would help students.",
+        "why": "Overall sums up."
+      },
+      {
+        "prompt": "Which phrase should you avoid?",
+        "options": ["According to me,", "In my opinion,", "I believe"],
+        "answer": "According to me,",
+        "why": "Say in my opinion, not according to me."
       }
     ]
   }

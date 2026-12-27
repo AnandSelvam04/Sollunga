@@ -204,6 +204,64 @@
     ]
   },
   {
+    "id": "talk-favourite-film",
+    "title": "A film I love",
+    "level": 1,
+    "prompt": "Tell me about a film you love.",
+    "ideas": [
+      "The name and the actors",
+      "What it is about",
+      "Your favourite scene",
+      "Why you like it",
+      "Who should watch it"
+    ],
+    "phrases": [
+      "My favourite film is…",
+      "It's about…",
+      "The main actor is…",
+      "My favourite scene is when…",
+      "I like it because…",
+      "I've watched it… times.",
+      "Everyone should watch it because…",
+      "It made me feel…"
+    ],
+    "model": "My favourite film is Kaaka Muttai. It's about two young brothers in a Chennai slum who dream of eating pizza for the first time. The actors are children, but they are brilliant. My favourite scene is when they save coins and finally go to the pizza shop in new clothes. I like it because it's funny and sad at the same time, and it shows how hard life is for poor families. I've watched it three times. Everyone should watch it, because it makes you think about small things we take for granted.",
+    "uses": [
+      "Chatting with friends about films",
+      "Describing a story you liked",
+      "Giving recommendations"
+    ]
+  },
+  {
+    "id": "talk-shopping",
+    "title": "Shopping in my town",
+    "level": 1,
+    "prompt": "Where do you go shopping, and what do you buy?",
+    "ideas": [
+      "The shops or market you go to",
+      "What you buy there",
+      "How often you go",
+      "Cash, card or UPI",
+      "What you like or don't like"
+    ],
+    "phrases": [
+      "I usually go shopping at…",
+      "I buy… there.",
+      "I go… a week.",
+      "I pay by…",
+      "The best thing about it is…",
+      "The only problem is…",
+      "Sometimes I also…",
+      "Next time, I want to…"
+    ],
+    "model": "I usually go shopping at the vegetable market near the bus stand. I buy vegetables, fruits and flowers there, because they are fresh and cheaper than in the supermarket. I go twice a week, on Wednesday and Sunday mornings. I pay by UPI most of the time, but some old sellers only take cash. The best thing about it is that I know many of the sellers, so they give me good quality. The only problem is that it's very crowded on Sundays. Sometimes I also order groceries online when I'm busy.",
+    "uses": [
+      "Talking about your daily life",
+      "Chatting with neighbours",
+      "Describing your town to visitors"
+    ]
+  },
+  {
     "id": "talk-memorable-day",
     "title": "A day I will never forget",
     "level": 2,
@@ -376,6 +434,64 @@
       "Talking about your experience in interviews",
       "Telling a story with first, after that and now",
       "Encouraging someone who is learning something new"
+    ]
+  },
+  {
+    "id": "talk-health-habits",
+    "title": "How I stay healthy",
+    "level": 2,
+    "prompt": "What do you do to stay healthy?",
+    "ideas": [
+      "Your exercise",
+      "What you eat",
+      "Your sleep",
+      "One bad habit",
+      "One thing you want to change"
+    ],
+    "phrases": [
+      "To stay healthy, I…",
+      "Every morning, I…",
+      "I try to eat…",
+      "I usually sleep for…",
+      "My worst habit is…",
+      "I'm trying to…",
+      "I've noticed that…",
+      "From next month, I want to…"
+    ],
+    "model": "To stay healthy, I walk for thirty minutes every morning before work, usually around the temple tank near my house. I try to eat home food and more vegetables, and I've stopped drinking soft drinks. I usually sleep for about seven hours. My worst habit is using my phone in bed, so I sometimes sleep late. I'm trying to keep my phone in the kitchen at night. I've noticed that on days I walk, I feel much more energetic at work. From next month, I want to start yoga with my wife.",
+    "uses": [
+      "Talking to a doctor or trainer",
+      "Sharing tips with friends",
+      "Answering health questions at a check-up"
+    ]
+  },
+  {
+    "id": "talk-proud-moment",
+    "title": "A moment I was proud",
+    "level": 2,
+    "prompt": "Tell me about a time you felt proud.",
+    "ideas": [
+      "When and where it happened",
+      "What you did",
+      "What was difficult",
+      "How people reacted",
+      "Why it matters to you"
+    ],
+    "phrases": [
+      "I felt really proud when…",
+      "It happened…",
+      "At first,…",
+      "The hardest part was…",
+      "When I finished,…",
+      "My family said…",
+      "Looking back,…",
+      "It taught me that…"
+    ],
+    "model": "I felt really proud when I passed my driving test last year. It happened in March, after three months of practice. At first, I was very nervous, because I had failed the test once before. The hardest part was reversing into a small space while the inspector watched. When I finished, he just smiled and said, \"Good. You pass.\" My family was so happy that my mother made payasam that evening. Looking back, it wasn't a big thing, but it taught me that failing once doesn't mean you can't do it.",
+    "uses": [
+      "Answering interview questions about achievements",
+      "Telling stories about yourself",
+      "Sharing good news with family"
     ]
   },
   {
@@ -579,6 +695,64 @@
       "Talking about your goals",
       "Explaining your learning in an interview",
       "Introducing yourself at an English class"
+    ]
+  },
+  {
+    "id": "talk-technology-change",
+    "title": "How technology changed my life",
+    "level": 3,
+    "prompt": "How has technology changed your life?",
+    "ideas": [
+      "Life before smartphones",
+      "Two good changes",
+      "One bad change",
+      "An example",
+      "What you think about the future"
+    ],
+    "phrases": [
+      "Ten years ago,…",
+      "These days,…",
+      "The biggest change is…",
+      "For example,…",
+      "On the downside,…",
+      "I sometimes worry that…",
+      "In the future, I think…",
+      "Overall,…"
+    ],
+    "model": "Ten years ago, I had a basic phone that could only make calls and send SMS. These days, my smartphone is my bank, my map and my office. The biggest change is how easy it is to pay. For example, I pay for everything by UPI, even tea at a small shop. It has also helped me learn, because I practise English every day on my phone. On the downside, I spend too much time scrolling, and my children want screens all the time. I sometimes worry that we talk to each other less. Overall, I think technology has made life easier, but we need to control how much we use it.",
+    "uses": [
+      "Discussions about modern life",
+      "Interview questions about change",
+      "Talking about how life has changed"
+    ]
+  },
+  {
+    "id": "talk-advice-young",
+    "title": "Advice for young people",
+    "level": 3,
+    "prompt": "What advice would you give to someone starting their first job?",
+    "ideas": [
+      "Work habits",
+      "Money",
+      "People at work",
+      "Learning",
+      "A mistake to avoid"
+    ],
+    "phrases": [
+      "My first piece of advice is…",
+      "It's also important to…",
+      "When it comes to money,…",
+      "Try to get along with…",
+      "Never stop…",
+      "One mistake I made was…",
+      "If I could start again, I would…",
+      "Above all,…"
+    ],
+    "model": "My first piece of advice is to be on time and keep your promises, because people remember that more than anything else. It's also important to ask questions when you don't understand, instead of guessing. When it comes to money, save a small part of your salary from the very first month, even if it's only a thousand rupees. Try to get along with everyone, from the security guard to the manager. Never stop learning, especially English and computer skills. One mistake I made was saying yes to every task and then working late every night. If I could start again, I would learn to say no politely. Above all, be honest.",
+    "uses": [
+      "Mentoring younger people",
+      "Interview questions about your experience",
+      "Helping a new colleague settle in"
     ]
   }
 ]
