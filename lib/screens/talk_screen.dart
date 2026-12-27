@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import '../data/speaking_feedback.dart';
 import '../data/speech_check.dart';
 import '../data/talk_topics.dart';
 import '../data/tamil.dart';
@@ -379,9 +380,49 @@ class _TalkTopicScreenState extends State<TalkTopicScreen> {
               style: TextStyle(color: AppTheme.muted(context)))
         else
           for (final p in used) _bullet(p, Icons.check_rounded),
+        _heading('CONNECTING WORDS YOU USED'),
+        Builder(builder: (context) {
+          final linkers = SpeakingFeedback.connectorsUsed(_heard);
+          return Text(
+            linkers.isEmpty
+                ? 'None this time. Try and then, because, also or the thing is '
+                    'to join your ideas.'
+                : linkers.join(', '),
+            key: const Key('talk-connectors'),
+            style: const TextStyle(fontSize: 15),
+          );
+        }),
+        Builder(builder: (context) {
+          final again = SpeakingFeedback.repeated(_heard);
+          if (again.isEmpty) return const SizedBox.shrink();
+          return Padding(
+            padding: const EdgeInsets.only(top: 10),
+            child: Text(
+              'You said ${again.take(3).join(', ')} many times. Try another '
+              'word next time.',
+              key: const Key('talk-repeated'),
+              style: const TextStyle(fontSize: 15),
+            ),
+          );
+        }),
         _heading('WHAT I HEARD'),
         Text(_heard.isEmpty ? '…' : _heard,
             style: const TextStyle(fontSize: 15, height: 1.4)),
+        if (_heard.isNotEmpty) ...[
+          const SizedBox(height: 8),
+          OutlinedButton.icon(
+            key: const Key('talk-hear-back'),
+            onPressed: () => _speaker.speak(_heard),
+            icon: const Icon(Icons.replay_rounded),
+            label: const Text('Hear what I heard'),
+          ),
+          const SizedBox(height: 4),
+          Text(
+            'If a word here is wrong, the phone didn\'t catch it clearly. '
+            'Say that word again slowly a few times.',
+            style: TextStyle(color: AppTheme.muted(context), fontSize: 13.5),
+          ),
+        ],
         const SizedBox(height: 20),
         FilledButton(
           key: const Key('talk-again'),

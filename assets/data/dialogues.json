@@ -1179,6 +1179,236 @@
     "dictation": [2, 4]
   },
   {
+    "id": "long-car-service",
+    "title": "Longer talk: at the car service centre",
+    "level": 2,
+    "situation": "Vijay brings his car in for a service and asks about a noise.",
+    "lines": [
+      ["Advisor", "Good morning, sir. Are you here for the service?"],
+      ["Vijay", "Yes, it's the 20,000 kilometre service. I booked it online for nine."],
+      ["Advisor", "Right, Mr. Vijay. Any problems you've noticed?"],
+      [
+        "Vijay",
+        "Yes, there's a strange noise when I brake, especially in the morning."
+      ],
+      ["Advisor", "That could be the brake pads. We'll check them. Anything else?"],
+      [
+        "Vijay",
+        "The AC isn't as cold as before, and the left wiper leaves lines on the glass."
+      ],
+      [
+        "Advisor",
+        "Okay. A normal service is 4,500 rupees. If the brake pads need changing, that's about 2,800 more."
+      ],
+      ["Vijay", "Can you call me before you change anything?"],
+      ["Advisor", "Of course. We won't do any extra work without your OK."],
+      ["Vijay", "When will it be ready?"],
+      ["Advisor", "By five this evening. We'll send you a message."],
+      ["Vijay", "Great. Is there a drop to the metro station?"],
+      ["Advisor", "Yes, our van leaves in ten minutes. Please wait in the lounge."]
+    ],
+    "questions": [
+      {
+        "prompt": "What is the main reason for Vijay's visit?",
+        "options": [
+          "A regular service",
+          "An accident",
+          "Selling his car",
+          "Buying tyres"
+        ],
+        "answer": "A regular service"
+      },
+      {
+        "prompt": "What noise does he mention?",
+        "options": [
+          "When he brakes",
+          "When he starts the car",
+          "When he turns left",
+          "When the AC is on"
+        ],
+        "answer": "When he brakes"
+      },
+      {
+        "prompt": "How much is a normal service?",
+        "options": ["4,500 rupees", "2,800 rupees", "5,400 rupees", "7,300 rupees"],
+        "answer": "4,500 rupees"
+      },
+      {
+        "prompt": "What does Vijay ask the advisor to do?",
+        "options": [
+          "Call him before changing anything",
+          "Wash the car",
+          "Deliver it to his house",
+          "Give him a new car"
+        ],
+        "answer": "Call him before changing anything"
+      },
+      {
+        "prompt": "When will the car be ready?",
+        "options": [
+          "By five this evening",
+          "Tomorrow morning",
+          "In ten minutes",
+          "By noon"
+        ],
+        "answer": "By five this evening"
+      }
+    ],
+    "dictation": [3, 7]
+  },
+  {
+    "id": "long-parents-evening",
+    "title": "Longer talk: choosing a college group",
+    "level": 2,
+    "situation": "Anitha and her father talk about what to study after Class 10.",
+    "lines": [
+      ["Father", "So, Anitha, have you decided which group to take in Class 11?"],
+      ["Anitha", "I'm not sure, Appa. Everyone says I should take maths and biology."],
+      ["Father", "What do you want to do?"],
+      [
+        "Anitha",
+        "Honestly, I enjoy accounts and economics more. I want to become a chartered accountant."
+      ],
+      ["Father", "That's a good career. Why didn't you tell me before?"],
+      ["Anitha", "I thought you wanted me to be a doctor, like Aunty."],
+      [
+        "Father",
+        "I want you to be happy. Your marks in maths are good, so commerce with maths is a strong choice."
+      ],
+      ["Anitha", "Really? But what will the relatives say?"],
+      ["Father", "Let them say anything. It's your life, not theirs."],
+      ["Anitha", "Thank you, Appa. Can we talk to my teacher about it tomorrow?"],
+      ["Father", "Yes, let's go together after school."],
+      ["Anitha", "I feel so much lighter now."]
+    ],
+    "questions": [
+      {
+        "prompt": "What are they mainly talking about?",
+        "options": [
+          "Which group Anitha should study",
+          "A family wedding",
+          "A new phone",
+          "A holiday trip"
+        ],
+        "answer": "Which group Anitha should study"
+      },
+      {
+        "prompt": "What does Anitha want to become?",
+        "options": ["A chartered accountant", "A doctor", "A teacher", "An engineer"],
+        "answer": "A chartered accountant"
+      },
+      {
+        "prompt": "Why didn't she tell her father before?",
+        "options": [
+          "She thought he wanted her to be a doctor",
+          "She was too busy",
+          "She forgot",
+          "Her teacher told her not to"
+        ],
+        "answer": "She thought he wanted her to be a doctor"
+      },
+      {
+        "prompt": "What does the father say about the relatives?",
+        "options": [
+          "It's her life, not theirs",
+          "They are right",
+          "They should decide",
+          "He will ask them"
+        ],
+        "answer": "It's her life, not theirs"
+      },
+      {
+        "prompt": "How does Anitha feel at the end?",
+        "options": ["Much lighter", "More worried", "Angry", "Bored"],
+        "answer": "Much lighter"
+      }
+    ],
+    "dictation": [3, 8]
+  },
+  {
+    "id": "long-hotel-complaint",
+    "title": "Longer talk: a problem at the hotel",
+    "level": 2,
+    "situation": "Kavya calls the front desk late at night.",
+    "lines": [
+      ["Reception", "Good evening, front desk. How may I help you?"],
+      [
+        "Kavya",
+        "Hi, this is room 304. The AC isn't working, and the room is very hot."
+      ],
+      ["Reception", "I'm sorry about that, madam. Have you tried the remote?"],
+      [
+        "Kavya",
+        "Yes, I changed the batteries too. It just makes a noise and blows warm air."
+      ],
+      [
+        "Reception",
+        "I'll send our technician right away. It will take about fifteen minutes."
+      ],
+      ["Kavya", "Okay. Also, there are only two towels, and we are three people."],
+      ["Reception", "I'll send an extra towel with him. Anything else?"],
+      ["Kavya", "The Wi-Fi password on the card doesn't work."],
+      [
+        "Reception",
+        "Sorry, we changed it today. The new password is sea view, all small letters, no space."
+      ],
+      ["Kavya", "Got it. And if the AC can't be fixed?"],
+      [
+        "Reception",
+        "Then we'll move you to another room on the same floor at no extra cost."
+      ],
+      ["Kavya", "That's fine. Thank you for your help."]
+    ],
+    "questions": [
+      {
+        "prompt": "What is Kavya's main problem?",
+        "options": [
+          "The AC isn't working",
+          "The room is too small",
+          "The lift is broken",
+          "The food is cold"
+        ],
+        "answer": "The AC isn't working"
+      },
+      {
+        "prompt": "How long will the technician take?",
+        "options": [
+          "About fifteen minutes",
+          "An hour",
+          "Tomorrow morning",
+          "Five minutes"
+        ],
+        "answer": "About fifteen minutes"
+      },
+      {
+        "prompt": "Why doesn't the Wi-Fi password work?",
+        "options": [
+          "It was changed today",
+          "The router is broken",
+          "She typed it wrong",
+          "There is no Wi-Fi"
+        ],
+        "answer": "It was changed today"
+      },
+      {
+        "prompt": "How many people are in the room?",
+        "options": ["Three", "Two", "Four", "One"],
+        "answer": "Three"
+      },
+      {
+        "prompt": "What will happen if the AC can't be fixed?",
+        "options": [
+          "She will move to another room at no extra cost",
+          "She will get her money back",
+          "She must pay more",
+          "Nothing"
+        ],
+        "answer": "She will move to another room at no extra cost"
+      }
+    ],
+    "dictation": [1, 10]
+  },
+  {
     "id": "flat-rent",
     "title": "Looking for a flat",
     "level": 3,
@@ -1806,5 +2036,274 @@
       }
     ],
     "dictation": [1, 3]
+  },
+  {
+    "id": "long-podcast-saving",
+    "title": "Longer talk: a radio show on saving money",
+    "level": 3,
+    "situation": "A radio host talks to a financial adviser about saving.",
+    "lines": [
+      [
+        "Host",
+        "Welcome back. Today we're talking about saving money with adviser Ms. Revathi. Revathi, most people say they can't save. Why?"
+      ],
+      [
+        "Revathi",
+        "Usually, it's not about income. It's about order. People spend first and try to save what's left, and nothing is left."
+      ],
+      ["Host", "So what should they do instead?"],
+      [
+        "Revathi",
+        "Pay yourself first. The day your salary comes, move ten percent into a separate account, before you spend anything."
+      ],
+      ["Host", "Ten percent sounds hard for many families."],
+      [
+        "Revathi",
+        "Then start with five, or even two. The habit matters more than the amount. You can increase it every time you get a raise."
+      ],
+      ["Host", "What about emergencies? Things like hospital bills?"],
+      [
+        "Revathi",
+        "That's the first goal: an emergency fund of three to six months of expenses. Keep it somewhere safe and easy to reach, not in shares."
+      ],
+      ["Host", "And after that?"],
+      [
+        "Revathi",
+        "After that, you can think about long-term investments. But please, never invest in something you don't understand, especially if someone promises you double your money."
+      ],
+      ["Host", "Good advice. One last tip for our listeners?"],
+      [
+        "Revathi",
+        "Write down everything you spend for one month. Most people are surprised where their money goes."
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "What is the main topic of the show?",
+        "options": [
+          "How to save money",
+          "How to get a raise",
+          "How to buy shares",
+          "How to open a shop"
+        ],
+        "answer": "How to save money"
+      },
+      {
+        "prompt": "What does pay yourself first mean?",
+        "options": [
+          "Save part of your salary before spending",
+          "Buy yourself a gift",
+          "Pay your bills late",
+          "Ask for a higher salary"
+        ],
+        "answer": "Save part of your salary before spending"
+      },
+      {
+        "prompt": "What should people do if ten percent is too hard?",
+        "options": [
+          "Start with five or even two percent",
+          "Stop saving",
+          "Borrow money",
+          "Save only once a year"
+        ],
+        "answer": "Start with five or even two percent"
+      },
+      {
+        "prompt": "How big should an emergency fund be?",
+        "options": [
+          "Three to six months of expenses",
+          "One week of salary",
+          "One year of salary",
+          "Ten thousand rupees"
+        ],
+        "answer": "Three to six months of expenses"
+      },
+      {
+        "prompt": "What does Revathi warn against?",
+        "options": [
+          "Investing in something you don't understand",
+          "Using a bank account",
+          "Writing down spending",
+          "Saving every month"
+        ],
+        "answer": "Investing in something you don't understand"
+      }
+    ],
+    "dictation": [3, 11]
+  },
+  {
+    "id": "long-doctor-followup",
+    "title": "Longer talk: a follow-up with the doctor",
+    "level": 3,
+    "situation": "Mr. Murugan sees the doctor about his blood sugar.",
+    "lines": [
+      ["Doctor", "Good morning, Mr. Murugan. I've looked at your test results."],
+      ["Murugan", "Good morning, doctor. Is it bad news?"],
+      [
+        "Doctor",
+        "It's not an emergency, but your sugar levels are higher than they should be. You're in the early stage of diabetes."
+      ],
+      ["Murugan", "Oh. My father had diabetes too."],
+      [
+        "Doctor",
+        "That increases the risk, but the good news is that we've caught it early. With some changes, you may not need many tablets."
+      ],
+      ["Murugan", "What kind of changes?"],
+      [
+        "Doctor",
+        "First, walk for thirty minutes a day, five days a week. Second, cut down on white rice and sweets. Have more vegetables, dal and millets like ragi."
+      ],
+      ["Murugan", "I drink three cups of tea with sugar every day."],
+      [
+        "Doctor",
+        "Try reducing the sugar slowly. Even one cup without sugar is a good start."
+      ],
+      ["Murugan", "Will I need to take medicine?"],
+      [
+        "Doctor",
+        "I'll start you on a low dose for now. Let's test again in three months and see how you're doing."
+      ],
+      ["Murugan", "Thank you, doctor. I'll start walking from tomorrow."]
+    ],
+    "questions": [
+      {
+        "prompt": "What did the test results show?",
+        "options": [
+          "Early stage diabetes",
+          "A broken bone",
+          "Low blood pressure",
+          "Nothing wrong"
+        ],
+        "answer": "Early stage diabetes"
+      },
+      {
+        "prompt": "Why is Murugan at higher risk?",
+        "options": [
+          "His father had diabetes",
+          "He lives in a city",
+          "He is too tall",
+          "He works at night"
+        ],
+        "answer": "His father had diabetes"
+      },
+      {
+        "prompt": "How much should he walk?",
+        "options": [
+          "Thirty minutes a day, five days a week",
+          "Ten minutes once a week",
+          "Two hours every day",
+          "Only on Sundays"
+        ],
+        "answer": "Thirty minutes a day, five days a week"
+      },
+      {
+        "prompt": "What should he eat more of?",
+        "options": [
+          "Vegetables, dal and millets",
+          "White rice and sweets",
+          "Fried snacks",
+          "Fruit juice"
+        ],
+        "answer": "Vegetables, dal and millets"
+      },
+      {
+        "prompt": "When will he be tested again?",
+        "options": ["In three months", "Next week", "In one year", "Tomorrow"],
+        "answer": "In three months"
+      }
+    ],
+    "dictation": [4, 10]
+  },
+  {
+    "id": "long-team-conflict",
+    "title": "Longer talk: two colleagues sort out a problem",
+    "level": 3,
+    "situation": "Sathish and Divya talk after a missed deadline.",
+    "lines": [
+      [
+        "Sathish",
+        "Divya, do you have a few minutes? I wanted to talk about the client presentation."
+      ],
+      ["Divya", "Sure. Is this about the slides being late?"],
+      [
+        "Sathish",
+        "Yes. The client was unhappy, and I felt a bit embarrassed in the meeting."
+      ],
+      [
+        "Divya",
+        "I'm sorry. I was waiting for the numbers from finance, and they only came at seven last night."
+      ],
+      ["Sathish", "I didn't know that. I thought the slides were just forgotten."],
+      [
+        "Divya",
+        "No, not at all. I should have told you earlier that I was stuck, though."
+      ],
+      [
+        "Sathish",
+        "And I should have checked with you on Monday instead of assuming everything was fine."
+      ],
+      ["Divya", "So what can we do differently next time?"],
+      [
+        "Sathish",
+        "How about a quick ten-minute check every Monday and Thursday, just the two of us?"
+      ],
+      [
+        "Divya",
+        "That works. And if I'm waiting for someone, I'll message you the same day."
+      ],
+      [
+        "Sathish",
+        "Great. I'll also tell finance we need numbers two days before any client meeting."
+      ],
+      ["Divya", "Thanks, Sathish. I'm glad we talked about it."]
+    ],
+    "questions": [
+      {
+        "prompt": "What is the conversation mainly about?",
+        "options": [
+          "Sorting out why the slides were late",
+          "Planning a party",
+          "Asking for a raise",
+          "Choosing a new client"
+        ],
+        "answer": "Sorting out why the slides were late"
+      },
+      {
+        "prompt": "Why were the slides late?",
+        "options": [
+          "Divya was waiting for numbers from finance",
+          "Divya forgot",
+          "The computer broke",
+          "Sathish lost them"
+        ],
+        "answer": "Divya was waiting for numbers from finance"
+      },
+      {
+        "prompt": "What did Sathish wrongly think?",
+        "options": [
+          "The slides were just forgotten",
+          "Divya was sick",
+          "The client cancelled",
+          "Finance was on leave"
+        ],
+        "answer": "The slides were just forgotten"
+      },
+      {
+        "prompt": "What do they agree to do?",
+        "options": [
+          "Have a quick check twice a week",
+          "Work at night",
+          "Stop working together",
+          "Ask the manager to decide"
+        ],
+        "answer": "Have a quick check twice a week"
+      },
+      {
+        "prompt": "How do they feel at the end?",
+        "options": ["Glad they talked", "Still angry", "Embarrassed", "Confused"],
+        "answer": "Glad they talked"
+      }
+    ],
+    "dictation": [5, 8]
   }
 ]

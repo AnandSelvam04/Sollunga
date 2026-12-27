@@ -1591,6 +1591,148 @@
           "why": "Formal bad news: regret to inform."
         }
       ]
+    },
+    {
+      "id": "verb-future-in-past",
+      "title": "Was going to, would: the future seen from the past",
+      "level": 3,
+      "summary": "Talking about plans and predictions you had in the past",
+      "rules": [
+        "Was going to + verb is a past plan, often one that didn't happen: I was going to call you, but my phone died.",
+        "Would is the past of will: I knew you would come. He said it would rain.",
+        "Was about to means something was going to happen very soon: I was about to leave when you called.",
+        "Was supposed to means it was expected or arranged, often not done: The train was supposed to arrive at six.",
+        "Use these to explain changes of plan politely: I was going to send it today, but I'm waiting for the numbers.",
+        "Was / were to is formal for a fixed plan: The meeting was to start at ten.",
+        "After all of these, use the base verb: was going to call, would come, was about to leave.",
+        "Compare: I'll call you (now). I said I would call you (past). I was going to call you (a plan that changed)."
+      ],
+      "examples": [
+        "I was going to buy a new phone, but the price went up.",
+        "She knew the test would be difficult.",
+        "We were about to eat when the guests arrived.",
+        "You were supposed to bring the cake!",
+        "I thought it would be a quiet day, but it wasn't.",
+        "He was going to study medicine, but he chose law.",
+        "The bus was supposed to come at eight.",
+        "I was about to call you!",
+        "They promised they would help."
+      ],
+      "uses": [
+        "Explaining why a plan changed: I was going to come, but...",
+        "Reporting what someone said about the future: She said she would call.",
+        "Saying something nearly happened: I was about to leave.",
+        "Talking about arrangements that didn't happen: It was supposed to be ready by Monday."
+      ],
+      "questions": [
+        {
+          "prompt": "I ___ call you, but I forgot. Sorry!",
+          "options": ["was going to", "will", "am going to"],
+          "answer": "was going to",
+          "why": "A past plan that didn't happen."
+        },
+        {
+          "prompt": "He promised he ___ help us.",
+          "options": ["would", "will", "is going to"],
+          "answer": "would",
+          "why": "Will becomes would in the past."
+        },
+        {
+          "prompt": "We were ___ leave when it started to rain.",
+          "options": ["about to", "supposed", "going"],
+          "answer": "about to",
+          "why": "Was about to: very soon, at that moment."
+        },
+        {
+          "prompt": "The parcel was ___ arrive yesterday, but it didn't.",
+          "options": ["supposed to", "about", "would"],
+          "answer": "supposed to",
+          "why": "Expected or arranged, but not done."
+        },
+        {
+          "prompt": "I knew you ___ like this film.",
+          "options": ["would", "will", "are going to"],
+          "answer": "would",
+          "why": "The future seen from the past: would."
+        },
+        {
+          "prompt": "She was going to ___ a car, but she bought a bike.",
+          "options": ["buy", "bought", "buying"],
+          "answer": "buy",
+          "why": "After was going to, use the base verb."
+        }
+      ]
+    },
+    {
+      "id": "verb-advanced-patterns",
+      "title": "Suggest doing, insist on, it's time we went",
+      "level": 3,
+      "summary": "Verb patterns that Tamil speakers often get wrong",
+      "rules": [
+        "Suggest + -ing or suggest that + person + verb: I suggest taking the train. I suggest that you take the train. Not: I suggest you to take.",
+        "Recommend works the same way: I recommend booking early.",
+        "Insist on + -ing: She insisted on paying the bill.",
+        "Avoid, consider, mind, finish and keep take -ing: I avoid eating late. Consider changing your job.",
+        "Agree, decide, refuse, plan and afford take to + verb: He refused to sign. We can't afford to wait.",
+        "It's time + past simple means it should happen now: It's time we left. It's time you went to bed.",
+        "Would rather + person + past simple: I'd rather you didn't smoke here.",
+        "Look forward to, be used to and object to are followed by -ing: I'm looking forward to meeting you."
+      ],
+      "examples": [
+        "I suggest taking an umbrella.",
+        "The doctor recommended walking every day.",
+        "He insisted on driving me home.",
+        "Have you considered moving to Chennai?",
+        "She refused to answer the question.",
+        "It's time we started the meeting.",
+        "I'd rather you called me first.",
+        "I'm used to waking up early.",
+        "We can't afford to lose this client."
+      ],
+      "uses": [
+        "Giving advice at work: I suggest checking the numbers again.",
+        "Talking about what people insisted on or refused to do",
+        "Saying something should happen now: It's time we left.",
+        "Polite requests: I'd rather you didn't share this yet."
+      ],
+      "questions": [
+        {
+          "prompt": "I suggest ___ the train. It's faster.",
+          "options": ["taking", "to take", "you to take"],
+          "answer": "taking",
+          "why": "Suggest + -ing. Not suggest to take."
+        },
+        {
+          "prompt": "She insisted ___ the bill.",
+          "options": ["on paying", "to pay", "paying for to"],
+          "answer": "on paying",
+          "why": "Insist on + -ing."
+        },
+        {
+          "prompt": "We can't afford ___ more time.",
+          "options": ["to lose", "losing", "lose to"],
+          "answer": "to lose",
+          "why": "Afford + to + verb."
+        },
+        {
+          "prompt": "It's late. It's time we ___ home.",
+          "options": ["went", "go", "going"],
+          "answer": "went",
+          "why": "It's time + past simple."
+        },
+        {
+          "prompt": "I'm looking forward to ___ you.",
+          "options": ["meeting", "meet", "met"],
+          "answer": "meeting",
+          "why": "To here is a preposition, so use -ing."
+        },
+        {
+          "prompt": "Have you considered ___ your manager?",
+          "options": ["asking", "to ask", "ask"],
+          "answer": "asking",
+          "why": "Consider + -ing."
+        }
+      ]
     }
   ],
   "pairs": [

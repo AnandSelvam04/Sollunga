@@ -13589,7 +13589,7 @@
     "word": "give advice",
     "meaning": "to tell someone what you think they should do",
     "synonyms": [],
-    "example": "My father always ___ good advice.",
+    "example": "Good teachers always ___ advice kindly.",
     "topic": "collocations",
     "kind": "collocation",
     "fillAnswer": "give",
@@ -13964,7 +13964,7 @@
     "word": "admit",
     "meaning": "to say that something bad is true",
     "synonyms": ["confess"],
-    "example": "He ___ that he was wrong.",
+    "example": "It's not easy to ___ that you are wrong.",
     "topic": "mind"
   },
   {
@@ -14142,7 +14142,7 @@
     "word": "payslip",
     "meaning": "a paper that shows your salary",
     "synonyms": ["salary slip"],
-    "example": "Please send me your last three ___.",
+    "example": "Please send me your latest ___.",
     "topic": "work"
   },
   {
@@ -14324,7 +14324,7 @@
     "word": "waterfall",
     "meaning": "water falling from a high place",
     "synonyms": [],
-    "example": "Courtallam is famous for its ___.",
+    "example": "Courtallam has a famous ___.",
     "topic": "nature"
   },
   {
@@ -14389,5 +14389,935 @@
     "synonyms": [],
     "example": "Everyone started to ___.",
     "topic": "actions"
+  },
+  {
+    "word": "approach",
+    "meaning": "a way of dealing with something",
+    "synonyms": [],
+    "example": "We need a new ___ to this problem.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "attitude",
+    "meaning": "what you think and feel about something",
+    "synonyms": ["outlook"],
+    "example": "She has a very positive ___ to work.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "aware",
+    "meaning": "knowing about something",
+    "synonyms": ["conscious"],
+    "example": "Are you ___ of the new rules?",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "benefit",
+    "meaning": "a good result or advantage",
+    "synonyms": ["advantage"],
+    "example": "One ___ of walking is better sleep.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "challenge",
+    "meaning": "something difficult that tests you",
+    "synonyms": [],
+    "example": "Learning to drive was a big ___ for me.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "claim",
+    "meaning": "to say something is true",
+    "synonyms": ["assert"],
+    "example": "Some people ___ that they saw a tiger.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "demand",
+    "meaning": "a strong request, or the need for something",
+    "synonyms": [],
+    "example": "There is a big ___ for nurses.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "encourage",
+    "meaning": "to give someone hope or confidence",
+    "synonyms": [],
+    "example": "Good teachers ___ students to ask questions.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "evidence",
+    "meaning": "facts that show something is true",
+    "synonyms": ["proof"],
+    "example": "There is no ___ that he took the money.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "ignore",
+    "meaning": "to not pay attention to something",
+    "synonyms": ["disregard"],
+    "example": "Please don't ___ the warning signs.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "impact",
+    "meaning": "a strong effect",
+    "synonyms": ["effect"],
+    "example": "The rain had a big ___ on the crops.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "influence",
+    "meaning": "the power to change how someone thinks or acts",
+    "synonyms": ["effect on"],
+    "example": "My mother had a big ___ on my career.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "involve",
+    "meaning": "to include as a necessary part",
+    "synonyms": ["include"],
+    "example": "The job will ___ some travel.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "issue",
+    "meaning": "a problem or subject people discuss",
+    "synonyms": ["matter"],
+    "example": "Traffic is a big ___ in our city.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "maintain",
+    "meaning": "to keep something in good condition",
+    "synonyms": [],
+    "example": "It costs a lot to ___ an old car.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "opportunity",
+    "meaning": "a chance to do something",
+    "synonyms": ["chance"],
+    "example": "This job is a great ___ for me.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "participate",
+    "meaning": "to take part",
+    "synonyms": ["take part"],
+    "example": "Everyone can ___ in the quiz.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "permanent",
+    "meaning": "lasting for a long time or forever",
+    "synonyms": ["lasting"],
+    "example": "He finally got a ___ job.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "previous",
+    "meaning": "happening before",
+    "synonyms": ["earlier"],
+    "example": "My ___ job was in Coimbatore.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "require",
+    "meaning": "to need",
+    "synonyms": [],
+    "example": "This job will ___ a lot of patience.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "responsible",
+    "meaning": "in charge of something, or the cause of it",
+    "synonyms": ["in charge"],
+    "example": "Who is ___ for this mistake?",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "risk",
+    "meaning": "the chance that something bad will happen",
+    "synonyms": ["danger"],
+    "example": "There's a ___ of rain this evening.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "solution",
+    "meaning": "a way to solve a problem",
+    "synonyms": [],
+    "example": "We need to find a ___ quickly.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "strategy",
+    "meaning": "a plan to reach a goal",
+    "synonyms": ["plan of action"],
+    "example": "What is your ___ for the exam?",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "whereas",
+    "meaning": "while, in contrast",
+    "synonyms": [],
+    "example": "I like tea, ___ my wife prefers coffee.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "complicated",
+    "meaning": "with many parts, hard to understand",
+    "synonyms": ["complex"],
+    "example": "The form is very ___.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "consequence",
+    "meaning": "a result, often a bad one",
+    "synonyms": ["result"],
+    "example": "Every action has a ___.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "emphasise",
+    "meaning": "to show that something is important",
+    "synonyms": [],
+    "example": "I want to ___ how important this is.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "gradually",
+    "meaning": "slowly, over time",
+    "synonyms": ["step by step"],
+    "example": "My English is ___ getting better.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "obtain",
+    "meaning": "to get something",
+    "synonyms": [],
+    "example": "You need to ___ a permit first.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "occur",
+    "meaning": "to happen",
+    "synonyms": [],
+    "example": "When did the accident ___?",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "acknowledge",
+    "meaning": "to accept that something is true",
+    "synonyms": ["admit to"],
+    "example": "It takes courage to ___ a mistake.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "allocate",
+    "meaning": "to give a part of something for a purpose",
+    "synonyms": ["assign"],
+    "example": "We need to ___ more money to training.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "assess",
+    "meaning": "to judge how good or bad something is",
+    "synonyms": ["evaluate"],
+    "example": "The teacher will ___ your speaking.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "assumption",
+    "meaning": "something you think is true without proof",
+    "synonyms": [],
+    "example": "That's just an ___. We need facts.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "capable",
+    "meaning": "able to do something well",
+    "synonyms": ["competent"],
+    "example": "She is ___ of leading the team.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "collapse",
+    "meaning": "to fall down suddenly",
+    "synonyms": ["cave in"],
+    "example": "The old wall could ___ in the rain.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "commitment",
+    "meaning": "a promise to do something",
+    "synonyms": ["dedication"],
+    "example": "Learning English needs ___ and practice.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "concern",
+    "meaning": "a worry",
+    "synonyms": [],
+    "example": "My main ___ is the cost.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "constant",
+    "meaning": "happening all the time",
+    "synonyms": ["continuous"],
+    "example": "The ___ noise gave me a headache.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "criticise",
+    "meaning": "to say what is wrong with someone or something",
+    "synonyms": ["find fault with"],
+    "example": "Don't ___ him in front of everyone.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "deliberately",
+    "meaning": "on purpose",
+    "synonyms": ["on purpose"],
+    "example": "Did you ___ break it?",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "distinguish",
+    "meaning": "to see the difference between things",
+    "synonyms": ["tell apart"],
+    "example": "Can you ___ between the two sounds?",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "exaggerate",
+    "meaning": "to make something sound bigger than it is",
+    "synonyms": ["overstate"],
+    "example": "Don't ___. It wasn't that bad.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "guarantee",
+    "meaning": "a promise that something will happen",
+    "synonyms": ["warranty"],
+    "example": "The phone has a one-year ___.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "hesitation",
+    "meaning": "a pause because you are unsure",
+    "synonyms": [],
+    "example": "She answered without ___.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "initially",
+    "meaning": "at the beginning",
+    "synonyms": ["at first"],
+    "example": "___, I didn't like the job.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "justify",
+    "meaning": "to give a good reason for something",
+    "synonyms": ["defend"],
+    "example": "Can you ___ the high price?",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "objective",
+    "meaning": "a goal",
+    "synonyms": [],
+    "example": "What is the main ___ of the meeting?",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "remarkable",
+    "meaning": "unusual in a good way",
+    "synonyms": ["extraordinary"],
+    "example": "She made ___ progress in English.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "restrict",
+    "meaning": "to limit something",
+    "synonyms": ["limit"],
+    "example": "The new rules ___ parking near the school.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "satisfactory",
+    "meaning": "good enough",
+    "synonyms": ["acceptable"],
+    "example": "Your work is ___, but it can be better.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "urgent",
+    "meaning": "needing action at once",
+    "synonyms": ["pressing"],
+    "example": "I have an ___ call to make.",
+    "topic": "stronger",
+    "difficulty": 2
+  },
+  {
+    "word": "decide (verb)",
+    "meaning": "to make a choice",
+    "synonyms": [],
+    "example": "I can't ___ which phone to buy.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "decide",
+    "distractors": ["decision", "decisive", "decisively"]
+  },
+  {
+    "word": "decision (noun)",
+    "meaning": "a choice you make",
+    "synonyms": [],
+    "example": "It was a difficult ___.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "decision",
+    "distractors": ["decide", "decisive", "decisively"]
+  },
+  {
+    "word": "decisive (adjective)",
+    "meaning": "able to make choices quickly",
+    "synonyms": [],
+    "example": "A good leader is ___.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "decisive",
+    "distractors": ["decide", "decision", "decisively"]
+  },
+  {
+    "word": "succeed (verb)",
+    "meaning": "to do what you tried to do",
+    "synonyms": [],
+    "example": "If you work hard, you will ___.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "succeed",
+    "distractors": ["success", "successful", "successfully"]
+  },
+  {
+    "word": "success (noun)",
+    "meaning": "a good result",
+    "synonyms": [],
+    "example": "The party was a big ___.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "success",
+    "distractors": ["succeed", "successful", "successfully"]
+  },
+  {
+    "word": "successful (adjective)",
+    "meaning": "having a good result",
+    "synonyms": [],
+    "example": "She runs a ___ business.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "successful",
+    "distractors": ["succeed", "success", "successfully"]
+  },
+  {
+    "word": "successfully (adverb)",
+    "meaning": "in a way that works",
+    "synonyms": [],
+    "example": "He ___ passed the test.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "successfully",
+    "distractors": ["succeed", "success", "successful"]
+  },
+  {
+    "word": "create (verb)",
+    "meaning": "to make something new",
+    "synonyms": [],
+    "example": "She wants to ___ her own website.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "create",
+    "distractors": ["creation", "creative", "creatively"]
+  },
+  {
+    "word": "creative (adjective)",
+    "meaning": "good at thinking of new ideas",
+    "synonyms": [],
+    "example": "My daughter is very ___.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "creative",
+    "distractors": ["create", "creation", "creatively"]
+  },
+  {
+    "word": "employ (verb)",
+    "meaning": "to give someone a job",
+    "synonyms": [],
+    "example": "The factory will ___ 200 people.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "employ",
+    "distractors": ["employment", "employee", "employer"]
+  },
+  {
+    "word": "employee (noun)",
+    "meaning": "a person who works for a company",
+    "synonyms": [],
+    "example": "Every ___ gets a bonus.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "employee",
+    "distractors": ["employ", "employment", "employer"]
+  },
+  {
+    "word": "employer (noun)",
+    "meaning": "a person or company that gives jobs",
+    "synonyms": [],
+    "example": "My ___ pays on the first of the month.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "employer",
+    "distractors": ["employ", "employment", "employee"]
+  },
+  {
+    "word": "employment (noun)",
+    "meaning": "having paid work",
+    "synonyms": [],
+    "example": "Jobs and ___ in the city have gone up.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "employment",
+    "distractors": ["employ", "employee", "employer"]
+  },
+  {
+    "word": "improve (verb)",
+    "meaning": "to make better",
+    "synonyms": [],
+    "example": "I want to ___ my English.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "improve",
+    "distractors": ["improvement", "improved", "improving"]
+  },
+  {
+    "word": "improvement (noun)",
+    "meaning": "a change that makes something better",
+    "synonyms": [],
+    "example": "There is a big ___ in your writing.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "improvement",
+    "distractors": ["improve", "improved", "improving"]
+  },
+  {
+    "word": "depend (verb)",
+    "meaning": "to need someone or something",
+    "synonyms": [],
+    "example": "It will ___ on the weather.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "depend",
+    "distractors": ["dependent", "dependable", "dependence"]
+  },
+  {
+    "word": "dependent (adjective)",
+    "meaning": "needing someone's help",
+    "synonyms": [],
+    "example": "Small children are ___ on their parents.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "dependent",
+    "distractors": ["depend", "dependable", "dependence"]
+  },
+  {
+    "word": "dependable (adjective)",
+    "meaning": "can be trusted",
+    "synonyms": [],
+    "example": "Ravi is a ___ friend.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "dependable",
+    "distractors": ["depend", "dependent", "dependence"]
+  },
+  {
+    "word": "explain (verb)",
+    "meaning": "to make something clear",
+    "synonyms": [],
+    "example": "Can you ___ the rule again?",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "explain",
+    "distractors": ["explanation", "explanatory", "explained"]
+  },
+  {
+    "word": "explanation (noun)",
+    "meaning": "words that make something clear",
+    "synonyms": [],
+    "example": "Thank you for the clear ___.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "explanation",
+    "distractors": ["explain", "explanatory", "explained"]
+  },
+  {
+    "word": "comfort (noun)",
+    "meaning": "a feeling of being relaxed",
+    "synonyms": [],
+    "example": "I want ___ more than style.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "comfort",
+    "distractors": ["comfortable", "comfortably", "uncomfortable"]
+  },
+  {
+    "word": "comfortable (adjective)",
+    "meaning": "feeling relaxed, with no pain",
+    "synonyms": [],
+    "example": "This chair is very ___.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "comfortable",
+    "distractors": ["comfort", "comfortably", "uncomfortable"]
+  },
+  {
+    "word": "comfortably (adverb)",
+    "meaning": "in a relaxed way",
+    "synonyms": [],
+    "example": "We can sit ___ in this car.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "comfortably",
+    "distractors": ["comfort", "comfortable", "uncomfortable"]
+  },
+  {
+    "word": "uncomfortable (adjective)",
+    "meaning": "not comfortable",
+    "synonyms": [],
+    "example": "These shoes are ___.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "uncomfortable",
+    "distractors": ["comfort", "comfortable", "comfortably"]
+  },
+  {
+    "word": "care (verb)",
+    "meaning": "to feel that something is important",
+    "synonyms": [],
+    "example": "I really ___ about my students.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "care",
+    "distractors": ["careful", "carefully", "careless"]
+  },
+  {
+    "word": "careful (adjective)",
+    "meaning": "taking care not to make mistakes",
+    "synonyms": [],
+    "example": "Be ___ on the wet floor.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "careful",
+    "distractors": ["care", "carefully", "careless"]
+  },
+  {
+    "word": "carefully (adverb)",
+    "meaning": "with care",
+    "synonyms": [],
+    "example": "Please read the form ___.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "carefully",
+    "distractors": ["care", "careful", "careless"]
+  },
+  {
+    "word": "health (noun)",
+    "meaning": "the state of your body",
+    "synonyms": [],
+    "example": "Smoking is bad for your ___.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "health",
+    "distractors": ["healthy", "healthily", "unhealthy"]
+  },
+  {
+    "word": "healthy (adjective)",
+    "meaning": "good for your body, or well",
+    "synonyms": [],
+    "example": "Eat more ___ food.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "healthy",
+    "distractors": ["health", "healthily", "unhealthy"]
+  },
+  {
+    "word": "unhealthy (adjective)",
+    "meaning": "bad for your body",
+    "synonyms": [],
+    "example": "Too much sugar is ___.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "unhealthy",
+    "distractors": ["health", "healthy", "healthily"]
+  },
+  {
+    "word": "danger (noun)",
+    "meaning": "the chance of being hurt",
+    "synonyms": [],
+    "example": "There is ___ of a flood.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "danger",
+    "distractors": ["dangerous", "dangerously", "endanger"]
+  },
+  {
+    "word": "dangerous (adjective)",
+    "meaning": "likely to hurt you",
+    "synonyms": [],
+    "example": "This road is very ___ at night.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "dangerous",
+    "distractors": ["danger", "dangerously", "endanger"]
+  },
+  {
+    "word": "dangerously (adverb)",
+    "meaning": "in a way that could hurt someone",
+    "synonyms": [],
+    "example": "He drives ___ fast.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "dangerously",
+    "distractors": ["danger", "dangerous", "endanger"]
+  },
+  {
+    "word": "possible (adjective)",
+    "meaning": "able to happen",
+    "synonyms": [],
+    "example": "Is it ___ to finish today?",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "possible",
+    "distractors": ["possibility", "possibly", "impossible"]
+  },
+  {
+    "word": "possibility (noun)",
+    "meaning": "a chance that something will happen",
+    "synonyms": [],
+    "example": "There's a ___ of rain.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "possibility",
+    "distractors": ["possible", "possibly", "impossible"]
+  },
+  {
+    "word": "possibly (adverb)",
+    "meaning": "maybe",
+    "synonyms": [],
+    "example": "I'll ___ come late.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "possibly",
+    "distractors": ["possible", "possibility", "impossible"]
+  },
+  {
+    "word": "impossible (adjective)",
+    "meaning": "not able to happen",
+    "synonyms": [],
+    "example": "It's ___ to sleep with this noise.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "impossible",
+    "distractors": ["possible", "possibility", "possibly"]
+  },
+  {
+    "word": "patient (adjective)",
+    "meaning": "able to wait calmly",
+    "synonyms": [],
+    "example": "Please be ___. The doctor is coming.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "patient",
+    "distractors": ["patience", "patiently", "impatient"]
+  },
+  {
+    "word": "patience (noun)",
+    "meaning": "the ability to wait calmly",
+    "synonyms": [],
+    "example": "Teaching children needs a lot of ___.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "patience",
+    "distractors": ["patient", "patiently", "impatient"]
+  },
+  {
+    "word": "patiently (adverb)",
+    "meaning": "in a calm, waiting way",
+    "synonyms": [],
+    "example": "She waited ___ in the queue.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "patiently",
+    "distractors": ["patient", "patience", "impatient"]
+  },
+  {
+    "word": "impatient (adjective)",
+    "meaning": "not able to wait calmly",
+    "synonyms": [],
+    "example": "Don't be so ___!",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "impatient",
+    "distractors": ["patient", "patience", "patiently"]
+  },
+  {
+    "word": "develop (verb)",
+    "meaning": "to grow or make something grow",
+    "synonyms": [],
+    "example": "The city will ___ quickly.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "develop",
+    "distractors": ["development", "developed", "developing"]
+  },
+  {
+    "word": "development (noun)",
+    "meaning": "growth or progress",
+    "synonyms": [],
+    "example": "The ___ of the new airport is slow.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "development",
+    "distractors": ["develop", "developed", "developing"]
+  },
+  {
+    "word": "prefer (verb)",
+    "meaning": "to like one thing more than another",
+    "synonyms": [],
+    "example": "I ___ tea to coffee.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "prefer",
+    "distractors": ["preference", "preferable", "preferably"]
+  },
+  {
+    "word": "preference (noun)",
+    "meaning": "the thing you like more",
+    "synonyms": [],
+    "example": "Do you have a ___ for the time?",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "preference",
+    "distractors": ["prefer", "preferable", "preferably"]
+  },
+  {
+    "word": "preferably (adverb)",
+    "meaning": "if possible",
+    "synonyms": [],
+    "example": "Call me, ___ before ten.",
+    "topic": "wordFamilies",
+    "kind": "collocation",
+    "difficulty": 2,
+    "fillAnswer": "preferably",
+    "distractors": ["prefer", "preference", "preferable"]
   }
 ]

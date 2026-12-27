@@ -572,5 +572,147 @@
         "why": "Quick fixes keep you fluent."
       }
     ]
+  },
+  {
+    "id": "fluency-hedging",
+    "title": "I'd say, it seems, to some extent: softer English",
+    "level": 3,
+    "summary": "Sounding polite and careful, not too direct",
+    "rules": [
+      "Direct English can sound rude. Soft words make you sound careful and polite.",
+      "Start with I'd say, I think or It seems: I'd say it's about two hours away.",
+      "Use a bit, slightly and quite to make things softer: It's a bit expensive. Not: It's too costly.",
+      "Use might, could and may for things you are not sure about: That might be the problem.",
+      "To some extent and in a way mean partly: I agree to some extent.",
+      "Questions sound softer than orders: Could we look at this again? Not: Look at this again.",
+      "Not very + good word is softer than a bad word: It's not very clear. Not: It's confusing.",
+      "Don't soften everything. Be clear with facts, and soft with opinions and criticism."
+    ],
+    "examples": [
+      "I'd say it will take about a week.",
+      "It seems the report has a small mistake.",
+      "It's a bit far from the station.",
+      "That might not be the best idea.",
+      "I agree with you to some extent.",
+      "Could we look at the numbers again?",
+      "The food was not very hot.",
+      "In a way, you're right.",
+      "I'm not sure that's quite right."
+    ],
+    "uses": [
+      "Giving feedback to colleagues",
+      "Disagreeing politely in meetings",
+      "Talking to customers and seniors",
+      "Saying no without sounding rude"
+    ],
+    "questions": [
+      {
+        "prompt": "Which sounds more polite?",
+        "options": ["It's a bit expensive.", "It's too costly.", "Very expensive, no."],
+        "answer": "It's a bit expensive.",
+        "why": "A bit makes it softer."
+      },
+      {
+        "prompt": "___ it's about two hours away.",
+        "options": ["I'd say", "Surely", "Definitely, 100%,"],
+        "answer": "I'd say",
+        "why": "I'd say softens a guess."
+      },
+      {
+        "prompt": "Which disagreement is polite?",
+        "options": ["I agree to some extent, but...", "You're wrong.", "No, no, no."],
+        "answer": "I agree to some extent, but...",
+        "why": "To some extent means partly."
+      },
+      {
+        "prompt": "That ___ be the problem.",
+        "options": ["might", "must surely", "is definitely"],
+        "answer": "might",
+        "why": "Might for something you're not sure about."
+      },
+      {
+        "prompt": "Which feedback is softer?",
+        "options": ["It's not very clear.", "It's confusing.", "It's bad."],
+        "answer": "It's not very clear.",
+        "why": "Not very + good word is softer."
+      },
+      {
+        "prompt": "Which request is polite?",
+        "options": ["Could we look at this again?", "Look at this again.", "Again look."],
+        "answer": "Could we look at this again?",
+        "why": "A question sounds softer than an order."
+      }
+    ]
+  },
+  {
+    "id": "fluency-discussion",
+    "title": "I see your point, but: joining a discussion",
+    "level": 3,
+    "summary": "Agreeing, disagreeing and adding ideas in a group",
+    "rules": [
+      "To agree: Exactly. That's a good point. I couldn't agree more.",
+      "To partly agree: I see your point, but... That's true, but on the other hand...",
+      "To disagree politely: I'm not sure about that. I see it a bit differently.",
+      "To add an idea: Can I add something? Building on what Priya said...",
+      "To ask for an opinion: What do you think, Arun? How do you see it?",
+      "To bring the talk back: Coming back to the main question...",
+      "To sum up: So, it sounds like we all agree that...",
+      "Wait for a pause, or say Sorry to interrupt, but... Don't talk over people."
+    ],
+    "examples": [
+      "That's a good point.",
+      "I see your point, but I think it's too expensive.",
+      "I'm not sure about that.",
+      "Can I add something here?",
+      "Building on what Priya said, we could also ask the customers.",
+      "What do you think, Arun?",
+      "Coming back to the main question, when do we start?",
+      "So, it sounds like we all agree.",
+      "Sorry to interrupt, but I have a quick question."
+    ],
+    "uses": [
+      "Team meetings and group discussions",
+      "Group discussion rounds in job selection",
+      "Family decisions",
+      "Debates in college"
+    ],
+    "questions": [
+      {
+        "prompt": "To partly agree, say:",
+        "options": ["I see your point, but...", "You're totally wrong.", "Whatever."],
+        "answer": "I see your point, but...",
+        "why": "It accepts their idea, then adds yours."
+      },
+      {
+        "prompt": "To disagree politely, say:",
+        "options": ["I see it a bit differently.", "That's nonsense.", "No."],
+        "answer": "I see it a bit differently.",
+        "why": "Soft and clear."
+      },
+      {
+        "prompt": "To add to someone's idea:",
+        "options": ["Building on what Priya said...", "Stop, listen to me.", "My turn now."],
+        "answer": "Building on what Priya said...",
+        "why": "It links your idea to theirs."
+      },
+      {
+        "prompt": "To ask someone quiet for their view:",
+        "options": ["What do you think, Arun?", "Arun, talk.", "Why are you silent?"],
+        "answer": "What do you think, Arun?",
+        "why": "A friendly open question."
+      },
+      {
+        "prompt": "To strongly agree:",
+        "options": ["I couldn't agree more.", "I could agree more.", "I agree more."],
+        "answer": "I couldn't agree more.",
+        "why": "Couldn't agree more means you agree completely."
+      },
+      {
+        "prompt": "To sum up a discussion:",
+        "options": ["So, it sounds like we all agree that...", "Finished.", "The end, bye."],
+        "answer": "So, it sounds like we all agree that...",
+        "why": "It sums up politely."
+      }
+    ]
   }
 ]

@@ -686,5 +686,335 @@
       "I'm not hungry.",
       "That's a great idea!"
     ]
+  },
+  {
+    "id": "sound-o-oa",
+    "title": "Cot and coat",
+    "summary": "The short o and the long o sound",
+    "tips": [
+      "The short o in hot and not is quick, with an open mouth.",
+      "The long o in coat and note moves: start with o and round your lips to u, like oh-u.",
+      "Don't make both the same. Not and note mean different things."
+    ],
+    "tamil": "hot, not இல் உள்ள குறில் ஒ விரைவானது. coat, note இல் உள்ள நெடில் ஓ உதடுகளைக் குவித்து \"ஓ-உ\" என்று முடிகிறது. இரண்டையும் ஒன்றாகச் சொல்லக்கூடாது.",
+    "pairs": [
+      ["cot", "coat"],
+      ["not", "note"],
+      ["rod", "road"],
+      ["got", "goat"],
+      ["hop", "hope"],
+      ["cost", "coast"],
+      ["want", "won't"],
+      ["sock", "soak"]
+    ],
+    "words": [
+      "hot",
+      "shop",
+      "job",
+      "box",
+      "home",
+      "phone",
+      "road",
+      "slow",
+      "boat",
+      "know",
+      "only",
+      "open"
+    ]
+  },
+  {
+    "id": "sound-endings",
+    "title": "Paint, not pain",
+    "summary": "Say the last sound of the word",
+    "tips": [
+      "Many English words end in two consonants: paint, find, belt, cold. Say both.",
+      "Don't drop the last sound. Pain and paint are different words.",
+      "Don't add an extra u at the end. Say bus, not bus-u, and desk, not desk-u."
+    ],
+    "tamil": "ஆங்கிலச் சொற்களின் கடைசி ஒலியைத் தவறாமல் சொல்லுங்கள்: paint, find, belt. கடைசியில் \"உ\" சேர்க்க வேண்டாம்: bus, bus-u இல்லை.",
+    "pairs": [
+      ["pain", "paint"],
+      ["fine", "find"],
+      ["ten", "tent"],
+      ["bell", "belt"],
+      ["car", "card"],
+      ["coal", "cold"],
+      ["mine", "mind"],
+      ["men", "mend"]
+    ],
+    "words": [
+      "bus",
+      "desk",
+      "milk",
+      "test",
+      "hand",
+      "first",
+      "next",
+      "work",
+      "friend",
+      "ask",
+      "help",
+      "last"
+    ]
+  },
+  {
+    "id": "sound-z-j",
+    "title": "Zero, not jero",
+    "summary": "The z sound, and how it differs from j",
+    "tips": [
+      "For z, keep your tongue behind your top teeth and buzz, like a bee: zzz.",
+      "For j, as in jam, your tongue touches the roof of your mouth first.",
+      "Practise zzz-ero, zzz-oo. Many words spelt with s also sound like z: is, was, rose, busy."
+    ],
+    "tamil": "z ஒலிக்கு நாக்கை மேல் பற்களுக்குப் பின் வைத்து தேனீ போல \"ஸ்ஸ்\" என்று ஒலியுடன் சொல்லுங்கள். zero வை \"ஜீரோ\" என்று சொல்லக்கூடாது. j ஒலிக்கு நாக்கு மேல் அண்ணத்தைத் தொடும்.",
+    "questions": [
+      {
+        "speak": "zero",
+        "options": ["z, as in zoo", "j, as in jam"],
+        "answer": "z, as in zoo",
+        "why": "Zero starts with a buzzing z: zzz-ero."
+      },
+      {
+        "speak": "jam",
+        "options": ["z, as in zoo", "j, as in jam"],
+        "answer": "j, as in jam",
+        "why": "Jam starts with j."
+      },
+      {
+        "speak": "lazy",
+        "options": ["z, as in zoo", "j, as in jam"],
+        "answer": "z, as in zoo",
+        "why": "Lazy has a z sound in the middle."
+      },
+      {
+        "speak": "major",
+        "options": ["z, as in zoo", "j, as in jam"],
+        "answer": "j, as in jam",
+        "why": "Major has a j sound in the middle."
+      },
+      {
+        "speak": "busy",
+        "options": ["z, as in zoo", "j, as in jam"],
+        "answer": "z, as in zoo",
+        "why": "Busy is spelt with s but sounds like bizzy."
+      },
+      {
+        "speak": "page",
+        "options": ["z, as in zoo", "j, as in jam"],
+        "answer": "j, as in jam",
+        "why": "Page ends in a j sound."
+      }
+    ],
+    "words": [
+      "zero",
+      "zoo",
+      "zip",
+      "lazy",
+      "busy",
+      "is",
+      "was",
+      "music",
+      "easy",
+      "pizza",
+      "size",
+      "freeze"
+    ]
+  },
+  {
+    "id": "sound-linked",
+    "title": "Gonna, wanna, whaddaya",
+    "summary": "How words join together in fast speech",
+    "tips": [
+      "In fast speech, words run together: going to sounds like gonna, want to like wanna.",
+      "What do you sounds like whaddaya, and did you like didja.",
+      "You don't have to speak like this, but knowing it helps you understand people."
+    ],
+    "tamil": "வேகமாகப் பேசும்போது சொற்கள் இணைந்துவிடும்: going to = gonna, want to = wanna, did you = didja. நீங்கள் இப்படிப் பேச வேண்டியதில்லை, ஆனால் புரிந்துகொள்ள உதவும்.",
+    "questions": [
+      {
+        "speak": "I'm going to call him.",
+        "options": ["I'm going to call him.", "I'm calling him.", "I called him."],
+        "answer": "I'm going to call him.",
+        "why": "Going to often sounds like gonna: I'm gonna call him."
+      },
+      {
+        "speak": "Do you want to come?",
+        "options": [
+          "Do you want to come?",
+          "Do you went to come?",
+          "Do you want a comb?"
+        ],
+        "answer": "Do you want to come?",
+        "why": "Want to sounds like wanna in fast speech."
+      },
+      {
+        "speak": "What do you think?",
+        "options": [
+          "What do you think?",
+          "What did you think?",
+          "What you thinking?"
+        ],
+        "answer": "What do you think?",
+        "why": "What do you sounds like whaddaya."
+      },
+      {
+        "speak": "Did you eat?",
+        "options": ["Did you eat?", "Do you eat?", "Did it eat?"],
+        "answer": "Did you eat?",
+        "why": "Did you can sound like didja."
+      },
+      {
+        "speak": "I've got to go.",
+        "options": ["I've got to go.", "I got a goat.", "I go to go."],
+        "answer": "I've got to go.",
+        "why": "Got to often sounds like gotta."
+      },
+      {
+        "speak": "Let me see.",
+        "options": ["Let me see.", "Let's see.", "Lend me see."],
+        "answer": "Let me see.",
+        "why": "Let me can sound like lemme."
+      }
+    ],
+    "words": [
+      "going to",
+      "want to",
+      "got to",
+      "let me",
+      "give me",
+      "kind of",
+      "a lot of",
+      "out of"
+    ]
+  },
+  {
+    "id": "sound-weak-forms",
+    "title": "Weak words: to, for, of, and",
+    "summary": "Small words are said quickly and softly",
+    "tips": [
+      "In a sentence, small words like to, for, of, and, a and can are short and soft. The vowel becomes a quick uh sound.",
+      "I want to go sounds like I want tuh go. A cup of tea sounds like a cup uh tea.",
+      "Say the important words strongly and the small words quickly. This makes you sound natural."
+    ],
+    "tamil": "வாக்கியத்தில் to, for, of, and போன்ற சிறு சொற்கள் வேகமாகவும் மெதுவாகவும் சொல்லப்படும்: a cup of tea = எ கப் அ டீ. முக்கிய சொற்களை அழுத்தமாகச் சொல்லுங்கள்.",
+    "questions": [
+      {
+        "speak": "a cup of tea",
+        "options": [
+          "a CUP of TEA",
+          "A cup OF tea",
+          "a cup of tea, every word strong"
+        ],
+        "answer": "a CUP of TEA",
+        "why": "Cup and tea are stressed. Of is weak: a cup uh tea."
+      },
+      {
+        "speak": "I want to go home",
+        "options": [
+          "I WANT to GO HOME",
+          "I want TO go home",
+          "I want to go HOME only"
+        ],
+        "answer": "I WANT to GO HOME",
+        "why": "Want, go and home carry the meaning. To is weak."
+      },
+      {
+        "speak": "bread and butter",
+        "options": ["BREAD and BUTter", "bread AND butter", "BREAD AND BUTTER"],
+        "answer": "BREAD and BUTter",
+        "why": "And is weak: bread n butter."
+      },
+      {
+        "speak": "This is for you",
+        "options": ["THIS is for YOU", "this IS FOR you", "THIS IS FOR YOU"],
+        "answer": "THIS is for YOU",
+        "why": "For is weak here: fuh you."
+      },
+      {
+        "speak": "I can swim",
+        "options": ["I can SWIM", "I CAN swim", "I can swim, all weak"],
+        "answer": "I can SWIM",
+        "why": "In a normal sentence, can is weak and swim is strong."
+      },
+      {
+        "speak": "a lot of people",
+        "options": [
+          "a LOT of PEOple",
+          "A lot OF people",
+          "a lot of people, all strong"
+        ],
+        "answer": "a LOT of PEOple",
+        "why": "Of is weak: a lot uh people."
+      }
+    ],
+    "words": [
+      "a cup of tea",
+      "fish and chips",
+      "I want to go",
+      "this is for you",
+      "I can swim",
+      "a lot of people",
+      "from Chennai",
+      "at home"
+    ]
+  },
+  {
+    "id": "sound-stress-shift",
+    "title": "PHOtograph, phoTOgraphy",
+    "summary": "Stress can move in word families",
+    "tips": [
+      "In some word families, the stress moves: PHOtograph, phoTOgraphy, photoGRAPHic.",
+      "Words ending in -tion and -ic usually stress the part just before: inforMAtion, ecoNOMic.",
+      "Listen for the strongest part and copy it."
+    ],
+    "tamil": "ஒரே குடும்பச் சொற்களில் அழுத்தம் இடம் மாறும்: PHOtograph, phoTOgraphy. -tion, -ic இல் முடியும் சொற்களில் அதற்கு முந்தைய பகுதி அழுத்தம் பெறும்: inforMAtion.",
+    "questions": [
+      {
+        "speak": "photograph",
+        "options": ["PHO-to-graph", "pho-TO-graph", "pho-to-GRAPH"],
+        "answer": "PHO-to-graph",
+        "why": "Photograph is stressed at the start."
+      },
+      {
+        "speak": "photography",
+        "options": ["PHO-to-gra-phy", "pho-TO-gra-phy", "pho-to-GRA-phy"],
+        "answer": "pho-TO-gra-phy",
+        "why": "Photography moves the stress to the second part."
+      },
+      {
+        "speak": "information",
+        "options": ["IN-for-ma-tion", "in-FOR-ma-tion", "in-for-MA-tion"],
+        "answer": "in-for-MA-tion",
+        "why": "Before -tion: in-for-MA-tion."
+      },
+      {
+        "speak": "economic",
+        "options": ["E-co-no-mic", "e-CO-no-mic", "e-co-NO-mic"],
+        "answer": "e-co-NO-mic",
+        "why": "Before -ic: e-co-NO-mic."
+      },
+      {
+        "speak": "economy",
+        "options": ["E-co-no-my", "e-CO-no-my", "e-co-NO-my"],
+        "answer": "e-CO-no-my",
+        "why": "Economy is stressed on the second part."
+      },
+      {
+        "speak": "education",
+        "options": ["ED-u-ca-tion", "ed-U-ca-tion", "ed-u-CA-tion"],
+        "answer": "ed-u-CA-tion",
+        "why": "Before -tion: ed-u-CA-tion."
+      }
+    ],
+    "words": [
+      "photograph",
+      "photography",
+      "information",
+      "economy",
+      "economic",
+      "education",
+      "politics",
+      "political"
+    ]
   }
 ]

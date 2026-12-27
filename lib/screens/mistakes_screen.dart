@@ -40,6 +40,10 @@ class MistakesScreen extends StatelessWidget {
       'mistake-polite-english',
       'mistake-word-choice',
     ],
+    'Advanced mistakes': [
+      'mistake-advanced-verbs',
+      'mistake-advanced-words',
+    ],
   };
 
   /// The lessons in each group, in order. Any lesson not listed above goes

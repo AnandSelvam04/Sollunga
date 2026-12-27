@@ -14,7 +14,7 @@ import 'fake_speaker.dart';
 
 void main() {
   test('the fluency lessons are well formed, with Tamil help', () {
-    expect(FluencyLessons.all.length, 8);
+    expect(FluencyLessons.all.length, 10);
     for (final l in FluencyLessons.all) {
       expect(l.rules.length, greaterThanOrEqualTo(3), reason: l.id);
       expect(l.uses.length, greaterThanOrEqualTo(3), reason: l.id);
@@ -52,6 +52,6 @@ void main() {
     ];
     expect(shown.toSet(), FluencyLessons.all.map((l) => l.id).toSet());
     expect(find.text('Speak without struggle'), findsOneWidget);
-    expect(find.text('0 of 8 done'), findsOneWidget);
+    expect(find.text('0 of 10 done'), findsOneWidget);
   });
 }
