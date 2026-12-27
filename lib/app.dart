@@ -7,6 +7,7 @@ import 'services/cloud_backup.dart';
 import 'services/listener.dart';
 import 'services/reminders.dart';
 import 'services/speaker.dart';
+import 'services/voice_recorder.dart';
 import 'state/cloud_sync.dart';
 import 'state/lesson_mistakes.dart';
 import 'state/plan_controller.dart';
@@ -22,6 +23,7 @@ class SollungaApp extends StatelessWidget {
     this.listener,
     this.reminders,
     this.cloudBackup,
+    this.recorder,
   });
 
   /// Reads words aloud. Defaults to the device's text-to-speech engine; tests
@@ -39,6 +41,10 @@ class SollungaApp extends StatelessWidget {
   /// Where progress is saved in the cloud. Defaults to the learner's Google
   /// Drive; tests pass a fake.
   final CloudBackup? cloudBackup;
+
+  /// Records the learner's voice. Defaults to the phone's microphone; tests
+  /// pass a fake.
+  final VoiceRecorder? recorder;
 
   @override
   Widget build(BuildContext context) {
@@ -60,6 +66,10 @@ class SollungaApp extends StatelessWidget {
         ),
         Provider<SpeechListener>(
           create: (_) => listener ?? DeviceSpeechListener(),
+        ),
+        Provider<VoiceRecorder>(
+          create: (_) => recorder ?? DeviceVoiceRecorder(),
+          dispose: (_, r) => r.dispose(),
         ),
         ChangeNotifierProvider(
           lazy: false,

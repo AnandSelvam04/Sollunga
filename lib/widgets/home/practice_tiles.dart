@@ -11,6 +11,7 @@ import '../../screens/numbers_screen.dart';
 import '../../screens/patterns_screen.dart';
 import '../../screens/quick_reply_screen.dart';
 import '../../screens/reading_screen.dart';
+import '../../screens/record_yourself_screen.dart';
 import '../../screens/sentences_screen.dart';
 import '../../screens/sounds_screen.dart';
 import '../../screens/speed_round_screen.dart';
@@ -88,6 +89,13 @@ class PracticeTiles extends StatelessWidget {
         const SectionTitle(title: 'Speak'),
         const SizedBox(height: 12),
         CardGrid(children: [
+          card(
+              'home-record',
+              Icons.graphic_eq_rounded,
+              'Record yourself',
+              'Say it, then hear your own voice',
+              speakColor,
+              () => open(const RecordYourselfScreen())),
           card(
               'home-fluency',
               Icons.auto_awesome_rounded,
