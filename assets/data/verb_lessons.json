@@ -268,6 +268,147 @@
       ]
     },
     {
+      "id": "verb-have-to-forms",
+      "title": "Have to in every form: will have to, have got to, needn't have",
+      "level": 2,
+      "summary": "I'll have to go, I've got to go, I didn't have to, you needn't have",
+      "rules": [
+        "Have to means something is necessary. It changes with the tense: I have to, I had to, I will have to.",
+        "Future: will have to. I'll have to leave early tomorrow. You'll have to show your ID.",
+        "With other helpers: might have to, may have to, would have to. We might have to wait.",
+        "Present perfect: have had to. I've had to work late all week.",
+        "Have got to and gotta mean the same as have to in speech: I've got to go. I gotta go. (Gotta is very informal.)",
+        "Haven't got to means it isn't necessary, like don't have to: You haven't got to come.",
+        "Didn't have to means it wasn't necessary, so you didn't do it: I didn't have to pay. It was free.",
+        "Needn't have + third form means you did it, but it wasn't necessary: You needn't have brought a gift!"
+      ],
+      "examples": [
+        "I'll have to leave early tomorrow.",
+        "You'll have to show your ID at the gate.",
+        "We might have to wait for an hour.",
+        "I've had to work late all this week.",
+        "Sorry, I've got to go now.",
+        "I didn't have to pay. The class was free.",
+        "You needn't have brought a gift, but thank you!",
+        "Will we have to change trains?"
+      ],
+      "uses": [
+        "Plans that need something: You'll have to book the tickets early.",
+        "Ending a call politely: I've got to go, my bus is here.",
+        "Saying something wasn't necessary: I didn't have to wait at all.",
+        "Thanking someone for something extra: You needn't have come all this way."
+      ],
+      "questions": [
+        {
+          "prompt": "The office is closed tomorrow, so I ___ work from home.",
+          "options": ["will have to", "will has to", "have to had"],
+          "answer": "will have to",
+          "why": "Future: will have to."
+        },
+        {
+          "prompt": "Sorry, I've ___ go. My bus is here.",
+          "options": ["got to", "get to", "gotten"],
+          "answer": "got to",
+          "why": "I've got to means I have to."
+        },
+        {
+          "prompt": "The museum was free, so we ___ buy tickets.",
+          "options": ["didn't have to", "don't have to", "haven't to"],
+          "answer": "didn't have to",
+          "why": "Past and not necessary: didn't have to."
+        },
+        {
+          "prompt": "You ___ brought sweets. We already have a lot. But thank you!",
+          "options": ["needn't have", "needn't", "mustn't have"],
+          "answer": "needn't have",
+          "why": "You did it, but it wasn't necessary: needn't have."
+        },
+        {
+          "prompt": "It's very crowded. We ___ wait for a long time.",
+          "options": ["might have to", "might has to", "might to"],
+          "answer": "might have to",
+          "why": "Maybe necessary in the future: might have to."
+        },
+        {
+          "prompt": "I ___ work late every day this week.",
+          "options": ["have had to", "have have to", "had have to"],
+          "answer": "have had to",
+          "why": "Present perfect of have to is have had to."
+        }
+      ]
+    },
+    {
+      "id": "verb-have-phrases",
+      "title": "Have a look, have a try: everyday have phrases",
+      "level": 1,
+      "summary": "Have + a noun for actions, and I have work to do",
+      "rules": [
+        "Have + a + noun often means do that action once: have a look (look), have a try (try), have a rest (rest).",
+        "They sound friendly and natural: Can I have a look? Let me have a try.",
+        "Food and drink: have breakfast, have lunch, have a cup of tea. Don't say take lunch.",
+        "Time and events: have a good time, have a party, have a meeting, have a holiday.",
+        "Body and care: have a bath, have a shower, have a haircut, have a nap.",
+        "Have + something + to + verb means there is something you need to do: I have work to do. I have a bus to catch.",
+        "With these phrases you can say I'm having lunch, because it is an action, not owning something.",
+        "Have a seat means please sit down. Have a nice day and have a safe journey are polite wishes."
+      ],
+      "examples": [
+        "Can I have a look at your new phone?",
+        "Let me have a try. Maybe I can open it.",
+        "Please have a seat. The doctor will see you soon.",
+        "I'm having lunch now. Can I call you back?",
+        "We had a great time at the wedding.",
+        "I have a lot of work to do today.",
+        "Have a safe journey!",
+        "I'll have a quick nap before dinner."
+      ],
+      "uses": [
+        "Asking to see something: Can I have a look at the bill?",
+        "Offering to help: Let me have a try.",
+        "Being a good host: Please have a seat. Have some coffee.",
+        "Saying you are busy: Sorry, I have a train to catch.",
+        "Wishing people well: Have a nice day. Have fun!"
+      ],
+      "questions": [
+        {
+          "prompt": "Can I ___ a look at the menu?",
+          "options": ["have", "do", "make"],
+          "answer": "have",
+          "why": "Have a look means look."
+        },
+        {
+          "prompt": "Please ___ a seat. The manager is coming.",
+          "options": ["have", "take on", "do"],
+          "answer": "have",
+          "why": "Have a seat means please sit down."
+        },
+        {
+          "prompt": "I can't come now. I have a lot of work ___.",
+          "options": ["to do", "doing", "for do"],
+          "answer": "to do",
+          "why": "Have + something + to + verb."
+        },
+        {
+          "prompt": "Sorry, I can't talk. I'm ___ dinner.",
+          "options": ["having", "taking", "doing"],
+          "answer": "having",
+          "why": "You can say I'm having dinner. It's an action."
+        },
+        {
+          "prompt": "This lock is stuck. Let me ___ a try.",
+          "options": ["have", "make", "get"],
+          "answer": "have",
+          "why": "Have a try means try."
+        },
+        {
+          "prompt": "What do you say to someone going on a trip?",
+          "options": ["Have a safe journey!", "Do a safe journey!", "Make a safe journey!"],
+          "answer": "Have a safe journey!",
+          "why": "Have + a wish: have a safe journey."
+        }
+      ]
+    },
+    {
       "id": "verb-has-been-have-been",
       "title": "Has been, have been",
       "level": 2,
@@ -329,6 +470,76 @@
           "options": ["have been", "has been", "had be"],
           "answer": "has been",
           "why": "Still working there now, with he: has been."
+        }
+      ]
+    },
+    {
+      "id": "verb-been-gone",
+      "title": "Been to or gone to?",
+      "level": 2,
+      "summary": "He has been to Goa (he's back) or he has gone to Goa (he's still there)",
+      "rules": [
+        "Has been to and have been to mean someone went to a place and came back: He has been to Goa. (He's home now.)",
+        "Has gone to and have gone to mean someone went and is still there, or still on the way: He has gone to Goa. (He's not here.)",
+        "Use been to for experiences in your life: I have been to Delhi twice. Have you ever been to Ooty?",
+        "Use gone to to explain why someone isn't here: Amma has gone to the market. She'll be back at six.",
+        "You can't say I have gone to Kerala three times. Say I have been to Kerala three times.",
+        "Been to can't be used for a person who is still away: Ravi has been to Chennai means he is back.",
+        "In the past simple, both become went: He went to Goa last year.",
+        "Been can also go with a place with in or at: She has been in Mumbai since May. (She lives there now.)"
+      ],
+      "examples": [
+        "I have been to Goa three times.",
+        "My brother has gone to Goa. He'll be back on Monday.",
+        "Have you ever been to Mysore?",
+        "Where's Priya? She's gone to the bank.",
+        "We have never been to a cricket match.",
+        "Appa has gone to work, so call him on his mobile.",
+        "She has been to the doctor, and she feels better now.",
+        "They have gone to the airport to pick up their son."
+      ],
+      "uses": [
+        "Talking about places you have visited: I've been to Singapore once.",
+        "Explaining where someone is: Sorry, the manager has gone to lunch.",
+        "Asking about experiences: Have you ever been to a Tamil play?",
+        "Telling someone a person is back: Don't worry, he has been to the bank already."
+      ],
+      "questions": [
+        {
+          "prompt": "I have ___ to Delhi twice. I loved it.",
+          "options": ["been", "gone", "go"],
+          "answer": "been",
+          "why": "You went and came back: been to."
+        },
+        {
+          "prompt": "Where's Kumar? He has ___ to the post office.",
+          "options": ["been", "gone", "going"],
+          "answer": "gone",
+          "why": "He is still there: gone to."
+        },
+        {
+          "prompt": "Have you ever ___ to Kodaikanal?",
+          "options": ["been", "gone", "went"],
+          "answer": "been",
+          "why": "Experience in your life: been to."
+        },
+        {
+          "prompt": "She's not at home. She has ___ to her mother's house.",
+          "options": ["gone", "been", "go"],
+          "answer": "gone",
+          "why": "She is still away: gone to."
+        },
+        {
+          "prompt": "What does 'He has been to the doctor' mean?",
+          "options": ["He went and is back now", "He is at the doctor now", "He will go tomorrow"],
+          "answer": "He went and is back now",
+          "why": "Been to means you came back."
+        },
+        {
+          "prompt": "Which sentence is correct?",
+          "options": ["I have been to Kerala three times.", "I have gone to Kerala three times.", "I have went to Kerala three times."],
+          "answer": "I have been to Kerala three times.",
+          "why": "For experiences, use been to."
         }
       ]
     },
@@ -814,6 +1025,147 @@
           "options": ["not be", "don't be", "no be"],
           "answer": "not be",
           "why": "Negative suggestion: Let's not + verb."
+        }
+      ]
+    },
+    {
+      "id": "verb-modal-have-been",
+      "title": "Should be or should have been? Must have been",
+      "level": 3,
+      "summary": "Now or the past: should be, should have been, must have been, could have been",
+      "rules": [
+        "Should be is about now or later: You should be careful on this road. (Advice for now.)",
+        "Should have been is about the past, when it didn't happen: You should have been careful. (You weren't, and something went wrong.)",
+        "The form is always should + have + been. Never say should had been or should has been.",
+        "Should have been can also mean expected by now: He should have been here by now. (He was expected earlier, but he isn't here.)",
+        "Must be is a sure guess about now: You must be tired. Must have been is a sure guess about the past: You must have been tired yesterday.",
+        "Could have been means it was possible in the past, but it didn't happen: It could have been worse. That could have been a big accident.",
+        "Shouldn't have been means it happened, but it was wrong: The shop shouldn't have been open so late.",
+        "With -ing for actions in the past: You should have been studying, not watching TV. He must have been sleeping when I called."
+      ],
+      "examples": [
+        "You should be careful when you cross the road.",
+        "You should have been careful. Now your phone is broken.",
+        "The bus should have been here by now.",
+        "You must be hungry after the journey.",
+        "She must have been very happy when she heard the news.",
+        "It could have been a lot worse.",
+        "The food shouldn't have been so salty.",
+        "He must have been sleeping when I called."
+      ],
+      "uses": [
+        "Advice for now: You should be ready by six.",
+        "Regret or blame about the past: I should have been more patient with my son.",
+        "Something late or missing: The parcel should have been delivered yesterday.",
+        "Sure guesses about the past: The roads must have been busy, because everyone was late.",
+        "Lucky escapes: It could have been a serious accident."
+      ],
+      "questions": [
+        {
+          "prompt": "You ___ careful now. The floor is wet.",
+          "options": ["should be", "should have been", "must have been"],
+          "answer": "should be",
+          "why": "Advice about now, so should be."
+        },
+        {
+          "prompt": "You ___ more careful yesterday. You lost your wallet.",
+          "options": ["should be", "should have been", "should had been"],
+          "answer": "should have been",
+          "why": "About the past, when it didn't happen: should have been."
+        },
+        {
+          "prompt": "Which sentence is correct?",
+          "options": ["He should have been here by now.", "He should had been here by now.", "He should has been here by now."],
+          "answer": "He should have been here by now.",
+          "why": "Always should + have + been."
+        },
+        {
+          "prompt": "She didn't sleep all night. She ___ very tired this morning.",
+          "options": ["must be", "must have been", "should be"],
+          "answer": "must have been",
+          "why": "A sure guess about the past: must have been."
+        },
+        {
+          "prompt": "Nobody was hurt. It ___ much worse.",
+          "options": ["could have been", "should have been", "must be"],
+          "answer": "could have been",
+          "why": "Possible in the past, but it didn't happen."
+        },
+        {
+          "prompt": "What does 'The train should have been here at nine' mean?",
+          "options": ["It was expected at nine but it isn't here", "It came at nine", "It will come at nine"],
+          "answer": "It was expected at nine but it isn't here",
+          "why": "Should have been can mean expected by now."
+        }
+      ]
+    },
+    {
+      "id": "verb-might-may-have",
+      "title": "Might have, may have: guessing about the past",
+      "level": 2,
+      "summary": "Maybe it happened: he might have missed the bus",
+      "rules": [
+        "Might have and may have + third form mean maybe it happened in the past: He might have missed the bus.",
+        "Use them when you are not sure. Must have means you are almost sure. Can't have means you are sure it didn't happen.",
+        "The form is might + have + third form: might have gone, might have forgotten, may have left.",
+        "Might have and may have mean almost the same. Might is a little less sure and more common in speech.",
+        "Might not have means maybe it didn't happen: She might not have seen your message.",
+        "Might have been + -ing for an action in progress: He might have been driving when you called.",
+        "Don't say might have went or may have forget. Always use the third form: gone, forgotten.",
+        "Might have can also mean something was possible but didn't happen: You might have fallen! Be careful."
+      ],
+      "examples": [
+        "He might have missed the bus.",
+        "She may have forgotten about the meeting.",
+        "I might have left my keys in the car.",
+        "They may have gone to the temple.",
+        "He might not have seen your message yet.",
+        "She can't have finished already. It's a long report.",
+        "You must have worked very hard.",
+        "He might have been driving when you called."
+      ],
+      "uses": [
+        "Guessing why someone is late: The traffic might have been bad.",
+        "Looking for lost things: I may have left it at the office.",
+        "Being polite when you blame: You might have sent it to the wrong address.",
+        "Comparing how sure you are: might have (maybe), must have (almost sure), can't have (sure it didn't)."
+      ],
+      "questions": [
+        {
+          "prompt": "Ravi isn't here yet. He ___ missed the bus.",
+          "options": ["might have", "might has", "might"],
+          "answer": "might have",
+          "why": "A guess about the past: might have + third form."
+        },
+        {
+          "prompt": "I can't find my phone. I may have ___ it at home.",
+          "options": ["leave", "left", "leaving"],
+          "answer": "left",
+          "why": "Use the third form after may have."
+        },
+        {
+          "prompt": "She ___ seen your message. She hasn't replied.",
+          "options": ["might not have", "might not", "must"],
+          "answer": "might not have",
+          "why": "Maybe it didn't happen: might not have."
+        },
+        {
+          "prompt": "He has a new car and a big house. He ___ earned a lot of money.",
+          "options": ["must have", "can't have", "might not have"],
+          "answer": "must have",
+          "why": "Almost sure: must have."
+        },
+        {
+          "prompt": "She ___ finished the report. I gave it to her ten minutes ago.",
+          "options": ["can't have", "must have", "should have"],
+          "answer": "can't have",
+          "why": "Sure it didn't happen: can't have."
+        },
+        {
+          "prompt": "Which sentence is correct?",
+          "options": ["They might have gone home.", "They might have went home.", "They might gone home."],
+          "answer": "They might have gone home.",
+          "why": "Might have + the third form, gone."
         }
       ]
     }

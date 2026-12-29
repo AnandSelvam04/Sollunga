@@ -58,7 +58,7 @@ class VerbsScreen extends StatelessWidget {
         LessonBookSection(
             'Helping verbs: is, was, have, been', VerbLessons.helpers),
         LessonBookSection(
-            'Can, could, will, would, shall, should, let', VerbLessons.modals),
+            'Can, could, will, would, should, might, let', VerbLessons.modals),
         LessonBookSection('Which tense?', VerbLessons.tenses),
         LessonBookSection('Verbs people mix up', VerbLessons.pairs),
         LessonBookSection(
