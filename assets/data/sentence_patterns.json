@@ -357,6 +357,46 @@
       ]
     },
     {
+      "id": "love-to-but",
+      "group": "Asking politely",
+      "level": 2,
+      "pattern": "I'd love to, but + reason",
+      "use": "To say no to an invitation kindly.",
+      "keys": ["id love to but", "i would love to but", "love to but"],
+      "examples": [
+        "I'd love to, but I'm working on Saturday.",
+        "I'd love to, but I have to pick up my son.",
+        "I'd love to come, but I'm not feeling well.",
+        "We'd love to, but we're out of town that week.",
+        "I'd love to, but can we make it next week?"
+      ],
+      "prompts": [
+        "Say no kindly to a wedding invitation.",
+        "Say no to a friend's dinner plan and suggest another day.",
+        "Say no to a colleague who asks you to join a trip."
+      ]
+    },
+    {
+      "id": "let-me-introduce",
+      "group": "Asking politely",
+      "level": 1,
+      "pattern": "This is… / Let me introduce…",
+      "use": "To introduce two people to each other.",
+      "keys": ["let me introduce", "id like you to meet", "this is my"],
+      "examples": [
+        "Let me introduce my wife, Kavitha.",
+        "This is my colleague, Arun.",
+        "I'd like you to meet my manager, Mrs. Rao.",
+        "Let me introduce you to our new team member.",
+        "This is my friend from college."
+      ],
+      "prompts": [
+        "Introduce your friend to your mother.",
+        "Introduce a new colleague to your team.",
+        "Introduce yourself and your partner at a function."
+      ]
+    },
+    {
       "id": "in-my-opinion",
       "group": "Opinions",
       "level": 2,

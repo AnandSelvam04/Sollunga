@@ -17159,5 +17159,97 @@
     "example": "The police spoke to a ___.",
     "topic": "stronger",
     "difficulty": 2
+  },
+  {
+    "word": "curly",
+    "meaning": "having many curls, not straight",
+    "synonyms": [],
+    "example": "She has long, ___ hair.",
+    "topic": "people"
+  },
+  {
+    "word": "bald",
+    "meaning": "having no hair on the head",
+    "synonyms": [],
+    "example": "My uncle went ___ at forty.",
+    "topic": "people"
+  },
+  {
+    "word": "beard",
+    "meaning": "hair that grows on a man's chin and cheeks",
+    "synonyms": [],
+    "example": "He has a long white ___.",
+    "topic": "people"
+  },
+  {
+    "word": "moustache",
+    "meaning": "hair that grows above a man's lip",
+    "synonyms": [],
+    "example": "My father has a thick ___.",
+    "topic": "people"
+  },
+  {
+    "word": "plump",
+    "meaning": "a little fat, in a soft, pleasant way",
+    "synonyms": [],
+    "example": "The baby has ___ cheeks.",
+    "topic": "people"
+  },
+  {
+    "word": "wrinkles",
+    "meaning": "lines on the skin that come with age",
+    "synonyms": [],
+    "example": "My grandmother has ___ around her eyes.",
+    "topic": "people"
+  },
+  {
+    "word": "freckles",
+    "meaning": "small brown spots on the skin",
+    "synonyms": [],
+    "example": "The boy has ___ on his nose.",
+    "topic": "people"
+  },
+  {
+    "word": "dimple",
+    "meaning": "a small hollow in the cheek when you smile",
+    "synonyms": [],
+    "example": "She has a ___ when she smiles.",
+    "topic": "people"
+  },
+  {
+    "word": "ponytail",
+    "meaning": "hair tied at the back of the head",
+    "synonyms": [],
+    "example": "She wears her hair in a ___.",
+    "topic": "people"
+  },
+  {
+    "word": "plait",
+    "meaning": "hair crossed and twisted together",
+    "synonyms": [],
+    "example": "My daughter has a long ___.",
+    "topic": "people"
+  },
+  {
+    "word": "middle-aged",
+    "meaning": "about 40 to 60 years old",
+    "synonyms": [],
+    "example": "The manager is a ___ woman.",
+    "topic": "people",
+    "kind": "phrase"
+  },
+  {
+    "word": "overweight",
+    "meaning": "heavier than is healthy",
+    "synonyms": [],
+    "example": "The doctor said I'm a little ___.",
+    "topic": "people"
+  },
+  {
+    "word": "muscular",
+    "meaning": "having strong, big muscles",
+    "synonyms": [],
+    "example": "The gym trainer is very ___.",
+    "topic": "people"
   }
 ]

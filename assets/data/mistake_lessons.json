@@ -1231,5 +1231,91 @@
         "why": "Use ago for time in the past."
       }
     ]
+  },
+  {
+    "id": "mistake-punctuation",
+    "title": "Capital letters, full stops and apostrophes",
+    "level": 1,
+    "summary": "Small writing mistakes that people notice",
+    "rules": [
+      "Always write I as a capital letter, even in the middle of a sentence: Yesterday I went to the bank.",
+      "Start every sentence with a capital letter, and end it with a full stop or a question mark.",
+      "Use capitals for names, places, days, months and languages: Priya, Chennai, Monday, June, Tamil, English.",
+      "Don't use capitals for seasons, jobs or subjects in the middle of a sentence: summer, doctor, maths.",
+      "Use an apostrophe for short forms: don't, I'm, it's. Don't use one for plurals: two apples, not two apple's.",
+      "Put a comma after an opening word or phrase and before but in long sentences: However, it was late. I called, but he didn't answer."
+    ],
+    "examples": [
+      "Yesterday I met Kumar at the station.",
+      "We are going to Ooty in May.",
+      "My son speaks Tamil and English.",
+      "I'm not sure, but I think it's on Friday.",
+      "She bought three mangoes.",
+      "My father is a doctor.",
+      "However, the shop was closed."
+    ],
+    "uses": [
+      "Writing WhatsApp messages and emails",
+      "Filling in forms",
+      "Writing for work or school"
+    ],
+    "questions": [
+      {
+        "prompt": "Which is correct?",
+        "options": [
+          "Yesterday I went to the market.",
+          "yesterday i went to the market.",
+          "Yesterday i went to the market."
+        ],
+        "answer": "Yesterday I went to the market.",
+        "why": "Capital at the start and for I."
+      },
+      {
+        "prompt": "Which is correct?",
+        "options": [
+          "We met on Monday in June.",
+          "We met on monday in june.",
+          "We met on Monday in june."
+        ],
+        "answer": "We met on Monday in June.",
+        "why": "Days and months take capitals."
+      },
+      {
+        "prompt": "Which is correct?",
+        "options": [
+          "I bought two apples.",
+          "I bought two apple's.",
+          "I bought two apples'."
+        ],
+        "answer": "I bought two apples.",
+        "why": "No apostrophe for plurals."
+      },
+      {
+        "prompt": "Which is correct?",
+        "options": [
+          "My sister is a teacher.",
+          "My sister is a Teacher.",
+          "my sister is a teacher"
+        ],
+        "answer": "My sister is a teacher.",
+        "why": "Jobs don't take capitals in a sentence."
+      },
+      {
+        "prompt": "Which short form is correct?",
+        "options": ["don't", "dont", "do'nt"],
+        "answer": "don't",
+        "why": "The apostrophe takes the place of the missing o."
+      },
+      {
+        "prompt": "Which is correct?",
+        "options": [
+          "I called, but he didn't answer.",
+          "I called but, he didn't answer.",
+          "i called but he didnt answer"
+        ],
+        "answer": "I called, but he didn't answer.",
+        "why": "Comma before but in a longer sentence."
+      }
+    ]
   }
 ]

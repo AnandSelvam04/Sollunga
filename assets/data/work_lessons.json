@@ -329,6 +329,138 @@
     ]
   },
   {
+    "id": "work-interviews",
+    "title": "Answering job interview questions",
+    "level": 2,
+    "summary": "Tell me about yourself, strengths, weaknesses, questions to ask",
+    "rules": [
+      "Answer 'Tell me about yourself' in three parts: what you do now, one or two results, and why you want this job.",
+      "Give examples, not just words: Say I trained five new staff last year, not only I'm a good leader.",
+      "For a weakness, name a real one and what you are doing about it: I used to be shy in meetings, so I now speak first.",
+      "Say I'm not sure, but I think... if you don't know an answer. It is better than guessing.",
+      "Use the past for experience and the present perfect for things up to now: I worked at a bank for two years. I have led three projects.",
+      "At the end, ask a question: What would my first few months look like? This shows interest."
+    ],
+    "examples": [
+      "I work as an accounts assistant at a textile company.",
+      "Last year, I reduced our billing mistakes by half.",
+      "I'm applying because I want to work with bigger clients.",
+      "One of my strengths is that I stay calm under pressure.",
+      "I used to find presentations hard, so I joined a speaking club.",
+      "I've worked in customer service for four years.",
+      "Could you tell me what a typical day looks like in this role?"
+    ],
+    "uses": [
+      "Job interviews in person and online",
+      "Talking about your work in any formal setting",
+      "Promotion and appraisal meetings"
+    ],
+    "questions": [
+      {
+        "prompt": "What's the best way to start 'Tell me about yourself'?",
+        "options": ["Say what you do now", "Tell your whole life story", "Say your salary"],
+        "answer": "Say what you do now",
+        "why": "Start with your current role."
+      },
+      {
+        "prompt": "Which answer is strongest?",
+        "options": ["I trained five new staff last year.", "I'm a good leader.", "Everyone likes me."],
+        "answer": "I trained five new staff last year.",
+        "why": "Examples are stronger than adjectives."
+      },
+      {
+        "prompt": "I ___ in customer service for four years, and I still do.",
+        "options": ["have worked", "worked", "am working since"],
+        "answer": "have worked",
+        "why": "Up to now: present perfect."
+      },
+      {
+        "prompt": "You don't know an answer. What is best?",
+        "options": ["I'm not sure, but I think...", "Say nothing", "Change the subject"],
+        "answer": "I'm not sure, but I think...",
+        "why": "Be honest and try."
+      },
+      {
+        "prompt": "Which is a good weakness answer?",
+        "options": ["I used to be shy, so I now speak first in meetings.", "I have no weaknesses.", "I'm lazy."],
+        "answer": "I used to be shy, so I now speak first in meetings.",
+        "why": "A real weakness and what you're doing about it."
+      },
+      {
+        "prompt": "What is a good question to ask at the end?",
+        "options": ["What would my first few months look like?", "How many holidays do I get?", "Can I leave early?"],
+        "answer": "What would my first few months look like?",
+        "why": "It shows interest in the work."
+      }
+    ]
+  },
+  {
+    "id": "work-customers",
+    "title": "Talking to customers politely",
+    "level": 2,
+    "summary": "Greeting, helping, saying no and handling complaints",
+    "rules": [
+      "Greet and offer help: Good morning. How can I help you today?",
+      "When you need time, say so: Let me check that for you. Could you give me a minute?",
+      "Say no politely: I'm afraid we don't have that size. But we have it in blue.",
+      "For a complaint, listen, say sorry, then say what you will do: I'm sorry about that. I'll replace it today.",
+      "Repeat the key details to be sure: So, that's two shirts in medium, delivered on Friday. Is that right?",
+      "End warmly: Is there anything else I can help with? Thank you for coming."
+    ],
+    "examples": [
+      "Good morning. How can I help you?",
+      "Let me check that for you.",
+      "I'm afraid that model is out of stock.",
+      "I'm really sorry about the delay.",
+      "I'll call you as soon as it arrives.",
+      "So that's one large pizza for delivery. Is that right?",
+      "Is there anything else I can help you with?"
+    ],
+    "uses": [
+      "Shops, banks and offices",
+      "Customer support calls",
+      "Any job where you serve people"
+    ],
+    "questions": [
+      {
+        "prompt": "How do you greet a customer?",
+        "options": ["How can I help you?", "What do you want?", "Tell me."],
+        "answer": "How can I help you?",
+        "why": "Polite and open."
+      },
+      {
+        "prompt": "You need a minute to check. What do you say?",
+        "options": ["Let me check that for you.", "Wait.", "I don't know."],
+        "answer": "Let me check that for you.",
+        "why": "Polite and clear."
+      },
+      {
+        "prompt": "___, we don't have that size.",
+        "options": ["I'm afraid", "I'm scared", "Sorry to hear"],
+        "answer": "I'm afraid",
+        "why": "I'm afraid gives bad news politely."
+      },
+      {
+        "prompt": "A customer complains. What comes first?",
+        "options": ["Listen and say sorry", "Argue", "Call the manager at once"],
+        "answer": "Listen and say sorry",
+        "why": "Listen, apologise, then act."
+      },
+      {
+        "prompt": "So that's two shirts in medium. Is that ___?",
+        "options": ["right", "correct it", "ok it"],
+        "answer": "right",
+        "why": "Is that right? checks details."
+      },
+      {
+        "prompt": "How do you end the talk?",
+        "options": ["Is there anything else I can help with?", "Go now.", "Finished."],
+        "answer": "Is there anything else I can help with?",
+        "why": "End warmly."
+      }
+    ]
+  },
+  {
     "id": "work-presentations",
     "title": "Giving a short presentation",
     "level": 3,

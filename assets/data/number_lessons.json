@@ -328,5 +328,71 @@
         "why": "22nd is twenty-second."
       }
     ]
+  },
+  {
+    "id": "numbers-fractions",
+    "title": "Half, a quarter, 2.5 and 50 percent",
+    "level": 2,
+    "summary": "Fractions, decimals, percentages and measurements",
+    "rules": [
+      "Say fractions like this: 1/2 a half, 1/4 a quarter, 3/4 three quarters, 1/3 a third, 2/3 two thirds.",
+      "Say decimals with point, and each number after it one by one: 2.5 two point five, 3.75 three point seven five.",
+      "Percent goes after the number: 50% fifty percent. Interest rates: seven point five percent.",
+      "Half goes before a or the: half an hour, half the class. Say one and a half kilos, not one and half kilos.",
+      "Measurements: kg kilo or kilogram, g gram, km kilometre, m metre, cm centimetre, l litre, ml millilitre.",
+      "Temperature: 35°C thirty-five degrees. Heights: 5 feet 6 inches, or one point six eight metres."
+    ],
+    "examples": [
+      "Half an hour is thirty minutes.",
+      "I need a quarter kilo of tomatoes.",
+      "The shop has a fifty percent sale.",
+      "The bank gives seven point five percent interest.",
+      "One and a half litres of milk, please.",
+      "It's thirty-five degrees today.",
+      "Three quarters of the students passed."
+    ],
+    "uses": [
+      "Shopping and cooking with measurements",
+      "Understanding sales, loans and interest",
+      "Talking about weather and heights"
+    ],
+    "questions": [
+      {
+        "prompt": "How do you say 1/2 hour?",
+        "options": ["half an hour", "a half hour of", "one by two hour"],
+        "answer": "half an hour",
+        "why": "Half an hour."
+      },
+      {
+        "prompt": "How do you say 3/4?",
+        "options": ["three quarters", "three by four", "three fourths of"],
+        "answer": "three quarters",
+        "why": "3/4 is three quarters."
+      },
+      {
+        "prompt": "How do you say 2.5?",
+        "options": ["two point five", "two dot five", "two and five"],
+        "answer": "two point five",
+        "why": "Use point for decimals."
+      },
+      {
+        "prompt": "I'd like one and a ___ kilos of rice.",
+        "options": ["half", "halves", "halve"],
+        "answer": "half",
+        "why": "One and a half."
+      },
+      {
+        "prompt": "The sale is 40 ___ off.",
+        "options": ["percent", "percents", "per cents"],
+        "answer": "percent",
+        "why": "Percent stays the same."
+      },
+      {
+        "prompt": "How do you say 1/4 kg?",
+        "options": ["a quarter kilo", "one four kilo", "a fourth kilos"],
+        "answer": "a quarter kilo",
+        "why": "1/4 is a quarter."
+      }
+    ]
   }
 ]
