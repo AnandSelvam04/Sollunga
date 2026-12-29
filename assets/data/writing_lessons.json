@@ -199,6 +199,268 @@
     ]
   },
   {
+    "id": "writing-landlord-message",
+    "title": "A WhatsApp message to your landlord",
+    "level": 1,
+    "summary": "Report a problem at home politely",
+    "task": "Write a WhatsApp message to your landlord, Mr. Raj. The kitchen tap has been leaking since yesterday. Ask him to send a plumber, and say when you are at home.",
+    "model": "Hello sir, this is Priya from flat 3B. The kitchen tap has been leaking since yesterday, and water is coming onto the floor. Could you please send a plumber? I'm at home after 6 p.m. on weekdays and all day on Saturday. Thank you.",
+    "rules": [
+      "Start with a greeting and say who you are: Hello sir, this is Priya from flat 3B.",
+      "Say the problem and since when: The tap has been leaking since yesterday.",
+      "Ask politely with could you please.",
+      "Say when you are free, so he can plan.",
+      "End with thank you."
+    ],
+    "examples": [
+      "The kitchen tap has been leaking since yesterday.",
+      "Could you please send a plumber?",
+      "I'm at home after 6 p.m. on weekdays.",
+      "The fan in the bedroom is not working.",
+      "Water is coming onto the floor.",
+      "Please let me know when he can come."
+    ],
+    "uses": [
+      "Telling a landlord or owner about a repair",
+      "Messaging a plumber or electrician",
+      "Reporting a problem to an apartment office"
+    ],
+    "questions": [
+      {
+        "prompt": "Which is the best first line?",
+        "options": ["Hello sir, this is Priya from flat 3B.", "Tap broken. Send someone.", "Dear Sir/Madam, I am writing to inform you"],
+        "answer": "Hello sir, this is Priya from flat 3B.",
+        "why": "Friendly, polite, and says who you are."
+      },
+      {
+        "prompt": "The tap ___ since yesterday.",
+        "options": ["is leaking", "has been leaking", "leaked"],
+        "answer": "has been leaking",
+        "why": "Started in the past and still happening: has been leaking."
+      },
+      {
+        "prompt": "Which request is polite?",
+        "options": ["Could you please send a plumber?", "Send a plumber now.", "I want a plumber."],
+        "answer": "Could you please send a plumber?",
+        "why": "Could you please is polite."
+      },
+      {
+        "prompt": "Why say when you are at home?",
+        "options": ["So he can plan the plumber's visit", "To show you are busy", "It is not needed"],
+        "answer": "So he can plan the plumber's visit",
+        "why": "It helps him arrange the visit."
+      },
+      {
+        "prompt": "Which detail makes the problem clear?",
+        "options": ["Water is coming onto the floor.", "I am very sad.", "It is a nice flat."],
+        "answer": "Water is coming onto the floor.",
+        "why": "It shows how serious the leak is."
+      },
+      {
+        "prompt": "Which ending fits?",
+        "options": ["Thank you.", "Yours faithfully,", "Bye bye bye"],
+        "answer": "Thank you.",
+        "why": "A short, polite thank you suits WhatsApp."
+      }
+    ]
+  },
+  {
+    "id": "writing-birthday-wish",
+    "title": "A birthday message for a colleague",
+    "level": 1,
+    "summary": "Write a warm wish in a few lines",
+    "task": "Your colleague Deepa has a birthday today. Write a short message for the team group wishing her, saying one nice thing about her.",
+    "model": "Happy birthday, Deepa! 🎂 Thank you for always helping everyone with a smile, especially on busy Mondays. Have a wonderful day and a great year ahead!",
+    "rules": [
+      "Start with Happy birthday and the name.",
+      "Add one real, kind detail about the person.",
+      "Wish them well: Have a wonderful day.",
+      "Keep it short. Two or three sentences are enough."
+    ],
+    "examples": [
+      "Happy birthday, Deepa!",
+      "Thank you for always helping everyone.",
+      "Have a wonderful day!",
+      "Wishing you a great year ahead.",
+      "Many happy returns of the day!",
+      "Enjoy your special day."
+    ],
+    "uses": [
+      "Wishing friends, family and colleagues",
+      "Writing in office and family groups",
+      "Writing on a greeting card"
+    ],
+    "questions": [
+      {
+        "prompt": "Which is the best start?",
+        "options": ["Happy birthday, Deepa!", "Dear Madam, I wish to inform you", "Birthday today?"],
+        "answer": "Happy birthday, Deepa!",
+        "why": "Warm and clear."
+      },
+      {
+        "prompt": "Which detail makes the wish personal?",
+        "options": ["You always help everyone with a smile.", "Today is Tuesday.", "The office is big."],
+        "answer": "You always help everyone with a smile.",
+        "why": "A real detail about her."
+      },
+      {
+        "prompt": "Have a ___ day!",
+        "options": ["wonderful", "wonder", "wondering"],
+        "answer": "wonderful",
+        "why": "Use the adjective: a wonderful day."
+      },
+      {
+        "prompt": "Many happy ___ of the day!",
+        "options": ["returns", "return", "returning"],
+        "answer": "returns",
+        "why": "The phrase is many happy returns."
+      },
+      {
+        "prompt": "How long should the message be?",
+        "options": ["Two or three sentences", "A full page", "One word"],
+        "answer": "Two or three sentences",
+        "why": "Short and warm is best."
+      },
+      {
+        "prompt": "Which is NOT good in a team birthday message?",
+        "options": ["Her age and weight", "A thank you", "A wish for the year"],
+        "answer": "Her age and weight",
+        "why": "Keep private details out."
+      }
+    ]
+  },
+  {
+    "id": "writing-form-details",
+    "title": "Filling in a form",
+    "level": 1,
+    "summary": "Write details correctly in a form",
+    "task": "You are joining a gym. Fill in the form with your full name, date of birth, address, phone number, emergency contact and one health problem the trainer should know about.",
+    "model": "Full name: Anand Kumar S.\nDate of birth: 12/08/1990\nAddress: 14, 2nd Cross Street, K.K. Nagar, Madurai 625020\nPhone: 98765 43210\nEmergency contact: Lakshmi (wife), 98765 01234\nHealth: I have mild asthma. I carry an inhaler.",
+    "rules": [
+      "Write names in full, with capital letters: Anand Kumar S.",
+      "Check the date format: day/month/year is common in India.",
+      "Write the address in order: door number, street, area, city, PIN code.",
+      "For questions about health, write short, clear sentences.",
+      "Read the form again before you sign."
+    ],
+    "examples": [
+      "Full name: Anand Kumar S.",
+      "Date of birth: 12/08/1990",
+      "Address: 14, 2nd Cross Street, K.K. Nagar, Madurai 625020",
+      "Emergency contact: Lakshmi (wife), 98765 01234",
+      "I have mild asthma.",
+      "I am not allergic to any medicine."
+    ],
+    "uses": [
+      "Filling in forms at a bank, school, hospital or gym",
+      "Writing your address for a delivery",
+      "Giving details on a job form"
+    ],
+    "questions": [
+      {
+        "prompt": "How should you write your name?",
+        "options": ["In full, with capital letters", "In small letters", "Only your nickname"],
+        "answer": "In full, with capital letters",
+        "why": "Forms need your full name, written clearly."
+      },
+      {
+        "prompt": "Which address order is right?",
+        "options": ["Door number, street, area, city, PIN code", "City, PIN, street, door number", "Street only"],
+        "answer": "Door number, street, area, city, PIN code",
+        "why": "That is the usual order."
+      },
+      {
+        "prompt": "What is an emergency contact?",
+        "options": ["A person to call if something happens to you", "Your boss", "The gym's phone number"],
+        "answer": "A person to call if something happens to you",
+        "why": "Someone to call in an emergency."
+      },
+      {
+        "prompt": "Which health sentence is clear?",
+        "options": ["I have mild asthma.", "Health is ok mostly sometimes.", "Asthma yes no"],
+        "answer": "I have mild asthma.",
+        "why": "Short and clear."
+      },
+      {
+        "prompt": "I am not ___ to any medicine.",
+        "options": ["allergic", "allergy", "allergies"],
+        "answer": "allergic",
+        "why": "Use the adjective: allergic to."
+      },
+      {
+        "prompt": "What should you do before you sign?",
+        "options": ["Read the form again", "Tear it", "Write in pencil"],
+        "answer": "Read the form again",
+        "why": "Check everything first."
+      }
+    ]
+  },
+  {
+    "id": "writing-sorry-friend",
+    "title": "Saying sorry to a friend",
+    "level": 1,
+    "summary": "Apologise warmly in a short message",
+    "task": "You forgot your friend Kavya's housewarming yesterday. Write a WhatsApp message to say sorry, give a short reason, and suggest meeting soon.",
+    "model": "Hi Kavya, I'm so sorry I missed your housewarming yesterday. My son had a fever, and I completely forgot to message you. I feel really bad. Can I come and see your new home this weekend? I'll bring sweets!",
+    "rules": [
+      "Say sorry clearly at the start: I'm so sorry I missed...",
+      "Give a short, honest reason. Don't make long excuses.",
+      "Show you care: I feel really bad.",
+      "Offer to make it up: Can I come this weekend?"
+    ],
+    "examples": [
+      "I'm so sorry I missed your housewarming.",
+      "My son had a fever.",
+      "I completely forgot to message you.",
+      "I feel really bad.",
+      "Can I come and see your new home this weekend?",
+      "I'll make it up to you."
+    ],
+    "uses": [
+      "Saying sorry to friends and family",
+      "Fixing a small mistake quickly",
+      "Keeping friendships strong"
+    ],
+    "questions": [
+      {
+        "prompt": "Which opening is best?",
+        "options": ["I'm so sorry I missed your housewarming.", "Sorry. Busy.", "Housewarming was yesterday?"],
+        "answer": "I'm so sorry I missed your housewarming.",
+        "why": "Clear and warm."
+      },
+      {
+        "prompt": "How long should the reason be?",
+        "options": ["Short and honest", "Very long with every detail", "No reason at all"],
+        "answer": "Short and honest",
+        "why": "Long excuses sound false."
+      },
+      {
+        "prompt": "I ___ forgot to message you.",
+        "options": ["completely", "complete", "completed"],
+        "answer": "completely",
+        "why": "Use the adverb before forgot."
+      },
+      {
+        "prompt": "Which line shows you care?",
+        "options": ["I feel really bad.", "It's not my problem.", "Whatever."],
+        "answer": "I feel really bad.",
+        "why": "It shows feeling."
+      },
+      {
+        "prompt": "I'll ___ it up to you.",
+        "options": ["make", "do", "take"],
+        "answer": "make",
+        "why": "Make it up to someone means do something nice to fix it."
+      },
+      {
+        "prompt": "Which ending is friendly?",
+        "options": ["I'll bring sweets!", "Regards, Anand.", "Yours faithfully."],
+        "answer": "I'll bring sweets!",
+        "why": "Friendly and warm."
+      }
+    ]
+  },
+  {
     "id": "writing-leave-email",
     "title": "A leave email to your manager",
     "level": 2,
@@ -400,6 +662,269 @@
     ]
   },
   {
+    "id": "writing-product-review",
+    "title": "A product review",
+    "level": 2,
+    "summary": "Give an opinion with reasons",
+    "task": "You bought a pressure cooker online a month ago. Write a short review: give it stars, say what is good, what is not, and who it is good for.",
+    "model": "4 stars. I've used this 5-litre cooker almost every day for a month. It cooks rice and dal quickly, and the handle stays cool. However, the whistle is very loud, and the lid is a little hard to close at first. Overall, it's good value for a family of four.",
+    "rules": [
+      "Start with your rating and how long you have used it.",
+      "Give good points with reasons: It cooks quickly, and the handle stays cool.",
+      "Give bad points with however or but.",
+      "End with overall and who it suits."
+    ],
+    "examples": [
+      "I've used it almost every day for a month.",
+      "It cooks rice and dal quickly.",
+      "However, the whistle is very loud.",
+      "Overall, it's good value for money.",
+      "It's perfect for a small family.",
+      "I would recommend it to anyone who cooks daily."
+    ],
+    "uses": [
+      "Writing reviews for shops, apps and restaurants",
+      "Helping others decide what to buy",
+      "Giving feedback to a company"
+    ],
+    "questions": [
+      {
+        "prompt": "What should come first?",
+        "options": ["Your rating and how long you've used it", "The price of your house", "Your phone number"],
+        "answer": "Your rating and how long you've used it",
+        "why": "It tells readers how much to trust you."
+      },
+      {
+        "prompt": "I ___ it every day for a month.",
+        "options": ["have used", "use", "am using"],
+        "answer": "have used",
+        "why": "Up to now: present perfect."
+      },
+      {
+        "prompt": "Which word shows a bad point after good ones?",
+        "options": ["However", "Firstly", "Because"],
+        "answer": "However",
+        "why": "However adds a contrast."
+      },
+      {
+        "prompt": "It's good ___ for money.",
+        "options": ["value", "price", "cost"],
+        "answer": "value",
+        "why": "The phrase is good value for money."
+      },
+      {
+        "prompt": "Which ending is best?",
+        "options": ["Overall, it's good value for a family of four.", "Bye.", "That's all I am saying finally the end."],
+        "answer": "Overall, it's good value for a family of four.",
+        "why": "Overall sums up your view."
+      },
+      {
+        "prompt": "Which is the most useful review line?",
+        "options": ["The handle stays cool.", "It is a cooker.", "I like it very very much."],
+        "answer": "The handle stays cool.",
+        "why": "A specific detail helps buyers."
+      }
+    ]
+  },
+  {
+    "id": "writing-teacher-note",
+    "title": "A note to your child's teacher",
+    "level": 2,
+    "summary": "Explain an absence and ask for help",
+    "task": "Your son Arjun missed school for three days because of a fever. Write a note to his class teacher, Mrs. Mary. Explain, and ask what homework he missed.",
+    "model": "Dear Mrs. Mary,\n\nArjun was absent from 4th to 6th March because he had a high fever. The doctor advised him to rest at home, and I have attached the doctor's note.\n\nHe is feeling much better now. Could you please tell me what homework and lessons he missed, so that he can catch up?\n\nThank you for your help.\n\nRegards,\nSuresh (Arjun's father)\nClass 5B",
+    "rules": [
+      "Start with Dear and the teacher's name.",
+      "Give the dates and the reason in the first lines.",
+      "Mention any document: I have attached the doctor's note.",
+      "Ask clearly for what you need: Could you please tell me...?",
+      "Sign with your name, and your child's name and class."
+    ],
+    "examples": [
+      "Arjun was absent from 4th to 6th March.",
+      "He had a high fever.",
+      "I have attached the doctor's note.",
+      "Could you please tell me what homework he missed?",
+      "He is feeling much better now.",
+      "Thank you for your help."
+    ],
+    "uses": [
+      "Writing to teachers and schools",
+      "Explaining an absence at work or college",
+      "Asking politely for missed work"
+    ],
+    "questions": [
+      {
+        "prompt": "Arjun was absent ___ 4th to 6th March.",
+        "options": ["from", "since", "in"],
+        "answer": "from",
+        "why": "from... to... for a period."
+      },
+      {
+        "prompt": "Which reason is clear?",
+        "options": ["He had a high fever.", "He was not well maybe something.", "Reasons."],
+        "answer": "He had a high fever.",
+        "why": "Short and clear."
+      },
+      {
+        "prompt": "I have ___ the doctor's note.",
+        "options": ["attached", "attach", "attaching"],
+        "answer": "attached",
+        "why": "Present perfect: have attached."
+      },
+      {
+        "prompt": "Which request is polite?",
+        "options": ["Could you please tell me what he missed?", "Tell me the homework.", "Give homework now."],
+        "answer": "Could you please tell me what he missed?",
+        "why": "Could you please is polite."
+      },
+      {
+        "prompt": "so that he can ___ up",
+        "options": ["catch", "come", "keep"],
+        "answer": "catch",
+        "why": "Catch up means do the work you missed."
+      },
+      {
+        "prompt": "How should you sign?",
+        "options": ["Your name, and your child's name and class", "Only Bye", "Only the date"],
+        "answer": "Your name, and your child's name and class",
+        "why": "The teacher knows who it is from."
+      }
+    ]
+  },
+  {
+    "id": "writing-meeting-summary",
+    "title": "A short meeting summary at work",
+    "level": 2,
+    "summary": "Write what was decided and who does what",
+    "task": "After a team meeting about a new app launch, write a short email to the team: the launch date, three decisions, and who will do each task.",
+    "model": "Subject: Summary of today's meeting: app launch\n\nHi team,\n\nThanks for joining today's meeting. Here is a quick summary.\n\nLaunch date: 15th April\n\nDecisions:\n1. We will test the app with 50 customers from 1st April. (Ravi)\n2. Meena will prepare the user guide by 10th April.\n3. Arun will update the website on the launch day.\n\nPlease let me know if I missed anything.\n\nThanks,\nPriya",
+    "rules": [
+      "Use a clear subject: Summary of today's meeting.",
+      "Start with one short line, then the key facts.",
+      "List decisions with numbers, and put a name with each task.",
+      "Use will for future actions and by for deadlines.",
+      "End by asking people to add anything you missed."
+    ],
+    "examples": [
+      "Here is a quick summary.",
+      "We will test the app with 50 customers.",
+      "Meena will prepare the user guide by 10th April.",
+      "Arun will update the website on the launch day.",
+      "Please let me know if I missed anything.",
+      "The next meeting is on Monday at 11."
+    ],
+    "uses": [
+      "Writing notes after meetings",
+      "Sharing decisions with your team",
+      "Keeping track of who does what"
+    ],
+    "questions": [
+      {
+        "prompt": "Which subject line is best?",
+        "options": ["Summary of today's meeting: app launch", "Meeting", "Hi"],
+        "answer": "Summary of today's meeting: app launch",
+        "why": "Clear and specific."
+      },
+      {
+        "prompt": "Meena will prepare the guide ___ 10th April.",
+        "options": ["by", "until", "since"],
+        "answer": "by",
+        "why": "By shows a deadline."
+      },
+      {
+        "prompt": "Why list decisions with numbers?",
+        "options": ["They are easy to read and check", "It looks long", "Numbers are formal"],
+        "answer": "They are easy to read and check",
+        "why": "Lists are quick to read."
+      },
+      {
+        "prompt": "Why put a name with each task?",
+        "options": ["So everyone knows who does what", "To blame people", "It is not needed"],
+        "answer": "So everyone knows who does what",
+        "why": "Clear owners get things done."
+      },
+      {
+        "prompt": "Which tense is best for actions after the meeting?",
+        "options": ["will", "did", "was"],
+        "answer": "will",
+        "why": "Future actions: will."
+      },
+      {
+        "prompt": "Which ending fits?",
+        "options": ["Please let me know if I missed anything.", "That's all, don't reply.", "Bye forever"],
+        "answer": "Please let me know if I missed anything.",
+        "why": "It invites corrections politely."
+      }
+    ]
+  },
+  {
+    "id": "writing-order-problem",
+    "title": "A message to customer care",
+    "level": 2,
+    "summary": "Report a wrong delivery and ask for a fix",
+    "task": "You ordered a blue shirt in size M, but got a red one in size L. Write a message to the online shop's customer care. Give the order number 58213, say what is wrong, and ask for an exchange.",
+    "model": "Hello, I'm writing about order number 58213, delivered yesterday. I ordered a blue shirt in size M, but I received a red shirt in size L. I have attached a photo of the shirt and the label. Could you please arrange an exchange for the correct shirt? I can hand back the wrong one when the new one is delivered. Thank you, Anand",
+    "rules": [
+      "Give the order number and date first.",
+      "Say what you ordered and what you received.",
+      "Mention proof: I have attached a photo.",
+      "Ask clearly for what you want: an exchange or a refund.",
+      "Keep it polite and short."
+    ],
+    "examples": [
+      "I'm writing about order number 58213.",
+      "I ordered a blue shirt in size M.",
+      "But I received a red shirt in size L.",
+      "I have attached a photo of the label.",
+      "Could you please arrange an exchange?",
+      "Please let me know when it will be picked up."
+    ],
+    "uses": [
+      "Writing to online shops",
+      "Getting refunds and exchanges",
+      "Complaining clearly and politely"
+    ],
+    "questions": [
+      {
+        "prompt": "What should come first?",
+        "options": ["The order number and date", "Your life story", "Your bank details"],
+        "answer": "The order number and date",
+        "why": "It helps them find your order."
+      },
+      {
+        "prompt": "I ordered a blue shirt, ___ I received a red one.",
+        "options": ["but", "so", "because"],
+        "answer": "but",
+        "why": "But shows a difference."
+      },
+      {
+        "prompt": "Why attach a photo?",
+        "options": ["As proof", "To show your house", "It is not needed"],
+        "answer": "As proof",
+        "why": "Proof helps them act quickly."
+      },
+      {
+        "prompt": "Which request is clear?",
+        "options": ["Could you please arrange an exchange?", "Do something.", "Very bad service."],
+        "answer": "Could you please arrange an exchange?",
+        "why": "Polite and specific."
+      },
+      {
+        "prompt": "What should you never send to customer care?",
+        "options": ["Your OTP or card PIN", "Your order number", "A photo of the product"],
+        "answer": "Your OTP or card PIN",
+        "why": "Real customer care never needs these."
+      },
+      {
+        "prompt": "What tone is best?",
+        "options": ["Polite and clear", "Angry and rude", "Very long"],
+        "answer": "Polite and clear",
+        "why": "Polite messages get faster help."
+      }
+    ]
+  },
+  {
     "id": "writing-job-email",
     "title": "Applying for a job by email",
     "level": 3,
@@ -530,6 +1055,271 @@
         "options": ["have", "has", "had been"],
         "answer": "have",
         "why": "May have + past participle."
+      }
+    ]
+  },
+  {
+    "id": "writing-formal-complaint-letter",
+    "title": "A formal complaint to the corporation",
+    "level": 3,
+    "summary": "Complain formally with facts and requests",
+    "task": "Write a formal letter to the city corporation about garbage not being collected on your street for two weeks. Give facts, say how it affects people, and ask for action.",
+    "model": "To\nThe Assistant Commissioner,\nZone 9, Greater Chennai Corporation\n\nSubject: Garbage not collected on 5th Street, Ashok Nagar\n\nSir/Madam,\n\nI am writing to complain that garbage has not been collected on 5th Street, Ashok Nagar, for the last two weeks. The bins are overflowing, and waste is now lying on the road.\n\nThe smell is very bad, and stray dogs have started tearing the bags open. Several residents, including young children, have fallen ill with fever, and we are worried about dengue.\n\nWe called the helpline on 3rd and 8th June (complaint numbers 45122 and 45390), but no action has been taken.\n\nI request you to arrange collection at the earliest, and to make sure it happens regularly in future.\n\nYours faithfully,\nK. Ramesh\nSecretary, 5th Street Residents' Welfare Association",
+    "rules": [
+      "Write To, the officer's title and office, then a clear subject line.",
+      "Open with the main point: I am writing to complain that...",
+      "Give facts: dates, times and complaint numbers.",
+      "Explain the effect on people, calmly.",
+      "Make a clear request: I request you to... at the earliest.",
+      "End with Yours faithfully when you don't know the person's name."
+    ],
+    "examples": [
+      "I am writing to complain that garbage has not been collected.",
+      "The bins are overflowing.",
+      "We are worried about dengue.",
+      "No action has been taken.",
+      "I request you to arrange collection at the earliest.",
+      "Yours faithfully,"
+    ],
+    "uses": [
+      "Writing to the government, corporation or police",
+      "Complaining about services",
+      "Writing on behalf of a group"
+    ],
+    "questions": [
+      {
+        "prompt": "Which opening is best?",
+        "options": ["I am writing to complain that garbage has not been collected.", "Garbage everywhere!!! Do something!", "Hope you are fine."],
+        "answer": "I am writing to complain that garbage has not been collected.",
+        "why": "Formal and direct."
+      },
+      {
+        "prompt": "Garbage ___ for two weeks.",
+        "options": ["has not been collected", "didn't collect", "is not collecting"],
+        "answer": "has not been collected",
+        "why": "Passive present perfect: has not been collected."
+      },
+      {
+        "prompt": "Why add complaint numbers?",
+        "options": ["To show you already tried and give proof", "To make it long", "They are not needed"],
+        "answer": "To show you already tried and give proof",
+        "why": "Facts make a complaint stronger."
+      },
+      {
+        "prompt": "Which is the best request?",
+        "options": ["I request you to arrange collection at the earliest.", "Collect it or else.", "Maybe you can see if possible."],
+        "answer": "I request you to arrange collection at the earliest.",
+        "why": "Clear and polite."
+      },
+      {
+        "prompt": "When do you use Yours faithfully?",
+        "options": ["When you don't know the person's name", "When writing to a friend", "Never"],
+        "answer": "When you don't know the person's name",
+        "why": "Use it with Sir/Madam."
+      },
+      {
+        "prompt": "What tone should the letter have?",
+        "options": ["Calm and firm", "Angry and rude", "Funny"],
+        "answer": "Calm and firm",
+        "why": "Calm facts work best."
+      }
+    ]
+  },
+  {
+    "id": "writing-linkedin-summary",
+    "title": "Your profile summary for a job site",
+    "level": 3,
+    "summary": "Describe your skills and experience in a short paragraph",
+    "task": "Write a short 'About me' for a job website. Say what you do, your experience, two key skills or results, and what kind of job you want next.",
+    "model": "I'm an accountant with six years of experience in the textile industry in Tiruppur. I manage monthly accounts, GST filing and payments for a company with 200 employees. Last year, I moved our records to Tally Prime and cut month-end closing time from ten days to four. I'm known for careful, accurate work and for explaining numbers simply to managers. I'm now looking for a senior accounts role in Coimbatore or Chennai.",
+    "rules": [
+      "Start with who you are and your experience: I'm an accountant with six years of experience.",
+      "Use action verbs: manage, built, cut, improved.",
+      "Give one or two results with numbers.",
+      "Mention a strength other people notice.",
+      "End with what you are looking for next."
+    ],
+    "examples": [
+      "I'm an accountant with six years of experience.",
+      "I manage monthly accounts and GST filing.",
+      "I cut month-end closing time from ten days to four.",
+      "I'm known for careful, accurate work.",
+      "I'm now looking for a senior accounts role.",
+      "I enjoy working with numbers and people."
+    ],
+    "uses": [
+      "Writing your profile on job sites",
+      "Introducing yourself in an interview",
+      "Writing the top part of your CV"
+    ],
+    "questions": [
+      {
+        "prompt": "Which first line is best?",
+        "options": ["I'm an accountant with six years of experience.", "Hello friends, myself Anand.", "I am a person."],
+        "answer": "I'm an accountant with six years of experience.",
+        "why": "Clear and specific."
+      },
+      {
+        "prompt": "Which is an action verb?",
+        "options": ["manage", "am", "is"],
+        "answer": "manage",
+        "why": "Manage shows what you do."
+      },
+      {
+        "prompt": "Why give results with numbers?",
+        "options": ["They prove what you did", "They look nice", "They are needed for tax"],
+        "answer": "They prove what you did",
+        "why": "Numbers make results clear."
+      },
+      {
+        "prompt": "I cut the time ___ ten days to four.",
+        "options": ["from", "since", "by"],
+        "answer": "from",
+        "why": "from ... to ..."
+      },
+      {
+        "prompt": "Which phrase should you avoid?",
+        "options": ["Myself Anand", "I'm Anand", "My name is Anand"],
+        "answer": "Myself Anand",
+        "why": "Myself Anand is not correct English."
+      },
+      {
+        "prompt": "What should the last line say?",
+        "options": ["What job you are looking for next", "Your salary", "Your hobbies only"],
+        "answer": "What job you are looking for next",
+        "why": "It tells employers what you want."
+      }
+    ]
+  },
+  {
+    "id": "writing-recommend-friend",
+    "title": "Recommending a friend for a job",
+    "level": 3,
+    "summary": "Write a short, strong recommendation",
+    "task": "Your friend Arjun is applying for a sales job at your company. Write a short email to your manager, Ms. Rao, recommending him. Say how you know him and give two reasons with examples.",
+    "model": "Subject: Recommendation for Arjun Kumar (Sales Executive)\n\nDear Ms. Rao,\n\nI'd like to recommend my friend Arjun Kumar for the Sales Executive role. I have known him for eight years, since we studied together in Trichy.\n\nArjun is excellent with customers. In his current job at a phone shop, he was the top seller for six months in a row. He is also very reliable: in eight years, I have never known him to miss a promise.\n\nI think he would be a great fit for our team. His CV is attached, and he is available for an interview any day next week.\n\nThank you for considering him.\n\nRegards,\nPriya",
+    "rules": [
+      "Say who you are recommending and for which job in the first line.",
+      "Say how you know them and for how long.",
+      "Give two strengths, each with a real example.",
+      "End with an offer: his CV is attached, he is available.",
+      "Be honest. Only recommend someone you trust."
+    ],
+    "examples": [
+      "I'd like to recommend Arjun Kumar for the Sales Executive role.",
+      "I have known him for eight years.",
+      "He was the top seller for six months in a row.",
+      "He is also very reliable.",
+      "I think he would be a great fit for our team.",
+      "Thank you for considering him."
+    ],
+    "uses": [
+      "Recommending friends or colleagues",
+      "Writing references",
+      "Speaking well of someone at work"
+    ],
+    "questions": [
+      {
+        "prompt": "What should the first line say?",
+        "options": ["Who and which job", "Your salary", "The weather"],
+        "answer": "Who and which job",
+        "why": "Be clear at once."
+      },
+      {
+        "prompt": "I have known him ___ eight years.",
+        "options": ["for", "since", "from"],
+        "answer": "for",
+        "why": "For + a length of time."
+      },
+      {
+        "prompt": "Which strength is strongest?",
+        "options": ["He was the top seller for six months in a row.", "He is nice.", "He is good."],
+        "answer": "He was the top seller for six months in a row.",
+        "why": "A real example with numbers."
+      },
+      {
+        "prompt": "He would be a great ___ for our team.",
+        "options": ["fit", "fix", "feet"],
+        "answer": "fit",
+        "why": "A good fit means suitable."
+      },
+      {
+        "prompt": "Which ending is polite?",
+        "options": ["Thank you for considering him.", "Hire him now.", "He is my friend, so take him."],
+        "answer": "Thank you for considering him.",
+        "why": "Polite and professional."
+      },
+      {
+        "prompt": "Why should you be honest?",
+        "options": ["Your own name depends on it", "It's shorter", "It isn't important"],
+        "answer": "Your own name depends on it",
+        "why": "A false recommendation hurts your reputation."
+      }
+    ]
+  },
+  {
+    "id": "writing-short-essay",
+    "title": "A short opinion paragraph",
+    "level": 3,
+    "summary": "Give your view with reasons and an example",
+    "task": "Write one paragraph (about 100 words) answering: Should schools teach cooking? Give your opinion, two reasons, an example, and a conclusion.",
+    "model": "In my opinion, every school should teach basic cooking. Firstly, it is an important life skill. Many young people move to cities for work and end up eating unhealthy food because they can't cook. Secondly, cooking teaches other useful things, like measuring, planning and working as a team. For example, my nephew's school started a weekly cooking class, and now he makes breakfast for the family on Sundays and even plans the shopping list. Of course, schools have limited time, but even one hour a week would help. Overall, cooking classes would make students healthier and more independent.",
+    "rules": [
+      "Give your opinion in the first sentence: In my opinion,...",
+      "Give two reasons with firstly and secondly.",
+      "Add one real example: For example,...",
+      "Show the other side briefly: Of course,... but...",
+      "End with overall or to sum up."
+    ],
+    "examples": [
+      "In my opinion, every school should teach basic cooking.",
+      "Firstly, it is an important life skill.",
+      "Secondly, cooking teaches other useful things.",
+      "For example, my nephew now makes breakfast on Sundays.",
+      "Of course, schools have limited time.",
+      "Overall, cooking classes would make students more independent."
+    ],
+    "uses": [
+      "Writing answers in exams and interviews",
+      "Giving opinions in emails and posts",
+      "Planning a short speech"
+    ],
+    "questions": [
+      {
+        "prompt": "Where should your opinion go?",
+        "options": ["In the first sentence", "At the very end only", "Nowhere"],
+        "answer": "In the first sentence",
+        "why": "Readers should know your view at once."
+      },
+      {
+        "prompt": "Which words list reasons?",
+        "options": ["Firstly, secondly", "However, but", "Suddenly, then"],
+        "answer": "Firstly, secondly",
+        "why": "They put reasons in order."
+      },
+      {
+        "prompt": "Why add an example?",
+        "options": ["It makes your reason real", "It makes it longer", "It is a rule"],
+        "answer": "It makes your reason real",
+        "why": "Examples support reasons."
+      },
+      {
+        "prompt": "Of course, schools have limited time, ___ even one hour would help.",
+        "options": ["but", "so", "because"],
+        "answer": "but",
+        "why": "But answers the other side."
+      },
+      {
+        "prompt": "Which conclusion fits?",
+        "options": ["Overall, cooking classes would help students.", "The end.", "That's all, bye."],
+        "answer": "Overall, cooking classes would help students.",
+        "why": "Overall sums up."
+      },
+      {
+        "prompt": "Which phrase should you avoid?",
+        "options": ["According to me,", "In my opinion,", "I believe"],
+        "answer": "According to me,",
+        "why": "Say in my opinion, not according to me."
       }
     ]
   }

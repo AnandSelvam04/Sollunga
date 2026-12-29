@@ -31,6 +31,8 @@ class ProgressBackup {
     'streak_frozen_day',
     'daily_goal',
     'xp_history',
+    'speed_best',
+    'weekly_challenges_done',
     'voice_speed',
     'lesson_slips_v1',
     'srs_memories_v1',
@@ -48,6 +50,7 @@ class ProgressBackup {
     'grammar_best_',
     'listen_best_',
     'pattern_best_',
+    'story_done_',
     'level_',
   ];
 

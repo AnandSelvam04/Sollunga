@@ -11,8 +11,11 @@ import '../../screens/numbers_screen.dart';
 import '../../screens/patterns_screen.dart';
 import '../../screens/quick_reply_screen.dart';
 import '../../screens/reading_screen.dart';
+import '../../screens/record_yourself_screen.dart';
 import '../../screens/sentences_screen.dart';
 import '../../screens/sounds_screen.dart';
+import '../../screens/speed_round_screen.dart';
+import '../../screens/story_screen.dart';
 import '../../screens/talk_screen.dart';
 import '../../screens/verbs_screen.dart';
 import '../../screens/work_screen.dart';
@@ -64,10 +67,35 @@ class PracticeTiles extends StatelessWidget {
           colors: LevelScreen.colors,
           onTap: () => open(const LevelScreen()),
         ),
+        const SizedBox(height: 12),
+        WideTile(
+          key: const Key('home-story-tile'),
+          icon: Icons.auto_stories_rounded,
+          title: 'Story: Ravi in Chennai',
+          subtitle: 'A new chapter to listen to every day',
+          colors: StoryScreen.colors,
+          onTap: () => open(const StoryScreen()),
+        ),
+        const SizedBox(height: 12),
+        WideTile(
+          key: const Key('home-speed'),
+          icon: Icons.timer_rounded,
+          title: '60-second speed round',
+          subtitle: 'Pick as many meanings as you can, and beat your best',
+          colors: SpeedRoundScreen.colors,
+          onTap: () => open(const SpeedRoundScreen()),
+        ),
         const SizedBox(height: 24),
         const SectionTitle(title: 'Speak'),
         const SizedBox(height: 12),
         CardGrid(children: [
+          card(
+              'home-record',
+              Icons.graphic_eq_rounded,
+              'Record yourself',
+              'Say it, then hear your own voice',
+              speakColor,
+              () => open(const RecordYourselfScreen())),
           card(
               'home-fluency',
               Icons.auto_awesome_rounded,

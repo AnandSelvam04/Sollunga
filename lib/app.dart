@@ -1,11 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import 'data/word_of_day.dart';
 import 'screens/home_screen.dart';
 import 'services/cloud_backup.dart';
 import 'services/listener.dart';
 import 'services/reminders.dart';
 import 'services/speaker.dart';
+import 'services/voice_recorder.dart';
 import 'state/cloud_sync.dart';
 import 'state/lesson_mistakes.dart';
 import 'state/plan_controller.dart';
@@ -21,6 +23,7 @@ class SollungaApp extends StatelessWidget {
     this.listener,
     this.reminders,
     this.cloudBackup,
+    this.recorder,
   });
 
   /// Reads words aloud. Defaults to the device's text-to-speech engine; tests
@@ -39,6 +42,10 @@ class SollungaApp extends StatelessWidget {
   /// Drive; tests pass a fake.
   final CloudBackup? cloudBackup;
 
+  /// Records the learner's voice. Defaults to the phone's microphone; tests
+  /// pass a fake.
+  final VoiceRecorder? recorder;
+
   @override
   Widget build(BuildContext context) {
     return MultiProvider(
@@ -46,8 +53,9 @@ class SollungaApp extends StatelessWidget {
         ChangeNotifierProvider(create: (_) => ProgressController()),
         ChangeNotifierProvider(create: (_) => SrsController()),
         ChangeNotifierProvider(
-          create: (_) =>
-              PlanController(reminders: reminders ?? DeviceReminders()),
+          create: (_) => PlanController(
+              reminders: reminders ??
+                  DeviceReminders(bodyFor: WordOfDay.reminderBody)),
         ),
         ChangeNotifierProvider(create: (_) => LessonMistakes()),
         Provider<Speaker>(create: (_) => speaker ?? DeviceSpeaker()),
@@ -58,6 +66,10 @@ class SollungaApp extends StatelessWidget {
         ),
         Provider<SpeechListener>(
           create: (_) => listener ?? DeviceSpeechListener(),
+        ),
+        Provider<VoiceRecorder>(
+          create: (_) => recorder ?? DeviceVoiceRecorder(),
+          dispose: (_, r) => r.dispose(),
         ),
         ChangeNotifierProvider(
           lazy: false,

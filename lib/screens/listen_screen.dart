@@ -108,13 +108,22 @@ class _ListenDialogueScreenState extends State<ListenDialogueScreen> {
     super.dispose();
   }
 
-  void _playAll({bool slow = false}) {
+  /// How much faster natural-speed play is than the chosen speed.
+  static const double fastFactor = 1.35;
+
+  Future<void> _playAll({bool slow = false, bool fast = false}) async {
     final speakers = _d.speakers;
-    _speaker.speakConversation(
-      [for (final l in _d.lines) l.text],
-      speakerOf: [for (final l in _d.lines) speakers.indexOf(l.speaker)],
-      slow: slow,
-    );
+    final before = _speaker.speed;
+    if (fast) _speaker.speed = before * fastFactor;
+    try {
+      await _speaker.speakConversation(
+        [for (final l in _d.lines) l.text],
+        speakerOf: [for (final l in _d.lines) speakers.indexOf(l.speaker)],
+        slow: slow,
+      );
+    } finally {
+      if (fast) _speaker.speed = before;
+    }
   }
 
   void _startQuestions() {
@@ -242,7 +251,7 @@ class _ListenDialogueScreenState extends State<ListenDialogueScreen> {
             Expanded(
               child: FilledButton.icon(
                 key: const Key('listen-play'),
-                onPressed: _playAll,
+                onPressed: () => _playAll(),
                 icon: const Icon(Icons.play_arrow_rounded),
                 label: const Text('Play'),
               ),
@@ -257,6 +266,13 @@ class _ListenDialogueScreenState extends State<ListenDialogueScreen> {
               ),
             ),
           ],
+        ),
+        const SizedBox(height: 8),
+        OutlinedButton.icon(
+          key: const Key('listen-fast'),
+          onPressed: () => _playAll(fast: true),
+          icon: const Icon(Icons.speed_rounded),
+          label: const Text('Natural speed, like real people talk'),
         ),
         const SizedBox(height: 8),
         TextButton.icon(
@@ -340,7 +356,7 @@ class _ListenDialogueScreenState extends State<ListenDialogueScreen> {
             ),
             TextButton.icon(
               key: const Key('listen-replay'),
-              onPressed: _playAll,
+              onPressed: () => _playAll(),
               icon: const Icon(Icons.replay_rounded),
               label: const Text('Hear it again'),
             ),

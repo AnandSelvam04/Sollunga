@@ -6,13 +6,14 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:sollunga/data/quick_replies.dart';
 import 'package:sollunga/data/reply_check.dart';
 import 'package:sollunga/data/sentence_patterns.dart';
+import 'package:sollunga/data/tamil.dart';
 import 'package:sollunga/screens/patterns_screen.dart';
 import 'package:sollunga/state/progress_controller.dart';
 
 void main() {
   group('sentence patterns', () {
     test('there are enough, with unique ids, in known groups', () {
-      expect(SentencePatterns.all.length, greaterThanOrEqualTo(30));
+      expect(SentencePatterns.all.length, greaterThanOrEqualTo(56));
       final ids = SentencePatterns.all.map((p) => p.id).toSet();
       expect(ids.length, SentencePatterns.all.length);
       for (final p in SentencePatterns.all) {
@@ -46,6 +47,40 @@ void main() {
           SentencePatterns.all.firstWhere((p) => p.id == 'not-sure-whether');
       expect(
           ReplyCheck.usesPattern(unsure, "I'm not sure if I can come"), isTrue);
+    });
+
+    test('the everyday patterns are all there, with Tamil', () {
+      final ids = SentencePatterns.all.map((p) => p.id).toSet();
+      const everyday = [
+        'id-rather',
+        'used-to-doing',
+        'dont-mind',
+        'time-to',
+        'it-takes',
+        'about-to',
+        'cant-wait',
+        'supposed-to',
+        'have-you-ever',
+        'how-long-been',
+        'what-if',
+        'wondering-if',
+        'would-you-mind',
+        'had-better',
+        'worth-doing',
+        'so-that',
+        'instead-of',
+        'make-sure',
+        'too-to',
+        'sorry-to-hear',
+        'thank-you-for',
+        'im-afraid',
+        'there-is',
+        'no-matter',
+      ];
+      expect(ids, containsAll(everyday));
+      for (final id in everyday) {
+        expect(Tamil.lesson(id), isNotNull, reason: id);
+      }
     });
 
     test('mixed practice uses different patterns', () {

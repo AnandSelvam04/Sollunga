@@ -24,6 +24,7 @@ class MistakesScreen extends StatelessWidget {
       'mistake-agreement',
       'mistake-negatives',
       'mistake-me-and-i',
+      'mistake-punctuation',
     ],
     'Small words': [
       'mistake-articles',
@@ -39,6 +40,10 @@ class MistakesScreen extends StatelessWidget {
       'mistake-ed-ing',
       'mistake-polite-english',
       'mistake-word-choice',
+    ],
+    'Advanced mistakes': [
+      'mistake-advanced-verbs',
+      'mistake-advanced-words',
     ],
   };
 

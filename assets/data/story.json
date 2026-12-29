@@ -1,0 +1,448 @@
+[
+  {
+    "id": "story-1",
+    "title": "The phone call",
+    "level": 1,
+    "situation": "Ravi lives in Madurai. One morning, his phone rings.",
+    "lines": [
+      ["HR", "Hello, is this Ravi Kumar?"],
+      ["Ravi", "Yes, speaking. Who is this?"],
+      ["HR", "This is Priya from Sun Software, Chennai. You got the job!"],
+      ["Ravi", "Really? Thank you so much!"],
+      ["HR", "Can you join on the first of next month?"],
+      ["Ravi", "Yes, I can. I'm very happy."],
+      ["HR", "Great. I'll email you the details today."]
+    ],
+    "questions": [
+      {
+        "prompt": "Where is Ravi from?",
+        "options": ["Madurai", "Chennai", "Salem", "Trichy"],
+        "answer": "Madurai"
+      },
+      {
+        "prompt": "What is the good news?",
+        "options": [
+          "He got the job",
+          "He won a prize",
+          "He passed an exam",
+          "He bought a car"
+        ],
+        "answer": "He got the job"
+      },
+      {
+        "prompt": "When will he join?",
+        "options": [
+          "The first of next month",
+          "Tomorrow",
+          "Next week",
+          "In two months"
+        ],
+        "answer": "The first of next month"
+      }
+    ],
+    "dictation": [1, 5],
+    "words": [
+      ["speaking", "பேசுகிறேன் (போனில்)"],
+      ["join", "வேலையில் சேர்"],
+      ["details", "விவரங்கள்"],
+      ["next month", "அடுத்த மாதம்"]
+    ],
+    "tamil": "ரவி மதுரையில் இருக்கிறார். சென்னையில் உள்ள Sun Software நிறுவனத்திலிருந்து அவருக்கு வேலை கிடைத்ததாக போன் வருகிறது."
+  },
+  {
+    "id": "story-2",
+    "title": "Telling Amma",
+    "level": 1,
+    "situation": "Ravi tells his mother the news.",
+    "lines": [
+      ["Ravi", "Amma, I got the job in Chennai!"],
+      ["Amma", "That's wonderful! When do you start?"],
+      ["Ravi", "On the first. I have to find a room there."],
+      ["Amma", "Your uncle lives in Tambaram. Call him."],
+      ["Ravi", "Good idea. I'll call him tonight."],
+      ["Amma", "And don't forget to eat properly!"]
+    ],
+    "questions": [
+      {
+        "prompt": "Who does Ravi tell first?",
+        "options": ["His mother", "His friend", "His uncle", "His sister"],
+        "answer": "His mother"
+      },
+      {
+        "prompt": "Where does his uncle live?",
+        "options": ["Tambaram", "Madurai", "Anna Nagar", "Velachery"],
+        "answer": "Tambaram"
+      },
+      {
+        "prompt": "What does Amma tell him at the end?",
+        "options": [
+          "To eat properly",
+          "To save money",
+          "To call her daily",
+          "To buy a bike"
+        ],
+        "answer": "To eat properly"
+      }
+    ],
+    "dictation": [0, 4],
+    "words": [
+      ["wonderful", "அற்புதம்"],
+      ["find a room", "அறை தேடு"],
+      ["good idea", "நல்ல யோசனை"],
+      ["properly", "ஒழுங்காக"]
+    ],
+    "tamil": "ரவி அம்மாவிடம் வேலை கிடைத்ததைச் சொல்கிறார். தாம்பரத்தில் உள்ள மாமாவை அழைக்கச் சொல்கிறார் அம்மா."
+  },
+  {
+    "id": "story-3",
+    "title": "The train to Chennai",
+    "level": 1,
+    "situation": "Ravi takes the night train to Chennai.",
+    "lines": [
+      ["TTE", "Ticket, please."],
+      ["Ravi", "Here it is. Is this coach S4?"],
+      ["TTE", "Yes. Your berth is number 32, the lower one."],
+      ["Ravi", "Thank you. What time do we reach Chennai?"],
+      ["TTE", "At six in the morning, if there's no delay."],
+      ["Ravi", "Okay. I'll set an alarm."]
+    ],
+    "questions": [
+      {
+        "prompt": "Which coach is Ravi in?",
+        "options": ["S4", "S2", "B1", "S14"],
+        "answer": "S4"
+      },
+      {
+        "prompt": "What is his berth number?",
+        "options": ["32", "23", "12", "42"],
+        "answer": "32"
+      },
+      {
+        "prompt": "When will the train reach Chennai?",
+        "options": ["Six in the morning", "Six in the evening", "Midnight", "Noon"],
+        "answer": "Six in the morning"
+      }
+    ],
+    "dictation": [1, 3],
+    "words": [
+      ["coach", "பெட்டி (ரயில்)"],
+      ["berth", "படுக்கை (ரயில்)"],
+      ["reach", "சென்று சேர்"],
+      ["delay", "தாமதம்"]
+    ],
+    "tamil": "ரவி இரவு ரயிலில் சென்னைக்குப் போகிறார். டிக்கெட் பரிசோதகர் அவருடைய படுக்கை எண்ணைச் சொல்கிறார்."
+  },
+  {
+    "id": "story-4",
+    "title": "First day at the office",
+    "level": 1,
+    "situation": "Ravi meets his manager, Meena.",
+    "lines": [
+      ["Meena", "Good morning! You must be Ravi."],
+      ["Ravi", "Yes, good morning. Nice to meet you."],
+      ["Meena", "Nice to meet you too. I'm Meena, your manager."],
+      ["Ravi", "Thank you for having me."],
+      ["Meena", "This is your desk. Arun will help you today."],
+      ["Ravi", "Great. Where is the canteen?"],
+      ["Meena", "On the ground floor. Lunch is at one."]
+    ],
+    "questions": [
+      {
+        "prompt": "Who is Meena?",
+        "options": ["His manager", "His friend", "The HR person", "His aunt"],
+        "answer": "His manager"
+      },
+      {
+        "prompt": "Who will help Ravi today?",
+        "options": ["Arun", "Priya", "Meena", "His uncle"],
+        "answer": "Arun"
+      },
+      {
+        "prompt": "Where is the canteen?",
+        "options": [
+          "On the ground floor",
+          "On the top floor",
+          "Outside",
+          "Next to his desk"
+        ],
+        "answer": "On the ground floor"
+      }
+    ],
+    "dictation": [1, 6],
+    "words": [
+      ["manager", "மேலாளர்"],
+      ["desk", "மேசை"],
+      ["canteen", "உணவகம் (அலுவலக)"],
+      ["ground floor", "தரைத்தளம்"]
+    ],
+    "tamil": "அலுவலகத்தின் முதல் நாள். மேலாளர் மீனா ரவியை வரவேற்று, அருண் உதவுவார் என்று சொல்கிறார்."
+  },
+  {
+    "id": "story-5",
+    "title": "Lunch with Arun",
+    "level": 1,
+    "situation": "Ravi has lunch with a colleague.",
+    "lines": [
+      ["Arun", "Shall we go for lunch?"],
+      ["Ravi", "Sure. What's good here?"],
+      ["Arun", "The meals are good. The curd rice is the best."],
+      ["Ravi", "I'll have the meals, then."],
+      ["Arun", "So, how was your first morning?"],
+      ["Ravi", "A bit scary, but everyone is friendly."],
+      ["Arun", "Don't worry. You'll be fine."]
+    ],
+    "questions": [
+      {
+        "prompt": "What does Arun say is the best?",
+        "options": ["The curd rice", "The biryani", "The dosa", "The coffee"],
+        "answer": "The curd rice"
+      },
+      {
+        "prompt": "What does Ravi order?",
+        "options": ["The meals", "Curd rice", "A sandwich", "Nothing"],
+        "answer": "The meals"
+      },
+      {
+        "prompt": "How was Ravi's first morning?",
+        "options": ["A bit scary", "Very boring", "Very easy", "Too long"],
+        "answer": "A bit scary"
+      }
+    ],
+    "dictation": [0, 5],
+    "words": [
+      ["shall we", "...லாமா"],
+      ["colleague", "சக பணியாளர்"],
+      ["scary", "பயமாக"],
+      ["friendly", "நட்பாக"]
+    ],
+    "tamil": "ரவி அருணுடன் மதிய உணவு சாப்பிடுகிறார். முதல் நாள் கொஞ்சம் பயமாக இருந்தாலும் எல்லோரும் நட்பாக இருக்கிறார்கள்."
+  },
+  {
+    "id": "story-6",
+    "title": "Looking for a room",
+    "level": 2,
+    "situation": "Ravi visits a house to rent a room.",
+    "lines": [
+      ["Owner", "Come in. This is the room."],
+      ["Ravi", "It's nice and bright. How much is the rent?"],
+      ["Owner", "Eight thousand a month, plus the electricity bill."],
+      ["Ravi", "Is there a deposit?"],
+      ["Owner", "Yes, two months' rent. And no guests after ten."],
+      ["Ravi", "That's fine. Could I move in on Sunday?"],
+      ["Owner", "Sure. I'll keep the keys ready."]
+    ],
+    "questions": [
+      {
+        "prompt": "How much is the rent?",
+        "options": [
+          "Eight thousand a month",
+          "Eighteen thousand a month",
+          "Eight hundred a month",
+          "Six thousand a month"
+        ],
+        "answer": "Eight thousand a month"
+      },
+      {
+        "prompt": "What is the deposit?",
+        "options": ["Two months' rent", "One month's rent", "Nothing", "Ten thousand"],
+        "answer": "Two months' rent"
+      },
+      {
+        "prompt": "When will Ravi move in?",
+        "options": ["On Sunday", "Tomorrow", "Next month", "On Monday"],
+        "answer": "On Sunday"
+      }
+    ],
+    "dictation": [1, 5],
+    "words": [
+      ["rent", "வாடகை"],
+      ["deposit", "முன்பணம்"],
+      ["electricity bill", "மின் கட்டணம்"],
+      ["move in", "குடிபுகு"]
+    ],
+    "tamil": "ரவி வாடகைக்கு ஒரு அறை பார்க்கிறார். வாடகை, முன்பணம், விதிகள் பற்றி வீட்டு உரிமையாளரிடம் கேட்கிறார்."
+  },
+  {
+    "id": "story-7",
+    "title": "A mistake at work",
+    "level": 2,
+    "situation": "Ravi sent the wrong file to a client.",
+    "lines": [
+      ["Meena", "Ravi, the client says the report has last month's numbers."],
+      ["Ravi", "Oh no, I'm really sorry. I sent the old file."],
+      ["Meena", "It happens. Can you send the right one today?"],
+      ["Ravi", "Yes, I'll send it within an hour, and I'll say sorry to them."],
+      ["Meena", "Good. Next time, check the date before you send."],
+      ["Ravi", "I will. Thank you for telling me."]
+    ],
+    "questions": [
+      {
+        "prompt": "What was wrong with the report?",
+        "options": [
+          "It had last month's numbers",
+          "It was too long",
+          "It was late",
+          "It had no title"
+        ],
+        "answer": "It had last month's numbers"
+      },
+      {
+        "prompt": "When will Ravi send the right file?",
+        "options": ["Within an hour", "Tomorrow", "Next week", "At night"],
+        "answer": "Within an hour"
+      },
+      {
+        "prompt": "What does Meena tell him to check?",
+        "options": ["The date", "The spelling", "The price", "The email address"],
+        "answer": "The date"
+      }
+    ],
+    "dictation": [1, 3],
+    "words": [
+      ["client", "வாடிக்கையாளர்"],
+      ["it happens", "இது நடப்பதுதான்"],
+      ["within an hour", "ஒரு மணி நேரத்துக்குள்"],
+      ["next time", "அடுத்த முறை"]
+    ],
+    "tamil": "ரவி தவறான கோப்பை வாடிக்கையாளருக்கு அனுப்பிவிட்டார். மன்னிப்பு கேட்டு, சரியான கோப்பை அனுப்புவதாகச் சொல்கிறார்."
+  },
+  {
+    "id": "story-8",
+    "title": "The team meeting",
+    "level": 2,
+    "situation": "Ravi speaks up in a meeting for the first time.",
+    "lines": [
+      ["Meena", "Any ideas to finish the project faster?"],
+      ["Ravi", "Sorry to interrupt, but could I suggest something?"],
+      ["Meena", "Of course. Go ahead."],
+      ["Ravi", "If we test every week, we'll find problems earlier."],
+      ["Arun", "I agree with Ravi. That would save time."],
+      ["Meena", "Good idea. Ravi, can you plan the first test?"],
+      ["Ravi", "Sure, I'll send a plan by Friday."]
+    ],
+    "questions": [
+      {
+        "prompt": "What does Ravi suggest?",
+        "options": [
+          "Testing every week",
+          "Working on Sundays",
+          "Hiring more people",
+          "Moving the deadline"
+        ],
+        "answer": "Testing every week"
+      },
+      {
+        "prompt": "Who agrees with Ravi?",
+        "options": ["Arun", "Priya", "His uncle", "Nobody"],
+        "answer": "Arun"
+      },
+      {
+        "prompt": "When will Ravi send the plan?",
+        "options": ["By Friday", "By Monday", "Today", "Next month"],
+        "answer": "By Friday"
+      }
+    ],
+    "dictation": [1, 6],
+    "words": [
+      ["suggest", "பரிந்துரை செய்"],
+      ["go ahead", "சொல்லுங்கள், தொடருங்கள்"],
+      ["earlier", "முன்னதாக"],
+      ["save time", "நேரம் மிச்சப்படுத்து"]
+    ],
+    "tamil": "கூட்டத்தில் ரவி முதல் முறையாகப் பேசுகிறார். வாரந்தோறும் சோதனை செய்யலாம் என்ற அவரது யோசனையை மீனா ஏற்கிறார்."
+  },
+  {
+    "id": "story-9",
+    "title": "Sick on a weekday",
+    "level": 2,
+    "situation": "Ravi has a fever and calls his manager.",
+    "lines": [
+      ["Ravi", "Hi Meena, I'm sorry, but I have a high fever today."],
+      ["Meena", "Oh, take care. Have you seen a doctor?"],
+      ["Ravi", "I'm going to the clinic at ten."],
+      ["Meena", "Take the day off. Is anything urgent today?"],
+      ["Ravi", "Only the client call. Could Arun take it?"],
+      ["Meena", "Don't worry, I'll ask him. Get well soon."]
+    ],
+    "questions": [
+      {
+        "prompt": "What is wrong with Ravi?",
+        "options": [
+          "He has a fever",
+          "He missed the bus",
+          "His laptop broke",
+          "He is on holiday"
+        ],
+        "answer": "He has a fever"
+      },
+      {
+        "prompt": "When is he going to the clinic?",
+        "options": ["At ten", "At two", "In the evening", "Tomorrow"],
+        "answer": "At ten"
+      },
+      {
+        "prompt": "Who will take the client call?",
+        "options": ["Arun", "Meena", "Ravi", "Priya"],
+        "answer": "Arun"
+      }
+    ],
+    "dictation": [0, 5],
+    "words": [
+      ["fever", "காய்ச்சல்"],
+      ["take the day off", "ஒரு நாள் விடுப்பு எடு"],
+      ["urgent", "அவசரமான"],
+      ["get well soon", "சீக்கிரம் குணமடையுங்கள்"]
+    ],
+    "tamil": "ரவிக்குக் காய்ச்சல். மீனாவை அழைத்து விடுப்பு கேட்கிறார். அருண் வாடிக்கையாளர் அழைப்பை எடுத்துக்கொள்வார்."
+  },
+  {
+    "id": "story-10",
+    "title": "Good news at last",
+    "level": 2,
+    "situation": "Three months later, Meena calls Ravi into her room.",
+    "lines": [
+      ["Meena", "Ravi, do you have a minute?"],
+      ["Ravi", "Sure. Is everything okay?"],
+      ["Meena", "More than okay. The client loved your testing plan."],
+      ["Ravi", "Really? I'm so glad to hear that."],
+      ["Meena", "You've done well. From next month, you'll lead the testing team."],
+      ["Ravi", "Thank you! I won't let you down."],
+      ["Meena", "I know. Now go and call your mother!"]
+    ],
+    "questions": [
+      {
+        "prompt": "What did the client love?",
+        "options": [
+          "Ravi's testing plan",
+          "Ravi's English",
+          "The new office",
+          "The lunch"
+        ],
+        "answer": "Ravi's testing plan"
+      },
+      {
+        "prompt": "What will Ravi do from next month?",
+        "options": [
+          "Lead the testing team",
+          "Move to Madurai",
+          "Take a holiday",
+          "Join a new company"
+        ],
+        "answer": "Lead the testing team"
+      },
+      {
+        "prompt": "What does Meena tell him to do at the end?",
+        "options": ["Call his mother", "Go home", "Send a report", "Buy sweets"],
+        "answer": "Call his mother"
+      }
+    ],
+    "dictation": [3, 5],
+    "words": [
+      ["do you have a minute", "ஒரு நிமிடம் இருக்கிறதா"],
+      ["glad to hear", "கேட்டு மகிழ்ச்சி"],
+      ["lead", "தலைமை தாங்கு"],
+      ["let you down", "உங்களை ஏமாற்று"]
+    ],
+    "tamil": "மூன்று மாதங்களுக்குப் பிறகு, ரவியின் திட்டம் வாடிக்கையாளருக்குப் பிடித்ததால், அவர் சோதனைக் குழுவுக்குத் தலைமை தாங்குவார் என்று மீனா சொல்கிறார்."
+  }
+]

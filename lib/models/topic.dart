@@ -23,6 +23,8 @@ enum Topic {
   idioms,
   phrasal,
   collocations,
+  stronger,
+  wordFamilies,
 }
 
 extension TopicInfo on Topic {
@@ -70,6 +72,10 @@ extension TopicInfo on Topic {
         return 'Phrasal Verbs';
       case Topic.collocations:
         return 'Collocations';
+      case Topic.stronger:
+        return 'Stronger Words (B2)';
+      case Topic.wordFamilies:
+        return 'Word Families';
     }
   }
 
@@ -117,6 +123,10 @@ extension TopicInfo on Topic {
         return Icons.linear_scale_rounded;
       case Topic.collocations:
         return Icons.link_rounded;
+      case Topic.stronger:
+        return Icons.trending_up_rounded;
+      case Topic.wordFamilies:
+        return Icons.account_tree_rounded;
     }
   }
 
@@ -164,6 +174,10 @@ extension TopicInfo on Topic {
         return const Color(0xFF1C7ED6);
       case Topic.collocations:
         return const Color(0xFF12A594);
+      case Topic.stronger:
+        return const Color(0xFF2563EB);
+      case Topic.wordFamilies:
+        return const Color(0xFF9333EA);
     }
   }
 }

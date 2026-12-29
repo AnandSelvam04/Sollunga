@@ -209,6 +209,428 @@
     ]
   },
   {
+    "id": "reading-school-notice",
+    "title": "A notice from school",
+    "level": 1,
+    "summary": "Find dates and what parents must do",
+    "passage": [
+      "Dear Parents,",
+      "The school will be closed from 13th to 17th January for Pongal. Classes will start again on Monday, 19th January.",
+      "Before the holidays, please pay the term fees at the school office. The office is open from 9 a.m. to 1 p.m. on weekdays.",
+      "Children must bring their uniform and books on the first day after the holidays. There will be a short test in English and maths that week.",
+      "We wish all our families a happy Pongal!",
+      "Principal, Green Valley School"
+    ],
+    "rules": [
+      "Look for the dates first: when does it start and end?",
+      "Words like must and please show what you need to do.",
+      "The last lines often say who wrote the notice."
+    ],
+    "examples": [
+      "The school will be closed from 13th to 17th January for Pongal.",
+      "Classes will start again on Monday, 19th January.",
+      "Before the holidays, please pay the term fees at the school office.",
+      "The office is open from 9 a.m.",
+      "Children must bring their uniform and books on the first day after the holidays.",
+      "There will be a short test in English and maths that week."
+    ],
+    "uses": [
+      "Reading notices from your child's school",
+      "Checking holiday dates and fees",
+      "Knowing what to bring and when"
+    ],
+    "questions": [
+      {
+        "prompt": "Why is the school closed?",
+        "options": ["For Pongal", "For exams", "For repairs"],
+        "answer": "For Pongal",
+        "why": "The school will be closed for Pongal."
+      },
+      {
+        "prompt": "When do classes start again?",
+        "options": ["Monday, 19th January", "13th January", "17th January"],
+        "answer": "Monday, 19th January",
+        "why": "Classes will start again on Monday, 19th January."
+      },
+      {
+        "prompt": "Where should parents pay the fees?",
+        "options": ["At the school office", "Online only", "To the class teacher"],
+        "answer": "At the school office",
+        "why": "Please pay the term fees at the school office."
+      },
+      {
+        "prompt": "When is the office open?",
+        "options": ["9 a.m. to 1 p.m. on weekdays", "All day on Saturday", "After 5 p.m."],
+        "answer": "9 a.m. to 1 p.m. on weekdays",
+        "why": "The office is open from 9 a.m. to 1 p.m. on weekdays."
+      },
+      {
+        "prompt": "What will happen in the first week after the holidays?",
+        "options": ["A short test", "A sports day", "A picnic"],
+        "answer": "A short test",
+        "why": "There will be a short test in English and maths that week."
+      },
+      {
+        "prompt": "Who wrote the notice?",
+        "options": ["The principal", "A parent", "A student"],
+        "answer": "The principal",
+        "why": "It ends with Principal, Green Valley School."
+      }
+    ]
+  },
+  {
+    "id": "reading-shop-offer",
+    "title": "A supermarket offer",
+    "level": 1,
+    "summary": "Understand offers, prices and conditions",
+    "passage": [
+      "BIG SUNDAY SALE at FreshMart, Anna Nagar!",
+      "This Sunday only, from 8 a.m. to 10 p.m.",
+      "Rice: buy one 5 kg bag, get 1 kg free.",
+      "Cooking oil: 20% off on all 1 litre packets.",
+      "Biscuits and snacks: buy two, get one free.",
+      "Free home delivery on orders above 500 rupees, within 3 km of the shop.",
+      "Offers are for members only. Joining is free at the counter. Bring your phone number."
+    ],
+    "rules": [
+      "Offers use short phrases: buy one, get one free; 20% off.",
+      "Look for small conditions, like members only or orders above 500 rupees.",
+      "Check the dates and times. An offer may be for one day only."
+    ],
+    "examples": [
+      "This Sunday only, from 8 a.m. to 10 p.m.",
+      "Buy one 5 kg bag, get 1 kg free.",
+      "20% off on all 1 litre packets.",
+      "Free home delivery on orders above 500 rupees.",
+      "Offers are for members only.",
+      "Joining is free at the counter."
+    ],
+    "uses": [
+      "Reading offers in shops and on your phone",
+      "Checking if an offer really suits you",
+      "Asking about conditions at the counter"
+    ],
+    "questions": [
+      {
+        "prompt": "When is the sale?",
+        "options": ["This Sunday only", "All week", "Every Sunday"],
+        "answer": "This Sunday only",
+        "why": "This Sunday only, from 8 a.m. to 10 p.m."
+      },
+      {
+        "prompt": "What do you get with a 5 kg bag of rice?",
+        "options": ["1 kg free", "20% off", "A free biscuit"],
+        "answer": "1 kg free",
+        "why": "Buy one 5 kg bag, get 1 kg free."
+      },
+      {
+        "prompt": "How much off is the cooking oil?",
+        "options": ["20%", "50%", "10 rupees"],
+        "answer": "20%",
+        "why": "20% off on all 1 litre packets."
+      },
+      {
+        "prompt": "When is delivery free?",
+        "options": ["On orders above 500 rupees, within 3 km", "On every order", "Only on Sunday morning"],
+        "answer": "On orders above 500 rupees, within 3 km",
+        "why": "Free home delivery on orders above 500 rupees, within 3 km of the shop."
+      },
+      {
+        "prompt": "Who can get the offers?",
+        "options": ["Members only", "Everyone", "Only new customers"],
+        "answer": "Members only",
+        "why": "Offers are for members only."
+      },
+      {
+        "prompt": "How do you join?",
+        "options": ["At the counter, with your phone number", "Online for 100 rupees", "By post"],
+        "answer": "At the counter, with your phone number",
+        "why": "Joining is free at the counter. Bring your phone number."
+      }
+    ]
+  },
+  {
+    "id": "reading-cousin-message",
+    "title": "A message from Dubai",
+    "level": 1,
+    "summary": "Understand news in a friendly message",
+    "passage": [
+      "Hi Anu!",
+      "How are you all? I'm fine here in Dubai. Sorry I didn't call last week. Work was very busy.",
+      "Good news: I got a new job! It's in a bank, and the office is only ten minutes from my flat. I start on the 1st.",
+      "It's very hot here now, about 42 degrees. I stay inside in the afternoon.",
+      "I'm coming home for two weeks in April, for Divya's wedding. Can you ask Amma what I should bring for everyone?",
+      "Miss you all. Talk soon!",
+      "Love, Karthik"
+    ],
+    "rules": [
+      "Friendly messages use short sentences and words like Hi, Good news and Love.",
+      "Look for the main news. It often comes after a word like good news or guess what.",
+      "A question near the end shows what the writer wants you to do."
+    ],
+    "examples": [
+      "Sorry I didn't call last week.",
+      "Good news: I got a new job!",
+      "It's in a bank, and the office is only ten minutes from my flat.",
+      "It's very hot here now, about 42 degrees.",
+      "I stay inside in the afternoon.",
+      "I'm coming home for two weeks in April, for Divya's wedding."
+    ],
+    "uses": [
+      "Reading messages from family and friends abroad",
+      "Finding the main news quickly",
+      "Knowing what someone is asking you"
+    ],
+    "questions": [
+      {
+        "prompt": "Where does Karthik live?",
+        "options": ["In Dubai", "In Chennai", "In April"],
+        "answer": "In Dubai",
+        "why": "I'm fine here in Dubai."
+      },
+      {
+        "prompt": "Why didn't he call last week?",
+        "options": ["Work was very busy", "His phone was broken", "He was sick"],
+        "answer": "Work was very busy",
+        "why": "Work was very busy."
+      },
+      {
+        "prompt": "Where is his new job?",
+        "options": ["In a bank", "In a hospital", "In a school"],
+        "answer": "In a bank",
+        "why": "It's in a bank."
+      },
+      {
+        "prompt": "How far is the office from his flat?",
+        "options": ["Ten minutes", "One hour", "Two kilometres"],
+        "answer": "Ten minutes",
+        "why": "Only ten minutes from my flat."
+      },
+      {
+        "prompt": "Why is he coming home in April?",
+        "options": ["For Divya's wedding", "For a holiday in Ooty", "For a job interview"],
+        "answer": "For Divya's wedding",
+        "why": "For Divya's wedding."
+      },
+      {
+        "prompt": "What does he want Anu to do?",
+        "options": ["Ask Amma what he should bring", "Book his ticket", "Call his manager"],
+        "answer": "Ask Amma what he should bring",
+        "why": "Can you ask Amma what I should bring for everyone?"
+      }
+    ]
+  },
+  {
+    "id": "reading-doctor-advice",
+    "title": "Advice from the doctor",
+    "level": 1,
+    "summary": "Follow simple health instructions",
+    "passage": [
+      "Patient: Mr. Selvam   Date: 3rd June",
+      "You have a viral fever. It should get better in three to five days.",
+      "Take the tablets three times a day, after food. Do not take them on an empty stomach.",
+      "Drink plenty of water, at least eight glasses a day. Eat light food like idli, rice and rasam.",
+      "Rest at home for two days. Do not go to work.",
+      "If the fever goes above 102 degrees, or lasts more than five days, come back and see me.",
+      "Dr. Lakshmi, City Clinic"
+    ],
+    "rules": [
+      "Instructions use the base verb at the start: take, drink, rest.",
+      "Do not and must not show what to avoid.",
+      "If sentences say when to do something more, like seeing the doctor again."
+    ],
+    "examples": [
+      "It should get better in three to five days.",
+      "Take the tablets three times a day, after food.",
+      "Do not take them on an empty stomach.",
+      "Drink plenty of water, at least eight glasses a day.",
+      "Eat light food like idli, rice and rasam.",
+      "Rest at home for two days."
+    ],
+    "uses": [
+      "Reading a doctor's advice and prescriptions",
+      "Looking after a family member who is sick",
+      "Knowing when to go back to the doctor"
+    ],
+    "questions": [
+      {
+        "prompt": "What does Mr. Selvam have?",
+        "options": ["A viral fever", "A broken leg", "A toothache"],
+        "answer": "A viral fever",
+        "why": "You have a viral fever."
+      },
+      {
+        "prompt": "How often should he take the tablets?",
+        "options": ["Three times a day", "Once a day", "Only at night"],
+        "answer": "Three times a day",
+        "why": "Take the tablets three times a day."
+      },
+      {
+        "prompt": "When should he take them?",
+        "options": ["After food", "Before food", "On an empty stomach"],
+        "answer": "After food",
+        "why": "After food. Do not take them on an empty stomach."
+      },
+      {
+        "prompt": "How much water should he drink?",
+        "options": ["At least eight glasses a day", "One glass a day", "No water"],
+        "answer": "At least eight glasses a day",
+        "why": "At least eight glasses a day."
+      },
+      {
+        "prompt": "How long should he stay at home?",
+        "options": ["Two days", "Five days", "One week"],
+        "answer": "Two days",
+        "why": "Rest at home for two days."
+      },
+      {
+        "prompt": "When should he see the doctor again?",
+        "options": ["If the fever goes above 102 or lasts more than five days", "Tomorrow morning", "Never"],
+        "answer": "If the fever goes above 102 or lasts more than five days",
+        "why": "If the fever goes above 102 degrees, or lasts more than five days, come back."
+      }
+    ]
+  },
+  {
+    "id": "reading-bus-route",
+    "title": "A notice about a bus route change",
+    "level": 1,
+    "summary": "Find what changes, when and why",
+    "passage": [
+      "NOTICE: Route 21G changes from Monday, 5th May.",
+      "Because of metro work on Anna Salai, bus 21G will not stop at Gemini or Thousand Lights for three months.",
+      "Instead, the bus will go through Cathedral Road. Please use the new stop near the Music Academy.",
+      "The first bus leaves Broadway at 5 a.m. and the last bus at 10.30 p.m. The fare does not change.",
+      "For more information, call the helpline on 149."
+    ],
+    "rules": [
+      "Notices start with the most important change.",
+      "Look for words like because, instead and from to find the reason and the new plan.",
+      "Times and numbers are easy to miss. Read them twice."
+    ],
+    "examples": [
+      "Route 21G changes from Monday, 5th May.",
+      "Bus 21G will not stop at Gemini for three months.",
+      "Instead, the bus will go through Cathedral Road.",
+      "Please use the new stop near the Music Academy.",
+      "The fare does not change.",
+      "For more information, call the helpline."
+    ],
+    "uses": [
+      "Reading transport notices",
+      "Planning your journey when routes change",
+      "Explaining a change to family"
+    ],
+    "questions": [
+      {
+        "prompt": "When does the change start?",
+        "options": ["Monday, 5th May", "Tomorrow", "After three months"],
+        "answer": "Monday, 5th May",
+        "why": "Route 21G changes from Monday, 5th May."
+      },
+      {
+        "prompt": "Why is the route changing?",
+        "options": ["Because of metro work", "Because of a festival", "Because of rain"],
+        "answer": "Because of metro work",
+        "why": "Because of metro work on Anna Salai."
+      },
+      {
+        "prompt": "Which stops will the bus miss?",
+        "options": ["Gemini and Thousand Lights", "Broadway and Cathedral Road", "Music Academy"],
+        "answer": "Gemini and Thousand Lights",
+        "why": "It will not stop at Gemini or Thousand Lights."
+      },
+      {
+        "prompt": "Where is the new stop?",
+        "options": ["Near the Music Academy", "At the metro station", "At Broadway"],
+        "answer": "Near the Music Academy",
+        "why": "Please use the new stop near the Music Academy."
+      },
+      {
+        "prompt": "What happens to the fare?",
+        "options": ["It stays the same", "It goes up", "It goes down"],
+        "answer": "It stays the same",
+        "why": "The fare does not change."
+      },
+      {
+        "prompt": "How long will the change last?",
+        "options": ["Three months", "One week", "Forever"],
+        "answer": "Three months",
+        "why": "For three months."
+      }
+    ]
+  },
+  {
+    "id": "reading-recipe-tea",
+    "title": "A recipe: masala tea",
+    "level": 1,
+    "summary": "Follow steps in order",
+    "passage": [
+      "Masala tea for two people",
+      "You need: one cup of water, one cup of milk, two teaspoons of tea powder, two teaspoons of sugar, a small piece of ginger and two cardamom pods.",
+      "First, crush the ginger and cardamom.",
+      "Then boil the water in a pan and add the ginger, cardamom and tea powder. Let it boil for two minutes.",
+      "Next, add the milk and sugar. When it boils again, turn the heat down and wait one more minute.",
+      "Finally, strain the tea into two cups and serve it hot with biscuits."
+    ],
+    "rules": [
+      "Recipes have a list of things you need, then steps.",
+      "Steps start with verbs: crush, boil, add, strain.",
+      "First, then, next and finally show the order."
+    ],
+    "examples": [
+      "First, crush the ginger and cardamom.",
+      "Then boil the water in a pan.",
+      "Let it boil for two minutes.",
+      "Next, add the milk and sugar.",
+      "Turn the heat down and wait one more minute.",
+      "Serve it hot with biscuits."
+    ],
+    "uses": [
+      "Cooking from a recipe",
+      "Explaining how to make something",
+      "Following any steps in order"
+    ],
+    "questions": [
+      {
+        "prompt": "How many people is the recipe for?",
+        "options": ["Two", "Four", "One"],
+        "answer": "Two",
+        "why": "Masala tea for two people."
+      },
+      {
+        "prompt": "What do you do first?",
+        "options": ["Crush the ginger and cardamom", "Add the milk", "Strain the tea"],
+        "answer": "Crush the ginger and cardamom",
+        "why": "First, crush the ginger and cardamom."
+      },
+      {
+        "prompt": "How long does the tea powder boil before the milk goes in?",
+        "options": ["Two minutes", "Ten minutes", "Half an hour"],
+        "answer": "Two minutes",
+        "why": "Let it boil for two minutes."
+      },
+      {
+        "prompt": "When do you add the sugar?",
+        "options": ["With the milk", "At the very start", "After serving"],
+        "answer": "With the milk",
+        "why": "Next, add the milk and sugar."
+      },
+      {
+        "prompt": "What does strain mean here?",
+        "options": ["Pour through a strainer to remove the bits", "Stir quickly", "Boil again"],
+        "answer": "Pour through a strainer to remove the bits",
+        "why": "You strain the tea into cups."
+      },
+      {
+        "prompt": "What is it served with?",
+        "options": ["Biscuits", "Rice", "Bread and butter"],
+        "answer": "Biscuits",
+        "why": "Serve it hot with biscuits."
+      }
+    ]
+  },
+  {
     "id": "reading-office-email",
     "title": "An email at work",
     "level": 2,
@@ -491,6 +913,633 @@
     ]
   },
   {
+    "id": "reading-tatkal-guide",
+    "title": "How to book a Tatkal ticket",
+    "level": 2,
+    "summary": "Follow steps in a guide",
+    "passage": [
+      "Need to travel by train at short notice? A Tatkal ticket can help. Tatkal booking opens one day before the journey, not counting the day of travel.",
+      "For AC classes, booking opens at 10 a.m. For sleeper class, it opens at 11 a.m. Tickets go very fast, often in a few minutes, so be ready before the time.",
+      "First, log in to your railway account a few minutes early. Second, keep the names, ages and ID details of every passenger ready. Third, choose your train and class quickly, and pay at once. UPI is usually the fastest way to pay.",
+      "Tatkal tickets cost more than normal tickets. If you cancel a confirmed Tatkal ticket, you will not get your money back. So book one only when you are sure about your plans.",
+      "If you don't get a ticket, don't worry. You can try a waiting list ticket, a bus, or travel on another day."
+    ],
+    "rules": [
+      "Guides use first, second and third to put steps in order.",
+      "Numbers and times are important. Read them twice.",
+      "Look for warnings with words like not, only and so."
+    ],
+    "examples": [
+      "Need to travel by train at short notice?",
+      "A Tatkal ticket can help.",
+      "Tatkal booking opens one day before the journey, not counting the day of travel.",
+      "For AC classes, booking opens at 10 a.m.",
+      "For sleeper class, it opens at 11 a.m.",
+      "Tickets go very fast, often in a few minutes, so be ready before the time."
+    ],
+    "uses": [
+      "Reading guides and instructions on websites",
+      "Booking tickets and filling forms online",
+      "Understanding rules before you pay"
+    ],
+    "questions": [
+      {
+        "prompt": "When does Tatkal booking open?",
+        "options": ["One day before the journey", "One week before", "On the day of travel"],
+        "answer": "One day before the journey",
+        "why": "Booking opens one day before the journey."
+      },
+      {
+        "prompt": "What time does sleeper class booking open?",
+        "options": ["11 a.m.", "10 a.m.", "9 a.m."],
+        "answer": "11 a.m.",
+        "why": "For sleeper class, it opens at 11 a.m."
+      },
+      {
+        "prompt": "Why should you be ready early?",
+        "options": ["Tickets go very fast", "The website closes at noon", "You need to visit the station"],
+        "answer": "Tickets go very fast",
+        "why": "Tickets go very fast, often in a few minutes."
+      },
+      {
+        "prompt": "Which way to pay is usually the fastest?",
+        "options": ["UPI", "Cash", "Cheque"],
+        "answer": "UPI",
+        "why": "UPI is usually the fastest way to pay."
+      },
+      {
+        "prompt": "What happens if you cancel a confirmed Tatkal ticket?",
+        "options": ["You don't get your money back", "You get all your money back", "You get a free ticket"],
+        "answer": "You don't get your money back",
+        "why": "You will not get your money back."
+      },
+      {
+        "prompt": "What is the main idea of the guide?",
+        "options": ["How to book a Tatkal ticket quickly and carefully", "Why trains are late", "How to cancel any ticket"],
+        "answer": "How to book a Tatkal ticket quickly and carefully",
+        "why": "The whole guide gives steps and warnings for Tatkal booking."
+      }
+    ]
+  },
+  {
+    "id": "reading-product-reviews",
+    "title": "Online reviews of a mixer",
+    "level": 2,
+    "summary": "Compare opinions and decide",
+    "passage": [
+      "Star Mixer 750W, 3 jars. Price: 3,499 rupees. Rating: 4.1 out of 5.",
+      "Revathi, 5 stars: \"I've used it every day for six months. It grinds dosa batter and chutney very smoothly. The big jar is strong. Worth the price.\"",
+      "Mohan, 2 stars: \"It works well, but it is very noisy. My baby wakes up every time I use it. The small jar's lid also leaks a little.\"",
+      "Fathima, 4 stars: \"Good motor and easy to clean. Delivery was late by three days, but the mixer itself is great. I took off one star for the delivery.\"",
+      "Seller's reply to Mohan: \"Sorry for the trouble. Please contact us for a free replacement lid. The noise is normal for a 750W motor.\""
+    ],
+    "rules": [
+      "A review gives an opinion and reasons: It works well, but it is noisy.",
+      "But, although and however show the bad points after the good ones.",
+      "Check why someone gave a low score. The reason may not matter to you."
+    ],
+    "examples": [
+      "I've used it every day for six months.",
+      "It grinds dosa batter and chutney very smoothly.",
+      "It works well, but it is very noisy.",
+      "My baby wakes up every time I use it.",
+      "The small jar's lid also leaks a little.",
+      "Good motor and easy to clean."
+    ],
+    "uses": [
+      "Reading reviews before you buy online",
+      "Writing your own short review",
+      "Deciding between two products"
+    ],
+    "questions": [
+      {
+        "prompt": "How many stars did Revathi give?",
+        "options": ["5", "4", "2"],
+        "answer": "5",
+        "why": "Revathi, 5 stars."
+      },
+      {
+        "prompt": "What is Mohan's main problem?",
+        "options": ["It is very noisy", "It is too expensive", "It broke after a week"],
+        "answer": "It is very noisy",
+        "why": "It is very noisy. My baby wakes up."
+      },
+      {
+        "prompt": "Why did Fathima take off one star?",
+        "options": ["The delivery was late", "The motor was weak", "It was hard to clean"],
+        "answer": "The delivery was late",
+        "why": "I took off one star for the delivery."
+      },
+      {
+        "prompt": "What does the seller offer Mohan?",
+        "options": ["A free replacement lid", "His money back", "A new mixer"],
+        "answer": "A free replacement lid",
+        "why": "Please contact us for a free replacement lid."
+      },
+      {
+        "prompt": "Which person has used it the longest?",
+        "options": ["Revathi", "Mohan", "Fathima"],
+        "answer": "Revathi",
+        "why": "I've used it every day for six months."
+      },
+      {
+        "prompt": "Overall, what do the reviews say?",
+        "options": ["It works well but is noisy", "It doesn't work at all", "It's the cheapest mixer"],
+        "answer": "It works well but is noisy",
+        "why": "All say it works well, and one says it is noisy."
+      }
+    ]
+  },
+  {
+    "id": "reading-hostel-rules",
+    "title": "Rules for a working women's hostel",
+    "level": 2,
+    "summary": "Understand rules, must and mustn't",
+    "passage": [
+      "Welcome to Sri Lakshmi Working Women's Hostel. Please read these rules carefully.",
+      "The main gate closes at 10 p.m. If you will be late because of work, you must tell the warden before 8 p.m. and show a letter from your office.",
+      "Breakfast is served from 7 to 9 a.m. and dinner from 7.30 to 9.30 p.m. Food is not allowed in the rooms, to keep away ants and rats.",
+      "Visitors may meet residents only in the visitors' room, between 4 and 7 p.m. Male visitors are not allowed in the rooms.",
+      "Rent must be paid by the 5th of every month. A fine of 50 rupees a day is charged after that.",
+      "Please switch off fans and lights when you leave your room. Save water. Report any repairs to the office."
+    ],
+    "rules": [
+      "Rules use must, must not, may and are not allowed.",
+      "If sentences explain what to do in special cases.",
+      "Numbers like times, dates and fines are easy to miss. Note them down."
+    ],
+    "examples": [
+      "Welcome to Sri Lakshmi Working Women's Hostel.",
+      "Please read these rules carefully.",
+      "The main gate closes at 10 p.m.",
+      "If you will be late because of work, you must tell the warden before 8 p.m.",
+      "and show a letter from your office.",
+      "Breakfast is served from 7 to 9 a.m."
+    ],
+    "uses": [
+      "Reading rules in hostels, offices and apartments",
+      "Knowing what you can and can't do",
+      "Avoiding fines and problems"
+    ],
+    "questions": [
+      {
+        "prompt": "When does the main gate close?",
+        "options": ["10 p.m.", "8 p.m.", "9.30 p.m."],
+        "answer": "10 p.m.",
+        "why": "The main gate closes at 10 p.m."
+      },
+      {
+        "prompt": "What must you do if you'll be late for work?",
+        "options": ["Tell the warden before 8 p.m. and show a letter", "Call your parents", "Climb over the gate"],
+        "answer": "Tell the warden before 8 p.m. and show a letter",
+        "why": "You must tell the warden before 8 p.m. and show a letter from your office."
+      },
+      {
+        "prompt": "Why is food not allowed in the rooms?",
+        "options": ["To keep away ants and rats", "It is too expensive", "The rooms are small"],
+        "answer": "To keep away ants and rats",
+        "why": "To keep away ants and rats."
+      },
+      {
+        "prompt": "Where can visitors meet residents?",
+        "options": ["In the visitors' room", "In the rooms", "At the main gate only"],
+        "answer": "In the visitors' room",
+        "why": "Only in the visitors' room, between 4 and 7 p.m."
+      },
+      {
+        "prompt": "What happens if you pay rent after the 5th?",
+        "options": ["A fine of 50 rupees a day", "Nothing", "You must leave"],
+        "answer": "A fine of 50 rupees a day",
+        "why": "A fine of 50 rupees a day is charged after that."
+      },
+      {
+        "prompt": "Which is NOT a rule?",
+        "options": ["You must cook your own dinner", "Save water", "Switch off lights when you leave"],
+        "answer": "You must cook your own dinner",
+        "why": "Dinner is served by the hostel."
+      }
+    ]
+  },
+  {
+    "id": "reading-bank-letter",
+    "title": "A letter from your bank",
+    "level": 2,
+    "summary": "Tell a real request from a fake one",
+    "passage": [
+      "Dear Customer,",
+      "As per the rules of the Reserve Bank of India, every customer must update their KYC (Know Your Customer) details every few years. Our records show that your KYC update is due.",
+      "Please visit your home branch with your Aadhaar card, PAN card and one passport-size photo before 31st March. The update takes about fifteen minutes. There is no fee.",
+      "If your details have not changed, you can also update your KYC through our official mobile app, under Profile, then KYC.",
+      "Please note: the bank will never ask for your password, PIN or OTP by phone, SMS or email. Do not share these with anyone, even if they say they are from the bank.",
+      "Yours sincerely,",
+      "Branch Manager, State Bank, T. Nagar"
+    ],
+    "rules": [
+      "Formal letters use phrases like As per the rules and Please note.",
+      "Find the action: what you must do, by when, and how.",
+      "A real bank tells you to visit the branch or use the official app. It never asks for a PIN or OTP."
+    ],
+    "examples": [
+      "As per the rules of the Reserve Bank of India, every customer must update their KYC (Know Your Customer) details every few years.",
+      "Our records show that your KYC update is due.",
+      "Please visit your home branch with your Aadhaar card, PAN card and one passport-size photo before 31st March.",
+      "The update takes about fifteen minutes.",
+      "If your details have not changed, you can also update your KYC through our official mobile app, under Profile, then KYC.",
+      "Please note: the bank will never ask for your password, PIN or OTP by phone, SMS or email."
+    ],
+    "uses": [
+      "Reading letters from banks, offices and the government",
+      "Knowing what documents to take",
+      "Spotting fake messages"
+    ],
+    "questions": [
+      {
+        "prompt": "What does the bank want the customer to do?",
+        "options": ["Update their KYC details", "Open a new account", "Pay a fine"],
+        "answer": "Update their KYC details",
+        "why": "Your KYC update is due."
+      },
+      {
+        "prompt": "What should the customer take to the branch?",
+        "options": ["Aadhaar, PAN and a photo", "Only cash", "Their ATM card and PIN"],
+        "answer": "Aadhaar, PAN and a photo",
+        "why": "Your Aadhaar card, PAN card and one passport-size photo."
+      },
+      {
+        "prompt": "What is the last date?",
+        "options": ["31st March", "1st April", "15th March"],
+        "answer": "31st March",
+        "why": "Before 31st March."
+      },
+      {
+        "prompt": "How much does it cost?",
+        "options": ["Nothing", "100 rupees", "500 rupees"],
+        "answer": "Nothing",
+        "why": "There is no fee."
+      },
+      {
+        "prompt": "What is the other way to update KYC?",
+        "options": ["The bank's official mobile app", "By replying to an SMS", "By telling a caller your OTP"],
+        "answer": "The bank's official mobile app",
+        "why": "Through our official mobile app."
+      },
+      {
+        "prompt": "What will the bank never ask for?",
+        "options": ["Your password, PIN or OTP", "Your photo", "Your address"],
+        "answer": "Your password, PIN or OTP",
+        "why": "The bank will never ask for your password, PIN or OTP."
+      }
+    ]
+  },
+  {
+    "id": "reading-kalam",
+    "title": "A short life story: A. P. J. Abdul Kalam",
+    "level": 2,
+    "summary": "Follow events in a biography",
+    "passage": [
+      "A. P. J. Abdul Kalam was born in 1931 in Rameswaram, a small town on an island in Tamil Nadu. His father owned boats, and the family was not rich. As a boy, Kalam sold newspapers to help his family.",
+      "He was a hard-working student who loved science. He studied physics in Tiruchirappalli and then aerospace engineering at the Madras Institute of Technology.",
+      "Kalam worked for many years at DRDO and ISRO, India's defence and space research groups. He helped to build rockets and missiles, and people called him the Missile Man of India.",
+      "In 2002, he became the 11th President of India. He was known as the People's President, because he was simple and loved to talk to students.",
+      "Kalam died in 2015 in Shillong, while giving a lecture to students, doing what he loved most. His books, like Wings of Fire, still inspire young people today."
+    ],
+    "rules": [
+      "A biography tells a life in order, often with years: in 1931, in 2002.",
+      "Words like as a boy, then and for many years show the time.",
+      "Look for why the person is famous. It is often said in a nickname or in the middle of the text."
+    ],
+    "examples": [
+      "Abdul Kalam was born in 1931 in Rameswaram, a small town on an island in Tamil Nadu.",
+      "His father owned boats, and the family was not rich.",
+      "As a boy, Kalam sold newspapers to help his family.",
+      "He was a hard-working student who loved science.",
+      "He studied physics in Tiruchirappalli and then aerospace engineering at the Madras Institute of Technology.",
+      "Kalam worked for many years at DRDO and ISRO, India's defence and space research groups."
+    ],
+    "uses": [
+      "Reading about famous people",
+      "Telling someone's life story in order",
+      "Using years and time words"
+    ],
+    "questions": [
+      {
+        "prompt": "Where was Kalam born?",
+        "options": ["Rameswaram", "Chennai", "Madurai"],
+        "answer": "Rameswaram",
+        "why": "He was born in Rameswaram."
+      },
+      {
+        "prompt": "What did he do as a boy to help his family?",
+        "options": ["Sold newspapers", "Fished in the sea", "Worked in a shop"],
+        "answer": "Sold newspapers",
+        "why": "As a boy, Kalam sold newspapers."
+      },
+      {
+        "prompt": "What did he study at the Madras Institute of Technology?",
+        "options": ["Aerospace engineering", "Medicine", "History"],
+        "answer": "Aerospace engineering",
+        "why": "Aerospace engineering at the Madras Institute of Technology."
+      },
+      {
+        "prompt": "Why was he called the Missile Man of India?",
+        "options": ["He helped to build rockets and missiles", "He was a pilot", "He sold missiles"],
+        "answer": "He helped to build rockets and missiles",
+        "why": "He helped to build rockets and missiles."
+      },
+      {
+        "prompt": "When did he become President?",
+        "options": ["In 2002", "In 1931", "In 2015"],
+        "answer": "In 2002",
+        "why": "In 2002, he became the 11th President."
+      },
+      {
+        "prompt": "Why was he called the People's President?",
+        "options": ["He was simple and loved to talk to students", "He was very rich", "He was the first President"],
+        "answer": "He was simple and loved to talk to students",
+        "why": "Because he was simple and loved to talk to students."
+      }
+    ]
+  },
+  {
+    "id": "reading-pongal",
+    "title": "How we celebrate Pongal",
+    "level": 2,
+    "summary": "Read about a festival and its customs",
+    "passage": [
+      "Pongal is the harvest festival of Tamil Nadu. It is celebrated for four days in the middle of January, when farmers thank the sun and nature for a good harvest.",
+      "The first day is Bhogi. People clean their houses and burn old things in a small fire early in the morning. It shows a new start.",
+      "The second day, Thai Pongal, is the main day. Families draw colourful kolams in front of their houses. They boil rice, milk and jaggery in a new clay pot outside. When the milk boils over, everyone shouts \"Pongalo Pongal!\" It means good luck for the year.",
+      "The third day, Maattu Pongal, is for cows and bulls, which help farmers. People wash and decorate them with paint and bells.",
+      "On the last day, Kaanum Pongal, families visit relatives and go on trips. For many people, Pongal is the happiest time of the year."
+    ],
+    "rules": [
+      "Texts about customs use the present simple: People clean, families draw.",
+      "Ordinal words, first, second and third, show the order of days.",
+      "Look for why people do something. Words like because, it shows and it means give the reason."
+    ],
+    "examples": [
+      "Pongal is the harvest festival of Tamil Nadu.",
+      "It is celebrated for four days in the middle of January, when farmers thank the sun and nature for a good harvest.",
+      "People clean their houses and burn old things in a small fire early in the morning.",
+      "The second day, Thai Pongal, is the main day.",
+      "Families draw colourful kolams in front of their houses.",
+      "They boil rice, milk and jaggery in a new clay pot outside."
+    ],
+    "uses": [
+      "Explaining your festivals to friends from other places",
+      "Writing about customs and traditions",
+      "Reading about culture"
+    ],
+    "questions": [
+      {
+        "prompt": "Why do farmers celebrate Pongal?",
+        "options": ["To thank the sun and nature for the harvest", "To start school", "To welcome the rain"],
+        "answer": "To thank the sun and nature for the harvest",
+        "why": "Farmers thank the sun and nature for a good harvest."
+      },
+      {
+        "prompt": "How many days is Pongal celebrated for?",
+        "options": ["Four", "Two", "Seven"],
+        "answer": "Four",
+        "why": "It is celebrated for four days."
+      },
+      {
+        "prompt": "What do people do on Bhogi?",
+        "options": ["Burn old things", "Decorate cows", "Visit relatives"],
+        "answer": "Burn old things",
+        "why": "People clean their houses and burn old things."
+      },
+      {
+        "prompt": "What do people shout when the milk boils over?",
+        "options": ["Pongalo Pongal!", "Happy new year!", "Well done!"],
+        "answer": "Pongalo Pongal!",
+        "why": "Everyone shouts Pongalo Pongal!"
+      },
+      {
+        "prompt": "Which day is for cows and bulls?",
+        "options": ["Maattu Pongal", "Bhogi", "Kaanum Pongal"],
+        "answer": "Maattu Pongal",
+        "why": "The third day, Maattu Pongal, is for cows and bulls."
+      },
+      {
+        "prompt": "What does the boiling over mean?",
+        "options": ["Good luck for the year", "The pot is broken", "The rice is ready to sell"],
+        "answer": "Good luck for the year",
+        "why": "It means good luck for the year."
+      }
+    ]
+  },
+  {
+    "id": "reading-gym-email",
+    "title": "An email from a gym",
+    "level": 2,
+    "summary": "Understand an offer and its conditions",
+    "passage": [
+      "Subject: Your free trial ends on Friday",
+      "Hi Anand,",
+      "We hope you enjoyed your first week at FitZone. Your free trial ends this Friday, 14th June.",
+      "If you join before Sunday, you can choose a 3-month plan for 4,500 rupees or a 12-month plan for 12,000 rupees. The 12-month plan includes two free sessions with a personal trainer.",
+      "Please note that plans cannot be paused, and fees are not refunded if you stop coming. If you are not sure, you can also pay 1,800 rupees for one month.",
+      "To join, reply to this email or visit the front desk. If we don't hear from you, your trial will simply end. No payment will be taken.",
+      "See you at the gym!",
+      "The FitZone team"
+    ],
+    "rules": [
+      "Offers often have conditions. Look for please note, if and cannot.",
+      "Compare the options: what you get and what it costs.",
+      "Check what happens if you do nothing."
+    ],
+    "examples": [
+      "Subject: Your free trial ends on Friday",
+      "We hope you enjoyed your first week at FitZone.",
+      "Your free trial ends this Friday, 14th June.",
+      "If you join before Sunday, you can choose a 3-month plan for 4,500 rupees or a 12-month plan for 12,000 rupees.",
+      "The 12-month plan includes two free sessions with a personal trainer.",
+      "Please note that plans cannot be paused, and fees are not refunded if you stop coming."
+    ],
+    "uses": [
+      "Reading offers and plans before you pay",
+      "Comparing prices and conditions",
+      "Making a careful choice"
+    ],
+    "questions": [
+      {
+        "prompt": "When does the free trial end?",
+        "options": ["Friday, 14th June", "Sunday", "Next month"],
+        "answer": "Friday, 14th June",
+        "why": "Your free trial ends this Friday, 14th June."
+      },
+      {
+        "prompt": "How much is the 12-month plan?",
+        "options": ["12,000 rupees", "4,500 rupees", "1,800 rupees"],
+        "answer": "12,000 rupees",
+        "why": "A 12-month plan for 12,000 rupees."
+      },
+      {
+        "prompt": "What extra comes with the 12-month plan?",
+        "options": ["Two free trainer sessions", "A free T-shirt", "A free month"],
+        "answer": "Two free trainer sessions",
+        "why": "Two free sessions with a personal trainer."
+      },
+      {
+        "prompt": "Can you pause a plan?",
+        "options": ["No", "Yes, any time", "Only in summer"],
+        "answer": "No",
+        "why": "Plans cannot be paused."
+      },
+      {
+        "prompt": "What can you do if you are not sure?",
+        "options": ["Pay for one month", "Get a refund later", "Join for free"],
+        "answer": "Pay for one month",
+        "why": "You can also pay 1,800 rupees for one month."
+      },
+      {
+        "prompt": "What happens if you don't reply?",
+        "options": ["The trial ends and nothing is charged", "You are charged for a year", "Your card is blocked"],
+        "answer": "The trial ends and nothing is charged",
+        "why": "Your trial will simply end. No payment will be taken."
+      }
+    ]
+  },
+  {
+    "id": "reading-travel-blog",
+    "title": "A travel blog: a weekend in Pondicherry",
+    "level": 2,
+    "summary": "Read for facts and the writer's opinion",
+    "passage": [
+      "Last month, my wife and I spent a weekend in Pondicherry, about three hours by bus from Chennai. It was our first trip without the children, and it was exactly what we needed.",
+      "We stayed in a small guesthouse in the French Quarter, where the streets are clean and the houses are painted yellow and white. In the morning, we walked along the beach promenade, which is closed to traffic in the evenings.",
+      "The highlight for me was Auroville, about twenty minutes away. You have to book a free pass to see the Matrimandir, the big golden dome, so plan ahead.",
+      "The food was wonderful, especially the fish curry at a small restaurant near the market. However, cafés in the French Quarter can be expensive.",
+      "My tip: go between November and February, when it's cooler, and hire a bicycle. It's the best way to see the town."
+    ],
+    "rules": [
+      "Blogs mix facts (three hours by bus) and opinions (it was wonderful).",
+      "However and but show a problem or a different side.",
+      "Tips and advice usually come at the end."
+    ],
+    "examples": [
+      "Last month, my wife and I spent a weekend in Pondicherry, about three hours by bus from Chennai.",
+      "It was our first trip without the children, and it was exactly what we needed.",
+      "We stayed in a small guesthouse in the French Quarter, where the streets are clean and the houses are painted yellow and white.",
+      "In the morning, we walked along the beach promenade, which is closed to traffic in the evenings.",
+      "The highlight for me was Auroville, about twenty minutes away.",
+      "You have to book a free pass to see the Matrimandir, the big golden dome, so plan ahead."
+    ],
+    "uses": [
+      "Planning a trip using blogs and reviews",
+      "Telling facts from opinions",
+      "Writing about your own trips"
+    ],
+    "questions": [
+      {
+        "prompt": "How far is Pondicherry from Chennai by bus?",
+        "options": ["About three hours", "About one hour", "About eight hours"],
+        "answer": "About three hours",
+        "why": "About three hours by bus from Chennai."
+      },
+      {
+        "prompt": "Where did they stay?",
+        "options": ["A guesthouse in the French Quarter", "A hotel near the airport", "With friends"],
+        "answer": "A guesthouse in the French Quarter",
+        "why": "We stayed in a small guesthouse in the French Quarter."
+      },
+      {
+        "prompt": "What was the writer's highlight?",
+        "options": ["Auroville", "The bus ride", "The market"],
+        "answer": "Auroville",
+        "why": "The highlight for me was Auroville."
+      },
+      {
+        "prompt": "What do you need to see the Matrimandir?",
+        "options": ["A free pass booked in advance", "An expensive ticket", "Nothing"],
+        "answer": "A free pass booked in advance",
+        "why": "You have to book a free pass."
+      },
+      {
+        "prompt": "What is the bad point the writer mentions?",
+        "options": ["Cafés can be expensive", "The beach was dirty", "The food was bad"],
+        "answer": "Cafés can be expensive",
+        "why": "Cafés in the French Quarter can be expensive."
+      },
+      {
+        "prompt": "When does the writer suggest going?",
+        "options": ["November to February", "April to June", "During the monsoon"],
+        "answer": "November to February",
+        "why": "Go between November and February."
+      }
+    ]
+  },
+  {
+    "id": "reading-online-safety",
+    "title": "Tips: staying safe online",
+    "level": 2,
+    "summary": "Understand advice and warnings",
+    "passage": [
+      "Every day, people in India lose money to online fraud. The good news is that a few simple habits can protect you.",
+      "First, never share an OTP, PIN or password with anyone, even if they say they are from your bank, a delivery company or the police. Real officials will never ask for them.",
+      "Second, be careful with links. A message that says your account will be blocked today, or that you have won a prize, is usually fake. Don't click; open the official app or website yourself instead.",
+      "Third, use a different password for important accounts, and turn on two-step verification where you can.",
+      "Finally, if you think you have been cheated, act fast. Call your bank to block your card, and report it on the national cyber crime helpline, 1930. The sooner you report, the better the chance of getting your money back."
+    ],
+    "rules": [
+      "Advice texts use first, second and finally to list tips.",
+      "Never, don't and be careful show warnings.",
+      "Look for what to do if something goes wrong."
+    ],
+    "examples": [
+      "Every day, people in India lose money to online fraud.",
+      "The good news is that a few simple habits can protect you.",
+      "First, never share an OTP, PIN or password with anyone, even if they say they are from your bank, a delivery company or the police.",
+      "Real officials will never ask for them.",
+      "Second, be careful with links.",
+      "A message that says your account will be blocked today, or that you have won a prize, is usually fake."
+    ],
+    "uses": [
+      "Reading safety advice",
+      "Protecting your family online",
+      "Knowing what to do after a fraud"
+    ],
+    "questions": [
+      {
+        "prompt": "What should you never share?",
+        "options": ["OTP, PIN or password", "Your name", "Your city"],
+        "answer": "OTP, PIN or password",
+        "why": "Never share an OTP, PIN or password."
+      },
+      {
+        "prompt": "What should you do instead of clicking a link?",
+        "options": ["Open the official app or website yourself", "Reply to the message", "Forward it to friends"],
+        "answer": "Open the official app or website yourself",
+        "why": "Open the official app or website yourself."
+      },
+      {
+        "prompt": "Which message is usually fake?",
+        "options": ["Your account will be blocked today", "Your order has been delivered", "Happy birthday from your friend"],
+        "answer": "Your account will be blocked today",
+        "why": "It is usually fake."
+      },
+      {
+        "prompt": "What should you turn on?",
+        "options": ["Two-step verification", "Location sharing", "Auto-reply"],
+        "answer": "Two-step verification",
+        "why": "Turn on two-step verification."
+      },
+      {
+        "prompt": "What is the cyber crime helpline number?",
+        "options": ["1930", "100", "112"],
+        "answer": "1930",
+        "why": "The national cyber crime helpline, 1930."
+      },
+      {
+        "prompt": "Why should you report quickly?",
+        "options": ["There is a better chance of getting money back", "The bank closes early", "It is the law"],
+        "answer": "There is a better chance of getting money back",
+        "why": "The sooner you report, the better the chance of getting your money back."
+      }
+    ]
+  },
+  {
     "id": "reading-news",
     "title": "A news report: heavy rain",
     "level": 3,
@@ -697,6 +1746,636 @@
         "options": ["Sleep and attention", "Cost", "Eyesight only"],
         "answer": "Sleep and attention",
         "why": "Too much screen time can affect sleep and attention."
+      }
+    ]
+  },
+  {
+    "id": "reading-sleep-article",
+    "title": "Article: phones and sleep",
+    "level": 3,
+    "summary": "Find the main idea and the writer's evidence",
+    "passage": [
+      "Most adults need seven to nine hours of sleep a night. Yet when one Chennai company asked its office workers about their sleep, more than half said they slept less than six hours. One reason stood out: the phone.",
+      "Many of us scroll through videos and messages in bed. The problem is not only the time we lose. The blue light from screens tells the brain that it is still daytime, so the body makes less melatonin, the hormone that helps us feel sleepy. As a result, we fall asleep later and wake up more tired.",
+      "Poor sleep does more than make us yawn at work. Over time, it is linked to weight gain, high blood pressure and poor memory. People who sleep badly also find it harder to control their mood, so small problems feel bigger.",
+      "The good news is that small changes help. Doctors suggest putting the phone away at least thirty minutes before bed, and keeping it outside the bedroom if possible. An old-fashioned alarm clock can replace the phone alarm. Reading a paper book, listening to soft music or simply talking with family are better ways to relax.",
+      "None of this means phones are bad. But if you often feel tired, the answer may be in your hand."
+    ],
+    "rules": [
+      "The main idea is often in the first and last paragraphs.",
+      "Writers support their ideas with evidence: surveys, numbers and experts.",
+      "Linking words like as a result, over time and the good news is show how ideas connect."
+    ],
+    "examples": [
+      "Most adults need seven to nine hours of sleep a night.",
+      "Yet when one Chennai company asked its office workers about their sleep, more than half said they slept less than six hours.",
+      "One reason stood out: the phone.",
+      "Many of us scroll through videos and messages in bed.",
+      "The problem is not only the time we lose.",
+      "The blue light from screens tells the brain that it is still daytime, so the body makes less melatonin, the hormone that helps us feel sleepy."
+    ],
+    "uses": [
+      "Reading health articles and blogs",
+      "Finding the main point of a long text",
+      "Telling facts from advice"
+    ],
+    "questions": [
+      {
+        "prompt": "How much sleep do most adults need?",
+        "options": ["Seven to nine hours", "Four to five hours", "Ten to twelve hours"],
+        "answer": "Seven to nine hours",
+        "why": "Most adults need seven to nine hours of sleep a night."
+      },
+      {
+        "prompt": "What did the company find?",
+        "options": ["More than half slept less than six hours", "Everyone slept well", "Most workers slept ten hours"],
+        "answer": "More than half slept less than six hours",
+        "why": "More than half said they slept less than six hours."
+      },
+      {
+        "prompt": "What does blue light do?",
+        "options": ["It makes the body produce less melatonin", "It helps us sleep faster", "It makes the phone charge"],
+        "answer": "It makes the body produce less melatonin",
+        "why": "The body makes less melatonin."
+      },
+      {
+        "prompt": "Which is NOT a result of poor sleep in the article?",
+        "options": ["Better memory", "Weight gain", "High blood pressure"],
+        "answer": "Better memory",
+        "why": "It is linked to poor memory, not better memory."
+      },
+      {
+        "prompt": "What do doctors suggest?",
+        "options": ["Put the phone away 30 minutes before bed", "Sleep with the phone under the pillow", "Watch videos to relax"],
+        "answer": "Put the phone away 30 minutes before bed",
+        "why": "Putting the phone away at least thirty minutes before bed."
+      },
+      {
+        "prompt": "What is the writer's main idea?",
+        "options": ["Using phones in bed can harm our sleep", "Phones are always bad", "Office workers sleep too much"],
+        "answer": "Using phones in bed can harm our sleep",
+        "why": "The article explains how phones in bed affect sleep, and what to do."
+      }
+    ]
+  },
+  {
+    "id": "reading-wfh-policy",
+    "title": "An email about a new work policy",
+    "level": 3,
+    "summary": "Understand a policy and what it means for you",
+    "passage": [
+      "Subject: New hybrid working policy from 1st February",
+      "Dear all,",
+      "Thank you for your feedback in last month's survey. Based on it, we are introducing a hybrid working policy from 1st February.",
+      "Under the new policy, all employees will work from the office on Tuesdays, Wednesdays and Thursdays. Mondays and Fridays will be optional work-from-home days. Teams may agree on different days with their manager, provided that at least three office days a week are kept.",
+      "Employees working from home must be available on chat and phone between 10 a.m. and 6 p.m. Please make sure your internet connection is reliable. The company will pay an internet allowance of 1,000 rupees a month.",
+      "This policy does not apply to the customer support and security teams, who will continue with their current shifts.",
+      "If you have questions, please speak to your manager or write to hr@company.example by 25th January. We will review the policy after three months.",
+      "Regards,",
+      "Shalini Rao, Head of HR"
+    ],
+    "rules": [
+      "Policies use formal phrases: under the new policy, provided that, does not apply to.",
+      "Find who it applies to, what changes, and from when.",
+      "Exceptions often start with except, unless or does not apply to."
+    ],
+    "examples": [
+      "Subject: New hybrid working policy from 1st February",
+      "Thank you for your feedback in last month's survey.",
+      "Based on it, we are introducing a hybrid working policy from 1st February.",
+      "Under the new policy, all employees will work from the office on Tuesdays, Wednesdays and Thursdays.",
+      "Mondays and Fridays will be optional work-from-home days.",
+      "Teams may agree on different days with their manager, provided that at least three office days a week are kept."
+    ],
+    "uses": [
+      "Reading company emails and rules",
+      "Knowing your rights and duties at work",
+      "Asking good questions about a change"
+    ],
+    "questions": [
+      {
+        "prompt": "When does the policy start?",
+        "options": ["1st February", "25th January", "After three months"],
+        "answer": "1st February",
+        "why": "From 1st February."
+      },
+      {
+        "prompt": "Which days must employees work in the office?",
+        "options": ["Tuesday, Wednesday and Thursday", "Monday and Friday", "Every day"],
+        "answer": "Tuesday, Wednesday and Thursday",
+        "why": "All employees will work from the office on Tuesdays, Wednesdays and Thursdays."
+      },
+      {
+        "prompt": "What does provided that mean in the email?",
+        "options": ["Only if", "Because", "Although"],
+        "answer": "Only if",
+        "why": "Teams may agree on different days, only if three office days are kept."
+      },
+      {
+        "prompt": "What must people working from home do?",
+        "options": ["Be available on chat and phone from 10 to 6", "Come to the office at 10", "Work at night"],
+        "answer": "Be available on chat and phone from 10 to 6",
+        "why": "Must be available on chat and phone between 10 a.m. and 6 p.m."
+      },
+      {
+        "prompt": "Who does the policy NOT apply to?",
+        "options": ["Customer support and security teams", "Managers", "New employees"],
+        "answer": "Customer support and security teams",
+        "why": "This policy does not apply to the customer support and security teams."
+      },
+      {
+        "prompt": "Why is the company making this change?",
+        "options": ["Because of feedback from a survey", "Because the office is closing", "Because of a new law"],
+        "answer": "Because of feedback from a survey",
+        "why": "Based on your feedback in last month's survey."
+      }
+    ]
+  },
+  {
+    "id": "reading-interview-story",
+    "title": "A short story: the interview",
+    "level": 3,
+    "summary": "Understand feelings and the message of a story",
+    "passage": [
+      "Meena's hands were cold as she waited outside the interview room. Twenty other people sat in the corridor, most of them in smart suits, talking confidently in English. She looked down at her simple cotton saree and wondered why she had come.",
+      "When her name was called, she walked in slowly. Three people sat behind a long table. The man in the middle looked at her CV and frowned. \"You studied in a Tamil-medium school?\" he asked.",
+      "\"Yes, sir,\" she said, and for a moment she couldn't think of anything else to say. Then she remembered what her father had told her that morning: speak slowly, and speak the truth.",
+      "So she told them how she had taught herself English with an old radio and a newspaper, how she had kept the accounts for her uncle's shop since she was fifteen, and how she had never once made a mistake in them. As she spoke, her voice grew steadier.",
+      "The woman on the left smiled for the first time. \"We meet many people who speak well,\" she said. \"We meet very few who can be trusted with money.\"",
+      "Two weeks later, the letter came. Meena read it three times before she let herself believe it."
+    ],
+    "rules": [
+      "Stories show feelings through details: cold hands, a frown, a steadier voice.",
+      "The past perfect shows what happened earlier: she had taught herself.",
+      "Ask what changed from the start to the end. That is often the message."
+    ],
+    "examples": [
+      "Meena's hands were cold as she waited outside the interview room.",
+      "Twenty other people sat in the corridor, most of them in smart suits, talking confidently in English.",
+      "She looked down at her simple cotton saree and wondered why she had come.",
+      "When her name was called, she walked in slowly.",
+      "Three people sat behind a long table.",
+      "The man in the middle looked at her CV and frowned."
+    ],
+    "uses": [
+      "Reading short stories for pleasure",
+      "Talking about characters and feelings",
+      "Finding the message in a story"
+    ],
+    "questions": [
+      {
+        "prompt": "How did Meena feel at the start?",
+        "options": ["Nervous and unsure", "Confident and happy", "Angry and bored"],
+        "answer": "Nervous and unsure",
+        "why": "Her hands were cold and she wondered why she had come."
+      },
+      {
+        "prompt": "Why did the man frown?",
+        "options": ["She studied in a Tamil-medium school", "She was late", "She had no CV"],
+        "answer": "She studied in a Tamil-medium school",
+        "why": "He looked at her CV and asked about her Tamil-medium school."
+      },
+      {
+        "prompt": "What advice had her father given her?",
+        "options": ["Speak slowly and speak the truth", "Wear a suit", "Talk about money"],
+        "answer": "Speak slowly and speak the truth",
+        "why": "Speak slowly, and speak the truth."
+      },
+      {
+        "prompt": "How did she learn English?",
+        "options": ["With an old radio and a newspaper", "At a big college", "From her uncle"],
+        "answer": "With an old radio and a newspaper",
+        "why": "She had taught herself English with an old radio and a newspaper."
+      },
+      {
+        "prompt": "What did the woman value most in Meena?",
+        "options": ["She could be trusted with money", "She spoke perfect English", "She wore a saree"],
+        "answer": "She could be trusted with money",
+        "why": "We meet very few who can be trusted with money."
+      },
+      {
+        "prompt": "What is the message of the story?",
+        "options": ["Honesty and real skills matter more than looking confident", "You must always wear a suit", "Tamil-medium students can't get jobs"],
+        "answer": "Honesty and real skills matter more than looking confident",
+        "why": "Meena got the job because of her honesty and skills."
+      }
+    ]
+  },
+  {
+    "id": "reading-opinion-market-cars",
+    "title": "Opinion: close the market street to cars?",
+    "level": 3,
+    "summary": "Follow an argument for and against",
+    "passage": [
+      "Every evening, the market street in our town turns into a parking lot. Cars and bikes crawl past stalls, horns blow, and shoppers squeeze between vehicles with their bags. The town council is now asking whether the street should be closed to vehicles from 4 to 9 p.m. In my view, it should.",
+      "The first reason is safety. Last year, there were eleven small accidents on this one street, and two children were hurt. A street with no vehicles is simply safer for families and older people.",
+      "Secondly, it could help business. In other cities that have tried this, shop owners were worried at first, but many later reported more customers, because people stayed longer and walked from shop to shop.",
+      "Of course, there are real problems. Older people and those carrying heavy shopping need a way to reach the street. Shop owners need deliveries. However, these can be solved: a parking area at each end, a few battery autos, and deliveries allowed only in the morning.",
+      "Change is never easy, but our market belongs to people, not to cars. I hope the council will give the idea a fair trial for three months."
+    ],
+    "rules": [
+      "An opinion text gives the writer's view early: In my view, it should.",
+      "Reasons are listed with words like the first reason and secondly.",
+      "The writer shows the other side with of course and answers it with however."
+    ],
+    "examples": [
+      "Every evening, the market street in our town turns into a parking lot.",
+      "Cars and bikes crawl past stalls, horns blow, and shoppers squeeze between vehicles with their bags.",
+      "The town council is now asking whether the street should be closed to vehicles from 4 to 9 p.m.",
+      "The first reason is safety.",
+      "Last year, there were eleven small accidents on this one street, and two children were hurt.",
+      "A street with no vehicles is simply safer for families and older people."
+    ],
+    "uses": [
+      "Reading opinion pieces in newspapers",
+      "Understanding both sides of an argument",
+      "Giving your own opinion with reasons"
+    ],
+    "questions": [
+      {
+        "prompt": "What is the council asking?",
+        "options": ["Whether to close the street to vehicles in the evening", "Whether to build a new market", "Whether to raise prices"],
+        "answer": "Whether to close the street to vehicles in the evening",
+        "why": "Whether the street should be closed to vehicles from 4 to 9 p.m."
+      },
+      {
+        "prompt": "What is the writer's view?",
+        "options": ["The street should be closed to vehicles", "The street should stay open", "The market should move"],
+        "answer": "The street should be closed to vehicles",
+        "why": "In my view, it should."
+      },
+      {
+        "prompt": "What is the first reason?",
+        "options": ["Safety", "Cost", "Noise"],
+        "answer": "Safety",
+        "why": "The first reason is safety."
+      },
+      {
+        "prompt": "What happened in other cities?",
+        "options": ["Many shops reported more customers", "All shops closed", "Prices went up"],
+        "answer": "Many shops reported more customers",
+        "why": "Many later reported more customers."
+      },
+      {
+        "prompt": "Which problem does the writer accept?",
+        "options": ["Older people need a way to reach the street", "Children don't like markets", "There are too many shops"],
+        "answer": "Older people need a way to reach the street",
+        "why": "Older people and those carrying heavy shopping need a way to reach the street."
+      },
+      {
+        "prompt": "What does the writer want the council to do?",
+        "options": ["Try the idea for three months", "Close the market forever", "Build more parking on the street"],
+        "answer": "Try the idea for three months",
+        "why": "Give the idea a fair trial for three months."
+      }
+    ]
+  },
+  {
+    "id": "reading-groundwater",
+    "title": "Article: the water under our feet",
+    "level": 3,
+    "summary": "Understand causes, effects and solutions",
+    "passage": [
+      "In many parts of Tamil Nadu, borewells that once found water at 30 metres now have to go down 300 metres or more. The water under the ground, called groundwater, is falling year after year. Why is this happening, and what can we do?",
+      "The main cause is simple: we take out water faster than rain can put it back. Farmers pump water for thirsty crops like sugarcane and paddy. Cities dig deeper borewells as they grow. At the same time, lakes and ponds that once soaked up rainwater have been filled with buildings and roads, so rain runs off into drains instead of into the ground.",
+      "The effects are serious. When the water level falls, wells dry up, pumping costs more electricity, and in coastal areas, sea water can enter the groundwater and make it salty.",
+      "There are solutions, and some are already working. Since 2003, new buildings in Tamil Nadu have had to collect rainwater, sending it into the ground through pits. Villages that have cleaned and repaired their old tanks have seen water return to their wells. Farmers who use drip irrigation can save up to half the water they used before.",
+      "Groundwater is invisible, so it is easy to forget. But every drop we save on the surface is a drop we can still find below."
+    ],
+    "rules": [
+      "Articles often ask a question at the start and answer it in the text.",
+      "Cause and effect words: the main cause is, so, as a result, the effects are.",
+      "Solutions are often given near the end, with examples."
+    ],
+    "examples": [
+      "In many parts of Tamil Nadu, borewells that once found water at 30 metres now have to go down 300 metres or more.",
+      "The water under the ground, called groundwater, is falling year after year.",
+      "Why is this happening, and what can we do?",
+      "The main cause is simple: we take out water faster than rain can put it back.",
+      "Farmers pump water for thirsty crops like sugarcane and paddy.",
+      "Cities dig deeper borewells as they grow."
+    ],
+    "uses": [
+      "Reading articles about the environment",
+      "Explaining causes and effects",
+      "Discussing problems and solutions"
+    ],
+    "questions": [
+      {
+        "prompt": "What is happening to groundwater?",
+        "options": ["It is falling year after year", "It is rising", "It is becoming warmer"],
+        "answer": "It is falling year after year",
+        "why": "The water under the ground is falling year after year."
+      },
+      {
+        "prompt": "What is the main cause?",
+        "options": ["We take out water faster than rain puts it back", "There is too much rain", "Borewells are too short"],
+        "answer": "We take out water faster than rain puts it back",
+        "why": "We take out water faster than rain can put it back."
+      },
+      {
+        "prompt": "Why does rain not go into the ground in cities?",
+        "options": ["Lakes and ponds were filled with buildings and roads", "Rain is too heavy", "The soil is too wet"],
+        "answer": "Lakes and ponds were filled with buildings and roads",
+        "why": "Lakes and ponds have been filled with buildings and roads."
+      },
+      {
+        "prompt": "What can happen in coastal areas?",
+        "options": ["Sea water can make the groundwater salty", "Wells fill with sand", "Fish enter the wells"],
+        "answer": "Sea water can make the groundwater salty",
+        "why": "Sea water can enter the groundwater and make it salty."
+      },
+      {
+        "prompt": "What have new buildings had to do since 2003?",
+        "options": ["Collect rainwater", "Use solar power", "Build lakes"],
+        "answer": "Collect rainwater",
+        "why": "New buildings in Tamil Nadu have had to collect rainwater."
+      },
+      {
+        "prompt": "How much water can drip irrigation save?",
+        "options": ["Up to half", "All of it", "Very little"],
+        "answer": "Up to half",
+        "why": "Farmers can save up to half the water."
+      }
+    ]
+  },
+  {
+    "id": "reading-letter-editor",
+    "title": "A letter to the editor",
+    "level": 3,
+    "summary": "Understand a formal complaint and its requests",
+    "passage": [
+      "To the Editor,",
+      "I am writing to draw attention to the terrible condition of Gandhi Road in Velachery. Since the drainage work was finished four months ago, the road has been left full of deep potholes, which fill with water every time it rains.",
+      "Last week, an elderly neighbour of mine fell from his two-wheeler after his wheel went into a hidden pothole. He was lucky to escape with a broken wrist. School vans now take a longer route, adding twenty minutes to children's journeys, and shop owners say fewer customers come.",
+      "Residents have complained to the corporation three times, both online and in person, but we have received only the same reply: the matter is under process.",
+      "I would like to request the corporation to repair the road before the monsoon begins, and to put up warning signs until then. I also hope that, in future, contractors will be required to repair roads properly as soon as their work is complete.",
+      "Yours faithfully,",
+      "R. Krishnan, Velachery"
+    ],
+    "rules": [
+      "A formal letter starts with the reason: I am writing to draw attention to...",
+      "Examples and facts make a complaint stronger: four months, three complaints.",
+      "Requests come near the end: I would like to request..."
+    ],
+    "examples": [
+      "I am writing to draw attention to the terrible condition of Gandhi Road in Velachery.",
+      "Since the drainage work was finished four months ago, the road has been left full of deep potholes, which fill with water every time it rains.",
+      "Last week, an elderly neighbour of mine fell from his two-wheeler after his wheel went into a hidden pothole.",
+      "He was lucky to escape with a broken wrist.",
+      "School vans now take a longer route, adding twenty minutes to children's journeys, and shop owners say fewer customers come.",
+      "I would like to request the corporation to repair the road before the monsoon begins, and to put up warning signs until then."
+    ],
+    "uses": [
+      "Reading complaints and letters in newspapers",
+      "Writing a strong, polite complaint",
+      "Following civic news"
+    ],
+    "questions": [
+      {
+        "prompt": "What is the letter about?",
+        "options": ["Potholes on Gandhi Road", "A new school", "A water shortage"],
+        "answer": "Potholes on Gandhi Road",
+        "why": "The road has been left full of deep potholes."
+      },
+      {
+        "prompt": "When did the problem start?",
+        "options": ["After the drainage work, four months ago", "Last week", "During the monsoon"],
+        "answer": "After the drainage work, four months ago",
+        "why": "Since the drainage work was finished four months ago."
+      },
+      {
+        "prompt": "What happened to the writer's neighbour?",
+        "options": ["He fell and broke his wrist", "He lost his job", "His shop closed"],
+        "answer": "He fell and broke his wrist",
+        "why": "He fell and was lucky to escape with a broken wrist."
+      },
+      {
+        "prompt": "What reply did residents get?",
+        "options": ["The matter is under process", "The road will be fixed tomorrow", "It is not our problem"],
+        "answer": "The matter is under process",
+        "why": "We have received only the same reply: the matter is under process."
+      },
+      {
+        "prompt": "What does the writer want first?",
+        "options": ["The road repaired before the monsoon", "A new road built", "The contractors arrested"],
+        "answer": "The road repaired before the monsoon",
+        "why": "I would like to request the corporation to repair the road before the monsoon."
+      },
+      {
+        "prompt": "What is the tone of the letter?",
+        "options": ["Serious and polite", "Funny", "Rude and angry"],
+        "answer": "Serious and polite",
+        "why": "It gives facts and makes polite requests."
+      }
+    ]
+  },
+  {
+    "id": "reading-article-millets",
+    "title": "Article: why millets are back",
+    "level": 3,
+    "summary": "Follow an argument with evidence and examples",
+    "passage": [
+      "Not long ago, ragi, kambu and thinai were seen as poor people's food. Today, they are on the menus of expensive cafés in Chennai and Bengaluru. What changed?",
+      "Part of the answer is health. Millets release sugar into the blood slowly, which helps people with diabetes, a disease that affects millions of Indians. They are also rich in fibre, iron and calcium. Ragi, for example, has far more calcium than rice or wheat.",
+      "The other part of the answer is the climate. Millets need much less water than paddy, and they can grow in poor soil and in heat that would kill other crops. As rains become less reliable, many farmers see them as a safer choice.",
+      "Still, there are challenges. Millets take longer to cook, and many young people find their taste unfamiliar. Processing them is also harder, so prices in shops can be high.",
+      "Supporters say the answer is to make millets easy to use: ready-to-cook mixes, millet idli batter and snacks. If that happens, our grandparents' food could become our children's favourite."
+    ],
+    "rules": [
+      "The opening question is answered in the following paragraphs.",
+      "Part of the answer and the other part show two reasons.",
+      "Still and however introduce problems after the positive points."
+    ],
+    "examples": [
+      "Not long ago, ragi, kambu and thinai were seen as poor people's food.",
+      "Today, they are on the menus of expensive cafés in Chennai and Bengaluru.",
+      "Part of the answer is health.",
+      "Millets release sugar into the blood slowly, which helps people with diabetes, a disease that affects millions of Indians.",
+      "They are also rich in fibre, iron and calcium.",
+      "Ragi, for example, has far more calcium than rice or wheat."
+    ],
+    "uses": [
+      "Reading articles about health and food",
+      "Understanding reasons and examples",
+      "Discussing the good and bad sides of an idea"
+    ],
+    "questions": [
+      {
+        "prompt": "How were millets seen in the past?",
+        "options": ["As poor people's food", "As expensive food", "As medicine only"],
+        "answer": "As poor people's food",
+        "why": "They were seen as poor people's food."
+      },
+      {
+        "prompt": "How do millets help people with diabetes?",
+        "options": ["They release sugar slowly", "They have no taste", "They are cheap"],
+        "answer": "They release sugar slowly",
+        "why": "Millets release sugar into the blood slowly."
+      },
+      {
+        "prompt": "What does ragi have much more of than rice?",
+        "options": ["Calcium", "Sugar", "Salt"],
+        "answer": "Calcium",
+        "why": "Ragi has far more calcium than rice or wheat."
+      },
+      {
+        "prompt": "Why are millets good for the climate?",
+        "options": ["They need less water", "They grow only in rain", "They need a lot of fertiliser"],
+        "answer": "They need less water",
+        "why": "Millets need much less water than paddy."
+      },
+      {
+        "prompt": "Which is a challenge mentioned?",
+        "options": ["They take longer to cook", "They are bad for health", "They can't grow in heat"],
+        "answer": "They take longer to cook",
+        "why": "Millets take longer to cook."
+      },
+      {
+        "prompt": "What is the writer's main point?",
+        "options": ["Millets are healthy and good for the climate, and could become popular again", "Millets should be banned", "Rice is better than millets"],
+        "answer": "Millets are healthy and good for the climate, and could become popular again",
+        "why": "The article gives health and climate reasons and a way forward."
+      }
+    ]
+  },
+  {
+    "id": "reading-story-train",
+    "title": "A short story: the stranger on the train",
+    "level": 3,
+    "summary": "Understand a story's twist and message",
+    "passage": [
+      "The night train to Madurai was full, and Lakshmi was annoyed to find a young man already sitting on her lower berth. He had a big backpack and looked tired.",
+      "\"Excuse me, this is my seat,\" she said, a little sharply. He looked at his ticket, then at hers, and his face fell. \"I'm so sorry. Mine is a waiting list ticket. I hoped no one would come.\"",
+      "Lakshmi was about to call the TTE. Then she noticed his hands were shaking, and he was holding a hospital file.",
+      "\"Is someone sick?\" she asked. He nodded. His father had had a heart attack that afternoon in Madurai, and he had left his office in Chennai with only the clothes he was wearing.",
+      "Lakshmi thought for a moment. Then she pointed to the upper berth above hers, which was empty. \"My daughter was meant to come with me, but she has an exam. Take hers. I'll explain to the TTE.\"",
+      "In the morning, as the train reached Madurai, he thanked her again and again. A month later, a small parcel arrived at her house. Inside was a box of sweets and a note: \"Appa is home and well. Thank you for seeing me, not just my mistake.\""
+    ],
+    "rules": [
+      "A twist is a change in the story you don't expect.",
+      "Small details, like shaking hands or a hospital file, show a character's feelings.",
+      "The last line often holds the message of the story."
+    ],
+    "examples": [
+      "The night train to Madurai was full, and Lakshmi was annoyed to find a young man already sitting on her lower berth.",
+      "He had a big backpack and looked tired.",
+      "Excuse me, this is my seat, she said, a little sharply.",
+      "He looked at his ticket, then at hers, and his face fell.",
+      "Mine is a waiting list ticket.",
+      "I hoped no one would come."
+    ],
+    "uses": [
+      "Reading stories for pleasure",
+      "Talking about kindness and choices",
+      "Retelling a story to someone"
+    ],
+    "questions": [
+      {
+        "prompt": "Why was Lakshmi annoyed at first?",
+        "options": ["A man was sitting on her berth", "The train was late", "She lost her ticket"],
+        "answer": "A man was sitting on her berth",
+        "why": "She found a young man sitting on her lower berth."
+      },
+      {
+        "prompt": "What kind of ticket did the man have?",
+        "options": ["A waiting list ticket", "A first class ticket", "No ticket"],
+        "answer": "A waiting list ticket",
+        "why": "Mine is a waiting list ticket."
+      },
+      {
+        "prompt": "What made Lakshmi change her mind?",
+        "options": ["She saw his shaking hands and hospital file", "The TTE told her to", "He paid her"],
+        "answer": "She saw his shaking hands and hospital file",
+        "why": "She noticed his hands were shaking and he was holding a hospital file."
+      },
+      {
+        "prompt": "Why was he going to Madurai?",
+        "options": ["His father had a heart attack", "For a holiday", "For an exam"],
+        "answer": "His father had a heart attack",
+        "why": "His father had had a heart attack."
+      },
+      {
+        "prompt": "Where did he sleep?",
+        "options": ["On the upper berth meant for her daughter", "On the floor", "On her berth"],
+        "answer": "On the upper berth meant for her daughter",
+        "why": "Take hers."
+      },
+      {
+        "prompt": "What is the message of the story?",
+        "options": ["Look past a mistake to see the person", "Always call the TTE", "Never travel at night"],
+        "answer": "Look past a mistake to see the person",
+        "why": "Thank you for seeing me, not just my mistake."
+      }
+    ]
+  },
+  {
+    "id": "reading-report-survey",
+    "title": "A short report on a survey",
+    "level": 3,
+    "summary": "Understand results, numbers and conclusions",
+    "passage": [
+      "Report: How our employees travel to work",
+      "Last month, 240 of our 300 employees answered a short survey about their journey to the office.",
+      "The results show that 45% travel by two-wheeler, 25% by bus, 15% by car and 10% by metro. Only 5% walk or cycle.",
+      "The average journey takes 52 minutes each way. Bus users have the longest journeys, at 70 minutes on average, while metro users take only 35 minutes, even though many live further away.",
+      "When asked what would help most, 60% chose flexible start times, so they could avoid the worst traffic. 30% asked for a company bus from the metro station.",
+      "Recommendation: We suggest a three-month trial of flexible start times between 8 and 10 a.m., and a shuttle from Guindy metro station in the mornings and evenings. We will measure journey times again at the end of the trial."
+    ],
+    "rules": [
+      "Reports have clear parts: what was done, results, and recommendations.",
+      "Percentages and averages compare groups. Read the numbers carefully.",
+      "Recommendations use we suggest and we recommend."
+    ],
+    "examples": [
+      "Report: How our employees travel to work",
+      "Last month, 240 of our 300 employees answered a short survey about their journey to the office.",
+      "The results show that 45% travel by two-wheeler, 25% by bus, 15% by car and 10% by metro.",
+      "The average journey takes 52 minutes each way.",
+      "Bus users have the longest journeys, at 70 minutes on average, while metro users take only 35 minutes, even though many live further away.",
+      "When asked what would help most, 60% chose flexible start times, so they could avoid the worst traffic."
+    ],
+    "uses": [
+      "Reading reports at work",
+      "Understanding survey results and charts",
+      "Writing your own recommendations"
+    ],
+    "questions": [
+      {
+        "prompt": "How many employees answered the survey?",
+        "options": ["240", "300", "60"],
+        "answer": "240",
+        "why": "240 of our 300 employees answered."
+      },
+      {
+        "prompt": "What is the most common way to travel?",
+        "options": ["Two-wheeler", "Bus", "Metro"],
+        "answer": "Two-wheeler",
+        "why": "45% travel by two-wheeler."
+      },
+      {
+        "prompt": "Which group has the longest journeys?",
+        "options": ["Bus users", "Metro users", "Car users"],
+        "answer": "Bus users",
+        "why": "Bus users have the longest journeys, at 70 minutes."
+      },
+      {
+        "prompt": "What surprising fact about metro users is mentioned?",
+        "options": ["They are faster though many live further away", "They all live near the office", "They are the biggest group"],
+        "answer": "They are faster though many live further away",
+        "why": "Metro users take only 35 minutes, even though many live further away."
+      },
+      {
+        "prompt": "What did most people say would help?",
+        "options": ["Flexible start times", "A higher salary", "Free parking"],
+        "answer": "Flexible start times",
+        "why": "60% chose flexible start times."
+      },
+      {
+        "prompt": "What does the report recommend?",
+        "options": ["A trial of flexible times and a metro shuttle", "Closing the office", "Buying cars for everyone"],
+        "answer": "A trial of flexible times and a metro shuttle",
+        "why": "We suggest a three-month trial and a shuttle from Guindy."
       }
     ]
   }

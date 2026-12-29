@@ -570,6 +570,204 @@
     ]
   },
   {
+    "id": "possessive-s",
+    "title": "Ravi's bag, my parents' house: 's and of",
+    "level": 1,
+    "summary": "Saying who owns something",
+    "rules": [
+      "Add 's to a person or animal to show it belongs to them: Ravi's bag, my mother's phone, the dog's food.",
+      "For a plural that ends in -s, add only an apostrophe: my parents' house, the students' books.",
+      "For irregular plurals, add 's: the children's toys, women's clothes.",
+      "For things, use of: the door of the car, the end of the road, the name of the street.",
+      "It's means it is. Its means belonging to it, with no apostrophe: It's raining. The cat licked its paw.",
+      "Use whose to ask who owns something: Whose phone is this? It's Priya's."
+    ],
+    "examples": [
+      "This is my brother's car.",
+      "My parents' house is in Madurai.",
+      "The children's school is near the temple.",
+      "What's the name of the hotel?",
+      "The dog is wagging its tail.",
+      "Whose bag is this? It's Kumar's.",
+      "We met at my friend's wedding."
+    ],
+    "uses": [
+      "Talking about family and things people own",
+      "Writing names and addresses correctly",
+      "Asking whose something is"
+    ],
+    "questions": [
+      {
+        "prompt": "This is my ___ phone.",
+        "options": ["sister's", "sisters", "sister"],
+        "answer": "sister's",
+        "why": "One sister: sister's."
+      },
+      {
+        "prompt": "My ___ house is near the bus stand. (both my parents)",
+        "options": ["parents'", "parent's", "parents's"],
+        "answer": "parents'",
+        "why": "Plural ending in -s: add only an apostrophe."
+      },
+      {
+        "prompt": "The ___ toys are on the floor.",
+        "options": ["children's", "childrens'", "childs'"],
+        "answer": "children's",
+        "why": "Irregular plural: children's."
+      },
+      {
+        "prompt": "Our house is at the end ___ the road.",
+        "options": ["of", "'s", "from"],
+        "answer": "of",
+        "why": "For things, use of."
+      },
+      {
+        "prompt": "The cat is eating ___ food.",
+        "options": ["its", "it's", "it is"],
+        "answer": "its",
+        "why": "Its means belonging to it."
+      },
+      {
+        "prompt": "___ bag is this?",
+        "options": ["Whose", "Who's", "Who"],
+        "answer": "Whose",
+        "why": "Whose asks who owns something."
+      }
+    ]
+  },
+  {
+    "id": "someone-anyone",
+    "title": "Someone, anyone, no one, everyone",
+    "level": 1,
+    "summary": "Some-, any-, no- and every- words",
+    "rules": [
+      "Use someone, something, somewhere in positive sentences and offers: Someone is at the door. Would you like something to drink?",
+      "Use anyone, anything, anywhere in questions and negatives: Is anyone there? I didn't buy anything.",
+      "Use no one, nothing, nowhere with a positive verb, never with not: Nobody called. (Not: Nobody didn't call.)",
+      "Everyone, everything and everywhere mean all: Everyone is here. I looked everywhere.",
+      "These words take a singular verb: Everyone is happy. Nobody knows.",
+      "Anyone in a positive sentence means it doesn't matter who: Anyone can learn English."
+    ],
+    "examples": [
+      "Someone left a bag on the bus.",
+      "Is there anything I can do?",
+      "I didn't see anyone at the gate.",
+      "Nobody knows the answer.",
+      "Everyone in my family likes biryani.",
+      "I can't find my keys anywhere.",
+      "Anyone can learn to cook."
+    ],
+    "uses": [
+      "Asking questions in shops and offices",
+      "Talking about people in general",
+      "Looking for lost things"
+    ],
+    "questions": [
+      {
+        "prompt": "There's ___ at the door. Can you open it?",
+        "options": ["someone", "anyone", "no one"],
+        "answer": "someone",
+        "why": "Positive sentence: someone."
+      },
+      {
+        "prompt": "Did you buy ___ at the market?",
+        "options": ["anything", "something", "nothing"],
+        "answer": "anything",
+        "why": "Question: anything."
+      },
+      {
+        "prompt": "I didn't meet ___ at the party.",
+        "options": ["anyone", "someone", "no one"],
+        "answer": "anyone",
+        "why": "Negative with not: anyone."
+      },
+      {
+        "prompt": "___ called while you were out.",
+        "options": ["Nobody", "Anybody", "Nothing"],
+        "answer": "Nobody",
+        "why": "Nobody with a positive verb."
+      },
+      {
+        "prompt": "Everyone ___ ready for the trip.",
+        "options": ["is", "are", "were be"],
+        "answer": "is",
+        "why": "Everyone takes a singular verb."
+      },
+      {
+        "prompt": "I don't know ___ about it.",
+        "options": ["anything", "nothing", "something"],
+        "answer": "anything",
+        "why": "Not + anything, never not + nothing."
+      }
+    ]
+  },
+  {
+    "id": "prepositions-movement",
+    "title": "Into, out of, across, through, along, past",
+    "level": 1,
+    "summary": "Words for moving from place to place",
+    "rules": [
+      "Into and out of are for going inside and outside: Get into the car. She came out of the shop.",
+      "Across is from one side to the other: Walk across the road. Through is in one side and out the other: The train went through a tunnel.",
+      "Along means following a line: We walked along the beach.",
+      "Past means going by something: Go past the temple and turn left.",
+      "Up and down: Go up the stairs. Come down the hill. Over and under: Jump over the wall. Go under the bridge.",
+      "Towards means in the direction of: He ran towards the bus. Get on and off a bus, train or bike; get into and out of a car or auto."
+    ],
+    "examples": [
+      "Get into the auto, please.",
+      "She walked out of the room.",
+      "Be careful when you walk across the road.",
+      "The bus goes through the city centre.",
+      "We walked along the beach in the evening.",
+      "Go past the bank and turn right.",
+      "Get off the bus at the next stop."
+    ],
+    "uses": [
+      "Giving and following directions",
+      "Talking about travel",
+      "Telling stories about where you went"
+    ],
+    "questions": [
+      {
+        "prompt": "He jumped ___ the pool.",
+        "options": ["into", "in to", "on"],
+        "answer": "into",
+        "why": "Into for moving inside."
+      },
+      {
+        "prompt": "Walk ___ the road carefully.",
+        "options": ["across", "along", "past"],
+        "answer": "across",
+        "why": "From one side to the other: across."
+      },
+      {
+        "prompt": "The train went ___ a long tunnel.",
+        "options": ["through", "across", "over"],
+        "answer": "through",
+        "why": "In one side and out the other."
+      },
+      {
+        "prompt": "Go ___ the temple and turn left.",
+        "options": ["past", "pass", "passed"],
+        "answer": "past",
+        "why": "Going by something: past."
+      },
+      {
+        "prompt": "Get ___ the bus at Central Station.",
+        "options": ["off", "out", "down from"],
+        "answer": "off",
+        "why": "Get off a bus."
+      },
+      {
+        "prompt": "She got ___ the car and locked it.",
+        "options": ["out of", "off from", "out from of"],
+        "answer": "out of",
+        "why": "Get out of a car."
+      }
+    ]
+  },
+  {
     "id": "countable",
     "title": "Much, many and a lot of",
     "level": 2,
@@ -1270,6 +1468,534 @@
         "options": ["into", "across", "along"],
         "answer": "into",
         "why": "Going inside something, so into."
+      }
+    ]
+  },
+  {
+    "id": "as-as",
+    "title": "As tall as, the same as, different from",
+    "level": 2,
+    "summary": "Saying two things are equal or not",
+    "rules": [
+      "Use as + adjective + as to say two things are equal: Ravi is as tall as his father.",
+      "Use not as + adjective + as to say one is less: This phone is not as expensive as that one.",
+      "Use the same as for things that are equal: My bag is the same as yours.",
+      "Use different from for things that are not the same: Chennai is different from Mumbai.",
+      "Make a comparison stronger or softer with much, a lot, a bit or a little: much cheaper, a bit taller.",
+      "After than and as, people usually say me, him, her in speech: She is taller than me."
+    ],
+    "examples": [
+      "My son is as tall as me now.",
+      "The bus is not as fast as the train.",
+      "Your phone is the same as mine.",
+      "Life in a village is very different from life in a city.",
+      "This shop is a lot cheaper than that one.",
+      "The second test was a bit easier than the first.",
+      "He works as hard as anyone in the office."
+    ],
+    "uses": [
+      "Comparing prices when you shop",
+      "Talking about family members",
+      "Comparing two places or two jobs"
+    ],
+    "questions": [
+      {
+        "prompt": "Priya is ___ tall as her sister.",
+        "options": ["as", "so", "than"],
+        "answer": "as",
+        "why": "As + adjective + as for equal things."
+      },
+      {
+        "prompt": "Bikes are not as expensive ___ cars.",
+        "options": ["as", "than", "like"],
+        "answer": "as",
+        "why": "Not as ... as."
+      },
+      {
+        "prompt": "Your shirt is the same ___ mine.",
+        "options": ["as", "like", "than"],
+        "answer": "as",
+        "why": "The same as."
+      },
+      {
+        "prompt": "This film is very different ___ the book.",
+        "options": ["from", "than", "with"],
+        "answer": "from",
+        "why": "Different from."
+      },
+      {
+        "prompt": "This flat is ___ bigger than our old one.",
+        "options": ["much", "very", "more"],
+        "answer": "much",
+        "why": "Use much, not very, before a comparative."
+      },
+      {
+        "prompt": "She sings as well ___ her mother.",
+        "options": ["as", "than", "like"],
+        "answer": "as",
+        "why": "As ... as."
+      }
+    ]
+  },
+  {
+    "id": "future-plans",
+    "title": "I'm meeting him tomorrow: present tenses for the future",
+    "level": 2,
+    "summary": "Fixed plans and timetables",
+    "rules": [
+      "Use the present continuous for plans you have fixed, often with a time and a place: I'm meeting Ravi at six.",
+      "Use the present simple for timetables and schedules: The train leaves at 7.15. The film starts at nine.",
+      "Use going to for plans you have decided, even if nothing is booked: I'm going to learn swimming.",
+      "Use will for decisions you make while speaking: It's raining. I'll take an umbrella.",
+      "After when, as soon as, before and after, use the present, not will: I'll call you when I reach home.",
+      "Questions about plans often use the present continuous: What are you doing this weekend?"
+    ],
+    "examples": [
+      "I'm meeting my manager tomorrow at ten.",
+      "We're flying to Delhi on Friday.",
+      "The bus leaves at 6.30 in the morning.",
+      "The shop opens at nine on Sundays.",
+      "What are you doing on Saturday evening?",
+      "I'll call you when I reach the station.",
+      "My sister is getting married in May."
+    ],
+    "uses": [
+      "Talking about your weekend plans",
+      "Reading travel times and schedules",
+      "Making arrangements with friends"
+    ],
+    "questions": [
+      {
+        "prompt": "I ___ my dentist at four tomorrow. It's booked.",
+        "options": ["am seeing", "see", "will seeing"],
+        "answer": "am seeing",
+        "why": "A fixed plan: present continuous."
+      },
+      {
+        "prompt": "The train ___ at 7.15 every morning.",
+        "options": ["leaves", "is leaving", "will leaves"],
+        "answer": "leaves",
+        "why": "Timetable: present simple."
+      },
+      {
+        "prompt": "What ___ this weekend?",
+        "options": ["are you doing", "do you do", "you are doing"],
+        "answer": "are you doing",
+        "why": "Asking about plans: present continuous."
+      },
+      {
+        "prompt": "I'll call you when I ___ home.",
+        "options": ["reach", "will reach", "reached"],
+        "answer": "reach",
+        "why": "After when, use the present for the future."
+      },
+      {
+        "prompt": "The phone is ringing. I ___ get it.",
+        "options": ["'ll", "am going", "get"],
+        "answer": "'ll",
+        "why": "A decision made now: will."
+      },
+      {
+        "prompt": "The film ___ at nine, so let's eat first.",
+        "options": ["starts", "is starting at", "will starts"],
+        "answer": "starts",
+        "why": "Timetables use the present simple."
+      }
+    ]
+  },
+  {
+    "id": "zero-conditional",
+    "title": "If you heat ice, it melts: facts and habits",
+    "level": 2,
+    "summary": "If and when for things that are always true",
+    "rules": [
+      "Use if + present, then present, for facts and things that always happen: If you heat ice, it melts.",
+      "You can use when instead of if in these sentences: When I drink coffee at night, I can't sleep.",
+      "It is different from the first conditional, which is about one future situation: If it rains tomorrow, I'll stay home.",
+      "Use it for instructions too: If the light turns red, press the button.",
+      "Unless means if not: Plants die unless you water them. (= if you don't water them.)",
+      "Don't use will in either part of a zero conditional sentence."
+    ],
+    "examples": [
+      "If you heat water to 100 degrees, it boils.",
+      "If I eat too much rice, I feel sleepy.",
+      "When it rains, the roads flood here.",
+      "If the baby cries, she is usually hungry.",
+      "Milk goes bad if you don't keep it in the fridge.",
+      "If you press this button, the machine stops.",
+      "Plants die unless you water them."
+    ],
+    "uses": [
+      "Explaining facts and how things work",
+      "Talking about your habits",
+      "Giving instructions"
+    ],
+    "questions": [
+      {
+        "prompt": "If you heat ice, it ___.",
+        "options": ["melts", "will melt", "melted"],
+        "answer": "melts",
+        "why": "A fact: present + present."
+      },
+      {
+        "prompt": "When I ___ coffee at night, I can't sleep.",
+        "options": ["drink", "will drink", "drank"],
+        "answer": "drink",
+        "why": "A habit: present."
+      },
+      {
+        "prompt": "Milk goes bad if you ___ keep it in the fridge.",
+        "options": ["don't", "won't", "didn't"],
+        "answer": "don't",
+        "why": "Present in the if part."
+      },
+      {
+        "prompt": "Plants die ___ you water them.",
+        "options": ["unless", "if", "when"],
+        "answer": "unless",
+        "why": "Unless means if not."
+      },
+      {
+        "prompt": "If you mix red and yellow, you ___ orange.",
+        "options": ["get", "will got", "got"],
+        "answer": "get",
+        "why": "Always true, so present + present."
+      },
+      {
+        "prompt": "If the light ___ red, press the button.",
+        "options": ["turns", "will turn", "turned"],
+        "answer": "turns",
+        "why": "Instructions use the present."
+      }
+    ]
+  },
+  {
+    "id": "be-able-to",
+    "title": "Can, could, be able to, manage to",
+    "level": 2,
+    "summary": "Ability in every tense",
+    "rules": [
+      "Can and could have no future or perfect form. Use be able to instead: I'll be able to come tomorrow. I haven't been able to sleep.",
+      "Could is for general ability in the past: I could swim when I was six.",
+      "For one difficult thing you did in the past, use was able to or managed to, not could: The door was stuck, but I managed to open it.",
+      "Couldn't is fine for one time in the past: I couldn't find my keys this morning.",
+      "After other modals, use be able to: You might be able to get a seat. You should be able to finish it.",
+      "Manage to means you succeeded even though it was hard: We managed to catch the last bus."
+    ],
+    "examples": [
+      "I'll be able to help you after six.",
+      "I haven't been able to call him today.",
+      "She could read when she was four.",
+      "The road was blocked, but we managed to reach on time.",
+      "He was able to fix the fan himself.",
+      "You might be able to get a ticket online.",
+      "I couldn't sleep last night because of the noise."
+    ],
+    "uses": [
+      "Talking about future plans and what you can do",
+      "Telling stories about hard things you did",
+      "Saying what you couldn't do"
+    ],
+    "questions": [
+      {
+        "prompt": "I'll ___ come to the meeting tomorrow.",
+        "options": ["be able to", "can", "could"],
+        "answer": "be able to",
+        "why": "Future of can: will be able to."
+      },
+      {
+        "prompt": "I haven't ___ sleep well this week.",
+        "options": ["been able to", "can", "could"],
+        "answer": "been able to",
+        "why": "Perfect of can: have been able to."
+      },
+      {
+        "prompt": "The exam was hard, but I ___ pass.",
+        "options": ["managed to", "could", "can"],
+        "answer": "managed to",
+        "why": "One difficult success in the past: managed to."
+      },
+      {
+        "prompt": "When I was young, I ___ run very fast.",
+        "options": ["could", "managed to", "will be able to"],
+        "answer": "could",
+        "why": "General ability in the past: could."
+      },
+      {
+        "prompt": "You might ___ get a seat if you go early.",
+        "options": ["be able to", "can", "could to"],
+        "answer": "be able to",
+        "why": "After might, use be able to."
+      },
+      {
+        "prompt": "I ___ find my keys this morning.",
+        "options": ["couldn't", "can't found", "couldn't to"],
+        "answer": "couldn't",
+        "why": "Couldn't + base verb."
+      }
+    ]
+  },
+  {
+    "id": "quantifiers",
+    "title": "Few, a few, little, a little, each, every, most, none",
+    "level": 2,
+    "summary": "Saying how many or how much",
+    "rules": [
+      "A few (countable) and a little (uncountable) mean some, a small amount: I have a few friends here. I have a little money.",
+      "Few and little without a mean almost none, and sound negative: Few people came. There is little time.",
+      "Each and every take a singular noun and verb: Every student has a book. Each room is clean.",
+      "Each is for things one by one; every is for all of a group: Each child got a gift. Every child likes sweets.",
+      "Most, some, all and none can go with of + the or my: Most of my friends live here. None of them came.",
+      "Use all with a plural noun: All the shops are closed. Use the whole with a singular: the whole day."
+    ],
+    "examples": [
+      "I have a few questions.",
+      "Can I have a little sugar, please?",
+      "Few people know about this place.",
+      "Every house on this street has a garden.",
+      "Each child got a small gift.",
+      "Most of my friends work in IT.",
+      "None of the shops were open."
+    ],
+    "uses": [
+      "Talking about amounts when you cook or shop",
+      "Describing groups of people",
+      "Answering survey questions"
+    ],
+    "questions": [
+      {
+        "prompt": "I need ___ help with this form.",
+        "options": ["a little", "a few", "many"],
+        "answer": "a little",
+        "why": "Help is uncountable: a little."
+      },
+      {
+        "prompt": "There are ___ good restaurants near my office.",
+        "options": ["a few", "a little", "much"],
+        "answer": "a few",
+        "why": "Restaurants are countable: a few."
+      },
+      {
+        "prompt": "___ people came, so the hall was almost empty.",
+        "options": ["Few", "A few", "A little"],
+        "answer": "Few",
+        "why": "Few means almost none."
+      },
+      {
+        "prompt": "Every student ___ a uniform.",
+        "options": ["has", "have", "are having"],
+        "answer": "has",
+        "why": "Every + singular verb."
+      },
+      {
+        "prompt": "___ of my friends came to the party. I was sad.",
+        "options": ["None", "Every", "Each"],
+        "answer": "None",
+        "why": "None of means not one."
+      },
+      {
+        "prompt": "Most ___ friends live in Chennai.",
+        "options": ["of my", "of", "my of"],
+        "answer": "of my",
+        "why": "Most of + my + noun."
+      }
+    ]
+  },
+  {
+    "id": "subject-questions",
+    "title": "Who called you? or Who did you call?",
+    "level": 2,
+    "summary": "Questions about the subject and the object",
+    "rules": [
+      "When who or what is the subject (the doer), don't use do, does or did: Who called you? What happened?",
+      "When who or what is the object, use do, does or did: Who did you call? What did you buy?",
+      "Compare: Who saw Ravi? (Someone saw him.) Who did Ravi see? (Ravi saw someone.)",
+      "With subject questions, the verb takes -s or past form directly: Who lives here? Who broke the glass?",
+      "Which and how many work the same way: Which bus goes to Anna Nagar? How many people came?",
+      "Never say What did happen? Say What happened?"
+    ],
+    "examples": [
+      "Who called you last night?",
+      "Who did you call last night?",
+      "What happened at the office?",
+      "Who lives in that big house?",
+      "Which bus goes to the airport?",
+      "How many people came to the wedding?",
+      "Who broke the window?"
+    ],
+    "uses": [
+      "Asking about events and news",
+      "Finding out who did something",
+      "Asking for directions and buses"
+    ],
+    "questions": [
+      {
+        "prompt": "Who ___ the window? (someone broke it)",
+        "options": ["broke", "did break", "did broke"],
+        "answer": "broke",
+        "why": "Who is the doer, so no did."
+      },
+      {
+        "prompt": "Who ___ you meet at the market?",
+        "options": ["did", "do", "was"],
+        "answer": "did",
+        "why": "Who is the object, so use did."
+      },
+      {
+        "prompt": "What ___ at the meeting?",
+        "options": ["happened", "did happen", "happen"],
+        "answer": "happened",
+        "why": "What is the subject: What happened?"
+      },
+      {
+        "prompt": "Which bus ___ to the railway station?",
+        "options": ["goes", "does go", "go"],
+        "answer": "goes",
+        "why": "Which bus is the subject: goes."
+      },
+      {
+        "prompt": "Who ___ in this flat?",
+        "options": ["lives", "does live", "do live"],
+        "answer": "lives",
+        "why": "Subject question: lives."
+      },
+      {
+        "prompt": "How many people ___ to the wedding?",
+        "options": ["came", "did come", "did came"],
+        "answer": "came",
+        "why": "Subject question: no did."
+      }
+    ]
+  },
+  {
+    "id": "so-such",
+    "title": "So, such, what a: making feelings stronger",
+    "level": 2,
+    "summary": "So tired, such a nice day, what a surprise!",
+    "rules": [
+      "Use so + adjective or adverb: The tea is so hot. He drives so fast.",
+      "Use such + a + adjective + singular noun: It's such a nice day. She is such a kind person.",
+      "Use such + adjective + plural or uncountable noun: They are such good friends. It was such bad weather.",
+      "So ... that and such ... that show a result: It was so hot that we stayed inside.",
+      "What a + noun! and How + adjective! show strong feelings: What a surprise! How beautiful!",
+      "Don't say so much + adjective. Say so: I'm so happy, not I'm so much happy."
+    ],
+    "examples": [
+      "I'm so tired today.",
+      "It's such a beautiful temple.",
+      "They are such lovely people.",
+      "The film was so long that I fell asleep.",
+      "It was such a hot day that we went to the beach.",
+      "What a lovely surprise!",
+      "How kind of you!"
+    ],
+    "uses": [
+      "Showing your feelings in conversation",
+      "Giving compliments",
+      "Describing your day"
+    ],
+    "questions": [
+      {
+        "prompt": "The food was ___ spicy.",
+        "options": ["so", "such", "such a"],
+        "answer": "so",
+        "why": "So + adjective."
+      },
+      {
+        "prompt": "It's ___ nice day. Let's go out.",
+        "options": ["such a", "so", "so a"],
+        "answer": "such a",
+        "why": "Such a + adjective + singular noun."
+      },
+      {
+        "prompt": "They are ___ good neighbours.",
+        "options": ["such", "so", "such a"],
+        "answer": "such",
+        "why": "Such + adjective + plural noun."
+      },
+      {
+        "prompt": "It was so hot ___ we stayed inside.",
+        "options": ["that", "than", "so"],
+        "answer": "that",
+        "why": "So ... that for a result."
+      },
+      {
+        "prompt": "___ a beautiful saree!",
+        "options": ["What", "How", "So"],
+        "answer": "What",
+        "why": "What a + noun!"
+      },
+      {
+        "prompt": "I'm ___ happy for you!",
+        "options": ["so", "so much", "such"],
+        "answer": "so",
+        "why": "So + adjective, not so much."
+      }
+    ]
+  },
+  {
+    "id": "adjective-order",
+    "title": "A lovely big old wooden table: the order of adjectives",
+    "level": 2,
+    "summary": "Which describing word comes first",
+    "rules": [
+      "When you use two or more adjectives, opinion comes first: a lovely day, a beautiful old house.",
+      "Then usually size, age, shape, colour, origin and material: a big old round brown Indian wooden table.",
+      "In everyday speech, two or three adjectives are enough: a small red car, a nice new phone.",
+      "Use and between two adjectives after the verb: The room is big and bright.",
+      "Don't put and between adjectives before a noun of different kinds: a big red bus, not a big and red bus.",
+      "A noun can describe another noun, and it goes last: a cotton shirt, a cricket ball, a bus stop."
+    ],
+    "examples": [
+      "She wore a beautiful red silk saree.",
+      "We bought a nice new fridge.",
+      "He has a small black dog.",
+      "It's a big old house near the river.",
+      "I want a cheap plastic chair.",
+      "My room is small and bright.",
+      "They live in a lovely little village."
+    ],
+    "uses": [
+      "Describing things you want to buy",
+      "Describing places and people",
+      "Writing descriptions and reviews"
+    ],
+    "questions": [
+      {
+        "prompt": "She has a ___ car.",
+        "options": ["small red", "red small", "small and red"],
+        "answer": "small red",
+        "why": "Size before colour."
+      },
+      {
+        "prompt": "It's a ___ house.",
+        "options": ["beautiful old", "old beautiful", "beautiful and old the"],
+        "answer": "beautiful old",
+        "why": "Opinion first, then age."
+      },
+      {
+        "prompt": "I bought a ___ shirt.",
+        "options": ["blue cotton", "cotton blue", "blue and cotton"],
+        "answer": "blue cotton",
+        "why": "Colour before material."
+      },
+      {
+        "prompt": "The room is big ___ bright.",
+        "options": ["and", "but so", "or"],
+        "answer": "and",
+        "why": "After the verb, use and."
+      },
+      {
+        "prompt": "He gave me a ___ watch.",
+        "options": ["lovely Swiss", "Swiss lovely", "lovely and Swiss"],
+        "answer": "lovely Swiss",
+        "why": "Opinion before origin."
+      },
+      {
+        "prompt": "We bought a ___ table.",
+        "options": ["long brown wooden", "wooden long brown", "brown wooden long"],
+        "answer": "long brown wooden",
+        "why": "Size, colour, then material."
       }
     ]
   },
@@ -2120,6 +2846,72 @@
         "options": ["Being", "Been", "Be"],
         "answer": "Being",
         "why": "Being gives a reason: because she is a teacher."
+      }
+    ]
+  },
+  {
+    "id": "relative-extra",
+    "title": "My brother, who lives in Dubai, ...: extra information",
+    "level": 3,
+    "summary": "Commas, leaving out who and that",
+    "rules": [
+      "Some relative clauses add extra information. Put commas around them: My brother, who lives in Dubai, is coming home.",
+      "With commas, use who or which, never that: Chennai, which is by the sea, is very hot.",
+      "Without commas, the clause tells you which one: The man who lives next door is a doctor.",
+      "You can leave out who, which or that when it is the object: The book (that) I bought is very good.",
+      "You can't leave it out when it is the subject: The man who called is my uncle. (Not: The man called is my uncle.)",
+      "Use where for places and when for times: the town where I grew up, the day when we met."
+    ],
+    "examples": [
+      "My sister, who is a nurse, works in Bengaluru.",
+      "Madurai, which is famous for its temple, is my hometown.",
+      "The phone I bought last week is already broken.",
+      "The people who live upstairs are very kind.",
+      "This is the school where I studied.",
+      "I'll never forget the day when I got my first job.",
+      "My father, who is seventy, still walks every morning."
+    ],
+    "uses": [
+      "Adding extra details in speaking and writing",
+      "Describing people and places",
+      "Writing longer sentences"
+    ],
+    "questions": [
+      {
+        "prompt": "My uncle, ___ lives in Delhi, is visiting us.",
+        "options": ["who", "that", "which"],
+        "answer": "who",
+        "why": "With commas, use who for people."
+      },
+      {
+        "prompt": "Ooty, ___ is in the hills, is cool all year.",
+        "options": ["which", "that", "who"],
+        "answer": "which",
+        "why": "With commas, use which for places and things."
+      },
+      {
+        "prompt": "The bag ___ I bought is too small.",
+        "options": ["that", "who", "where"],
+        "answer": "that",
+        "why": "Use that or which for things. You can also leave it out here."
+      },
+      {
+        "prompt": "The man ___ called you is my uncle.",
+        "options": ["who", "whose", "where"],
+        "answer": "who",
+        "why": "When it is the subject, you need who."
+      },
+      {
+        "prompt": "This is the village ___ my father was born.",
+        "options": ["where", "which", "when"],
+        "answer": "where",
+        "why": "Where for places."
+      },
+      {
+        "prompt": "My brother, ___ works in a bank, is coming home.",
+        "options": ["who", "that", "which"],
+        "answer": "who",
+        "why": "With commas, use who for people, not that."
       }
     ]
   }

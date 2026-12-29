@@ -1,7 +1,7 @@
 name: sollunga
 description: "Sollunga — a fun, fast-paced gaming app to learn English vocabulary, spelling, synonyms and grammar."
 publish_to: "none"
-version: 1.13.0+17
+version: 1.18.0+22
 
 environment:
   sdk: ">=3.3.0 <4.0.0"
@@ -24,6 +24,9 @@ dependencies:
   google_sign_in: ^7.2.0
   googleapis: ^19.0.0
   extension_google_sign_in_as_googleapis_auth: ^3.0.0
+  record: ^7.2.0
+  audioplayers: ^6.8.1
+  path_provider: ^2.1.7
 
 dev_dependencies:
   flutter_test:

@@ -117,6 +117,151 @@
     ]
   },
   {
+    "id": "talk-weekend",
+    "title": "My last weekend",
+    "level": 1,
+    "prompt": "Tell me about your last weekend.",
+    "ideas": [
+      "Where you went",
+      "Who you were with",
+      "What you ate",
+      "The best part",
+      "How you felt"
+    ],
+    "phrases": [
+      "Last weekend, I…",
+      "On Saturday morning,…",
+      "After that, we…",
+      "The best part was…",
+      "In the evening,…",
+      "I felt…",
+      "It was a… weekend.",
+      "Next weekend, I want to…"
+    ],
+    "model": "Last weekend was quiet but nice. On Saturday morning, I took my children to the park near our house, and they played on the swings for an hour. After that, we bought vegetables at the market. In the evening, my brother's family came over, and my wife made chicken biryani. The best part was Sunday. We all went to the beach in the evening and ate sundal and ice cream. I felt really relaxed. Next weekend, I want to visit my parents in our village.",
+    "uses": [
+      "Chatting with colleagues on Monday morning",
+      "Telling friends about your plans and memories",
+      "Writing a short message about your weekend"
+    ]
+  },
+  {
+    "id": "talk-my-house",
+    "title": "My home",
+    "level": 1,
+    "prompt": "Describe your home.",
+    "ideas": [
+      "Where it is",
+      "How many rooms",
+      "Your favourite room",
+      "What you can see from it",
+      "What you would change"
+    ],
+    "phrases": [
+      "I live in a… in…",
+      "It has… rooms.",
+      "My favourite room is… because…",
+      "From the window, you can see…",
+      "There is a… near my house.",
+      "If I could, I would…",
+      "It's small but…",
+      "The best thing about it is…"
+    ],
+    "model": "I live in a two-bedroom flat on the third floor of a building in K.K. Nagar. It has a hall, a kitchen, two bedrooms and a small balcony. My favourite room is the balcony, because I keep my plants there and drink my tea every morning. From the balcony, you can see a big neem tree and the temple tower. There's a market just five minutes away, so shopping is easy. If I could, I would make the kitchen bigger, because three people can't cook at the same time.",
+    "uses": [
+      "Describing where you live to new friends",
+      "Talking to a house owner or agent",
+      "Writing about your home for a rental site"
+    ]
+  },
+  {
+    "id": "talk-best-friend",
+    "title": "My best friend",
+    "level": 1,
+    "prompt": "Tell me about your best friend.",
+    "ideas": [
+      "Their name and how you met",
+      "What they look like",
+      "What they are like",
+      "What you do together",
+      "Why they are special"
+    ],
+    "phrases": [
+      "My best friend is…",
+      "We met when…",
+      "She's / He's very…",
+      "We often…",
+      "What I like most about her / him is…",
+      "We have been friends for…",
+      "One time, we…",
+      "I'm lucky to have…"
+    ],
+    "model": "My best friend is Karthik. We met in the sixth standard, when the teacher made us sit together, and we have been friends for almost twenty years. He's tall, always smiling, and very funny. We often go for long bike rides on Sunday mornings and stop for tea at a small shop near the lake. What I like most about him is that he never says no when I need help. One time, my bike broke down at midnight, and he came ten kilometres to pick me up.",
+    "uses": [
+      "Talking about people in your life",
+      "Describing someone's character",
+      "Writing a birthday message for a friend"
+    ]
+  },
+  {
+    "id": "talk-favourite-film",
+    "title": "A film I love",
+    "level": 1,
+    "prompt": "Tell me about a film you love.",
+    "ideas": [
+      "The name and the actors",
+      "What it is about",
+      "Your favourite scene",
+      "Why you like it",
+      "Who should watch it"
+    ],
+    "phrases": [
+      "My favourite film is…",
+      "It's about…",
+      "The main actor is…",
+      "My favourite scene is when…",
+      "I like it because…",
+      "I've watched it… times.",
+      "Everyone should watch it because…",
+      "It made me feel…"
+    ],
+    "model": "My favourite film is Kaaka Muttai. It's about two young brothers in a Chennai slum who dream of eating pizza for the first time. The actors are children, but they are brilliant. My favourite scene is when they save coins and finally go to the pizza shop in new clothes. I like it because it's funny and sad at the same time, and it shows how hard life is for poor families. I've watched it three times. Everyone should watch it, because it makes you think about small things we take for granted.",
+    "uses": [
+      "Chatting with friends about films",
+      "Describing a story you liked",
+      "Giving recommendations"
+    ]
+  },
+  {
+    "id": "talk-shopping",
+    "title": "Shopping in my town",
+    "level": 1,
+    "prompt": "Where do you go shopping, and what do you buy?",
+    "ideas": [
+      "The shops or market you go to",
+      "What you buy there",
+      "How often you go",
+      "Cash, card or UPI",
+      "What you like or don't like"
+    ],
+    "phrases": [
+      "I usually go shopping at…",
+      "I buy… there.",
+      "I go… a week.",
+      "I pay by…",
+      "The best thing about it is…",
+      "The only problem is…",
+      "Sometimes I also…",
+      "Next time, I want to…"
+    ],
+    "model": "I usually go shopping at the vegetable market near the bus stand. I buy vegetables, fruits and flowers there, because they are fresh and cheaper than in the supermarket. I go twice a week, on Wednesday and Sunday mornings. I pay by UPI most of the time, but some old sellers only take cash. The best thing about it is that I know many of the sellers, so they give me good quality. The only problem is that it's very crowded on Sundays. Sometimes I also order groceries online when I'm busy.",
+    "uses": [
+      "Talking about your daily life",
+      "Chatting with neighbours",
+      "Describing your town to visitors"
+    ]
+  },
+  {
     "id": "talk-memorable-day",
     "title": "A day I will never forget",
     "level": 2,
@@ -202,6 +347,151 @@
       "Explaining Indian culture to colleagues or foreigners",
       "Writing or speaking in exams",
       "Chatting during the festival season"
+    ]
+  },
+  {
+    "id": "talk-childhood",
+    "title": "When I was a child",
+    "level": 2,
+    "prompt": "Tell me about your childhood.",
+    "ideas": [
+      "Where you grew up",
+      "Your school",
+      "Games you played",
+      "A favourite memory",
+      "How life is different now"
+    ],
+    "phrases": [
+      "I grew up in…",
+      "When I was a child, I used to…",
+      "We would… every evening.",
+      "My favourite memory is…",
+      "I'll never forget…",
+      "Back then,…",
+      "Now, things are different because…",
+      "I miss…"
+    ],
+    "model": "I grew up in a small village near Thanjavur, surrounded by paddy fields. When I was a child, I used to walk two kilometres to school with my friends. Every evening, we would play cricket with a coconut-branch bat until it got dark. My favourite memory is the temple festival every summer, when the whole village came together and we got new clothes. Back then, we didn't have a TV, so my grandmother told us stories every night. Now, things are very different. Children play on phones, and fewer families live together.",
+    "uses": [
+      "Talking about your past with friends",
+      "Using used to and would for habits",
+      "Telling your children about your own childhood"
+    ]
+  },
+  {
+    "id": "talk-dream-trip",
+    "title": "A trip I want to take",
+    "level": 2,
+    "prompt": "Where would you like to travel, and why?",
+    "ideas": [
+      "The place",
+      "Why you want to go",
+      "Who you would go with",
+      "What you would do there",
+      "How you would plan it"
+    ],
+    "phrases": [
+      "I'd love to go to…",
+      "I've always wanted to…",
+      "I'd go with…",
+      "While I'm there, I'd like to…",
+      "I'd need to save…",
+      "The best time to go is…",
+      "It would be a dream come true.",
+      "I'd also like to try…"
+    ],
+    "model": "I'd love to go to Kashmir one day. I've always wanted to see snow, and the photos of the mountains and lakes look like a painting. I'd go with my wife and my parents, because my father has talked about it for years. While we're there, I'd like to take a shikara ride on Dal Lake and walk in the gardens in Srinagar. I'd need to save for about a year, and the best time to go is probably in spring, when the flowers are out. It would be a dream come true for my whole family.",
+    "uses": [
+      "Talking about plans and dreams",
+      "Using would and I'd love to",
+      "Planning a holiday with your family"
+    ]
+  },
+  {
+    "id": "talk-skill-learned",
+    "title": "Something I learned to do",
+    "level": 2,
+    "prompt": "Tell me about a skill you learned.",
+    "ideas": [
+      "What the skill is",
+      "When and why you started",
+      "Who taught you",
+      "What was difficult",
+      "How it helps you now"
+    ],
+    "phrases": [
+      "I learned to… when…",
+      "I started because…",
+      "At first, it was hard to…",
+      "… taught me…",
+      "After a few weeks,…",
+      "Now I can…",
+      "It has helped me to…",
+      "The best advice I got was…"
+    ],
+    "model": "I learned to drive a car three years ago, when I was thirty-two. I started because my father couldn't drive anymore after his knee operation, and someone had to take him to the hospital. My cousin taught me on Sunday mornings in an empty college ground. At first, it was very hard to use the clutch, and the car stopped again and again. After a few weeks, I got more confident and started driving on small roads. Now I can drive on the highway easily, and it has made our family much more independent.",
+    "uses": [
+      "Talking about your experience in interviews",
+      "Telling a story with first, after that and now",
+      "Encouraging someone who is learning something new"
+    ]
+  },
+  {
+    "id": "talk-health-habits",
+    "title": "How I stay healthy",
+    "level": 2,
+    "prompt": "What do you do to stay healthy?",
+    "ideas": [
+      "Your exercise",
+      "What you eat",
+      "Your sleep",
+      "One bad habit",
+      "One thing you want to change"
+    ],
+    "phrases": [
+      "To stay healthy, I…",
+      "Every morning, I…",
+      "I try to eat…",
+      "I usually sleep for…",
+      "My worst habit is…",
+      "I'm trying to…",
+      "I've noticed that…",
+      "From next month, I want to…"
+    ],
+    "model": "To stay healthy, I walk for thirty minutes every morning before work, usually around the temple tank near my house. I try to eat home food and more vegetables, and I've stopped drinking soft drinks. I usually sleep for about seven hours. My worst habit is using my phone in bed, so I sometimes sleep late. I'm trying to keep my phone in the kitchen at night. I've noticed that on days I walk, I feel much more energetic at work. From next month, I want to start yoga with my wife.",
+    "uses": [
+      "Talking to a doctor or trainer",
+      "Sharing tips with friends",
+      "Answering health questions at a check-up"
+    ]
+  },
+  {
+    "id": "talk-proud-moment",
+    "title": "A moment I was proud",
+    "level": 2,
+    "prompt": "Tell me about a time you felt proud.",
+    "ideas": [
+      "When and where it happened",
+      "What you did",
+      "What was difficult",
+      "How people reacted",
+      "Why it matters to you"
+    ],
+    "phrases": [
+      "I felt really proud when…",
+      "It happened…",
+      "At first,…",
+      "The hardest part was…",
+      "When I finished,…",
+      "My family said…",
+      "Looking back,…",
+      "It taught me that…"
+    ],
+    "model": "I felt really proud when I passed my driving test last year. It happened in March, after three months of practice. At first, I was very nervous, because I had failed the test once before. The hardest part was reversing into a small space while the inspector watched. When I finished, he just smiled and said, \"Good. You pass.\" My family was so happy that my mother made payasam that evening. Looking back, it wasn't a big thing, but it taught me that failing once doesn't mean you can't do it.",
+    "uses": [
+      "Answering interview questions about achievements",
+      "Telling stories about yourself",
+      "Sharing good news with family"
     ]
   },
   {
@@ -347,6 +637,122 @@
       "Interview questions like Tell me about a challenge you faced",
       "Performance reviews",
       "Telling stories with a clear structure"
+    ]
+  },
+  {
+    "id": "talk-online-shopping",
+    "title": "Online shopping: good or bad?",
+    "level": 3,
+    "prompt": "Is online shopping better than going to shops?",
+    "ideas": [
+      "Two good points",
+      "Two bad points",
+      "An example from your life",
+      "Who it suits",
+      "Your opinion"
+    ],
+    "phrases": [
+      "On the one hand,…",
+      "For example, last month I…",
+      "On the other hand,…",
+      "The biggest problem is…",
+      "It depends on…",
+      "Personally, I prefer… because…",
+      "All in all,…",
+      "In my experience,…"
+    ],
+    "model": "On the one hand, online shopping saves a lot of time. You can compare prices in a few minutes, and things come to your door. For example, last month I bought a mixer online for eight hundred rupees less than in the shop near my house. On the other hand, you can't touch or try things, so clothes often don't fit, and returning them is a headache. The biggest problem, I think, is that small local shops are losing customers. It depends on what you're buying. Personally, I buy electronics online, but I still buy clothes and vegetables from local shops. All in all, a mix of both works best.",
+    "uses": [
+      "Discussing opinions at work and with friends",
+      "Answering discussion questions in interviews",
+      "Writing a short opinion for a class or group"
+    ]
+  },
+  {
+    "id": "talk-english-journey",
+    "title": "Learning English",
+    "level": 3,
+    "prompt": "Why are you learning English, and how is it going?",
+    "ideas": [
+      "Why you started",
+      "What is easy and what is hard",
+      "What helps you most",
+      "A moment you were proud",
+      "Your next goal"
+    ],
+    "phrases": [
+      "I started learning English because…",
+      "What I find hardest is…",
+      "What helps me most is…",
+      "I was really proud when…",
+      "I still make mistakes with…",
+      "My next goal is to…",
+      "I've realised that…",
+      "Every day, I try to…"
+    ],
+    "model": "I started learning English because I wanted a better job, and in most interviews, the questions were in English. What I find hardest is speaking quickly without thinking in Tamil first. What helps me most is practising ten minutes every day and saying sentences out loud, even when I'm alone. I was really proud last month, when I explained a problem to a client on the phone, completely in English, and he understood everything. I still make mistakes with the, a and an, but I've realised that people care more about what I say than about small mistakes. My next goal is to give a short presentation at work.",
+    "uses": [
+      "Talking about your goals",
+      "Explaining your learning in an interview",
+      "Introducing yourself at an English class"
+    ]
+  },
+  {
+    "id": "talk-technology-change",
+    "title": "How technology changed my life",
+    "level": 3,
+    "prompt": "How has technology changed your life?",
+    "ideas": [
+      "Life before smartphones",
+      "Two good changes",
+      "One bad change",
+      "An example",
+      "What you think about the future"
+    ],
+    "phrases": [
+      "Ten years ago,…",
+      "These days,…",
+      "The biggest change is…",
+      "For example,…",
+      "On the downside,…",
+      "I sometimes worry that…",
+      "In the future, I think…",
+      "Overall,…"
+    ],
+    "model": "Ten years ago, I had a basic phone that could only make calls and send SMS. These days, my smartphone is my bank, my map and my office. The biggest change is how easy it is to pay. For example, I pay for everything by UPI, even tea at a small shop. It has also helped me learn, because I practise English every day on my phone. On the downside, I spend too much time scrolling, and my children want screens all the time. I sometimes worry that we talk to each other less. Overall, I think technology has made life easier, but we need to control how much we use it.",
+    "uses": [
+      "Discussions about modern life",
+      "Interview questions about change",
+      "Talking about how life has changed"
+    ]
+  },
+  {
+    "id": "talk-advice-young",
+    "title": "Advice for young people",
+    "level": 3,
+    "prompt": "What advice would you give to someone starting their first job?",
+    "ideas": [
+      "Work habits",
+      "Money",
+      "People at work",
+      "Learning",
+      "A mistake to avoid"
+    ],
+    "phrases": [
+      "My first piece of advice is…",
+      "It's also important to…",
+      "When it comes to money,…",
+      "Try to get along with…",
+      "Never stop…",
+      "One mistake I made was…",
+      "If I could start again, I would…",
+      "Above all,…"
+    ],
+    "model": "My first piece of advice is to be on time and keep your promises, because people remember that more than anything else. It's also important to ask questions when you don't understand, instead of guessing. When it comes to money, save a small part of your salary from the very first month, even if it's only a thousand rupees. Try to get along with everyone, from the security guard to the manager. Never stop learning, especially English and computer skills. One mistake I made was saying yes to every task and then working late every night. If I could start again, I would learn to say no politely. Above all, be honest.",
+    "uses": [
+      "Mentoring younger people",
+      "Interview questions about your experience",
+      "Helping a new colleague settle in"
     ]
   }
 ]

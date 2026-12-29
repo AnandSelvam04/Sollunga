@@ -6,7 +6,9 @@
     "Feelings and problems",
     "Explaining",
     "Past experiences",
-    "Suggestions and advice"
+    "Suggestions and advice",
+    "Everyday basics",
+    "Asking about experiences"
   ],
   "patterns": [
     {
@@ -107,6 +109,86 @@
         "Say something you have decided to do differently.",
         "Tell your friend about a choice you made recently.",
         "Say a habit you have decided to start."
+      ]
+    },
+    {
+      "id": "id-rather",
+      "group": "Plans and wishes",
+      "level": 2,
+      "pattern": "I'd rather + verb (than + verb)",
+      "use": "To say which of two things you prefer.",
+      "keys": ["id rather", "i would rather", "would rather", "wed rather"],
+      "examples": [
+        "I'd rather take the train than drive.",
+        "I'd rather stay home tonight.",
+        "I'd rather not talk about it now.",
+        "Would you rather have tea or coffee?",
+        "We'd rather eat early today."
+      ],
+      "prompts": [
+        "Say whether you'd rather live in a city or a village.",
+        "Tell a friend what you'd rather do this Sunday.",
+        "Answer: tea or coffee, which would you rather have?"
+      ]
+    },
+    {
+      "id": "about-to",
+      "group": "Plans and wishes",
+      "level": 2,
+      "pattern": "I'm about to + verb",
+      "use": "To say something will happen in a moment.",
+      "keys": ["about to"],
+      "examples": [
+        "I'm about to leave the office.",
+        "The bus is about to start.",
+        "We were about to eat when he called.",
+        "Hurry up, the film is about to begin.",
+        "I was about to call you."
+      ],
+      "prompts": [
+        "Say what you are about to do next.",
+        "Tell a friend you were about to call them.",
+        "Say what was about to happen when something stopped you."
+      ]
+    },
+    {
+      "id": "cant-wait",
+      "group": "Plans and wishes",
+      "level": 1,
+      "pattern": "I can't wait to + verb",
+      "use": "To say you are very excited about something coming.",
+      "keys": ["cant wait", "can not wait", "cannot wait"],
+      "examples": [
+        "I can't wait to see you on Sunday.",
+        "I can't wait to try the new restaurant.",
+        "The children can't wait to go to the beach.",
+        "I can't wait for the holidays.",
+        "We can't wait to meet the baby."
+      ],
+      "prompts": [
+        "Say one thing you can't wait to do this year.",
+        "Tell a friend you can't wait to see them.",
+        "Say what your family can't wait for."
+      ]
+    },
+    {
+      "id": "supposed-to",
+      "group": "Plans and wishes",
+      "level": 2,
+      "pattern": "I'm supposed to + verb",
+      "use": "To say what is expected or planned, often when it hasn't happened.",
+      "keys": ["supposed to"],
+      "examples": [
+        "I'm supposed to meet him at five.",
+        "The train was supposed to arrive at noon.",
+        "You're supposed to wear a helmet.",
+        "We're not supposed to park here.",
+        "What am I supposed to do now?"
+      ],
+      "prompts": [
+        "Say what you are supposed to do tomorrow.",
+        "Say something that was supposed to happen but didn't.",
+        "Tell someone what they are not supposed to do here."
       ]
     },
     {
@@ -212,6 +294,106 @@
         "Ask a stranger for directions to a hospital.",
         "Ask at the counter when the next train leaves.",
         "Ask a colleague how a new machine works."
+      ]
+    },
+    {
+      "id": "wondering-if",
+      "group": "Asking politely",
+      "level": 3,
+      "pattern": "I was wondering if + sentence",
+      "use": "To ask for something very politely.",
+      "keys": ["wondering if", "wondering whether"],
+      "examples": [
+        "I was wondering if you could help me.",
+        "I was wondering if I could leave early today.",
+        "I was wondering if you are free on Friday.",
+        "We were wondering if you would like to join us.",
+        "I was wondering whether the room is still available."
+      ],
+      "prompts": [
+        "Politely ask your manager if you can take Friday off.",
+        "Ask a neighbour if they could water your plants.",
+        "Ask a shop if something is still available."
+      ]
+    },
+    {
+      "id": "would-you-mind",
+      "group": "Asking politely",
+      "level": 2,
+      "pattern": "Would you mind + verb-ing?",
+      "use": "To ask someone politely to do something.",
+      "keys": ["would you mind"],
+      "examples": [
+        "Would you mind closing the window?",
+        "Would you mind waiting for a minute?",
+        "Would you mind speaking a little slower?",
+        "Would you mind sending me the file?",
+        "Would you mind moving your car?"
+      ],
+      "prompts": [
+        "Ask someone politely to speak slowly.",
+        "Ask a colleague politely to send you a document.",
+        "Ask a stranger politely to move their bag."
+      ]
+    },
+    {
+      "id": "thank-you-for",
+      "group": "Asking politely",
+      "level": 1,
+      "pattern": "Thank you for + noun or verb-ing",
+      "use": "To thank someone for something they did.",
+      "keys": ["thank you for", "thanks for", "thanks a lot for"],
+      "examples": [
+        "Thank you for helping me yesterday.",
+        "Thank you for the lovely gift.",
+        "Thanks for calling me back.",
+        "Thank you for waiting.",
+        "Thanks a lot for your advice."
+      ],
+      "prompts": [
+        "Thank a friend for a gift.",
+        "Thank a colleague for helping you.",
+        "Thank someone for waiting for you."
+      ]
+    },
+    {
+      "id": "love-to-but",
+      "group": "Asking politely",
+      "level": 2,
+      "pattern": "I'd love to, but + reason",
+      "use": "To say no to an invitation kindly.",
+      "keys": ["id love to but", "i would love to but", "love to but"],
+      "examples": [
+        "I'd love to, but I'm working on Saturday.",
+        "I'd love to, but I have to pick up my son.",
+        "I'd love to come, but I'm not feeling well.",
+        "We'd love to, but we're out of town that week.",
+        "I'd love to, but can we make it next week?"
+      ],
+      "prompts": [
+        "Say no kindly to a wedding invitation.",
+        "Say no to a friend's dinner plan and suggest another day.",
+        "Say no to a colleague who asks you to join a trip."
+      ]
+    },
+    {
+      "id": "let-me-introduce",
+      "group": "Asking politely",
+      "level": 1,
+      "pattern": "This is… / Let me introduce…",
+      "use": "To introduce two people to each other.",
+      "keys": ["let me introduce", "id like you to meet", "this is my"],
+      "examples": [
+        "Let me introduce my wife, Kavitha.",
+        "This is my colleague, Arun.",
+        "I'd like you to meet my manager, Mrs. Rao.",
+        "Let me introduce you to our new team member.",
+        "This is my friend from college."
+      ],
+      "prompts": [
+        "Introduce your friend to your mother.",
+        "Introduce a new colleague to your team.",
+        "Introduce yourself and your partner at a function."
       ]
     },
     {
@@ -415,6 +597,93 @@
       ]
     },
     {
+      "id": "used-to-doing",
+      "group": "Feelings and problems",
+      "level": 2,
+      "pattern": "I'm used to + noun or verb-ing",
+      "use": "To say something is normal for you now, so it isn't hard.",
+      "keys": [
+        "im used to",
+        "i am used to",
+        "used to it",
+        "get used to",
+        "getting used to",
+        "not used to"
+      ],
+      "examples": [
+        "I'm used to waking up early.",
+        "I'm used to the hot weather here.",
+        "She is not used to spicy food yet.",
+        "You'll get used to the new office soon.",
+        "I'm getting used to driving in traffic."
+      ],
+      "prompts": [
+        "Say one thing you are used to doing every day.",
+        "Say one thing you are not used to yet.",
+        "Tell a new colleague they will get used to something."
+      ]
+    },
+    {
+      "id": "dont-mind",
+      "group": "Feelings and problems",
+      "level": 1,
+      "pattern": "I don't mind + noun or verb-ing",
+      "use": "To say something is fine with you.",
+      "keys": ["dont mind", "do not mind", "doesnt mind"],
+      "examples": [
+        "I don't mind waiting for a few minutes.",
+        "I don't mind the noise.",
+        "She doesn't mind working on Saturdays.",
+        "I don't mind sitting at the back.",
+        "We don't mind cooking tonight."
+      ],
+      "prompts": [
+        "Say one thing you don't mind doing at home.",
+        "Tell a friend you don't mind waiting.",
+        "Say one job you don't mind doing at work."
+      ]
+    },
+    {
+      "id": "sorry-to-hear",
+      "group": "Feelings and problems",
+      "level": 1,
+      "pattern": "I'm sorry to hear (that) + sentence",
+      "use": "To show you care when someone shares bad news.",
+      "keys": ["sorry to hear"],
+      "examples": [
+        "I'm sorry to hear that you're not well.",
+        "I'm so sorry to hear about your father.",
+        "I'm sorry to hear you lost your job.",
+        "I was sorry to hear the news.",
+        "Sorry to hear that, I hope it gets better."
+      ],
+      "prompts": [
+        "Reply to a friend who says they are sick.",
+        "Reply to a colleague who lost something important.",
+        "Show you care when someone has a problem at home."
+      ]
+    },
+    {
+      "id": "im-afraid",
+      "group": "Feelings and problems",
+      "level": 2,
+      "pattern": "I'm afraid + sentence",
+      "use": "To give bad news or say no politely.",
+      "keys": ["im afraid", "i am afraid", "afraid not", "afraid that"],
+      "examples": [
+        "I'm afraid I can't come tomorrow.",
+        "I'm afraid the shop is closed.",
+        "I'm afraid we don't have your size.",
+        "I'm afraid that's not possible.",
+        "I'm afraid not, sorry."
+      ],
+      "prompts": [
+        "Politely say you can't attend a function.",
+        "Tell a customer politely that something is sold out.",
+        "Say no politely when someone asks a favour you can't do."
+      ]
+    },
+    {
       "id": "reason-is",
       "group": "Explaining",
       "level": 2,
@@ -512,6 +781,86 @@
         "Say something you did even though you were tired.",
         "Say something you like even though it is expensive.",
         "Talk about a time you went somewhere even though it was hard."
+      ]
+    },
+    {
+      "id": "so-that",
+      "group": "Explaining",
+      "level": 2,
+      "pattern": "so that + sentence",
+      "use": "To say why you do something, the purpose.",
+      "keys": ["so that"],
+      "examples": [
+        "I left early so that I could catch the train.",
+        "Speak slowly so that everyone understands.",
+        "I saved money so that I can buy a bike.",
+        "She wrote it down so that she wouldn't forget.",
+        "Keep the door open so that air comes in."
+      ],
+      "prompts": [
+        "Say why you wake up early, using so that.",
+        "Say why you save money, using so that.",
+        "Give a reason for doing something at work, using so that."
+      ]
+    },
+    {
+      "id": "instead-of",
+      "group": "Explaining",
+      "level": 2,
+      "pattern": "instead of + noun or verb-ing",
+      "use": "To say you choose one thing in place of another.",
+      "keys": ["instead of"],
+      "examples": [
+        "I'll have tea instead of coffee.",
+        "Let's walk instead of taking an auto.",
+        "She called instead of sending a message.",
+        "I cooked at home instead of eating out.",
+        "Use a cloth bag instead of a plastic one."
+      ],
+      "prompts": [
+        "Say what you drink instead of soft drinks.",
+        "Suggest walking instead of driving.",
+        "Say one thing you did instead of something else today."
+      ]
+    },
+    {
+      "id": "too-to",
+      "group": "Explaining",
+      "level": 2,
+      "pattern": "too + adjective + to + verb",
+      "use": "To say something is more than enough, so it can't happen.",
+      "keys": ["too to"],
+      "examples": [
+        "It's too hot to go out.",
+        "I'm too tired to cook tonight.",
+        "This box is too heavy to carry.",
+        "He was too sick to come to work.",
+        "The tea is too hot to drink."
+      ],
+      "prompts": [
+        "Say something that is too expensive to buy.",
+        "Say you are too busy to do something.",
+        "Say the weather is too cold or hot to do something."
+      ]
+    },
+    {
+      "id": "no-matter",
+      "group": "Explaining",
+      "level": 3,
+      "pattern": "No matter + what, how, where…",
+      "use": "To say something stays the same in every case.",
+      "keys": ["no matter"],
+      "examples": [
+        "No matter what happens, I'll be there.",
+        "No matter how hard it is, don't give up.",
+        "No matter where you go, call me.",
+        "I'll finish it today, no matter how late it gets.",
+        "No matter who asks, don't share your OTP."
+      ],
+      "prompts": [
+        "Say a promise starting with no matter what.",
+        "Give advice using no matter how hard.",
+        "Say one rule you follow no matter what."
       ]
     },
     {
@@ -652,6 +1001,207 @@
         "Give advice to a friend who can't decide between two phones.",
         "Tell a friend what you'd do in their place.",
         "Give advice to someone who feels stressed at work."
+      ]
+    },
+    {
+      "id": "what-if",
+      "group": "Suggestions and advice",
+      "level": 2,
+      "pattern": "What if + sentence?",
+      "use": "To ask about a possible problem or to suggest an idea.",
+      "keys": ["what if"],
+      "examples": [
+        "What if it rains tomorrow?",
+        "What if we take the early train?",
+        "What if the shop is closed?",
+        "What if you ask your manager?",
+        "What if nobody comes to the meeting?"
+      ],
+      "prompts": [
+        "Ask what if something goes wrong with your plan.",
+        "Suggest an idea starting with what if.",
+        "Ask what if the bus is late."
+      ]
+    },
+    {
+      "id": "had-better",
+      "group": "Suggestions and advice",
+      "level": 2,
+      "pattern": "You'd better + verb",
+      "use": "To give strong advice or a warning.",
+      "keys": [
+        "youd better",
+        "you had better",
+        "had better",
+        "wed better",
+        "id better"
+      ],
+      "examples": [
+        "You'd better take an umbrella.",
+        "You'd better leave now, or you'll miss the bus.",
+        "We'd better book the tickets early.",
+        "I'd better go home now.",
+        "You'd better not be late again."
+      ],
+      "prompts": [
+        "Warn a friend to take something with them.",
+        "Say what you'd better do before an exam.",
+        "Tell someone they'd better not forget something."
+      ]
+    },
+    {
+      "id": "worth-doing",
+      "group": "Suggestions and advice",
+      "level": 3,
+      "pattern": "It's worth + verb-ing",
+      "use": "To say something is good enough to spend time or money on.",
+      "keys": ["worth"],
+      "examples": [
+        "It's worth visiting the temple early in the morning.",
+        "This film is worth watching.",
+        "It's not worth waiting in that long queue.",
+        "The trip was worth the money.",
+        "Is it worth buying the bigger size?"
+      ],
+      "prompts": [
+        "Say one place that is worth visiting in your town.",
+        "Say something that is not worth the money.",
+        "Ask a friend if a phone is worth buying."
+      ]
+    },
+    {
+      "id": "make-sure",
+      "group": "Suggestions and advice",
+      "level": 1,
+      "pattern": "Make sure + sentence",
+      "use": "To tell someone to check that something is done.",
+      "keys": ["make sure", "made sure", "making sure"],
+      "examples": [
+        "Make sure you lock the door.",
+        "Make sure the gas is off before you leave.",
+        "I made sure the children had eaten.",
+        "Please make sure your phone is charged.",
+        "Make sure you take your ID card."
+      ],
+      "prompts": [
+        "Remind a friend to check something before a trip.",
+        "Tell your child what to make sure of before school.",
+        "Say what you always make sure of before you sleep."
+      ]
+    },
+    {
+      "id": "time-to",
+      "group": "Everyday basics",
+      "level": 1,
+      "pattern": "It's time to + verb",
+      "use": "To say something should happen now.",
+      "keys": ["its time to", "it is time to", "is it time to", "time for"],
+      "examples": [
+        "It's time to go home.",
+        "It's time to wake up, children.",
+        "I think it's time to buy a new phone.",
+        "It's time for lunch.",
+        "Is it time to leave for the station?"
+      ],
+      "prompts": [
+        "Tell your family it's time to eat.",
+        "Say it's time to do something you keep putting off.",
+        "Tell a friend it's time to leave."
+      ]
+    },
+    {
+      "id": "it-takes",
+      "group": "Everyday basics",
+      "level": 1,
+      "pattern": "It takes + time + to + verb",
+      "use": "To say how long something needs.",
+      "keys": [
+        "it takes",
+        "it took",
+        "it will take",
+        "does it take",
+        "did it take",
+        "how long does"
+      ],
+      "examples": [
+        "It takes an hour to reach Madurai from here.",
+        "It took me two days to finish the report.",
+        "It will take ten minutes to cook the rice.",
+        "How long does it take to get there by bus?",
+        "It takes time to learn a new language."
+      ],
+      "prompts": [
+        "Say how long it takes you to get to work.",
+        "Ask a friend how long it takes to reach their house.",
+        "Say how long it took you to learn to ride a bike."
+      ]
+    },
+    {
+      "id": "there-is",
+      "group": "Everyday basics",
+      "level": 1,
+      "pattern": "There is / There are + noun",
+      "use": "To say something exists or is in a place.",
+      "keys": [
+        "there is",
+        "there are",
+        "is there",
+        "are there",
+        "there was",
+        "there were",
+        "theres"
+      ],
+      "examples": [
+        "There is a temple near my house.",
+        "There are two banks on this road.",
+        "Is there a pharmacy nearby?",
+        "There was a lot of traffic today.",
+        "There are many people at the station."
+      ],
+      "prompts": [
+        "Say what there is near your house.",
+        "Ask if there is an ATM nearby.",
+        "Say how many people there are in your family."
+      ]
+    },
+    {
+      "id": "have-you-ever",
+      "group": "Asking about experiences",
+      "level": 1,
+      "pattern": "Have you ever + past participle?",
+      "use": "To ask if someone has done something in their life.",
+      "keys": ["have you ever", "has he ever", "has she ever", "you ever"],
+      "examples": [
+        "Have you ever been to Ooty?",
+        "Have you ever eaten Chettinad chicken?",
+        "Have you ever seen snow?",
+        "Has she ever travelled by plane?",
+        "Have you ever met a famous person?"
+      ],
+      "prompts": [
+        "Ask a friend if they have ever been to Kerala.",
+        "Ask a colleague if they have ever worked night shifts.",
+        "Ask someone if they have ever tried a new food."
+      ]
+    },
+    {
+      "id": "how-long-been",
+      "group": "Asking about experiences",
+      "level": 2,
+      "pattern": "How long have you been + verb-ing?",
+      "use": "To ask how much time something has continued until now.",
+      "keys": ["how long have", "how long has"],
+      "examples": [
+        "How long have you been waiting?",
+        "How long have you been working here?",
+        "How long have you been learning English?",
+        "How long has she been living in Chennai?",
+        "How long have you been feeling sick?"
+      ],
+      "prompts": [
+        "Ask a new friend how long they have been living in this city.",
+        "Ask a colleague how long they have been working here.",
+        "Answer: how long have you been learning English?"
       ]
     }
   ]

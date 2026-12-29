@@ -8,10 +8,27 @@ import '../../theme/app_theme.dart';
 /// Every badge, earned ones in colour and the rest with how far along the
 /// learner is.
 class BadgesCard extends StatelessWidget {
-  const BadgesCard({super.key, required this.progress, required this.srs});
+  const BadgesCard(
+      {super.key, required this.progress, required this.srs, this.limit});
 
   final ProgressController progress;
   final SrsController srs;
+
+  /// Show only this many: the badges nearest to being earned, then earned
+  /// ones. Null shows every badge.
+  final int? limit;
+
+  /// The badges to show, nearest to being earned first when [limit] is set.
+  List<AppBadge> _shown() {
+    final all = AppBadge.all;
+    final n = limit;
+    if (n == null) return all;
+    double share(AppBadge b) => b.progressFor(progress, srs) / b.target;
+    final open = all.where((b) => !b.earned(progress, srs)).toList()
+      ..sort((a, b) => share(b).compareTo(share(a)));
+    final earned = all.where((b) => b.earned(progress, srs));
+    return [...open, ...earned].take(n).toList();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -19,7 +36,7 @@ class BadgesCard extends StatelessWidget {
       final perRow = box.maxWidth >= 520 ? 3 : 2;
       final width = (box.maxWidth - 10 * (perRow - 1)) / perRow;
       // Rows of equal-height tiles, so a longer goal doesn't stagger them.
-      final all = AppBadge.all;
+      final all = _shown();
       return Column(
         children: [
           for (var start = 0; start < all.length; start += perRow)

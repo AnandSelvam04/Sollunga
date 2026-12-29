@@ -27,6 +27,10 @@ class FluencyScreen extends StatelessWidget {
     'From Tamil to English': [
       'fluency-tamil-thoughts',
     ],
+    'Discussions and polite English': [
+      'fluency-hedging',
+      'fluency-discussion',
+    ],
   };
 
   static List<LessonBookSection> sections() {
