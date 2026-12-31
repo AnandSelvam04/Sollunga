@@ -34,6 +34,7 @@ void main() {
       'adjective-order',
       'prepositions-movement',
       'relative-extra',
+      'may-or-might',
       'mistake-punctuation',
       'numbers-fractions',
       'work-interviews',

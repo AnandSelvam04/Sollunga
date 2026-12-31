@@ -1212,6 +1212,78 @@
     ]
   },
   {
+    "id": "may-or-might",
+    "title": "May or might? Side by side",
+    "level": 2,
+    "summary": "Both mean maybe; may also asks for permission",
+    "rules": [
+      "Both may and might mean something is possible, but you're not sure: I may be late. I might be late. Both are correct.",
+      "Might is a little less sure, and more common in everyday speech: I might go to Ooty, but I haven't decided yet.",
+      "May sounds a little more formal and more likely. You see it in notices and emails: The office may be closed on Friday.",
+      "To ask for permission politely, use may, not might: May I come in? May I use your phone?",
+      "To give or refuse permission formally, use may: You may sit down. Students may not use phones in the exam.",
+      "Negatives: may not and might not. Don't shorten may not to mayn't. Mightn't is rare, so say might not.",
+      "Questions about possibility use might or could, not may: Might it rain? Could he be at home? (Not: May it rain?)",
+      "For the past, add have and the third form: He may have left. She might have forgotten. (See Might have, may have under Verbs.)",
+      "After both, use the base verb, with no to and no -s: She might come. Not: She might comes, or She might to come."
+    ],
+    "examples": [
+      "I may be late today.",
+      "I might be a little late, so start without me.",
+      "It might rain later, so take an umbrella.",
+      "The shop may be closed on Sunday.",
+      "May I come in?",
+      "May I ask a question?",
+      "You may leave once you finish the test.",
+      "He might not come to the party.",
+      "She may not know about the meeting yet."
+    ],
+    "uses": [
+      "Talking about plans that aren't fixed: I might visit my aunt this weekend.",
+      "Asking politely at an office or a school: May I speak to the principal?",
+      "Reading and writing notices: Trains may be delayed because of the rain.",
+      "Saying no gently: I may not be able to come."
+    ],
+    "questions": [
+      {
+        "prompt": "___ I come in, sir?",
+        "options": ["May", "Might", "Must"],
+        "answer": "May",
+        "why": "Asking permission: use may."
+      },
+      {
+        "prompt": "I'm not sure yet. I ___ go to the wedding.",
+        "options": ["might", "must", "should"],
+        "answer": "might",
+        "why": "Not sure: might (or may)."
+      },
+      {
+        "prompt": "She might ___ to the market later.",
+        "options": ["go", "goes", "to go"],
+        "answer": "go",
+        "why": "After might, use the base verb."
+      },
+      {
+        "prompt": "He may ___ come today. He has a fever.",
+        "options": ["not", "no", "don't"],
+        "answer": "not",
+        "why": "The negative is may not."
+      },
+      {
+        "prompt": "___ it rain tomorrow, do you think?",
+        "options": ["Might", "May", "Must"],
+        "answer": "Might",
+        "why": "For questions about possibility, use might, not may."
+      },
+      {
+        "prompt": "Students ___ not use phones during the exam.",
+        "options": ["may", "might", "would"],
+        "answer": "may",
+        "why": "A formal rule about permission: may not."
+      }
+    ]
+  },
+  {
     "id": "have-to",
     "title": "Have to, had to, don't have to",
     "level": 2,
