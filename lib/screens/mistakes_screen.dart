@@ -40,10 +40,13 @@ class MistakesScreen extends StatelessWidget {
       'mistake-ed-ing',
       'mistake-polite-english',
       'mistake-word-choice',
+      'mistake-look-alike',
+      'mistake-meaning-pairs',
     ],
     'Advanced mistakes': [
       'mistake-advanced-verbs',
       'mistake-advanced-words',
+      'mistake-indian-phrases-2',
     ],
   };
 

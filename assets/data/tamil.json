@@ -2518,6 +2518,22 @@
     "work-meeting-clarify": "விவரம் கேட்க: Could you elaborate on that? மீண்டும் கேட்க: Sorry, I didn't catch that. தெளிவுபடுத்த: Just to clarify... தெரியாதபோது: I'll get back to you on that. கூட்டத்துக்கு வெளியே பேச: Let's take this offline.",
     "work-online-meetings-more": "இணைய அழைப்புகள்: Let's give it a minute (மற்றவர்கள் சேரக் காத்திருப்போம்). drop the link = இணைப்பைப் பகிர். hard stop = கட்டாயம் வெளியேற வேண்டிய நேரம். You're frozen = வீடியோ நின்றுவிட்டது.",
     "elaborate": "இன்னும் விவரமாகச் சொல்ல முடியுமா?",
-    "get-back-to-you": "பிறகு பதில் சொல்கிறேன் (இப்போது தெரியாதபோது)"
+    "get-back-to-you": "பிறகு பதில் சொல்கிறேன் (இப்போது தெரியாதபோது)",
+    "may-or-might": "may / might இரண்டும் = ஒருவேளை (நிச்சயமில்லை): I may be late / I might be late. might இன்னும் கொஞ்சம் குறைவான நிச்சயம், பேச்சில் அதிகம். அனுமதி கேட்க may மட்டும்: May I come in? எதிர்மறை: may not, might not. இரண்டுக்கும் பிறகு அடிப்படை வினை: She might come.",
+    "imperatives": "கட்டளை / அறிவுறுத்தல்: அடிப்படை வினையுடன் தொடங்கு (Open the door). வேண்டாம் என்றால் Don't (Don't touch). நாம் செய்வோம்: Let's go. மரியாதைக்கு please.",
+    "this-that": "this = இது (அருகில், ஒன்று), these = இவை (அருகில், பல). that = அது (தொலைவில்), those = அவை. தொலைபேசியில்: This is Ravi.",
+    "plural-spelling": "பன்மை: பெரும்பாலும் -s. s, sh, ch, x-க்குப் பிறகு -es (buses). மெய் + y = -ies (cities). knife → knives. child → children, tooth → teeth, person → people.",
+    "frequency-adverbs": "எவ்வளவு அடிக்கடி: always (எப்போதும்), usually (வழக்கமாக), often, sometimes (சில நேரம்), rarely, never (ஒருபோதும் இல்லை). முக்கிய வினைக்கு முன்: I always drink tea. is/am/are-க்குப் பின்: He is always late.",
+    "already-yet-still": "just = இப்போதுதான். already = ஏற்கனவே. yet = இன்னும் (கேள்வி, எதிர்மறையில், இறுதியில்). still = இன்னும் தொடர்கிறது. any more / no longer = இனி இல்லை.",
+    "perfect-continuous": "have been + -ing = தொடங்கி இன்னும் தொடர்கிறது (எவ்வளவு நேரம்): I've been learning English for two years. have + மூன்றாம் வடிவம் = முடிந்த பலன் (எத்தனை): I've written three emails.",
+    "no-article": "சில இடங்களுக்கு the வேண்டாம்: go to school, go to work, go to bed, at home, in hospital. பயணம்: by bus, by train, on foot. உணவு, மொழி: have lunch, speak Tamil.",
+    "it-subject": "ஆங்கிலத்தில் எழுவாய் கட்டாயம். வானிலை, நேரம், தூரம்: It's raining, It's six o'clock. It's easy to learn. 'Is raining' என்று it இல்லாமல் சொல்ல வேண்டாம்.",
+    "want-someone-to": "I want you to come = நீங்கள் வர வேண்டும் என்று விரும்புகிறேன். 'I want that you come' என்று சொல்ல வேண்டாம். ask/tell/remind + நபர் + to. எதிர்மறை: told me not to worry.",
+    "by-until-during": "until = அதுவரை (தொடரும்): I'll wait until six. by = அதற்குள் (தாமதமின்றி): send it by Friday. for = எவ்வளவு நேரம். during + பெயர்ச்சொல். while + வாக்கியம்.",
+    "the-more-the-better": "இரண்டும் சேர்ந்து மாறும்: The more you practise, the better you speak (பயிற்சி அதிகமானால் பேச்சு மேம்படும்). The sooner, the better = எவ்வளவு சீக்கிரமோ அவ்வளவு நல்லது.",
+    "mistake-look-alike": "ஒலி/எழுத்தில் ஒத்த சொற்கள்: quiet (அமைதி) / quite (மிகவும்). then (பிறகு) / than (விட). accept (ஏற்றுக்கொள்) / except (தவிர). beside (அருகில்) / besides (மேலும்). weather (வானிலை) / whether (இல்லையா).",
+    "mistake-meaning-pairs": "fun (மகிழ்ச்சியான) / funny (சிரிப்பூட்டும்). alone (தனியாக) / lonely (தனிமையாக உணர்வு). rise (தானே உயர்) / raise (உயர்த்து). work (வேலை, எண்ண முடியாது) / job (ஒரு பணி).",
+    "mistake-indian-phrases-2": "இந்திய ஆங்கிலப் பழக்கங்கள்: Myself Ravi → I'm Ravi. good name → your name. எல்லாவற்றுக்கும் isn't it வேண்டாம்: aren't you, doesn't he. doubt → question (கேள்வி கேட்க).",
+    "each-other": "each other = ஒருவருக்கொருவர் (We help each other). themselves = தங்களைத் தாங்களே. பேச்சில் who போதும்; whom முறையான எழுத்தில், முன்னிடைச்சொல்லுக்குப் பின் (To whom it may concern)."
   }
 }
