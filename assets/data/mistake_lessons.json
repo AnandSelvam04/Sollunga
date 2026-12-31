@@ -1317,5 +1317,250 @@
         "why": "Comma before but in a longer sentence."
       }
     ]
+  },
+  {
+    "id": "mistake-look-alike",
+    "title": "Quite or quiet? Then or than? Accept or except?",
+    "level": 2,
+    "summary": "Words that look or sound alike",
+    "rules": [
+      "Quiet means not noisy: Please be quiet. Quite means very or fairly: It's quite hot today.",
+      "Then is about time or order: First we ate, then we left. Than is for comparing: She is taller than me.",
+      "Accept means take or agree to: I accept your offer. Except means but not: Everyone came except Ravi.",
+      "Between is for two things or people: between you and me. Among is for a group of three or more: among friends.",
+      "Beside means next to: Sit beside me. Besides means also, or apart from: Besides English, she speaks French.",
+      "Weather is rain and sun. Whether means if: I don't know whether he will come."
+    ],
+    "examples": [
+      "Please be quiet in the hospital.",
+      "The film was quite good.",
+      "I'm older than my brother.",
+      "We had dinner, then we went home.",
+      "Please accept my apologies.",
+      "The shop is open every day except Sunday.",
+      "Divide the sweets between the two children.",
+      "Besides cricket, he also plays chess."
+    ],
+    "uses": [
+      "Writing emails and messages",
+      "Reading carefully",
+      "Spelling tests and exams"
+    ],
+    "questions": [
+      {
+        "prompt": "Which is correct?",
+        "options": ["Please be quiet.", "Please be quite.", "Please be quit."],
+        "answer": "Please be quiet.",
+        "why": "Quiet means not noisy."
+      },
+      {
+        "prompt": "Which is correct?",
+        "options": [
+          "She is taller than her mother.",
+          "She is taller then her mother.",
+          "She is tall then her mother."
+        ],
+        "answer": "She is taller than her mother.",
+        "why": "Than is for comparing."
+      },
+      {
+        "prompt": "Which is correct?",
+        "options": [
+          "Everyone came except Ravi.",
+          "Everyone came accept Ravi.",
+          "Everyone came expect Ravi."
+        ],
+        "answer": "Everyone came except Ravi.",
+        "why": "Except means but not."
+      },
+      {
+        "prompt": "Which is correct?",
+        "options": ["Sit beside me.", "Sit besides me.", "Sit aside me."],
+        "answer": "Sit beside me.",
+        "why": "Beside means next to."
+      },
+      {
+        "prompt": "Which is correct for three or more friends?",
+        "options": ["among friends", "between friends of three", "among two friends"],
+        "answer": "among friends",
+        "why": "Among is for a group."
+      },
+      {
+        "prompt": "Which is correct?",
+        "options": [
+          "I don't know whether he will come.",
+          "I don't know weather he will come.",
+          "I don't know wether he will come."
+        ],
+        "answer": "I don't know whether he will come.",
+        "why": "Whether means if."
+      }
+    ]
+  },
+  {
+    "id": "mistake-meaning-pairs",
+    "title": "Fun or funny? Alone or lonely? Rise or raise?",
+    "level": 2,
+    "summary": "Pairs with close meanings",
+    "rules": [
+      "Fun means enjoyable: The trip was fun. Funny means it makes you laugh: The film was funny.",
+      "Alone means without other people: I live alone. Lonely means sad because you are alone: I feel lonely here.",
+      "Rise has no object: Prices rise. The sun rises. Raise needs an object: Raise your hand. They raised the price.",
+      "Lie means rest your body down: I'll lie down for a while. Lay needs an object: Lay the plates on the table.",
+      "Work is uncountable, a job is countable: I have a lot of work. She found a new job.",
+      "Travel is the general activity, a trip is one visit, a journey is the time going from one place to another: I love travel. We took a trip to Kerala. The journey took six hours."
+    ],
+    "examples": [
+      "The party was really fun.",
+      "He told a funny story.",
+      "My grandmother lives alone, but she isn't lonely.",
+      "Petrol prices are rising again.",
+      "Please raise your hand if you have a question.",
+      "I'm tired. I'll lie down.",
+      "I got a job at a bank.",
+      "The journey to Madurai takes eight hours."
+    ],
+    "uses": [
+      "Describing events and feelings",
+      "Talking about work",
+      "Talking about travel"
+    ],
+    "questions": [
+      {
+        "prompt": "Which is correct?",
+        "options": [
+          "The picnic was fun.",
+          "The picnic was funny.",
+          "The picnic was funning."
+        ],
+        "answer": "The picnic was fun.",
+        "why": "Fun means enjoyable."
+      },
+      {
+        "prompt": "Which is correct?",
+        "options": [
+          "I feel lonely in the new city.",
+          "I feel alone-ly in the new city.",
+          "I feel lone in the new city."
+        ],
+        "answer": "I feel lonely in the new city.",
+        "why": "Lonely is the sad feeling."
+      },
+      {
+        "prompt": "Which is correct?",
+        "options": ["Prices are rising.", "Prices are raising.", "Prices are rised."],
+        "answer": "Prices are rising.",
+        "why": "Rise has no object."
+      },
+      {
+        "prompt": "Which is correct?",
+        "options": [
+          "Please raise your hand.",
+          "Please rise your hand.",
+          "Please arise your hand."
+        ],
+        "answer": "Please raise your hand.",
+        "why": "Raise needs an object."
+      },
+      {
+        "prompt": "Which is correct?",
+        "options": [
+          "I have a lot of work today.",
+          "I have a lot of works today.",
+          "I have many work today."
+        ],
+        "answer": "I have a lot of work today.",
+        "why": "Work is uncountable."
+      },
+      {
+        "prompt": "Which is correct?",
+        "options": [
+          "The journey took six hours.",
+          "The travel took six hours.",
+          "The trip of road took six hours."
+        ],
+        "answer": "The journey took six hours.",
+        "why": "Journey is the time going from place to place."
+      }
+    ]
+  },
+  {
+    "id": "mistake-indian-phrases-2",
+    "title": "Myself Ravi, do the needful, isn't it?",
+    "level": 2,
+    "summary": "More Indian English habits to change in international English",
+    "rules": [
+      "Introduce yourself with I'm or My name is: I'm Ravi. My name is Ravi. Not: Myself Ravi.",
+      "Ask a name with What's your name? or May I know your name? Not: What is your good name?",
+      "Say Please do what's needed, or say exactly what you want. Do the needful sounds old-fashioned outside India.",
+      "Don't use isn't it? or no? for every tag. Match the verb: You're coming, aren't you? He works here, doesn't he?",
+      "Put only in the right place: I want only two. Or: I want just two. Not: I want two only, at the end of every sentence.",
+      "Say I'm from Madurai, not I'm coming from Madurai, when you mean your hometown. Say I have a question, not I have a doubt, when you want to ask something."
+    ],
+    "examples": [
+      "Hi, I'm Ravi. I work in sales.",
+      "May I know your name, please?",
+      "Could you please update the address in the system?",
+      "You're coming tomorrow, aren't you?",
+      "She lives in Chennai, doesn't she?",
+      "I need just two tickets.",
+      "I'm from Coimbatore.",
+      "I have a question about the bill."
+    ],
+    "uses": [
+      "Introductions and phone calls",
+      "Emails to people outside India",
+      "Interviews"
+    ],
+    "questions": [
+      {
+        "prompt": "Which is natural English?",
+        "options": [
+          "I'm Ravi, from the accounts team.",
+          "Myself Ravi, from the accounts team.",
+          "Me Ravi, from the accounts team."
+        ],
+        "answer": "I'm Ravi, from the accounts team.",
+        "why": "Use I'm or My name is."
+      },
+      {
+        "prompt": "Which is natural English?",
+        "options": [
+          "May I know your name?",
+          "What is your good name?",
+          "Tell your good name."
+        ],
+        "answer": "May I know your name?",
+        "why": "Good name is only Indian English."
+      },
+      {
+        "prompt": "Which tag is correct? You're coming, ___",
+        "options": ["aren't you?", "isn't it?", "no?"],
+        "answer": "aren't you?",
+        "why": "Match the tag to are: aren't you?"
+      },
+      {
+        "prompt": "Which tag is correct? He works here, ___",
+        "options": ["doesn't he?", "isn't it?", "no?"],
+        "answer": "doesn't he?",
+        "why": "Works uses does: doesn't he?"
+      },
+      {
+        "prompt": "You want to ask the teacher something. What do you say?",
+        "options": ["I have a question.", "I have a doubt.", "I am having doubt."],
+        "answer": "I have a question.",
+        "why": "A doubt means you don't believe something. Say question."
+      },
+      {
+        "prompt": "Someone asks where you're from. What do you say?",
+        "options": [
+          "I'm from Madurai.",
+          "I'm coming from Madurai.",
+          "I came from Madurai only."
+        ],
+        "answer": "I'm from Madurai.",
+        "why": "I'm from for your hometown."
+      }
+    ]
   }
 ]

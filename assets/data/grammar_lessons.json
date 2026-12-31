@@ -768,6 +768,274 @@
     ]
   },
   {
+    "id": "imperatives",
+    "title": "Open the door, don't touch, let's go: instructions",
+    "level": 1,
+    "summary": "Telling people what to do, politely",
+    "rules": [
+      "To tell someone what to do, start with the base verb: Open the window. Sit here. Turn left.",
+      "To tell someone not to do something, use don't + verb: Don't touch that. Don't be late.",
+      "Add please to sound polite: Please wait here. Wait here, please.",
+      "Let's + verb is for suggestions that include you: Let's go. Let's not wait.",
+      "Signs often use the same form: Keep left. Do not park here. Mind the gap.",
+      "To sound softer, change it to a question: Could you close the door? Can you wait a minute?"
+    ],
+    "examples": [
+      "Please sit down.",
+      "Turn right at the signal.",
+      "Don't forget your umbrella.",
+      "Don't be late tomorrow.",
+      "Let's go for a walk.",
+      "Let's not take the car today.",
+      "Please switch off your phones.",
+      "Keep the change."
+    ],
+    "uses": [
+      "Giving directions",
+      "Instructions at home and work",
+      "Reading signs and notices"
+    ],
+    "questions": [
+      {
+        "prompt": "___ the door, please. It's cold.",
+        "options": ["Close", "Closing", "To close"],
+        "answer": "Close",
+        "why": "Instructions start with the base verb."
+      },
+      {
+        "prompt": "___ touch the stove. It's hot!",
+        "options": ["Don't", "No", "Not"],
+        "answer": "Don't",
+        "why": "Don't + verb tells someone not to do it."
+      },
+      {
+        "prompt": "___ go to the beach this evening.",
+        "options": ["Let's", "Lets", "Let"],
+        "answer": "Let's",
+        "why": "Let's + verb for a suggestion."
+      },
+      {
+        "prompt": "Please ___ quiet in the library.",
+        "options": ["be", "are", "being"],
+        "answer": "be",
+        "why": "Be is the base verb."
+      },
+      {
+        "prompt": "Let's ___ wait. The bus is coming.",
+        "options": ["not", "don't", "no"],
+        "answer": "not",
+        "why": "Let's not + verb."
+      },
+      {
+        "prompt": "Don't ___ late for the interview.",
+        "options": ["be", "are", "is"],
+        "answer": "be",
+        "why": "Don't be + adjective."
+      }
+    ]
+  },
+  {
+    "id": "this-that",
+    "title": "This, that, these, those",
+    "level": 1,
+    "summary": "Pointing to things near and far",
+    "rules": [
+      "Use this for one thing near you, and these for more than one: This bag is mine. These shoes are new.",
+      "Use that for one thing far from you, and those for more than one: That house is big. Those mangoes look ripe.",
+      "On the phone, say this is to give your name: Hello, this is Ravi.",
+      "Use this one, that one to avoid repeating the noun: I don't like this shirt. Can I see that one?",
+      "Use that for something just said: That's a good idea. That's true.",
+      "These and those take a plural verb: These are my children. Those were good days."
+    ],
+    "examples": [
+      "This is my sister, Priya.",
+      "These apples are very sweet.",
+      "Is that your car?",
+      "Those people are waiting for the bus.",
+      "Hello, this is Arun from the bank.",
+      "I want that one, the blue one.",
+      "That's a great idea!",
+      "Are these your keys?"
+    ],
+    "uses": [
+      "Shopping and pointing at things",
+      "Introducing people",
+      "Phone calls"
+    ],
+    "questions": [
+      {
+        "prompt": "___ is my brother, Kumar. (he is next to me)",
+        "options": ["This", "These", "Those"],
+        "answer": "This",
+        "why": "One person near you: this."
+      },
+      {
+        "prompt": "___ shoes are too small. (on my feet)",
+        "options": ["These", "This", "That"],
+        "answer": "These",
+        "why": "More than one, near you: these."
+      },
+      {
+        "prompt": "Look at ___ birds on the tree over there.",
+        "options": ["those", "these", "that"],
+        "answer": "those",
+        "why": "More than one, far away: those."
+      },
+      {
+        "prompt": "Hello, ___ is Meena speaking.",
+        "options": ["this", "that", "these"],
+        "answer": "this",
+        "why": "On the phone: this is."
+      },
+      {
+        "prompt": "I don't want this shirt. Can I see that ___?",
+        "options": ["one", "ones", "it"],
+        "answer": "one",
+        "why": "That one avoids repeating the noun."
+      },
+      {
+        "prompt": "These ___ my children.",
+        "options": ["are", "is", "am"],
+        "answer": "are",
+        "why": "These takes a plural verb."
+      }
+    ]
+  },
+  {
+    "id": "plural-spelling",
+    "title": "One bus, two buses: plural spelling",
+    "level": 1,
+    "summary": "Adding -s, -es, -ies and irregular plurals",
+    "rules": [
+      "Most nouns add -s: one book, two books; one car, three cars.",
+      "Add -es after s, sh, ch, x and z: bus, buses; dish, dishes; watch, watches; box, boxes.",
+      "A consonant + y becomes -ies: city, cities; baby, babies. A vowel + y adds -s: day, days; boy, boys.",
+      "Some nouns ending in f or fe change to -ves: knife, knives; leaf, leaves; wife, wives.",
+      "Some plurals are irregular: man, men; woman, women; child, children; tooth, teeth; foot, feet; person, people; mouse, mice.",
+      "Some don't change: one sheep, two sheep; one fish, two fish. After a number, don't use -s with lakh or crore: two lakh rupees."
+    ],
+    "examples": [
+      "I have two brothers and three sisters.",
+      "The buses are late today.",
+      "We visited three cities in Kerala.",
+      "Please wash the dishes.",
+      "The children are playing outside.",
+      "My feet hurt after the walk.",
+      "Ten people came to the meeting.",
+      "The price is five lakh rupees."
+    ],
+    "uses": [
+      "Writing messages and lists",
+      "Shopping",
+      "Talking about family"
+    ],
+    "questions": [
+      {
+        "prompt": "Two ___ arrived at the same time.",
+        "options": ["buses", "buss", "busies"],
+        "answer": "buses",
+        "why": "After s, add -es."
+      },
+      {
+        "prompt": "We visited many ___ in the north.",
+        "options": ["cities", "citys", "cityes"],
+        "answer": "cities",
+        "why": "Consonant + y becomes -ies."
+      },
+      {
+        "prompt": "Please bring two ___ from the kitchen.",
+        "options": ["knives", "knifes", "knive"],
+        "answer": "knives",
+        "why": "Knife becomes knives."
+      },
+      {
+        "prompt": "The ___ are playing cricket.",
+        "options": ["children", "childs", "childrens"],
+        "answer": "children",
+        "why": "Child is irregular: children."
+      },
+      {
+        "prompt": "I brushed my ___ before bed.",
+        "options": ["teeth", "tooths", "teeths"],
+        "answer": "teeth",
+        "why": "Tooth is irregular: teeth."
+      },
+      {
+        "prompt": "Many ___ were waiting outside.",
+        "options": ["people", "peoples", "persons people"],
+        "answer": "people",
+        "why": "The usual plural of person is people."
+      }
+    ]
+  },
+  {
+    "id": "frequency-adverbs",
+    "title": "Always, usually, sometimes, never: where they go",
+    "level": 1,
+    "summary": "How often, and where to put the word",
+    "rules": [
+      "The order from most to least: always, usually, often, sometimes, rarely, never.",
+      "Put them before the main verb: I always drink tea in the morning. She never eats meat.",
+      "Put them after am, is, are, was and were: He is always late. I'm usually tired on Mondays.",
+      "With helpers, put them after the first helper: I have never been to Delhi. You can always call me.",
+      "Sometimes can also go at the start: Sometimes I walk to work.",
+      "To ask, use How often? and answer with these words or once a week, twice a month, every day."
+    ],
+    "examples": [
+      "I always wake up at six.",
+      "He is usually at home on Sundays.",
+      "We often eat out on Fridays.",
+      "Sometimes I take the bus.",
+      "She rarely watches TV.",
+      "I have never seen snow.",
+      "How often do you go to the gym? Twice a week.",
+      "You can always ask me for help."
+    ],
+    "uses": [
+      "Talking about your routine",
+      "Answering questions about habits",
+      "Describing people's habits"
+    ],
+    "questions": [
+      {
+        "prompt": "I ___ drink coffee at night. It keeps me awake.",
+        "options": ["never", "always", "usually"],
+        "answer": "never",
+        "why": "Never means not at any time."
+      },
+      {
+        "prompt": "Which is correct? He ___ late for work.",
+        "options": ["is always", "always is", "always"],
+        "answer": "is always",
+        "why": "After is, put always."
+      },
+      {
+        "prompt": "She ___ to the temple on Fridays.",
+        "options": ["usually goes", "goes usually", "usually go"],
+        "answer": "usually goes",
+        "why": "Before the main verb, and goes with she."
+      },
+      {
+        "prompt": "I have ___ been to Goa.",
+        "options": ["never", "not never", "ever not"],
+        "answer": "never",
+        "why": "After the first helper: have never."
+      },
+      {
+        "prompt": "How ___ do you visit your parents?",
+        "options": ["often", "much", "many"],
+        "answer": "often",
+        "why": "How often asks about frequency."
+      },
+      {
+        "prompt": "I go to the gym ___ a week.",
+        "options": ["twice", "two", "two times of"],
+        "answer": "twice",
+        "why": "Once, twice, three times a week."
+      }
+    ]
+  },
+  {
     "id": "countable",
     "title": "Much, many and a lot of",
     "level": 2,
@@ -2072,6 +2340,408 @@
     ]
   },
   {
+    "id": "already-yet-still",
+    "title": "Just, already, yet, still, any more",
+    "level": 2,
+    "summary": "Small time words with the present perfect",
+    "rules": [
+      "Just means a very short time ago: I've just finished lunch. It goes between have and the third form.",
+      "Already means sooner than expected: I've already paid the bill. It also goes between have and the third form.",
+      "Yet is for questions and negatives, at the end: Have you eaten yet? The bus hasn't come yet.",
+      "Still means something hasn't changed and is continuing: I'm still waiting. He still lives in Madurai.",
+      "Still before a negative shows surprise or annoyance: She still hasn't called.",
+      "Any more and no longer mean something has stopped: I don't work there any more. He no longer smokes."
+    ],
+    "examples": [
+      "I've just reached the office.",
+      "She has already left.",
+      "Have you finished the report yet?",
+      "The parcel hasn't arrived yet.",
+      "I'm still waiting for the bus.",
+      "He still hasn't paid me back.",
+      "We don't live in Chennai any more.",
+      "My grandfather no longer drives."
+    ],
+    "uses": [
+      "Updating people on work and errands",
+      "Answering questions on the phone",
+      "Talking about changes in your life"
+    ],
+    "questions": [
+      {
+        "prompt": "I've ___ finished. Give me one minute to save it.",
+        "options": ["just", "yet", "still"],
+        "answer": "just",
+        "why": "Just means a very short time ago."
+      },
+      {
+        "prompt": "Have you had breakfast ___?",
+        "options": ["yet", "already", "still"],
+        "answer": "yet",
+        "why": "Yet goes at the end of questions."
+      },
+      {
+        "prompt": "Don't worry, I've ___ booked the tickets.",
+        "options": ["already", "yet", "any more"],
+        "answer": "already",
+        "why": "Already means sooner than expected."
+      },
+      {
+        "prompt": "It's ten o'clock and he ___ hasn't come.",
+        "options": ["still", "yet", "already"],
+        "answer": "still",
+        "why": "Still before a negative shows surprise."
+      },
+      {
+        "prompt": "I don't play cricket ___. I stopped last year.",
+        "options": ["any more", "still", "yet already"],
+        "answer": "any more",
+        "why": "Any more means something has stopped."
+      },
+      {
+        "prompt": "The results haven't come out ___.",
+        "options": ["yet", "still", "just"],
+        "answer": "yet",
+        "why": "Yet at the end of a negative."
+      }
+    ]
+  },
+  {
+    "id": "perfect-continuous",
+    "title": "I've been painting or I've painted?",
+    "level": 2,
+    "summary": "Present perfect continuous and present perfect",
+    "rules": [
+      "I have been + verb-ing is for an action that started in the past and is still going on, or has just stopped: I've been painting the house all day.",
+      "It answers How long?: I've been learning English for two years.",
+      "I have + third form is for a finished result, and answers How much or how many?: I've painted two rooms.",
+      "Use the continuous form to explain something you can see now: I'm tired because I've been working all night.",
+      "Verbs like know, like and have (for owning) don't take -ing: I've known him for ten years. Not: I've been knowing.",
+      "Use for with a length of time and since with a starting point: for an hour, since Monday."
+    ],
+    "examples": [
+      "I've been waiting for an hour.",
+      "She has been working here since 2020.",
+      "I've written three emails this morning.",
+      "It's been raining all day.",
+      "Your eyes are red. Have you been crying?",
+      "I've known Priya since school.",
+      "We've been living in this flat for five years.",
+      "He has fixed the fan."
+    ],
+    "uses": [
+      "Talking about how long you have done something",
+      "Explaining why you are tired or busy",
+      "Interviews and introductions"
+    ],
+    "questions": [
+      {
+        "prompt": "I've ___ English for two years.",
+        "options": ["been learning", "learned since", "been learn"],
+        "answer": "been learning",
+        "why": "How long, still going on: have been + -ing."
+      },
+      {
+        "prompt": "I've ___ three emails this morning.",
+        "options": ["written", "been writing three", "write"],
+        "answer": "written",
+        "why": "How many, a finished result: have + third form."
+      },
+      {
+        "prompt": "I'm tired because I've ___ all night.",
+        "options": ["been working", "worked since", "working"],
+        "answer": "been working",
+        "why": "Explains a result you can see now."
+      },
+      {
+        "prompt": "I've ___ him for ten years.",
+        "options": ["known", "been knowing", "knew"],
+        "answer": "known",
+        "why": "Know doesn't take -ing."
+      },
+      {
+        "prompt": "She has been working here ___ 2020.",
+        "options": ["since", "for", "from since"],
+        "answer": "since",
+        "why": "Since + a starting point."
+      },
+      {
+        "prompt": "It's been raining ___ three hours.",
+        "options": ["for", "since", "from"],
+        "answer": "for",
+        "why": "For + a length of time."
+      }
+    ]
+  },
+  {
+    "id": "no-article",
+    "title": "Go to school, by bus, at home: when there's no the",
+    "level": 2,
+    "summary": "Places and travel without a or the",
+    "rules": [
+      "Some places take no article when you go there for their main purpose: go to school, go to college, go to work, go to bed, go to church.",
+      "Say at home, at work, at school, in hospital (as a patient), in bed: She is in hospital. I'm at home.",
+      "If you go to the building for another reason, use the: My father went to the school to meet the teacher.",
+      "Travel: by bus, by train, by car, by plane, on foot. Don't use the or a: I come to work by bus.",
+      "With a possessive, use the article rule again: in my car, on the train.",
+      "No article with meals, languages and subjects: have breakfast, speak Tamil, study maths."
+    ],
+    "examples": [
+      "My son goes to school by bus.",
+      "I'm at home today.",
+      "She is in hospital after the operation.",
+      "I usually go to bed at ten.",
+      "We went to the school for the annual day.",
+      "I came on foot. It's very close.",
+      "Let's have lunch.",
+      "He speaks Tamil and Hindi."
+    ],
+    "uses": [
+      "Talking about your day",
+      "Saying how you travel",
+      "Explaining where someone is"
+    ],
+    "questions": [
+      {
+        "prompt": "I go to work ___ train.",
+        "options": ["by", "by the", "in"],
+        "answer": "by",
+        "why": "Travel: by train, no article."
+      },
+      {
+        "prompt": "My children are ___ school now.",
+        "options": ["at", "at the", "in a"],
+        "answer": "at",
+        "why": "At school, no article."
+      },
+      {
+        "prompt": "I walked. I came ___ foot.",
+        "options": ["on", "by", "with"],
+        "answer": "on",
+        "why": "On foot."
+      },
+      {
+        "prompt": "She is ___ hospital. She had a small operation.",
+        "options": ["in", "in a", "at a"],
+        "answer": "in",
+        "why": "In hospital as a patient."
+      },
+      {
+        "prompt": "I went to ___ school to pay my son's fees.",
+        "options": ["the", "by", "on"],
+        "answer": "the",
+        "why": "Going to the building for another reason: the."
+      },
+      {
+        "prompt": "Let's have ___ at eight.",
+        "options": ["dinner", "the dinner", "a dinner"],
+        "answer": "dinner",
+        "why": "No article with meals."
+      }
+    ]
+  },
+  {
+    "id": "it-subject",
+    "title": "It's raining, it's easy to: it as the subject",
+    "level": 2,
+    "summary": "Don't drop it at the start of the sentence",
+    "rules": [
+      "English needs a subject. When there is no real one, use it: It's raining. It's hot today. Not: Is raining.",
+      "Use it for time, dates and distance: It's six o'clock. It's Monday. It's ten kilometres from here.",
+      "Use it + adjective + to + verb: It's easy to learn. It's important to drink water.",
+      "Use it + adjective + that: It's good that you came. It's strange that he didn't call.",
+      "Use it to talk about a situation: It's nice here. It was a long day. How was it?",
+      "Don't use it when there is a real subject: The food is nice. Not: The food it is nice."
+    ],
+    "examples": [
+      "It's raining again.",
+      "It's very hot in May.",
+      "It's half past seven.",
+      "It's two kilometres to the station.",
+      "It's important to save money.",
+      "It's not easy to speak in public.",
+      "It's good that you called.",
+      "It was a lovely evening."
+    ],
+    "uses": [
+      "Talking about weather and time",
+      "Giving opinions",
+      "Small talk"
+    ],
+    "questions": [
+      {
+        "prompt": "___ raining. Take an umbrella.",
+        "options": ["It's", "Is", "There is"],
+        "answer": "It's",
+        "why": "English needs it as the subject: It's raining."
+      },
+      {
+        "prompt": "___ ten o'clock. We're late.",
+        "options": ["It's", "Is", "Time is it"],
+        "answer": "It's",
+        "why": "Time: It's ten o'clock."
+      },
+      {
+        "prompt": "It's important ___ drink enough water.",
+        "options": ["to", "for", "that to"],
+        "answer": "to",
+        "why": "It's + adjective + to + verb."
+      },
+      {
+        "prompt": "___ very hot today, isn't it?",
+        "options": ["It's", "Is", "This is it"],
+        "answer": "It's",
+        "why": "Weather: It's hot."
+      },
+      {
+        "prompt": "The food ___ very tasty.",
+        "options": ["is", "it is", "it's is"],
+        "answer": "is",
+        "why": "There is a real subject, so no it."
+      },
+      {
+        "prompt": "It's good ___ you came early.",
+        "options": ["that", "to", "for"],
+        "answer": "that",
+        "why": "It's + adjective + that + sentence."
+      }
+    ]
+  },
+  {
+    "id": "want-someone-to",
+    "title": "I want you to come: want, ask, tell + person + to",
+    "level": 2,
+    "summary": "Not: I want that you come",
+    "rules": [
+      "Use want + person + to + verb: I want you to come. My mother wants me to call her.",
+      "Don't say I want that you come. That is a word-for-word translation and sounds wrong.",
+      "The same pattern works with ask, tell, expect, would like, help and remind: She asked me to wait. Remind me to buy milk.",
+      "For the negative, put not before to: He told me not to worry. I asked them not to be late.",
+      "Use object pronouns after the verb: want me, want him, want them. Not: want I.",
+      "Make and let are different. They have no to: Make him wait. Let me go."
+    ],
+    "examples": [
+      "I want you to meet my parents.",
+      "My manager asked me to send the report.",
+      "She told the children to be quiet.",
+      "Please remind me to call the bank.",
+      "I'd like you to check this email.",
+      "He told me not to worry.",
+      "They expect us to finish by Friday.",
+      "Can you help me to carry these bags?"
+    ],
+    "uses": [
+      "Asking people to do things",
+      "Explaining instructions you got",
+      "Work and family requests"
+    ],
+    "questions": [
+      {
+        "prompt": "I want ___ come to the party.",
+        "options": ["you to", "that you", "you"],
+        "answer": "you to",
+        "why": "Want + person + to + verb."
+      },
+      {
+        "prompt": "My manager asked me ___ the file.",
+        "options": ["to send", "send", "that I send"],
+        "answer": "to send",
+        "why": "Ask + person + to + verb."
+      },
+      {
+        "prompt": "She told me ___ worry.",
+        "options": ["not to", "to not", "don't"],
+        "answer": "not to",
+        "why": "Not goes before to."
+      },
+      {
+        "prompt": "Please remind ___ to buy milk.",
+        "options": ["me", "I", "my"],
+        "answer": "me",
+        "why": "Use me after remind."
+      },
+      {
+        "prompt": "They expect ___ to finish by Friday.",
+        "options": ["us", "we", "our"],
+        "answer": "us",
+        "why": "Use us after expect."
+      },
+      {
+        "prompt": "Let ___ help you with that.",
+        "options": ["me", "me to", "I to"],
+        "answer": "me",
+        "why": "Let has no to: let me help."
+      }
+    ]
+  },
+  {
+    "id": "by-until-during",
+    "title": "By or until? For, during or while?",
+    "level": 2,
+    "summary": "Time words that people mix up",
+    "rules": [
+      "Until (or till) means up to that time, and the action continues: I'll wait until six. The shop is open till nine.",
+      "By means not later than that time: Please send it by Friday. I'll be home by eight.",
+      "For + a length of time: I slept for eight hours. We stayed for a week.",
+      "During + a noun, to say when in a period: I fell asleep during the film. It rained during the night.",
+      "While + a sentence: I fell asleep while I was watching the film. Don't say during I was.",
+      "Within means inside a period, not later than its end: Please reply within two days."
+    ],
+    "examples": [
+      "The office is open until six.",
+      "Please pay the bill by the 10th.",
+      "I'll be back by lunch.",
+      "We lived there for ten years.",
+      "Don't talk during the exam.",
+      "He called while I was driving.",
+      "I waited until he came.",
+      "Please reply within 24 hours."
+    ],
+    "uses": [
+      "Deadlines at work",
+      "Opening times and plans",
+      "Telling stories"
+    ],
+    "questions": [
+      {
+        "prompt": "Please submit the form ___ Friday. Not later.",
+        "options": ["by", "until", "during"],
+        "answer": "by",
+        "why": "Not later than: by."
+      },
+      {
+        "prompt": "I'll wait here ___ you come back.",
+        "options": ["until", "by", "during"],
+        "answer": "until",
+        "why": "Up to that time: until."
+      },
+      {
+        "prompt": "We stayed in Ooty ___ three days.",
+        "options": ["for", "during", "while"],
+        "answer": "for",
+        "why": "A length of time: for."
+      },
+      {
+        "prompt": "My phone rang ___ the meeting.",
+        "options": ["during", "while", "for"],
+        "answer": "during",
+        "why": "During + a noun."
+      },
+      {
+        "prompt": "He called ___ I was cooking.",
+        "options": ["while", "during", "by"],
+        "answer": "while",
+        "why": "While + a sentence."
+      },
+      {
+        "prompt": "Please reply ___ two days.",
+        "options": ["within", "until", "during"],
+        "answer": "within",
+        "why": "Within means not later than the end of that time."
+      }
+    ]
+  },
+  {
     "id": "present-perfect",
     "title": "Present perfect",
     "level": 3,
@@ -2984,6 +3654,72 @@
         "options": ["who", "that", "which"],
         "answer": "who",
         "why": "With commas, use who for people, not that."
+      }
+    ]
+  },
+  {
+    "id": "the-more-the-better",
+    "title": "The sooner, the better: the more ... the more",
+    "level": 3,
+    "summary": "Two comparisons together",
+    "rules": [
+      "Use the + comparative, the + comparative to show that two things change together: The more you practise, the better you speak.",
+      "Each half can have its own verb: The harder you work, the more you earn.",
+      "Short fixed forms are common in speech: The sooner, the better. The more, the merrier. The bigger, the better.",
+      "Use more and less with nouns: The more money you save, the less you worry.",
+      "Put a comma between the two halves when they are long.",
+      "Don't drop the second the: The more you read, the more you learn. Not: The more you read, more you learn."
+    ],
+    "examples": [
+      "The more you practise, the better you speak.",
+      "The sooner we leave, the sooner we'll reach.",
+      "The harder you work, the more you earn.",
+      "The more I think about it, the less I like it.",
+      "Come to the party! The more, the merrier.",
+      "Can you send it today? The sooner, the better.",
+      "The older he gets, the wiser he becomes."
+    ],
+    "uses": [
+      "Giving advice",
+      "Explaining cause and effect",
+      "Natural, fluent speech"
+    ],
+    "questions": [
+      {
+        "prompt": "The more you practise, ___ better you speak.",
+        "options": ["the", "more", "a"],
+        "answer": "the",
+        "why": "Both halves need the."
+      },
+      {
+        "prompt": "The ___ you leave, the earlier you'll reach.",
+        "options": ["sooner", "soon", "soonest"],
+        "answer": "sooner",
+        "why": "Use the comparative form."
+      },
+      {
+        "prompt": "Send it today. The sooner, ___ better.",
+        "options": ["the", "more", "much"],
+        "answer": "the",
+        "why": "The sooner, the better."
+      },
+      {
+        "prompt": "The harder you work, the ___ you earn.",
+        "options": ["more", "most", "much"],
+        "answer": "more",
+        "why": "Comparative: more."
+      },
+      {
+        "prompt": "The more I see it, the ___ I like it. It's getting worse.",
+        "options": ["less", "least", "lesser"],
+        "answer": "less",
+        "why": "Less shows the opposite change."
+      },
+      {
+        "prompt": "Bring your friends! The more, the ___.",
+        "options": ["merrier", "merry", "merriest"],
+        "answer": "merrier",
+        "why": "A fixed phrase: the more, the merrier."
       }
     ]
   }
