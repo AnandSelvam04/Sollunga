@@ -1562,6 +1562,105 @@
     "dictation": [3, 10]
   },
   {
+    "id": "long-weekly-meeting",
+    "title": "Longer talk: the weekly team meeting",
+    "level": 2,
+    "situation": "Meena runs her team's Monday meeting on a video call.",
+    "lines": [
+      [
+        "Meena",
+        "Let's get started. Thanks for joining, everyone. We have three things on the agenda today."
+      ],
+      ["Meena", "First, quick updates. Arun, over to you."],
+      [
+        "Arun",
+        "Thanks. Quick update from my side: the new website is on track for the 20th."
+      ],
+      ["Meena", "Great. Kavya, how about the training plan?"],
+      [
+        "Kavya",
+        "We're a bit behind. The only blocker is that I'm still waiting on the HR team for the list of new staff."
+      ],
+      ["Meena", "Thanks for the heads-up. I'll follow up with HR today."],
+      [
+        "Ravi",
+        "Sorry, can I jump in here? HR sent me the list on Friday. I'll forward it to you."
+      ],
+      ["Kavya", "Perfect, thank you. Then I can finish by Wednesday."],
+      [
+        "Meena",
+        "Good. Next, I'd like to bring up the office timings. Any thoughts on starting at nine thirty?"
+      ],
+      [
+        "Arun",
+        "I'm on the fence. It's good for traffic, but some clients call at nine."
+      ],
+      [
+        "Meena",
+        "Fair point. We're running short of time, so let's circle back to that next week."
+      ],
+      [
+        "Meena",
+        "So, the next steps: Ravi sends the list, Kavya finishes the plan, and I'll check with the clients. Anything else?"
+      ],
+      ["Ravi", "No, that's all from my side."],
+      ["Meena", "Great. Let's wrap up. Thanks, everyone."]
+    ],
+    "questions": [
+      {
+        "prompt": "How does Meena start the meeting?",
+        "options": [
+          "Let's get started",
+          "Let's wrap up",
+          "Over to you",
+          "Any thoughts?"
+        ],
+        "answer": "Let's get started"
+      },
+      {
+        "prompt": "What is Kavya's blocker?",
+        "options": [
+          "She is waiting on HR for a list",
+          "Her laptop broke",
+          "The website is late",
+          "The client didn't call"
+        ],
+        "answer": "She is waiting on HR for a list"
+      },
+      {
+        "prompt": "Why does Ravi jump in?",
+        "options": [
+          "He already has the list from HR",
+          "He wants to leave early",
+          "He disagrees with Meena",
+          "He can't hear"
+        ],
+        "answer": "He already has the list from HR"
+      },
+      {
+        "prompt": "What does Meena bring up?",
+        "options": [
+          "The office timings",
+          "The salaries",
+          "A new client",
+          "The holiday list"
+        ],
+        "answer": "The office timings"
+      },
+      {
+        "prompt": "What happens to the timing question?",
+        "options": [
+          "They will circle back to it next week",
+          "They decide on nine thirty",
+          "Arun will decide",
+          "They forget it"
+        ],
+        "answer": "They will circle back to it next week"
+      }
+    ],
+    "dictation": [5, 10]
+  },
+  {
     "id": "flat-rent",
     "title": "Looking for a flat",
     "level": 3,

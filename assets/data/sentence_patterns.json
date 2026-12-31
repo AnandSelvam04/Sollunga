@@ -8,7 +8,8 @@
     "Past experiences",
     "Suggestions and advice",
     "Everyday basics",
-    "Asking about experiences"
+    "Asking about experiences",
+    "In meetings"
   ],
   "patterns": [
     {
@@ -1202,6 +1203,126 @@
         "Ask a new friend how long they have been living in this city.",
         "Ask a colleague how long they have been working here.",
         "Answer: how long have you been learning English?"
+      ]
+    },
+    {
+      "id": "bring-up",
+      "group": "In meetings",
+      "level": 2,
+      "pattern": "I'd like to bring up + topic",
+      "use": "To start talking about a new topic in a meeting.",
+      "keys": ["bring up", "bring something up", "bring it up"],
+      "examples": [
+        "I'd like to bring up the parking problem.",
+        "Can I bring up one more thing before we finish?",
+        "I want to bring up the delay in payments.",
+        "She brought up a good point about safety.",
+        "I'll bring it up with the manager tomorrow."
+      ],
+      "prompts": [
+        "Bring up a problem in your team meeting.",
+        "Ask if you can bring up one more topic.",
+        "Say you'll bring something up with your manager."
+      ]
+    },
+    {
+      "id": "heads-up",
+      "group": "In meetings",
+      "level": 2,
+      "pattern": "Just a heads-up, + sentence",
+      "use": "To warn people early so they can be ready.",
+      "keys": ["heads up", "heads-up"],
+      "examples": [
+        "Just a heads-up, I'll be on leave next week.",
+        "Just a quick heads-up, the client is coming at three.",
+        "Thanks for the heads-up about the power cut.",
+        "I wanted to give you a heads-up about the new rules.",
+        "Just a heads-up, the meeting has moved to Thursday."
+      ],
+      "prompts": [
+        "Give your team a heads-up about a change.",
+        "Thank someone for a heads-up.",
+        "Warn a colleague about a busy day tomorrow."
+      ]
+    },
+    {
+      "id": "jump-in",
+      "group": "In meetings",
+      "level": 2,
+      "pattern": "Can I jump in here? / Feel free to chime in",
+      "use": "To join a discussion, or invite others to speak.",
+      "keys": ["jump in", "chime in"],
+      "examples": [
+        "Sorry, can I jump in here for a second?",
+        "Feel free to jump in with any questions.",
+        "Does anyone want to chime in?",
+        "I'd like to chime in on that point.",
+        "Kavya, do you want to jump in?"
+      ],
+      "prompts": [
+        "Ask politely if you can jump in.",
+        "Invite a quiet colleague to chime in.",
+        "Tell the group they can jump in with questions."
+      ]
+    },
+    {
+      "id": "follow-up",
+      "group": "In meetings",
+      "level": 2,
+      "pattern": "I'll follow up on / with + noun",
+      "use": "To promise to check or act after the meeting.",
+      "keys": ["follow up", "circle back", "touch base"],
+      "examples": [
+        "I'll follow up with the supplier today.",
+        "Can you follow up on the invoice?",
+        "Let's circle back to this next week.",
+        "Let's touch base on Friday morning.",
+        "I'll follow up by email after the call."
+      ],
+      "prompts": [
+        "Say who you will follow up with after a meeting.",
+        "Suggest you circle back to a topic later.",
+        "Plan to touch base with a colleague."
+      ]
+    },
+    {
+      "id": "elaborate",
+      "group": "In meetings",
+      "level": 2,
+      "pattern": "Could you elaborate on + noun?",
+      "use": "To ask someone to give more detail.",
+      "keys": ["elaborate on", "elaborate", "give us an example", "walk us through"],
+      "examples": [
+        "Could you elaborate on that?",
+        "Could you elaborate on the new process?",
+        "Could you give us an example?",
+        "Can you walk us through the plan?",
+        "Could you elaborate a little on the costs?"
+      ],
+      "prompts": [
+        "Ask a colleague to give more detail about their idea.",
+        "Ask a trainer for an example.",
+        "Ask your manager to walk you through a new task."
+      ]
+    },
+    {
+      "id": "get-back-to-you",
+      "group": "In meetings",
+      "level": 2,
+      "pattern": "I'll get back to you on + noun",
+      "use": "To promise an answer later when you don't know now.",
+      "keys": ["get back to you", "get back to me"],
+      "examples": [
+        "Good question. I'll get back to you on that.",
+        "Let me check and get back to you by tomorrow.",
+        "I'll get back to you on the price this evening.",
+        "Can you get back to me by Friday?",
+        "I'll check with my team and get back to you."
+      ],
+      "prompts": [
+        "Answer a question you can't answer yet.",
+        "Promise a client a reply by a time.",
+        "Ask a colleague to get back to you by a day."
       ]
     }
   ]

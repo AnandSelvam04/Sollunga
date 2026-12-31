@@ -548,5 +548,95 @@
       "Is water included in the rent?",
       "When can we move in?"
     ]
+  },
+  {
+    "id": "meeting-update",
+    "where": "Your manager, in a meeting",
+    "say": "Can you give us a quick update?",
+    "answers": [
+      "Sure. We're on track to finish by Friday.",
+      "Yes. We're a bit behind, but we'll finish by Wednesday.",
+      "Of course. The only blocker is the client's approval."
+    ]
+  },
+  {
+    "id": "meeting-thoughts",
+    "where": "A colleague leading the meeting",
+    "say": "Any thoughts on this?",
+    "answers": [
+      "I think it's a good plan, but we need more time.",
+      "Building on what Ravi said, we could start next month.",
+      "I'm on the fence. Can I think about it and get back to you?"
+    ]
+  },
+  {
+    "id": "meeting-take-task",
+    "where": "Your team lead",
+    "say": "Who can take this?",
+    "answers": [
+      "I'll take that. I can send it by Thursday.",
+      "I can do it, but I'll need help with the data.",
+      "I'm busy this week. Could Meena take it?"
+    ]
+  },
+  {
+    "id": "meeting-heads-up",
+    "where": "A colleague",
+    "say": "Just a heads-up, the client is coming tomorrow.",
+    "answers": [
+      "Thanks for the heads-up. What time are they coming?",
+      "Thanks for letting me know. I'll get the slides ready.",
+      "Good to know. Should I book the meeting room?"
+    ]
+  },
+  {
+    "id": "meeting-anything-else",
+    "where": "Your manager, at the end",
+    "say": "Is there anything else before we wrap up?",
+    "answers": [
+      "Yes, I'd like to bring up one more thing.",
+      "No, that's all from my side. Thanks.",
+      "Just a quick question about the deadline."
+    ]
+  },
+  {
+    "id": "meeting-mute",
+    "where": "Someone on a video call",
+    "say": "Sorry, I think you're on mute.",
+    "answers": [
+      "Sorry about that. Can you hear me now?",
+      "Oops, thanks. As I was saying, the report is ready.",
+      "My mic isn't working. I'll type in the chat."
+    ]
+  },
+  {
+    "id": "meeting-elaborate",
+    "where": "A colleague, after your idea",
+    "say": "Could you elaborate on that?",
+    "answers": [
+      "Sure. I mean we could send the report every Monday.",
+      "Of course. For example, we could start with one branch.",
+      "Yes. Let me share my screen and show you."
+    ]
+  },
+  {
+    "id": "meeting-dont-know",
+    "where": "A client on a call",
+    "say": "What will the final cost be?",
+    "answers": [
+      "Good question. I'll get back to you on that today.",
+      "Let me check with my team and get back to you.",
+      "I don't have the number now, but I'll email it by five."
+    ]
+  },
+  {
+    "id": "meeting-hard-stop",
+    "where": "The person leading a call",
+    "say": "Can we go on for another half hour?",
+    "answers": [
+      "Sorry, I have a hard stop at four.",
+      "I can stay for fifteen more minutes.",
+      "Yes, that's fine. I'm free until five."
+    ]
   }
 ]
