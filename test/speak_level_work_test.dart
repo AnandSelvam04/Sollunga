@@ -191,7 +191,7 @@ void main() {
   group('English at work and phrasal verbs', () {
     test('the lessons are well formed, with Tamil help', () {
       final lessons = [...WorkLessons.all, ...VerbLessons.phrasal];
-      expect(WorkLessons.all.length, 8);
+      expect(WorkLessons.all.length, greaterThanOrEqualTo(14));
       expect(VerbLessons.phrasal.length, 2);
       for (final l in lessons) {
         expect(l.rules.length, greaterThanOrEqualTo(3), reason: l.id);

@@ -2196,7 +2196,19 @@
     "plait": "சடை, பின்னல்",
     "middle-aged": "நடுத்தர வயது",
     "overweight": "அதிக எடையுள்ள",
-    "muscular": "தசைப்பிடிப்பான, உறுதியான"
+    "muscular": "தசைப்பிடிப்பான, உறுதியான",
+    "heads-up": "முன்கூட்டிய தகவல்",
+    "chime in": "கருத்துச் சேர்",
+    "jump in": "இடையில் பேசு",
+    "circle back": "பிறகு மீண்டும் பேசு",
+    "follow up": "தொடர்ந்து கவனி",
+    "loop in": "தகவலில் சேர்",
+    "blocker": "தடை",
+    "on track": "திட்டப்படி",
+    "put a pin in it": "பிறகு பார்க்க ஒதுக்கி வை",
+    "what's your take": "உங்கள் கருத்து என்ன",
+    "over to you": "இப்போது நீங்கள் பேசுங்கள்",
+    "running short of time": "நேரம் குறைவாக உள்ளது"
   },
   "lessons": {
     "present-simple": "பழக்கங்கள், தினசரி வேலைகள், உண்மைகளைச் சொல்ல. He, she, it உடன் வினைச்சொல்லில் s சேர்க்க வேண்டும்: He works.",
@@ -2494,6 +2506,18 @@
     "work-interviews": "வேலை நேர்காணல்: இப்போது என்ன செய்கிறீர்கள், ஒரு சாதனை, ஏன் இந்த வேலை. உதாரணங்களுடன் பதில். பலவீனம் + அதற்கான முயற்சி. இறுதியில் ஒரு கேள்வி கேளுங்கள்.",
     "work-customers": "வாடிக்கையாளரிடம்: How can I help you? Let me check. I'm afraid ... (மரியாதையாக மறுக்க). புகாருக்கு: கேளுங்கள், மன்னிப்பு, என்ன செய்வீர்கள் என்று சொல்லுங்கள்.",
     "love-to-but": "வர விரும்புகிறேன், ஆனால் ... (அழைப்பை அன்பாக மறுக்க)",
-    "let-me-introduce": "இவர் ... / அறிமுகப்படுத்துகிறேன் (இருவரை அறிமுகம் செய்ய)"
+    "let-me-introduce": "இவர் ... / அறிமுகப்படுத்துகிறேன் (இருவரை அறிமுகம் செய்ய)",
+    "work-meeting-phrases": "bring up = ஒரு விஷயத்தைப் பேச எடுத்துக்கொள். heads-up = முன்கூட்டிய எச்சரிக்கை. jump in = பேச்சின் நடுவில் கலந்துகொள். chime in = உங்கள் கருத்தைச் சேர். circle back = பிறகு மீண்டும் பேசுவோம். follow up = பின்னர் தொடர்ந்து கவனி. loop in = தகவலில் சேர்த்துக்கொள்.",
+    "work-running-meeting": "கூட்டம் தொடங்க: Let's get started. நோக்கம்: The purpose of today's meeting is... ஒருவரிடம் ஒப்படைக்க: Over to you. நேரம் குறைவு: We're running short of time. முடிக்க: Let's wrap up. Next steps = அடுத்த செயல்கள்.",
+    "work-updates": "நிலவரம் சொல்ல: Quick update from my side. on track = திட்டப்படி. behind = தாமதம். blocker = வேலையைத் தடுக்கும் விஷயம். waiting on = ... -இடமிருந்து காத்திருக்கிறேன். I'll take that = அதை நான் செய்கிறேன்.",
+    "work-meeting-opinions": "கருத்துக் கேட்க: Any thoughts? What's your take? ஒருவர் கருத்தோடு சேர்க்க: Building on what Ravi said. உறுதியில்லை: I'm on the fence. மரியாதையாக மாறுபட: I see it a bit differently.",
+    "bring-up": "நான் ... பற்றிப் பேச விரும்புகிறேன் (கூட்டத்தில் ஒரு விஷயத்தை எழுப்ப)",
+    "heads-up": "முன்கூட்டியே ஒரு தகவல் / எச்சரிக்கை",
+    "jump-in": "நடுவில் பேசலாமா? / உங்கள் கருத்தையும் சொல்லுங்கள்",
+    "follow-up": "கூட்டத்துக்குப் பிறகு தொடர்ந்து கவனிக்கிறேன் / பிறகு பேசுவோம்",
+    "work-meeting-clarify": "விவரம் கேட்க: Could you elaborate on that? மீண்டும் கேட்க: Sorry, I didn't catch that. தெளிவுபடுத்த: Just to clarify... தெரியாதபோது: I'll get back to you on that. கூட்டத்துக்கு வெளியே பேச: Let's take this offline.",
+    "work-online-meetings-more": "இணைய அழைப்புகள்: Let's give it a minute (மற்றவர்கள் சேரக் காத்திருப்போம்). drop the link = இணைப்பைப் பகிர். hard stop = கட்டாயம் வெளியேற வேண்டிய நேரம். You're frozen = வீடியோ நின்றுவிட்டது.",
+    "elaborate": "இன்னும் விவரமாகச் சொல்ல முடியுமா?",
+    "get-back-to-you": "பிறகு பதில் சொல்கிறேன் (இப்போது தெரியாதபோது)"
   }
 }

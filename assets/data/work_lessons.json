@@ -263,6 +263,420 @@
     ]
   },
   {
+    "id": "work-meeting-phrases",
+    "title": "Bring up, heads up, jump in, chime in",
+    "level": 2,
+    "summary": "Phrases you hear in every meeting, and what they mean",
+    "rules": [
+      "Bring up means start talking about a topic: I'd like to bring up the delivery problem. Can I bring something up before we finish?",
+      "A heads-up is an early warning, so people are ready: Just a heads-up, the client may call today. Thanks for the heads-up.",
+      "Jump in means start speaking, often while others are talking: Can I jump in here? Feel free to jump in with questions.",
+      "Chime in means add your view to a discussion: Does anyone want to chime in? I'd like to chime in on that point.",
+      "Circle back means come back to a topic later: Let's circle back to the budget next week.",
+      "Follow up means check or do more after the meeting: I'll follow up with the vendor tomorrow. Touch base means have a short chat to check: Let's touch base on Friday.",
+      "Loop someone in means add them so they get the information: Can you loop in Ravi on the email?",
+      "Put a pin in it and park it mean stop for now and come back later: Let's put a pin in that and move on."
+    ],
+    "examples": [
+      "I'd like to bring up the issue with the new software.",
+      "Just a quick heads-up, I'll be on leave next Monday.",
+      "Thanks for the heads-up about the client visit.",
+      "Sorry, can I jump in here for a second?",
+      "Priya, would you like to chime in?",
+      "Let's circle back to this after lunch.",
+      "I'll follow up with the bank and let you know.",
+      "Can you loop me in on that email?",
+      "Good point. Let's park it for now."
+    ],
+    "uses": [
+      "Team meetings and project calls",
+      "Emails and chat messages at work",
+      "Understanding what managers and clients mean"
+    ],
+    "questions": [
+      {
+        "prompt": "I'd like to ___ the delivery delay before we finish.",
+        "options": ["bring up", "bring in", "bring on"],
+        "answer": "bring up",
+        "why": "Bring up means start talking about a topic."
+      },
+      {
+        "prompt": "Just a ___, the office will close early on Friday.",
+        "options": ["heads-up", "head-on", "hands-up"],
+        "answer": "heads-up",
+        "why": "A heads-up is an early warning."
+      },
+      {
+        "prompt": "Sorry, can I ___ here? I have a quick point.",
+        "options": ["jump in", "jump on", "jump out"],
+        "answer": "jump in",
+        "why": "Jump in means start speaking in a discussion."
+      },
+      {
+        "prompt": "Does anyone else want to ___ on this?",
+        "options": ["chime in", "chime up", "chime out"],
+        "answer": "chime in",
+        "why": "Chime in means add your view."
+      },
+      {
+        "prompt": "We're out of time. Let's ___ to this next week.",
+        "options": ["circle back", "go round", "turn back"],
+        "answer": "circle back",
+        "why": "Circle back means come back to a topic later."
+      },
+      {
+        "prompt": "Please ___ Meena on the email so she knows the plan.",
+        "options": ["loop in", "loop up", "loop on"],
+        "answer": "loop in",
+        "why": "Loop someone in means include them."
+      }
+    ]
+  },
+  {
+    "id": "work-running-meeting",
+    "title": "Starting, running and ending a meeting",
+    "level": 2,
+    "summary": "From let's get started to let's wrap up",
+    "rules": [
+      "Start: Let's get started. Thanks, everyone, for joining. Shall we begin?",
+      "Say the purpose: The purpose of today's meeting is to... We have three things on the agenda.",
+      "Hand over to someone: Over to you, Ravi. Kumar, could you give us an update?",
+      "Keep to time: We're running short of time. Let's keep this brief. We'll take that up in the next meeting.",
+      "Bring people back to the topic: Let's get back to the main point. That's a bit off topic, so let's discuss it later.",
+      "Agree next steps: So, the next steps are... Who can take this? Can we have that by Friday?",
+      "End: Let's wrap up. Is there anything else? Thanks, everyone. I'll send the minutes after the call.",
+      "If a meeting runs over, say: Sorry, we're running over. Let's stop here and continue tomorrow."
+    ],
+    "examples": [
+      "Let's get started. Thanks for joining, everyone.",
+      "The purpose of today's meeting is to plan the launch.",
+      "We have three points on the agenda.",
+      "Over to you, Kavya.",
+      "We're running short of time, so let's keep it brief.",
+      "Let's get back to the main point.",
+      "So, the next steps are clear.",
+      "Is there anything else before we finish?",
+      "I'll send the minutes after the call."
+    ],
+    "uses": [
+      "Leading a team meeting",
+      "Running a call with a client",
+      "Chairing any group discussion, at work or in your residents' association"
+    ],
+    "questions": [
+      {
+        "prompt": "Let's get ___. Thanks for joining.",
+        "options": ["started", "starting", "start up"],
+        "answer": "started",
+        "why": "Let's get started opens a meeting."
+      },
+      {
+        "prompt": "The ___ of today's meeting is to fix the deadline.",
+        "options": ["purpose", "reason why", "aim of to"],
+        "answer": "purpose",
+        "why": "The purpose of the meeting is..."
+      },
+      {
+        "prompt": "Ravi, ___ to you for the sales update.",
+        "options": ["over", "up", "on"],
+        "answer": "over",
+        "why": "Over to you hands the meeting to someone."
+      },
+      {
+        "prompt": "We're running ___ of time, so let's be quick.",
+        "options": ["short", "less", "small"],
+        "answer": "short",
+        "why": "Running short of time means not much time is left."
+      },
+      {
+        "prompt": "So, the next ___ are: Priya sends the quote, and I call the client.",
+        "options": ["steps", "walks", "points of"],
+        "answer": "steps",
+        "why": "Next steps are what people will do after the meeting."
+      },
+      {
+        "prompt": "Let's ___ up. Thanks, everyone.",
+        "options": ["wrap", "close", "finish"],
+        "answer": "wrap",
+        "why": "Let's wrap up ends a meeting."
+      }
+    ]
+  },
+  {
+    "id": "work-updates",
+    "title": "Giving updates: on track, behind, blockers",
+    "level": 2,
+    "summary": "Telling the team where your work stands",
+    "rules": [
+      "Start short: Quick update from my side. From my end, ...",
+      "Say if it is going well: We're on track. It's almost done. We're ahead of schedule.",
+      "Say if it is late, with a reason and a new date: We're a bit behind because the supplier was late. We should finish by Wednesday.",
+      "A blocker is something that stops your work: The only blocker is the server access. I'm waiting on the design team.",
+      "Ask for help clearly: Could someone help me with the testing? I need a decision on the price by Thursday.",
+      "Take a task: I'll take that. I can own this. I'll get back to you by end of day.",
+      "Say what you did, then what is next: Last week I finished the report. This week I'm working on the slides."
+    ],
+    "examples": [
+      "Quick update from my side: the website is ready for testing.",
+      "We're on track to launch on the 15th.",
+      "We're a bit behind because two people were on leave.",
+      "The only blocker is the client's approval.",
+      "I'm waiting on the accounts team for the numbers.",
+      "I'll take that and get back to you by end of day.",
+      "This week I'm working on the training plan.",
+      "Could someone help me check the data?"
+    ],
+    "uses": [
+      "Daily stand-up meetings",
+      "Weekly team updates",
+      "Reporting to your manager"
+    ],
+    "questions": [
+      {
+        "prompt": "Quick update from my ___: the report is done.",
+        "options": ["side", "part of", "place"],
+        "answer": "side",
+        "why": "From my side means about my work."
+      },
+      {
+        "prompt": "Good news. We're ___ track to finish on Friday.",
+        "options": ["on", "in", "at"],
+        "answer": "on",
+        "why": "On track means going as planned."
+      },
+      {
+        "prompt": "We're a bit ___ because the parts came late.",
+        "options": ["behind", "back", "below"],
+        "answer": "behind",
+        "why": "Behind means later than planned."
+      },
+      {
+        "prompt": "The only ___ is that we don't have access to the server yet.",
+        "options": ["blocker", "stopper of", "block"],
+        "answer": "blocker",
+        "why": "A blocker stops your work."
+      },
+      {
+        "prompt": "I'm waiting ___ the design team for the images.",
+        "options": ["on", "to", "at"],
+        "answer": "on",
+        "why": "Waiting on means waiting for something from them."
+      },
+      {
+        "prompt": "Nobody has time? I'll ___ that.",
+        "options": ["take", "do it", "make"],
+        "answer": "take",
+        "why": "I'll take that means I'll do this task."
+      }
+    ]
+  },
+  {
+    "id": "work-meeting-opinions",
+    "title": "Asking for and giving views in a meeting",
+    "level": 2,
+    "summary": "Any thoughts? Building on that. I'm on the fence.",
+    "rules": [
+      "Ask the group: Any thoughts? What does everyone think? I'd like to hear from those who haven't spoken yet.",
+      "Ask one person: Arun, what's your take on this? Meena, how do you see it?",
+      "Add to someone's point: Building on what Ravi said, ... Just to add to that, ...",
+      "Give your view softly: I feel we should... From my point of view, ... I'd suggest we...",
+      "Say you are not sure: I'm on the fence about this. I can see both sides. I need to think about it.",
+      "Disagree politely: I see it a bit differently. I'm not sure that will work, because...",
+      "Bring the group together: So, we all agree that... Are we all on the same page?"
+    ],
+    "examples": [
+      "Any thoughts on the new timings?",
+      "Arun, what's your take on this?",
+      "Building on what Ravi said, we could start in March.",
+      "Just to add to that, the client also wants weekly reports.",
+      "From my point of view, the price is too high.",
+      "I'm on the fence about moving the office.",
+      "I see it a bit differently.",
+      "So, are we all on the same page?"
+    ],
+    "uses": [
+      "Team discussions and planning meetings",
+      "Brainstorming ideas",
+      "Making decisions as a group"
+    ],
+    "questions": [
+      {
+        "prompt": "Any ___ on the new design?",
+        "options": ["thoughts", "thinks", "thinkings"],
+        "answer": "thoughts",
+        "why": "Any thoughts? asks for views."
+      },
+      {
+        "prompt": "Arun, what's your ___ on this?",
+        "options": ["take", "took", "taking"],
+        "answer": "take",
+        "why": "What's your take? means what do you think."
+      },
+      {
+        "prompt": "___ on what Ravi said, we could also add a video.",
+        "options": ["Building", "Making", "Putting"],
+        "answer": "Building",
+        "why": "Building on adds to someone's point."
+      },
+      {
+        "prompt": "I'm on the ___ about this. I can see both sides.",
+        "options": ["fence", "wall", "line"],
+        "answer": "fence",
+        "why": "On the fence means not sure."
+      },
+      {
+        "prompt": "I see it a bit ___. I think we need more time.",
+        "options": ["differently", "different", "difference"],
+        "answer": "differently",
+        "why": "I see it differently is a polite way to disagree."
+      },
+      {
+        "prompt": "So, are we all on the same ___?",
+        "options": ["page", "paper", "line"],
+        "answer": "page",
+        "why": "On the same page means we agree."
+      }
+    ]
+  },
+  {
+    "id": "work-meeting-clarify",
+    "title": "Could you elaborate on that? Asking and answering questions",
+    "level": 2,
+    "summary": "Asking for more detail, and answering when you don't know yet",
+    "rules": [
+      "Ask for more detail: Could you elaborate on that? Could you give us an example? Can you walk us through it?",
+      "Ask someone to repeat: Sorry, could you repeat that? Sorry, I didn't catch that.",
+      "Check the meaning: What do you mean by phase two? Just to clarify, are we talking about this month or next month?",
+      "Answer when you don't know yet: Good question. I'll get back to you on that. Let me check and get back to you by tomorrow.",
+      "Say what you don't have: I don't have the numbers with me right now, but I'll send them after the meeting.",
+      "Move a long topic out of the meeting: Let's take this offline. Can we discuss this after the call?",
+      "Say you understand: That makes sense. Got it, thanks. That's clear now."
+    ],
+    "examples": [
+      "Could you elaborate on that?",
+      "Could you give us an example?",
+      "Sorry, I didn't catch that. Could you repeat it?",
+      "Just to clarify, is the deadline Friday or Monday?",
+      "Good question. I'll get back to you on that.",
+      "Let me check and get back to you by tomorrow.",
+      "I don't have the numbers right now, but I'll send them later.",
+      "Let's take this offline and talk after the call.",
+      "Got it, thanks. That makes sense."
+    ],
+    "uses": [
+      "Asking questions in meetings and trainings",
+      "Answering a client when you need to check",
+      "Making sure you understood the task"
+    ],
+    "questions": [
+      {
+        "prompt": "Could you ___ on that? I'd like more detail.",
+        "options": ["elaborate", "elaboration", "explain me"],
+        "answer": "elaborate",
+        "why": "Elaborate on means give more detail."
+      },
+      {
+        "prompt": "Sorry, I didn't ___ that. Could you say it again?",
+        "options": ["catch", "hold", "take"],
+        "answer": "catch",
+        "why": "I didn't catch that means I didn't hear it clearly."
+      },
+      {
+        "prompt": "Just to ___, are we meeting on Monday or Tuesday?",
+        "options": ["clarify", "clear", "clearing"],
+        "answer": "clarify",
+        "why": "Just to clarify checks the meaning."
+      },
+      {
+        "prompt": "Good question. I'll get back to you ___ that.",
+        "options": ["on", "for", "at"],
+        "answer": "on",
+        "why": "I'll get back to you on that means I'll answer later."
+      },
+      {
+        "prompt": "This will take long. Let's take it ___.",
+        "options": ["offline", "outside", "off"],
+        "answer": "offline",
+        "why": "Take it offline means discuss it after the meeting."
+      },
+      {
+        "prompt": "Can you ___ us through the plan?",
+        "options": ["walk", "run", "go"],
+        "answer": "walk",
+        "why": "Walk us through means explain step by step."
+      }
+    ]
+  },
+  {
+    "id": "work-online-meetings-more",
+    "title": "Online calls: hard stop, drop the link, give it a minute",
+    "level": 2,
+    "summary": "More sentences for video calls and online meetings",
+    "rules": [
+      "Waiting for people: Let's give it a minute for others to join. I think we have everyone now.",
+      "Links and invites: Can you drop the link in the chat? I'll add you to the invite.",
+      "Time limits: I have a hard stop at four. (I must leave at four.) Can we keep this to thirty minutes?",
+      "Screen sharing: Let me share my screen. Can you see it? I'll stop sharing now.",
+      "Problems: You're frozen. Your voice is cutting out. I'll call back. I think I lost you for a second.",
+      "Mute: You're on mute. Sorry, I was on mute. Could everyone mute when not speaking?",
+      "Breaks and recording: Shall we take a five-minute break? Is it okay if I record this call?"
+    ],
+    "examples": [
+      "Let's give it a minute for others to join.",
+      "Can you drop the link in the chat?",
+      "I have a hard stop at four, so let's be quick.",
+      "I'll stop sharing now.",
+      "Sorry, you're frozen. Can you hear me?",
+      "Sorry, I was on mute.",
+      "Could everyone mute when you're not speaking?",
+      "Is it okay if I record this call?",
+      "I think I lost you for a second."
+    ],
+    "uses": [
+      "Online meetings on Teams, Zoom or Google Meet",
+      "Calls with clients in other cities",
+      "Working from home"
+    ],
+    "questions": [
+      {
+        "prompt": "Let's ___ it a minute for others to join.",
+        "options": ["give", "take", "make"],
+        "answer": "give",
+        "why": "Give it a minute means wait a little."
+      },
+      {
+        "prompt": "Can you ___ the link in the chat?",
+        "options": ["drop", "fall", "throw"],
+        "answer": "drop",
+        "why": "Drop the link means post it."
+      },
+      {
+        "prompt": "I have a hard ___ at four, so I must leave then.",
+        "options": ["stop", "end", "close"],
+        "answer": "stop",
+        "why": "A hard stop is a time you must leave."
+      },
+      {
+        "prompt": "Sorry, I ___ on mute.",
+        "options": ["was", "am being", "did"],
+        "answer": "was",
+        "why": "Sorry, I was on mute."
+      },
+      {
+        "prompt": "Your picture isn't moving. You're ___.",
+        "options": ["frozen", "freezing", "froze"],
+        "answer": "frozen",
+        "why": "You're frozen means your video stopped."
+      },
+      {
+        "prompt": "Is it okay if I ___ this call?",
+        "options": ["record", "recording", "recorded"],
+        "answer": "record",
+        "why": "Is it okay if I + base verb."
+      }
+    ]
+  },
+  {
     "id": "work-small-talk",
     "title": "Small talk with colleagues",
     "level": 2,

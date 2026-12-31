@@ -17251,5 +17251,112 @@
     "synonyms": [],
     "example": "The gym trainer is very ___.",
     "topic": "people"
+  },
+  {
+    "word": "heads-up",
+    "meaning": "an early warning so someone can be ready",
+    "synonyms": [],
+    "example": "Thanks for the ___ about the meeting.",
+    "topic": "work",
+    "difficulty": 2,
+    "kind": "phrase"
+  },
+  {
+    "word": "chime in",
+    "meaning": "to add your view to a discussion",
+    "synonyms": [],
+    "example": "Feel free to ___ with your ideas.",
+    "topic": "work",
+    "difficulty": 2,
+    "kind": "phrase"
+  },
+  {
+    "word": "jump in",
+    "meaning": "to start speaking in a discussion",
+    "synonyms": [],
+    "example": "Can I ___ here with a quick point?",
+    "topic": "work",
+    "difficulty": 2,
+    "kind": "phrase"
+  },
+  {
+    "word": "circle back",
+    "meaning": "to come back to a topic later",
+    "synonyms": [],
+    "example": "Let's ___ to this next week.",
+    "topic": "work",
+    "difficulty": 2,
+    "kind": "phrase"
+  },
+  {
+    "word": "follow up",
+    "meaning": "to check or do more about something later",
+    "synonyms": [],
+    "example": "I'll ___ with the client tomorrow.",
+    "topic": "work",
+    "difficulty": 2,
+    "kind": "phrase"
+  },
+  {
+    "word": "loop in",
+    "meaning": "to include someone so they get the information",
+    "synonyms": [],
+    "example": "Please ___ Ravi on the email.",
+    "topic": "work",
+    "difficulty": 2,
+    "kind": "phrase"
+  },
+  {
+    "word": "blocker",
+    "meaning": "something that stops your work from going on",
+    "synonyms": [],
+    "example": "The only ___ is the missing approval.",
+    "topic": "work",
+    "difficulty": 2
+  },
+  {
+    "word": "on track",
+    "meaning": "going as planned",
+    "synonyms": [],
+    "example": "The project is ___ for March.",
+    "topic": "work",
+    "difficulty": 2,
+    "kind": "phrase"
+  },
+  {
+    "word": "put a pin in it",
+    "meaning": "to stop discussing something and come back later",
+    "synonyms": [],
+    "example": "Good idea. Let's ___ for now.",
+    "topic": "work",
+    "difficulty": 2,
+    "kind": "phrase"
+  },
+  {
+    "word": "what's your take",
+    "meaning": "what do you think about this",
+    "synonyms": [],
+    "example": "Meena, ___ on the plan?",
+    "topic": "work",
+    "difficulty": 2,
+    "kind": "phrase"
+  },
+  {
+    "word": "over to you",
+    "meaning": "now it is your turn to speak",
+    "synonyms": [],
+    "example": "Thanks, Kumar. ___, Priya.",
+    "topic": "work",
+    "difficulty": 2,
+    "kind": "phrase"
+  },
+  {
+    "word": "running short of time",
+    "meaning": "having little time left",
+    "synonyms": [],
+    "example": "We're ___, so let's be quick.",
+    "topic": "work",
+    "difficulty": 2,
+    "kind": "phrase"
   }
 ]
