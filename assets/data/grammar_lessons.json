@@ -2742,6 +2742,75 @@
     ]
   },
   {
+    "id": "each-other",
+    "title": "Each other or themselves? And who or whom?",
+    "level": 2,
+    "summary": "Two people doing something to one another",
+    "rules": [
+      "Each other means one person to the other, and the other back: Ravi and Priya help each other. (Ravi helps Priya, and Priya helps Ravi.)",
+      "Themselves, ourselves and yourselves mean each person does it to their own self: They looked at themselves in the mirror.",
+      "Compare: We blamed each other. (I blamed you, you blamed me.) We blamed ourselves. (I blamed me, you blamed you.)",
+      "One another means the same as each other, and is a little more formal.",
+      "Each other's shows belonging: They wore each other's shirts.",
+      "In speech, use who for people in questions and relative clauses: Who did you meet? The man who I met was kind.",
+      "Whom is formal. You see it mostly in writing and right after a preposition: To whom it may concern. With whom did you speak?",
+      "If you are not sure, use who in speaking and put the preposition at the end: Who did you speak to?"
+    ],
+    "examples": [
+      "We help each other with homework.",
+      "My brother and I talk to each other every day.",
+      "Do you two know each other?",
+      "They hurt themselves when they fell.",
+      "The children looked at each other and laughed.",
+      "We wrote each other's numbers down.",
+      "Who are you waiting for?",
+      "To whom it may concern."
+    ],
+    "uses": [
+      "Talking about friends, family and colleagues",
+      "Describing how people work together",
+      "Formal letters and emails"
+    ],
+    "questions": [
+      {
+        "prompt": "Ravi and Priya love ___. They are getting married.",
+        "options": ["each other", "themselves", "theirselves"],
+        "answer": "each other",
+        "why": "One to the other: each other."
+      },
+      {
+        "prompt": "The children hurt ___ while playing.",
+        "options": ["themselves", "each other's", "theirself"],
+        "answer": "themselves",
+        "why": "Each child hurt their own self: themselves."
+      },
+      {
+        "prompt": "Do you and Kumar know ___?",
+        "options": ["each other", "yourselves", "ourselves"],
+        "answer": "each other",
+        "why": "You know him and he knows you: each other."
+      },
+      {
+        "prompt": "We wrote down ___ phone numbers.",
+        "options": ["each other's", "each others", "each other"],
+        "answer": "each other's",
+        "why": "Each other's shows belonging."
+      },
+      {
+        "prompt": "___ are you calling? (in normal speech)",
+        "options": ["Who", "Whom", "Whose"],
+        "answer": "Who",
+        "why": "In speech, use who."
+      },
+      {
+        "prompt": "To ___ it may concern.",
+        "options": ["whom", "who", "whose"],
+        "answer": "whom",
+        "why": "Right after a preposition in formal writing: whom."
+      }
+    ]
+  },
+  {
     "id": "present-perfect",
     "title": "Present perfect",
     "level": 3,
