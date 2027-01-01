@@ -1,0 +1,26 @@
+name: Preview pictures
+on:
+  push:
+    branches: [preview/1.21.0]
+permissions:
+  contents: read
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.50.3
+          cache: true
+      - run: sudo apt-get install -y -q fonts-noto-core
+      - run: flutter pub get
+      - run: flutter test --update-goldens test/preview_shots.dart
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shots
+          path: test/shots/
+          retention-days: 3
