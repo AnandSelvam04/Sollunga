@@ -10,8 +10,10 @@ import 'mistake_lessons.dart';
 import 'number_lessons.dart';
 import 'quick_replies.dart';
 import 'reading_lessons.dart';
+import 'scenes.dart';
 import 'sentence_lessons.dart';
 import 'sentence_patterns.dart';
+import 'slip_check.dart';
 import 'sound_lessons.dart';
 import 'story.dart';
 import 'talk_topics.dart';
@@ -22,8 +24,9 @@ import 'work_lessons.dart';
 import 'writing_lessons.dart';
 
 /// Loads the app's content (the word bank, lessons, conversations, sentence
-/// patterns, quick replies and Tamil help) from the JSON files in
-/// `assets/data/`. They ship inside the app, so nothing is downloaded.
+/// patterns, quick replies, mistake-spotter rules and Tamil help) from the
+/// JSON files in `assets/data/`. They ship inside the app, so nothing is
+/// downloaded.
 ///
 /// Call [load] once before the app starts. Tests read the same files
 /// straight from disk and pass them to [install].
@@ -54,6 +57,8 @@ class Content {
     'sentence_lessons': (j) => SentenceLessons.load(j as List<dynamic>),
     'work_lessons': (j) => WorkLessons.load(j as List<dynamic>),
     'fluency_lessons': (j) => FluencyLessons.load(j as List<dynamic>),
+    'scenes': (j) => Scenes.load(j as List<dynamic>),
+    'slip_rules': (j) => SlipCheck.load(j as Map<String, dynamic>),
   };
 
   /// The names of the content files, without `.json`.

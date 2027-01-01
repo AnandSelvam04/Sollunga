@@ -1,0 +1,4920 @@
+[
+ {
+  "id": "scene-tea-shop",
+  "title": "At the tea shop",
+  "level": 1,
+  "goals": [
+   "basics",
+   "daily"
+  ],
+  "partner": "Kumar",
+  "icon": "cafe",
+  "place": [
+   "You are thirsty. Order something from Kumar.",
+   "உங்களுக்குத் தாகமாக இருக்கிறது. குமாரிடம் ஏதாவது வாங்குங்கள்."
+  ],
+  "start": "order",
+  "nodes": {
+   "order": {
+    "say": [
+     "Hello, come in! What would you like?",
+     "வணக்கம், வாருங்கள்! என்ன வேண்டும்?"
+    ],
+    "again": [
+     "Would you like tea, coffee or something cold?",
+     "டீயா, காபியா, அல்லது குளிர்ச்சியாக ஏதாவதா?"
+    ],
+    "ideas": [
+     "I'd like a cup of tea, please.",
+     "Can I have a coffee?",
+     "Do you have lemon juice?",
+     "I'm hungry. What can I eat?"
+    ],
+    "paths": [
+     {
+      "when": [
+       "tea",
+       "chai"
+      ],
+      "to": "sugar",
+      "reply": [
+       "One tea, sure.",
+       "ஒரு டீ, சரி."
+      ]
+     },
+     {
+      "when": [
+       "coffee"
+      ],
+      "to": "strong",
+      "reply": [
+       "One coffee, coming up.",
+       "ஒரு காபி, இதோ வருகிறது."
+      ]
+     },
+     {
+      "when": [
+       "juice",
+       "lemon",
+       "cold",
+       "cool",
+       "soda",
+       "lassi",
+       "buttermilk",
+       "water",
+       "thirsty"
+      ],
+      "to": "ice",
+      "reply": [
+       "Good choice in this heat.",
+       "இந்த வெயிலுக்கு நல்ல தேர்வு."
+      ]
+     },
+     {
+      "when": [
+       "hungry",
+       "eat",
+       "food",
+       "snack",
+       "vada",
+       "samosa",
+       "biscuit",
+       "bajji",
+       "dosa",
+       "idli"
+      ],
+      "to": "howmany",
+      "reply": [
+       "The vadas are hot and fresh.",
+       "வடை சூடாக இருக்கிறது."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "I'll give you a tea. It's our best.",
+      "நான் உங்களுக்கு ஒரு டீ தருகிறேன். அதுதான் எங்கள் சிறப்பு."
+     ],
+     "to": "sugar"
+    }
+   },
+   "sugar": {
+    "say": [
+     "Would you like sugar in it?",
+     "சர்க்கரை போடவா?"
+    ],
+    "again": [
+     "With sugar, or without sugar?",
+     "சர்க்கரையுடனா, சர்க்கரை இல்லாமலா?"
+    ],
+    "ideas": [
+     "Yes, two spoons, please.",
+     "Just a little sugar, please.",
+     "No sugar, thanks."
+    ],
+    "paths": [
+     {
+      "when": [
+       "less sugar",
+       "less",
+       "little",
+       "half",
+       "not too sweet",
+       "not so sweet",
+       "not too much",
+       "not much",
+       "one spoon",
+       "1 spoon"
+      ],
+      "to": "snack",
+      "reply": [
+       "Just a little, got it.",
+       "கொஞ்சமாக, சரி."
+      ]
+     },
+     {
+      "when": [
+       "no sugar",
+       "without",
+       "sugar free",
+       "sugarless",
+       "diabetic",
+       "diabetes",
+       "@no"
+      ],
+      "to": "snack",
+      "reply": [
+       "No sugar. Very healthy!",
+       "சர்க்கரை இல்லை. உடம்புக்கு நல்லது!"
+      ]
+     },
+     {
+      "when": [
+       "sugar",
+       "spoon",
+       "sweet",
+       "normal",
+       "@yes"
+      ],
+      "to": "snack",
+      "reply": [
+       "Nice and sweet, then.",
+       "நல்ல இனிப்பாக, சரி."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "I'll put just a little.",
+      "நான் கொஞ்சமாகப் போடுகிறேன்."
+     ],
+     "to": "snack"
+    }
+   },
+   "strong": {
+    "say": [
+     "Do you like it strong or light?",
+     "ஸ்ட்ராங்காக வேண்டுமா, லைட்டாக வேண்டுமா?"
+    ],
+    "again": [
+     "Strong coffee, or light with more milk?",
+     "ஸ்ட்ராங் காபியா, பால் அதிகமான லைட் காபியா?"
+    ],
+    "ideas": [
+     "Strong, please.",
+     "Light, with more milk.",
+     "I like it medium."
+    ],
+    "paths": [
+     {
+      "when": [
+       "not too strong",
+       "not very strong",
+       "not strong",
+       "light",
+       "milk",
+       "milky",
+       "mild",
+       "medium",
+       "normal"
+      ],
+      "to": "snack",
+      "reply": [
+       "Smooth and milky, then.",
+       "பால் அதிகமாக, சரி."
+      ]
+     },
+     {
+      "when": [
+       "strong",
+       "black",
+       "dark",
+       "filter",
+       "bitter"
+      ],
+      "to": "snack",
+      "reply": [
+       "One strong coffee.",
+       "ஒரு ஸ்ட்ராங் காபி."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "I'll make it medium.",
+      "நான் மீடியமாகப் போடுகிறேன்."
+     ],
+     "to": "snack"
+    }
+   },
+   "ice": {
+    "say": [
+     "Do you want ice in it?",
+     "ஐஸ் போடவா?"
+    ],
+    "again": [
+     "With ice, or without ice?",
+     "ஐஸுடனா, ஐஸ் இல்லாமலா?"
+    ],
+    "ideas": [
+     "Yes, lots of ice, please.",
+     "No ice, please. I have a cold."
+    ],
+    "paths": [
+     {
+      "when": [
+       "no ice",
+       "without",
+       "less ice",
+       "have a cold",
+       "throat",
+       "@no"
+      ],
+      "to": "snack",
+      "reply": [
+       "No ice, all right.",
+       "ஐஸ் இல்லை, சரி."
+      ]
+     },
+     {
+      "when": [
+       "ice",
+       "cold",
+       "@yes"
+      ],
+      "to": "snack",
+      "reply": [
+       "Nice and cold, then.",
+       "நல்ல குளிர்ச்சியாக, சரி."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "I'll put one piece of ice.",
+      "ஒரு துண்டு ஐஸ் போடுகிறேன்."
+     ],
+     "to": "snack"
+    }
+   },
+   "howmany": {
+    "say": [
+     "How many would you like?",
+     "எத்தனை வேண்டும்?"
+    ],
+    "again": [
+     "One, two or more?",
+     "ஒன்றா, இரண்டா, அதற்கு மேலா?"
+    ],
+    "ideas": [
+     "Two, please.",
+     "Just one, please.",
+     "Give me a plate of four."
+    ],
+    "paths": [
+     {
+      "when": [
+       "one",
+       "1",
+       "single"
+      ],
+      "to": "drink",
+      "reply": [
+       "One hot vada.",
+       "ஒரு சூடான வடை."
+      ]
+     },
+     {
+      "when": [
+       "two",
+       "2",
+       "couple",
+       "three",
+       "3",
+       "four",
+       "4",
+       "five",
+       "5",
+       "six",
+       "6",
+       "plate",
+       "few",
+       "some"
+      ],
+      "to": "drink",
+      "reply": [
+       "You really are hungry!",
+       "உங்களுக்கு நல்ல பசிதான்!"
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "I'll bring you two.",
+      "நான் இரண்டு கொண்டு வருகிறேன்."
+     ],
+     "to": "drink"
+    }
+   },
+   "drink": {
+    "say": [
+     "Anything to drink with it?",
+     "அதனுடன் குடிக்க ஏதாவது?"
+    ],
+    "again": [
+     "Would you like a tea with it?",
+     "அதனுடன் ஒரு டீ வேண்டுமா?"
+    ],
+    "ideas": [
+     "Yes, a tea, please.",
+     "No, thanks. Just water."
+    ],
+    "paths": [
+     {
+      "when": [
+       "tea",
+       "chai",
+       "coffee",
+       "juice",
+       "water",
+       "milk",
+       "cold"
+      ],
+      "to": "here",
+      "reply": [
+       "I'll bring that too.",
+       "அதையும் கொண்டு வருகிறேன்."
+      ]
+     },
+     {
+      "when": [
+       "just",
+       "only",
+       "that's all",
+       "nothing",
+       "@no"
+      ],
+      "to": "here",
+      "reply": [
+       "Just the food, then.",
+       "சாப்பாடு மட்டும், சரி."
+      ]
+     },
+     {
+      "when": [
+       "@yes"
+      ],
+      "to": "here",
+      "reply": [
+       "I'll bring you a tea.",
+       "ஒரு டீ கொண்டு வருகிறேன்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "No problem.",
+      "பரவாயில்லை."
+     ],
+     "to": "here"
+    }
+   },
+   "snack": {
+    "say": [
+     "Anything to eat with that? The vadas are fresh.",
+     "அதனுடன் சாப்பிட ஏதாவது? வடை இப்போதுதான் போட்டது."
+    ],
+    "again": [
+     "Would you like a vada, or just the drink?",
+     "வடை வேண்டுமா, குடிக்க மட்டும் போதுமா?"
+    ],
+    "ideas": [
+     "Yes, one vada, please.",
+     "No, thanks. That's all.",
+     "What else do you have?"
+    ],
+    "paths": [
+     {
+      "when": [
+       "what else",
+       "do you have",
+       "have you got",
+       "menu",
+       "what is there",
+       "other"
+      ],
+      "to": "here",
+      "reply": [
+       "We have vadas, samosas and biscuits. I'll give you a samosa to try.",
+       "வடை, சமோசா, பிஸ்கட் இருக்கிறது. ஒரு சமோசா சுவைத்துப் பாருங்கள்."
+      ]
+     },
+     {
+      "when": [
+       "vada",
+       "samosa",
+       "biscuit",
+       "bajji",
+       "bun",
+       "cake",
+       "@yes"
+      ],
+      "to": "here",
+      "reply": [
+       "You'll like it.",
+       "உங்களுக்குப் பிடிக்கும்."
+      ]
+     },
+     {
+      "when": [
+       "just",
+       "only",
+       "that's all",
+       "nothing",
+       "enough",
+       "full",
+       "@no"
+      ],
+      "to": "here",
+      "reply": [
+       "No problem.",
+       "பரவாயில்லை."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "All right, just the drink.",
+      "சரி, குடிக்க மட்டும்."
+     ],
+     "to": "here"
+    }
+   },
+   "here": {
+    "say": [
+     "Will you have it here, or take it away?",
+     "இங்கே சாப்பிடுகிறீர்களா, எடுத்துச் செல்கிறீர்களா?"
+    ],
+    "again": [
+     "For here, or a parcel?",
+     "இங்கேயா, பார்சலா?"
+    ],
+    "ideas": [
+     "I'll have it here.",
+     "Take away, please.",
+     "I'm late for work, so pack it, please."
+    ],
+    "paths": [
+     {
+      "when": [
+       "take away",
+       "takeaway",
+       "parcel",
+       "pack",
+       "to go",
+       "take it",
+       "late",
+       "hurry",
+       "home",
+       "office"
+      ],
+      "to": "pay",
+      "reply": [
+       "I'll pack it well for you.",
+       "நன்றாகப் பார்சல் கட்டித் தருகிறேன்."
+      ]
+     },
+     {
+      "when": [
+       "here",
+       "sit",
+       "table",
+       "inside",
+       "stay"
+      ],
+      "to": "pay",
+      "reply": [
+       "Sit anywhere you like.",
+       "எங்கே வேண்டுமானாலும் உட்காருங்கள்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "Please sit. I'll bring it.",
+      "உட்காருங்கள். நான் கொண்டு வருகிறேன்."
+     ],
+     "to": "pay"
+    }
+   },
+   "pay": {
+    "say": [
+     "That's fifty rupees. Cash, or by phone?",
+     "ஐம்பது ரூபாய். பணமா, போன் மூலமா?"
+    ],
+    "again": [
+     "Will you pay cash, or scan the code?",
+     "பணமாகத் தருகிறீர்களா, கோடை ஸ்கேன் செய்கிறீர்களா?"
+    ],
+    "ideas": [
+     "I'll pay by phone.",
+     "Cash. Here's a hundred rupees.",
+     "That's a little expensive."
+    ],
+    "paths": [
+     {
+      "when": [
+       "expensive",
+       "costly",
+       "too much",
+       "discount",
+       "cheaper"
+      ],
+      "to": "bye",
+      "reply": [
+       "It's fresh milk! Come again, and the vada is free.",
+       "நல்ல பால்! மீண்டும் வாருங்கள், வடை இலவசம்."
+      ]
+     },
+     {
+      "when": [
+       "phone",
+       "upi",
+       "gpay",
+       "google pay",
+       "online",
+       "scan",
+       "card",
+       "qr",
+       "mobile",
+       "code",
+       "paytm",
+       "phonepe"
+      ],
+      "to": "bye",
+      "reply": [
+       "Scan the code here, please. Thank you!",
+       "இங்கே கோடை ஸ்கேன் செய்யுங்கள். நன்றி!"
+      ]
+     },
+     {
+      "when": [
+       "cash",
+       "change",
+       "note",
+       "rupee",
+       "fifty",
+       "hundred",
+       "50",
+       "100",
+       "here you are",
+       "here you go"
+      ],
+      "to": "bye",
+      "reply": [
+       "Thank you. Here's your change.",
+       "நன்றி. இதோ மீதி."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "Pay when you finish. No hurry.",
+      "முடித்த பிறகு கொடுங்கள். அவசரமில்லை."
+     ],
+     "to": "bye"
+    }
+   },
+   "bye": {
+    "say": [
+     "Enjoy it, and see you tomorrow!",
+     "ரசித்துச் சாப்பிடுங்கள், நாளை பார்க்கலாம்!"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "scene-new-neighbour",
+  "title": "Meeting a new neighbour",
+  "level": 1,
+  "goals": [
+   "basics",
+   "daily",
+   "interview"
+  ],
+  "partner": "Meena",
+  "icon": "people",
+  "place": [
+   "Meena has just moved in next door. Introduce yourself.",
+   "மீனா பக்கத்து வீட்டுக்குப் புதிதாக வந்திருக்கிறார். உங்களை அறிமுகம் செய்யுங்கள்."
+  ],
+  "start": "name",
+  "nodes": {
+   "name": {
+    "say": [
+     "Hi, I'm Meena. I've just moved in next door. What's your name?",
+     "வணக்கம், நான் மீனா. பக்கத்து வீட்டுக்கு இப்போதுதான் வந்தேன். உங்கள் பெயர் என்ன?"
+    ],
+    "again": [
+     "Could you tell me your name?",
+     "உங்கள் பெயரைச் சொல்ல முடியுமா?"
+    ],
+    "ideas": [
+     "Hi Meena, I'm Arun.",
+     "My name is Priya. Welcome!",
+     "Nice to meet you. I'm Kavitha."
+    ],
+    "paths": [
+     {
+      "when": [
+       "welcome"
+      ],
+      "to": "from",
+      "reply": [
+       "Thank you, that's so kind! It's lovely to meet you.",
+       "நன்றி, மிகவும் அன்பாக இருக்கிறீர்கள்! உங்களைச் சந்தித்ததில் மகிழ்ச்சி."
+      ]
+     },
+     {
+      "when": [
+       "i'm",
+       "i am",
+       "my name",
+       "name is",
+       "this is",
+       "call me",
+       "myself",
+       "nice to meet"
+      ],
+      "to": "from",
+      "reply": [
+       "Nice to meet you!",
+       "உங்களைச் சந்தித்ததில் மகிழ்ச்சி!"
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "It's lovely to meet you anyway!",
+      "எப்படியும் உங்களைச் சந்தித்ததில் மகிழ்ச்சி!"
+     ],
+     "to": "from"
+    },
+    "open": {
+     "reply": [
+      "Nice to meet you!",
+      "உங்களைச் சந்தித்ததில் மகிழ்ச்சி!"
+     ],
+     "to": "from",
+     "words": 1
+    }
+   },
+   "from": {
+    "say": [
+     "Are you from here, or from another town?",
+     "நீங்கள் இந்த ஊரா, வேறு ஊரா?"
+    ],
+    "again": [
+     "Which town are you from?",
+     "நீங்கள் எந்த ஊர்?"
+    ],
+    "ideas": [
+     "Yes, I was born here.",
+     "No, I'm from Madurai.",
+     "I'm from a small village near Salem."
+    ],
+    "paths": [
+     {
+      "when": [
+       "born here",
+       "from here",
+       "grew up here",
+       "this town",
+       "same town",
+       "@yes"
+      ],
+      "to": "work",
+      "reply": [
+       "Oh good, you can show me around.",
+       "நல்லது, நீங்கள் எனக்கு ஊரைச் சுற்றிக் காட்டலாம்."
+      ]
+     },
+     {
+      "when": [
+       "village"
+      ],
+      "to": "work",
+      "reply": [
+       "I love villages. The air is so clean.",
+       "எனக்குக் கிராமங்கள் பிடிக்கும். காற்று சுத்தமாக இருக்கும்."
+      ]
+     },
+     {
+      "when": [
+       "from",
+       "native",
+       "another",
+       "other town",
+       "moved",
+       "came",
+       "@no"
+      ],
+      "to": "work",
+      "reply": [
+       "Oh, I've heard it's a nice place.",
+       "ஓ, அது நல்ல ஊர் என்று கேள்விப்பட்டிருக்கிறேன்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "This town is new to me too.",
+      "இந்த ஊர் எனக்கும் புதிது."
+     ],
+     "to": "work"
+    },
+    "open": {
+     "reply": [
+      "I see. That sounds nice.",
+      "அப்படியா. நன்றாக இருக்கிறது."
+     ],
+     "to": "work",
+     "words": 1
+    },
+    "you": [
+     "I'm from Tirunelveli.",
+     "நான் திருநெல்வேலி."
+    ]
+   },
+   "work": {
+    "say": [
+     "What do you do? Do you work, or are you studying?",
+     "நீங்கள் என்ன செய்கிறீர்கள்? வேலையா, படிப்பா?"
+    ],
+    "again": [
+     "Do you have a job, or are you a student?",
+     "வேலை பார்க்கிறீர்களா, மாணவரா?"
+    ],
+    "ideas": [
+     "I work in a bank.",
+     "I'm a student. I'm studying engineering.",
+     "I look after my family at home.",
+     "I'm looking for a job now."
+    ],
+    "paths": [
+     {
+      "when": [
+       "looking for",
+       "search for a job",
+       "searching for a job",
+       "job search"
+      ],
+      "to": "family",
+      "reply": [
+       "I hope you find a good one soon.",
+       "சீக்கிரம் நல்ல வேலை கிடைக்கட்டும்."
+      ]
+     },
+     {
+      "when": [
+       "student",
+       "study",
+       "college",
+       "school student",
+       "degree",
+       "course",
+       "exam"
+      ],
+      "to": "family",
+      "reply": [
+       "Studying is hard work! All the best.",
+       "படிப்பது கடினமான வேலை! வாழ்த்துக்கள்."
+      ]
+     },
+     {
+      "when": [
+       "home",
+       "housewife",
+       "homemaker",
+       "look after",
+       "take care",
+       "retired"
+      ],
+      "to": "family",
+      "reply": [
+       "That's the busiest job of all!",
+       "அதுதான் எல்லாவற்றையும் விட அதிக வேலை!"
+      ]
+     },
+     {
+      "when": [
+       "no job",
+       "don't work",
+       "not working",
+       "unemployed",
+       "don't have a job"
+      ],
+      "to": "family",
+      "reply": [
+       "That's fine. I hope a good job comes soon.",
+       "பரவாயில்லை. சீக்கிரம் நல்ல வேலை வரட்டும்."
+      ]
+     },
+     {
+      "when": [
+       "teacher",
+       "teach"
+      ],
+      "to": "family",
+      "reply": [
+       "A teacher! My son will be happy to meet you.",
+       "ஆசிரியரா! என் மகன் உங்களைச் சந்திக்க மகிழ்ச்சி அடைவான்."
+      ]
+     },
+     {
+      "when": [
+       "work",
+       "job",
+       "business",
+       "shop",
+       "company",
+       "office",
+       "engineer",
+       "doctor",
+       "nurse",
+       "driver",
+       "accountant",
+       "farmer",
+       "manager",
+       "bank",
+       "hospital",
+       "own"
+      ],
+      "to": "family",
+      "reply": [
+       "That sounds interesting.",
+       "கேட்கவே சுவாரஸ்யமாக இருக்கிறது."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "You can tell me about it another day.",
+      "இன்னொரு நாள் சொல்லுங்கள்."
+     ],
+     "to": "family"
+    },
+    "open": {
+     "reply": [
+      "Oh, that's nice.",
+      "ஓ, நல்லது."
+     ],
+     "to": "family"
+    },
+    "you": [
+     "I'm a nurse at the big hospital.",
+     "நான் பெரிய மருத்துவமனையில் நர்ஸ்."
+    ]
+   },
+   "family": {
+    "say": [
+     "Do you have a big family here?",
+     "இங்கே உங்களுக்குப் பெரிய குடும்பமா?"
+    ],
+    "again": [
+     "Who lives with you at home?",
+     "வீட்டில் உங்களுடன் யார் இருக்கிறார்கள்?"
+    ],
+    "ideas": [
+     "Yes, I live with my parents and my brother.",
+     "I have two children.",
+     "No, I live alone."
+    ],
+    "paths": [
+     {
+      "when": [
+       "alone",
+       "by myself",
+       "live single",
+       "hostel",
+       "friend",
+       "roommate"
+      ],
+      "to": "visit",
+      "reply": [
+       "Then you must come and eat with us one day.",
+       "அப்படியென்றால் ஒரு நாள் எங்களுடன் சாப்பிட வர வேண்டும்."
+      ]
+     },
+     {
+      "when": [
+       "children",
+       "child",
+       "kid",
+       "son",
+       "daughter",
+       "boy",
+       "girl"
+      ],
+      "to": "visit",
+      "reply": [
+       "My son is eight. They can play together!",
+       "என் மகனுக்கு எட்டு வயது. அவர்கள் சேர்ந்து விளையாடலாம்!"
+      ]
+     },
+     {
+      "when": [
+       "parent",
+       "mother",
+       "father",
+       "brother",
+       "sister",
+       "wife",
+       "husband",
+       "grandmother",
+       "grandfather",
+       "family",
+       "joint",
+       "@yes"
+      ],
+      "to": "visit",
+      "reply": [
+       "That's lovely. A full house is a happy house.",
+       "அருமை. நிறைந்த வீடு மகிழ்ச்சியான வீடு."
+      ]
+     },
+     {
+      "when": [
+       "small",
+       "only",
+       "@no"
+      ],
+      "to": "visit",
+      "reply": [
+       "Small families are nice too.",
+       "சிறிய குடும்பமும் நல்லதுதான்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "I'm sure I'll meet everyone soon.",
+      "எல்லோரையும் சீக்கிரம் சந்திப்பேன்."
+     ],
+     "to": "visit"
+    },
+    "you": [
+     "I live with my husband and my son.",
+     "நான் என் கணவர், மகனுடன் இருக்கிறேன்."
+    ]
+   },
+   "visit": {
+    "say": [
+     "Would you like to come over for coffee this evening?",
+     "இன்று மாலை காபி குடிக்க வருகிறீர்களா?"
+    ],
+    "again": [
+     "Can you come this evening, or is another day better?",
+     "இன்று மாலை வர முடியுமா, வேறு நாள் நல்லதா?"
+    ],
+    "ideas": [
+     "Yes, I'd love to. What time?",
+     "Sorry, I'm busy this evening. How about tomorrow?",
+     "Thank you, but I have to work tonight."
+    ],
+    "paths": [
+     {
+      "when": [
+       "what time",
+       "when should",
+       "when can"
+      ],
+      "to": "bye",
+      "reply": [
+       "Come at six. I'll make hot bajjis too.",
+       "ஆறு மணிக்கு வாருங்கள். சூடாக பஜ்ஜியும் செய்கிறேன்."
+      ]
+     },
+     {
+      "when": [
+       "busy",
+       "tomorrow",
+       "another day",
+       "weekend",
+       "sunday",
+       "saturday",
+       "next time",
+       "can't",
+       "cannot",
+       "have to",
+       "later",
+       "sorry",
+       "@no"
+      ],
+      "to": "bye",
+      "reply": [
+       "No problem at all. Come whenever you're free.",
+       "பரவாயில்லை. நேரம் கிடைக்கும்போது வாருங்கள்."
+      ]
+     },
+     {
+      "when": [
+       "love to",
+       "like to",
+       "happy",
+       "come",
+       "glad",
+       "thank",
+       "@yes"
+      ],
+      "to": "bye",
+      "reply": [
+       "Wonderful! Come at six.",
+       "அருமை! ஆறு மணிக்கு வாருங்கள்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "Just knock on my door any time.",
+      "எப்போது வேண்டுமானாலும் கதவைத் தட்டுங்கள்."
+     ],
+     "to": "bye"
+    }
+   },
+   "bye": {
+    "say": [
+     "It was so nice talking to you. See you soon!",
+     "உங்களுடன் பேசியது மிகவும் மகிழ்ச்சி. விரைவில் பார்க்கலாம்!"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "scene-clothes-shop",
+  "title": "Buying clothes",
+  "level": 1,
+  "goals": [
+   "basics",
+   "daily"
+  ],
+  "partner": "Latha",
+  "icon": "shirt",
+  "place": [
+   "You are in a clothes shop. Tell Latha what you need.",
+   "நீங்கள் துணிக்கடையில் இருக்கிறீர்கள். என்ன வேண்டும் என்று லதாவிடம் சொல்லுங்கள்."
+  ],
+  "start": "what",
+  "nodes": {
+   "what": {
+    "say": [
+     "Good evening! What are you looking for today?",
+     "மாலை வணக்கம்! இன்று என்ன பார்க்கிறீர்கள்?"
+    ],
+    "again": [
+     "Is it a shirt, a saree, or something else?",
+     "சட்டையா, புடவையா, வேறு ஏதாவதா?"
+    ],
+    "ideas": [
+     "I'm looking for a shirt.",
+     "I need a saree for a wedding.",
+     "I'm just looking, thanks."
+    ],
+    "paths": [
+     {
+      "when": [
+       "just looking",
+       "looking around",
+       "only looking",
+       "just seeing",
+       "look around"
+      ],
+      "to": "colour",
+      "reply": [
+       "Take your time. Our new shirts are on this side.",
+       "நிதானமாகப் பாருங்கள். புதிய சட்டைகள் இந்தப் பக்கம்."
+      ]
+     },
+     {
+      "when": [
+       "saree",
+       "sari",
+       "wedding",
+       "function",
+       "festival",
+       "silk"
+      ],
+      "to": "colour",
+      "reply": [
+       "How nice, a special day! These silk ones are new.",
+       "நல்லது, சிறப்பு நாள்! இந்தப் பட்டுகள் புதிது."
+      ]
+     },
+     {
+      "when": [
+       "shirt",
+       "t-shirt",
+       "tshirt",
+       "tee",
+       "trousers",
+       "pant",
+       "jeans",
+       "dress",
+       "kurta",
+       "churidar",
+       "chudidar",
+       "salwar",
+       "dhoti",
+       "skirt",
+       "shoe",
+       "clothes"
+      ],
+      "to": "colour",
+      "reply": [
+       "Yes, we have many of those.",
+       "ஆம், அவை நிறைய இருக்கின்றன."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "Let me show you our new shirts.",
+      "எங்கள் புதிய சட்டைகளைக் காட்டுகிறேன்."
+     ],
+     "to": "colour"
+    }
+   },
+   "colour": {
+    "say": [
+     "Which colour do you like?",
+     "எந்த நிறம் பிடிக்கும்?"
+    ],
+    "again": [
+     "Do you like bright colours or dark colours?",
+     "பளிச்சென்ற நிறங்களா, அடர் நிறங்களா?"
+    ],
+    "ideas": [
+     "I like blue.",
+     "Something bright, please.",
+     "Any colour except black."
+    ],
+    "paths": [
+     {
+      "when": [
+       "any",
+       "anything",
+       "no idea",
+       "not sure",
+       "you choose",
+       "up to you",
+       "you suggest",
+       "except"
+      ],
+      "to": "size",
+      "reply": [
+       "Then I'll show you this blue one. Everyone likes it.",
+       "அப்படியென்றால் இந்த நீல நிறத்தைக் காட்டுகிறேன். எல்லோருக்கும் பிடிக்கும்."
+      ]
+     },
+     {
+      "when": [
+       "red",
+       "yellow",
+       "orange",
+       "pink",
+       "bright",
+       "light",
+       "white",
+       "cream",
+       "gold",
+       "golden"
+      ],
+      "to": "size",
+      "reply": [
+       "Good, a bright one. This one looks lovely.",
+       "நல்லது, பளிச்சென்ற நிறம். இது அழகாக இருக்கும்."
+      ]
+     },
+     {
+      "when": [
+       "blue",
+       "green",
+       "black",
+       "brown",
+       "grey",
+       "gray",
+       "dark",
+       "purple",
+       "maroon",
+       "violet",
+       "navy"
+      ],
+      "to": "size",
+      "reply": [
+       "Good taste. This one is very popular.",
+       "நல்ல ரசனை. இது எல்லோரும் விரும்புவது."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "Let me show you this blue one.",
+      "இந்த நீல நிறத்தைக் காட்டுகிறேன்."
+     ],
+     "to": "size"
+    }
+   },
+   "size": {
+    "say": [
+     "What size do you need?",
+     "என்ன அளவு வேண்டும்?"
+    ],
+    "again": [
+     "Small, medium or large?",
+     "சிறியதா, நடுத்தரமா, பெரியதா?"
+    ],
+    "ideas": [
+     "Medium, please.",
+     "I'm not sure. Can I try it on?",
+     "A large one, please."
+    ],
+    "paths": [
+     {
+      "when": [
+       "try",
+       "trial",
+       "not sure",
+       "don't know",
+       "check",
+       "measure"
+      ],
+      "to": "fit",
+      "reply": [
+       "Of course. The trial room is on the left.",
+       "கண்டிப்பாக. ட்ரையல் ரூம் இடது பக்கம்."
+      ]
+     },
+     {
+      "when": [
+       "small",
+       "medium",
+       "large",
+       "xl",
+       "extra",
+       "free size",
+       "36",
+       "38",
+       "40",
+       "42",
+       "44",
+       "34",
+       "32",
+       "big",
+       "thirty",
+       "forty"
+      ],
+      "to": "fit",
+      "reply": [
+       "Here you are. You can try it in that room.",
+       "இதோ. அந்த அறையில் போட்டுப் பாருங்கள்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "Let's start with a medium.",
+      "நடுத்தர அளவில் தொடங்கலாம்."
+     ],
+     "to": "fit"
+    }
+   },
+   "fit": {
+    "say": [
+     "How is it? Does it fit you?",
+     "எப்படி இருக்கிறது? சரியாக இருக்கிறதா?"
+    ],
+    "again": [
+     "Is it too big, too small, or just right?",
+     "பெரியதா, சிறியதா, சரியாக இருக்கிறதா?"
+    ],
+    "ideas": [
+     "Yes, it fits well.",
+     "It's too tight. Do you have a bigger one?",
+     "It's a little loose."
+    ],
+    "paths": [
+     {
+      "when": [
+       "tight",
+       "too small",
+       "small",
+       "short",
+       "bigger"
+      ],
+      "to": "price",
+      "reply": [
+       "Here's one size bigger. That's better, isn't it?",
+       "இதோ ஒரு அளவு பெரியது. இது சரியாக இருக்கிறதல்லவா?"
+      ]
+     },
+     {
+      "when": [
+       "loose",
+       "too big",
+       "big",
+       "long",
+       "smaller",
+       "large"
+      ],
+      "to": "price",
+      "reply": [
+       "Here's one size smaller. That's better, isn't it?",
+       "இதோ ஒரு அளவு சிறியது. இது சரியாக இருக்கிறதல்லவா?"
+      ]
+     },
+     {
+      "when": [
+       "don't like",
+       "another",
+       "different",
+       "not good",
+       "change",
+       "@no"
+      ],
+      "to": "price",
+      "reply": [
+       "No problem. Try this one. It looks better on you.",
+       "பரவாயில்லை. இதைப் போட்டுப் பாருங்கள். இது உங்களுக்குப் பொருத்தமாக இருக்கிறது."
+      ]
+     },
+     {
+      "when": [
+       "fit",
+       "perfect",
+       "good",
+       "nice",
+       "comfortable",
+       "like",
+       "love",
+       "right",
+       "great",
+       "@yes"
+      ],
+      "to": "price",
+      "reply": [
+       "It really suits you!",
+       "உங்களுக்கு மிகவும் பொருத்தமாக இருக்கிறது!"
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "I think it looks good on you.",
+      "உங்களுக்கு நன்றாக இருக்கிறது என்று நினைக்கிறேன்."
+     ],
+     "to": "price"
+    }
+   },
+   "price": {
+    "say": [
+     "It's nine hundred rupees.",
+     "இதன் விலை தொள்ளாயிரம் ரூபாய்."
+    ],
+    "again": [
+     "Is that price all right for you?",
+     "இந்த விலை உங்களுக்குச் சரியா?"
+    ],
+    "ideas": [
+     "That's too expensive. Can you give me a discount?",
+     "All right, I'll take it.",
+     "Let me think about it."
+    ],
+    "paths": [
+     {
+      "when": [
+       "expensive",
+       "costly",
+       "discount",
+       "reduce",
+       "cheaper",
+       "less",
+       "lower",
+       "too much",
+       "high",
+       "offer",
+       "best price"
+      ],
+      "to": "deal",
+      "reply": [
+       "For you, eight hundred. That's my best price.",
+       "உங்களுக்காக எண்ணூறு. இதுதான் என் கடைசி விலை."
+      ]
+     },
+     {
+      "when": [
+       "think",
+       "later",
+       "not now",
+       "come back",
+       "tomorrow",
+       "ask my",
+       "another shop",
+       "@no"
+      ],
+      "to": "later",
+      "reply": [
+       "Of course. I can keep it aside for you till tomorrow.",
+       "கண்டிப்பாக. நாளை வரை உங்களுக்காக எடுத்து வைக்கிறேன்."
+      ]
+     },
+     {
+      "when": [
+       "take it",
+       "take this",
+       "buy",
+       "fine",
+       "good price",
+       "i'll take",
+       "pack",
+       "cash",
+       "card",
+       "pay",
+       "@yes"
+      ],
+      "to": "bye",
+      "reply": [
+       "Thank you! I'll pack it for you.",
+       "நன்றி! உங்களுக்குப் பார்சல் செய்கிறேன்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "I can give it to you for eight hundred.",
+      "எண்ணூறுக்குத் தருகிறேன்."
+     ],
+     "to": "deal"
+    }
+   },
+   "deal": {
+    "say": [
+     "Shall I pack it?",
+     "பார்சல் செய்யவா?"
+    ],
+    "again": [
+     "Will you take it for eight hundred?",
+     "எண்ணூறுக்கு வாங்கிக்கொள்கிறீர்களா?"
+    ],
+    "ideas": [
+     "Yes, please. I'll take it.",
+     "No, thank you. Maybe next time.",
+     "Can you make it seven hundred?"
+    ],
+    "paths": [
+     {
+      "when": [
+       "seven",
+       "700",
+       "750",
+       "last price",
+       "little less",
+       "less",
+       "reduce",
+       "final"
+      ],
+      "to": "bye",
+      "reply": [
+       "You're good at this! All right, seven fifty.",
+       "நீங்கள் நன்றாகப் பேரம் பேசுகிறீர்கள்! சரி, எழுநூற்று ஐம்பது."
+      ]
+     },
+     {
+      "when": [
+       "next time",
+       "later",
+       "maybe",
+       "think",
+       "@no"
+      ],
+      "to": "later",
+      "reply": [
+       "No problem. Come back any time.",
+       "பரவாயில்லை. எப்போது வேண்டுமானாலும் வாருங்கள்."
+      ]
+     },
+     {
+      "when": [
+       "take",
+       "buy",
+       "pack",
+       "@yes"
+      ],
+      "to": "bye",
+      "reply": [
+       "Here's your bag. Good choice!",
+       "இதோ உங்கள் பை. நல்ல தேர்வு!"
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "I'll keep it here while you decide.",
+      "நீங்கள் முடிவு செய்யும் வரை இங்கே வைத்திருக்கிறேன்."
+     ],
+     "to": "later"
+    }
+   },
+   "bye": {
+    "say": [
+     "Thank you for coming. Wear it well!",
+     "வந்ததற்கு நன்றி. மகிழ்ச்சியாக அணியுங்கள்!"
+    ],
+    "end": true
+   },
+   "later": {
+    "say": [
+     "Thank you for coming in. See you again!",
+     "வந்ததற்கு நன்றி. மீண்டும் பார்க்கலாம்!"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "scene-doctor",
+  "title": "At the doctor",
+  "level": 1,
+  "goals": [
+   "daily"
+  ],
+  "partner": "Dr Anitha",
+  "icon": "health",
+  "place": [
+   "You don't feel well. Tell the doctor what is wrong.",
+   "உங்களுக்கு உடம்பு சரியில்லை. என்ன பிரச்சினை என்று மருத்துவரிடம் சொல்லுங்கள்."
+  ],
+  "start": "what",
+  "nodes": {
+   "what": {
+    "say": [
+     "Please sit down. What's the problem?",
+     "உட்காருங்கள். என்ன பிரச்சினை?"
+    ],
+    "again": [
+     "Do you have a fever, a cough or any pain?",
+     "காய்ச்சல், இருமல் அல்லது வலி ஏதாவது இருக்கிறதா?"
+    ],
+    "ideas": [
+     "I have a fever.",
+     "I have a bad cough and a cold.",
+     "My stomach hurts.",
+     "I have a headache."
+    ],
+    "paths": [
+     {
+      "when": [
+       "fever",
+       "temperature",
+       "hot body",
+       "shivering",
+       "body pain"
+      ],
+      "to": "since",
+      "reply": [
+       "Let me check your temperature. Yes, you have a fever.",
+       "வெப்பநிலையைப் பார்க்கிறேன். ஆம், காய்ச்சல் இருக்கிறது."
+      ]
+     },
+     {
+      "when": [
+       "cough",
+       "cold",
+       "throat",
+       "sneeze",
+       "sneezing",
+       "nose",
+       "breathe",
+       "breathing"
+      ],
+      "to": "since",
+      "reply": [
+       "Open your mouth, please. Your throat is a little red.",
+       "வாயைத் திறக்கவும். தொண்டை கொஞ்சம் சிவந்திருக்கிறது."
+      ]
+     },
+     {
+      "when": [
+       "stomach",
+       "vomit",
+       "vomiting",
+       "food",
+       "loose motion",
+       "acidity",
+       "gas",
+       "tummy"
+      ],
+      "to": "since",
+      "reply": [
+       "It may be something you ate.",
+       "நீங்கள் சாப்பிட்ட ஏதாவது காரணமாக இருக்கலாம்."
+      ]
+     },
+     {
+      "when": [
+       "headache",
+       "head",
+       "back",
+       "leg",
+       "hand",
+       "knee",
+       "pain",
+       "hurt",
+       "ache",
+       "tooth",
+       "shoulder",
+       "neck",
+       "tired",
+       "weak",
+       "dizzy"
+      ],
+      "to": "since",
+      "reply": [
+       "I see. That must be hard for you.",
+       "புரிகிறது. உங்களுக்குக் கஷ்டமாக இருக்கும்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "Let me check you first.",
+      "முதலில் உங்களைப் பரிசோதிக்கிறேன்."
+     ],
+     "to": "since"
+    },
+    "open": {
+     "reply": [
+      "I see. Thank you for telling me.",
+      "புரிகிறது. சொன்னதற்கு நன்றி."
+     ],
+     "to": "since"
+    }
+   },
+   "since": {
+    "say": [
+     "How long have you had it?",
+     "எவ்வளவு நாளாக இருக்கிறது?"
+    ],
+    "again": [
+     "Did it start today, or a few days ago?",
+     "இன்று தொடங்கியதா, சில நாட்களுக்கு முன்பா?"
+    ],
+    "ideas": [
+     "For two days.",
+     "Since yesterday evening.",
+     "It started last week."
+    ],
+    "paths": [
+     {
+      "when": [
+       "week",
+       "month",
+       "long time",
+       "ten days",
+       "10 days",
+       "many days",
+       "year"
+      ],
+      "to": "medicine",
+      "reply": [
+       "That's quite long. I'd like you to take a blood test.",
+       "அது நீண்ட நாள். நீங்கள் ரத்தப் பரிசோதனை செய்ய வேண்டும்."
+      ]
+     },
+     {
+      "when": [
+       "today",
+       "yesterday",
+       "morning",
+       "last night",
+       "night",
+       "evening",
+       "hour",
+       "one day",
+       "1 day",
+       "two days",
+       "2 days",
+       "three days",
+       "3 days",
+       "four days",
+       "4 days",
+       "days",
+       "monday",
+       "tuesday",
+       "wednesday",
+       "thursday",
+       "friday",
+       "saturday",
+       "sunday"
+      ],
+      "to": "medicine",
+      "reply": [
+       "Good that you came early.",
+       "சீக்கிரம் வந்தது நல்லது."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "All right, I'll note that it's new.",
+      "சரி, புதிதாக வந்தது என்று குறித்துக்கொள்கிறேன்."
+     ],
+     "to": "medicine"
+    }
+   },
+   "medicine": {
+    "say": [
+     "Have you taken any medicine for it?",
+     "அதற்கு ஏதாவது மருந்து எடுத்தீர்களா?"
+    ],
+    "again": [
+     "Did you take a tablet, or nothing yet?",
+     "மாத்திரை எடுத்தீர்களா, இன்னும் இல்லையா?"
+    ],
+    "ideas": [
+     "Yes, I took a tablet last night.",
+     "No, I haven't taken anything."
+    ],
+    "paths": [
+     {
+      "when": [
+       "nothing",
+       "not yet",
+       "haven't",
+       "didn't",
+       "@no"
+      ],
+      "to": "allergy",
+      "reply": [
+       "That's fine. I'll write something for you.",
+       "சரி. நான் மருந்து எழுதித் தருகிறேன்."
+      ]
+     },
+     {
+      "when": [
+       "tablet",
+       "medicine",
+       "paracetamol",
+       "dolo",
+       "syrup",
+       "took",
+       "taken",
+       "home remedy",
+       "kashayam",
+       "@yes"
+      ],
+      "to": "allergy",
+      "reply": [
+       "All right. Please don't take any more of that for now.",
+       "சரி. இப்போதைக்கு அதை மேலும் எடுக்க வேண்டாம்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "No problem. I'll write something for you.",
+      "பரவாயில்லை. நான் மருந்து எழுதித் தருகிறேன்."
+     ],
+     "to": "allergy"
+    }
+   },
+   "allergy": {
+    "say": [
+     "Are you allergic to any medicine?",
+     "ஏதாவது மருந்து உங்களுக்கு ஒவ்வாமையா?"
+    ],
+    "again": [
+     "Has any medicine ever made you sick?",
+     "எந்த மருந்தாவது உங்களுக்கு ஒத்துக்கொள்ளாமல் போனதுண்டா?"
+    ],
+    "ideas": [
+     "No, I'm not allergic to anything.",
+     "Yes, I'm allergic to penicillin.",
+     "I don't think so."
+    ],
+    "paths": [
+     {
+      "when": [
+       "don't think so",
+       "not that i know",
+       "don't know",
+       "not sure",
+       "nothing",
+       "@no"
+      ],
+      "to": "question",
+      "reply": [
+       "Good. Take this tablet after food, twice a day.",
+       "நல்லது. இந்த மாத்திரையைச் சாப்பிட்ட பிறகு, ஒரு நாளைக்கு இரண்டு முறை எடுங்கள்."
+      ]
+     },
+     {
+      "when": [
+       "allergic",
+       "penicillin",
+       "allergy",
+       "rash",
+       "itching",
+       "aspirin",
+       "sulfa",
+       "@yes"
+      ],
+      "to": "question",
+      "reply": [
+       "Thank you for telling me. I'll give you a different one. Take it after food.",
+       "சொன்னதற்கு நன்றி. வேறு மருந்து தருகிறேன். சாப்பிட்ட பிறகு எடுங்கள்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "I'll give you a mild one, after food.",
+      "லேசான மருந்து தருகிறேன், சாப்பிட்ட பிறகு."
+     ],
+     "to": "question"
+    }
+   },
+   "question": {
+    "say": [
+     "Do you have any questions for me?",
+     "என்னிடம் கேட்க ஏதாவது இருக்கிறதா?"
+    ],
+    "again": [
+     "You can ask about food, work or rest.",
+     "சாப்பாடு, வேலை, ஓய்வு பற்றிக் கேட்கலாம்."
+    ],
+    "ideas": [
+     "What can I eat?",
+     "Can I go to work tomorrow?",
+     "When should I come back?",
+     "No, thank you, doctor."
+    ],
+    "paths": [
+     {
+      "when": [
+       "eat",
+       "food",
+       "drink",
+       "rice",
+       "diet",
+       "avoid"
+      ],
+      "to": "bye",
+      "reply": [
+       "Eat light food, like idli and rice kanji, and drink a lot of water.",
+       "இட்லி, கஞ்சி போன்ற லேசான உணவு சாப்பிடுங்கள், நிறைய தண்ணீர் குடியுங்கள்."
+      ]
+     },
+     {
+      "when": [
+       "work",
+       "office",
+       "school",
+       "college",
+       "travel",
+       "leave",
+       "rest"
+      ],
+      "to": "bye",
+      "reply": [
+       "Please rest at home for two days.",
+       "இரண்டு நாள் வீட்டில் ஓய்வெடுங்கள்."
+      ]
+     },
+     {
+      "when": [
+       "come back",
+       "come again",
+       "see you again",
+       "next visit",
+       "when",
+       "how long",
+       "how many days"
+      ],
+      "to": "bye",
+      "reply": [
+       "Come back after three days if you don't feel better.",
+       "சரியாகவில்லை என்றால் மூன்று நாள் கழித்து வாருங்கள்."
+      ]
+     },
+     {
+      "when": [
+       "bath",
+       "exercise",
+       "walk",
+       "injection",
+       "serious"
+      ],
+      "to": "bye",
+      "reply": [
+       "Don't worry, it isn't serious. Just rest well.",
+       "கவலைப்படாதீர்கள், பெரிய பிரச்சினை இல்லை. நன்றாக ஓய்வெடுங்கள்."
+      ]
+     },
+     {
+      "when": [
+       "thank",
+       "nothing",
+       "that's all",
+       "okay",
+       "@no"
+      ],
+      "to": "bye",
+      "reply": [
+       "You're welcome.",
+       "பரவாயில்லை."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "You can call me if you think of something.",
+      "ஏதாவது தோன்றினால் என்னை அழையுங்கள்."
+     ],
+     "to": "bye"
+    }
+   },
+   "bye": {
+    "say": [
+     "Take care, and get well soon!",
+     "உடம்பைப் பார்த்துக்கொள்ளுங்கள், சீக்கிரம் குணமாகுங்கள்!"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "scene-weekend",
+  "title": "Weekend plans with a friend",
+  "level": 2,
+  "goals": [
+   "daily"
+  ],
+  "partner": "Ravi",
+  "icon": "calendar",
+  "place": [
+   "Your friend Ravi calls. Plan Saturday together.",
+   "உங்கள் நண்பர் ரவி அழைக்கிறார். சனிக்கிழமைக்குத் திட்டமிடுங்கள்."
+  ],
+  "start": "free",
+  "nodes": {
+   "free": {
+    "say": [
+     "Hi! It's Ravi. Are you free this Saturday?",
+     "ஹாய்! நான் ரவி. இந்த சனிக்கிழமை ஃப்ரீயா?"
+    ],
+    "again": [
+     "Do you have any plans for Saturday?",
+     "சனிக்கிழமைக்கு ஏதாவது திட்டம் இருக்கிறதா?"
+    ],
+    "ideas": [
+     "Yes, I'm free. What's the plan?",
+     "No, I have to work on Saturday.",
+     "I'm free only in the evening."
+    ],
+    "paths": [
+     {
+      "when": [
+       "only in the",
+       "evening",
+       "after",
+       "afternoon",
+       "morning",
+       "half day"
+      ],
+      "to": "what",
+      "reply": [
+       "That's enough time for us.",
+       "நமக்கு அது போதும்."
+      ]
+     },
+     {
+      "when": [
+       "have to work",
+       "working",
+       "busy",
+       "wedding",
+       "function",
+       "can't",
+       "cannot",
+       "sunday",
+       "not free",
+       "@no"
+      ],
+      "to": "what",
+      "reply": [
+       "What about Sunday, then? Let's say Sunday.",
+       "அப்படியென்றால் ஞாயிறு? ஞாயிற்றுக்கிழமை வைத்துக்கொள்ளலாம்."
+      ]
+     },
+     {
+      "when": [
+       "free",
+       "no plan",
+       "nothing",
+       "what's the plan",
+       "why",
+       "tell me",
+       "@yes"
+      ],
+      "to": "what",
+      "reply": [
+       "Great! Let's do something fun.",
+       "அருமை! ஏதாவது ஜாலியாகச் செய்யலாம்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "Let's say Saturday evening.",
+      "சனிக்கிழமை மாலை என்று வைத்துக்கொள்ளலாம்."
+     ],
+     "to": "what"
+    }
+   },
+   "what": {
+    "say": [
+     "Shall we watch a film, or go to the beach?",
+     "படம் பார்க்கலாமா, கடற்கரைக்குப் போகலாமா?"
+    ],
+    "again": [
+     "Film, beach, or do you have a better idea?",
+     "படமா, கடற்கரையா, வேறு நல்ல யோசனை இருக்கிறதா?"
+    ],
+    "ideas": [
+     "Let's go to the beach.",
+     "I'd rather watch a film.",
+     "Can we go out for dinner instead?"
+    ],
+    "paths": [
+     {
+      "when": [
+       "dinner",
+       "lunch",
+       "eat",
+       "restaurant",
+       "food",
+       "biryani",
+       "hotel"
+      ],
+      "to": "eat",
+      "reply": [
+       "Good idea, I'm always hungry!",
+       "நல்ல யோசனை, எனக்கு எப்போதும் பசிதான்!"
+      ]
+     },
+     {
+      "when": [
+       "film",
+       "movie",
+       "theatre",
+       "cinema"
+      ],
+      "to": "filmtime",
+      "reply": [
+       "Nice. There's a new Tamil comedy.",
+       "நல்லது. ஒரு புதிய தமிழ் நகைச்சுவைப் படம் வந்திருக்கிறது."
+      ]
+     },
+     {
+      "when": [
+       "beach",
+       "sea",
+       "sand",
+       "waves"
+      ],
+      "to": "travel",
+      "reply": [
+       "Perfect. The sea breeze will be lovely.",
+       "சூப்பர். கடல் காற்று அருமையாக இருக்கும்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "Let's just go to the beach, then.",
+      "சரி, கடற்கரைக்கே போகலாம்."
+     ],
+     "to": "travel"
+    },
+    "open": {
+     "reply": [
+      "I like that idea! We can do it after the beach.",
+      "அந்த யோசனை பிடித்திருக்கிறது! கடற்கரைக்குப் பிறகு செய்யலாம்."
+     ],
+     "to": "travel"
+    }
+   },
+   "filmtime": {
+    "say": [
+     "There's a show at six and one at nine. Which is better?",
+     "ஆறு மணிக்கும் ஒன்பது மணிக்கும் காட்சி இருக்கிறது. எது நல்லது?"
+    ],
+    "again": [
+     "The early show or the late show?",
+     "சீக்கிரக் காட்சியா, தாமதக் காட்சியா?"
+    ],
+    "ideas": [
+     "The six o'clock show is better for me.",
+     "Nine, because I finish work at eight."
+    ],
+    "paths": [
+     {
+      "when": [
+       "nine",
+       "9",
+       "late",
+       "second",
+       "night"
+      ],
+      "to": "travel",
+      "reply": [
+       "Nine it is. We can eat before the film.",
+       "சரி, ஒன்பது மணி. படத்துக்கு முன் சாப்பிடலாம்."
+      ]
+     },
+     {
+      "when": [
+       "six",
+       "6",
+       "early",
+       "first",
+       "earlier",
+       "evening"
+      ],
+      "to": "travel",
+      "reply": [
+       "Six it is. I'll book the tickets.",
+       "சரி, ஆறு மணி. நான் டிக்கெட் எடுக்கிறேன்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "I'll book the six o'clock show.",
+      "நான் ஆறு மணிக் காட்சிக்கு எடுக்கிறேன்."
+     ],
+     "to": "travel"
+    }
+   },
+   "eat": {
+    "say": [
+     "What do you feel like eating?",
+     "என்ன சாப்பிட ஆசை?"
+    ],
+    "again": [
+     "Biryani, dosa, or something different?",
+     "பிரியாணியா, தோசையா, வேறு ஏதாவதா?"
+    ],
+    "ideas": [
+     "I feel like biryani.",
+     "Something vegetarian, please.",
+     "Anything is fine with me."
+    ],
+    "paths": [
+     {
+      "when": [
+       "anything",
+       "any",
+       "you choose",
+       "up to you",
+       "whatever"
+      ],
+      "to": "travel",
+      "reply": [
+       "Then I'll choose. There's a new place near my house.",
+       "அப்படியென்றால் நான் தேர்வு செய்கிறேன். என் வீட்டருகே புதிய இடம் இருக்கிறது."
+      ]
+     },
+     {
+      "when": [
+       "veg",
+       "vegetarian",
+       "dosa",
+       "idli",
+       "meals",
+       "paneer",
+       "sappadu"
+      ],
+      "to": "travel",
+      "reply": [
+       "I know a good vegetarian place.",
+       "எனக்கு ஒரு நல்ல சைவ உணவகம் தெரியும்."
+      ]
+     },
+     {
+      "when": [
+       "biryani",
+       "chicken",
+       "mutton",
+       "fish",
+       "parotta",
+       "egg",
+       "chinese",
+       "pizza",
+       "noodles",
+       "burger",
+       "rice"
+      ],
+      "to": "travel",
+      "reply": [
+       "Now you're making me hungry!",
+       "இப்போதே எனக்குப் பசிக்கிறது!"
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "Biryani is always a good answer.",
+      "பிரியாணி எப்போதும் நல்ல பதில்தான்."
+     ],
+     "to": "travel"
+    },
+    "open": {
+     "reply": [
+      "Good choice. I like that too.",
+      "நல்ல தேர்வு. எனக்கும் பிடிக்கும்."
+     ],
+     "to": "travel"
+    }
+   },
+   "travel": {
+    "say": [
+     "How will you come? I can pick you up on my bike.",
+     "எப்படி வருவீர்கள்? நான் என் பைக்கில் வந்து அழைத்துக்கொள்கிறேன்."
+    ],
+    "again": [
+     "Shall I pick you up, or will you come by bus?",
+     "நான் வந்து அழைத்துக்கொள்ளவா, பஸ்ஸில் வருகிறீர்களா?"
+    ],
+    "ideas": [
+     "Yes, please pick me up at five.",
+     "Thanks, but I'll come by bus.",
+     "I'll take an auto."
+    ],
+    "paths": [
+     {
+      "when": [
+       "bus",
+       "auto",
+       "walk",
+       "my bike",
+       "my own",
+       "own",
+       "train",
+       "metro",
+       "cab",
+       "taxi",
+       "car",
+       "myself",
+       "@no"
+      ],
+      "to": "friend",
+      "reply": [
+       "All right, message me when you're close.",
+       "சரி, அருகில் வந்ததும் மெசேஜ் செய்யுங்கள்."
+      ]
+     },
+     {
+      "when": [
+       "pick",
+       "come home",
+       "with you",
+       "your bike",
+       "@yes"
+      ],
+      "to": "friend",
+      "reply": [
+       "Done. Wait for me near the bus stop.",
+       "சரி. பஸ் நிறுத்தத்தில் காத்திருங்கள்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "I'll call you before I leave, and we'll decide.",
+      "கிளம்பும் முன் அழைக்கிறேன், அப்போது முடிவு செய்யலாம்."
+     ],
+     "to": "friend"
+    }
+   },
+   "friend": {
+    "say": [
+     "Can I bring my cousin too?",
+     "என் கசினையும் அழைத்து வரலாமா?"
+    ],
+    "again": [
+     "Is it all right if one more person comes?",
+     "இன்னொருவர் வந்தால் பரவாயில்லையா?"
+    ],
+    "ideas": [
+     "Of course! The more, the better.",
+     "I'd prefer just the two of us this time.",
+     "Sure, no problem."
+    ],
+    "paths": [
+     {
+      "when": [
+       "prefer",
+       "just us",
+       "just the two",
+       "only us",
+       "only two",
+       "next time",
+       "not this time",
+       "@no"
+      ],
+      "to": "bye",
+      "reply": [
+       "I understand. We have a lot to talk about.",
+       "புரிகிறது. நமக்குப் பேச நிறைய இருக்கிறது."
+      ]
+     },
+     {
+      "when": [
+       "the more",
+       "bring",
+       "come",
+       "welcome",
+       "happy",
+       "@yes"
+      ],
+      "to": "bye",
+      "reply": [
+       "Thanks! You'll like him. He's very funny.",
+       "நன்றி! உங்களுக்கு அவனைப் பிடிக்கும். மிகவும் வேடிக்கையானவன்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "I'll ask you again later.",
+      "பிறகு மீண்டும் கேட்கிறேன்."
+     ],
+     "to": "bye"
+    }
+   },
+   "bye": {
+    "say": [
+     "I can't wait. See you soon!",
+     "ஆவலாக இருக்கிறேன். சீக்கிரம் பார்க்கலாம்!"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "scene-missed-train",
+  "title": "You missed your train",
+  "level": 2,
+  "goals": [
+   "daily"
+  ],
+  "partner": "The clerk",
+  "icon": "train",
+  "place": [
+   "Your train to Chennai has gone. Ask at the counter for help.",
+   "உங்கள் சென்னை ரயில் போய்விட்டது. கவுன்டரில் உதவி கேளுங்கள்."
+  ],
+  "start": "problem",
+  "nodes": {
+   "problem": {
+    "say": [
+     "Good afternoon. How can I help you?",
+     "மதிய வணக்கம். நான் எப்படி உதவ முடியும்?"
+    ],
+    "again": [
+     "Did you miss your train, or do you need a new ticket?",
+     "ரயிலைத் தவறவிட்டீர்களா, புதிய டிக்கெட் வேண்டுமா?"
+    ],
+    "ideas": [
+     "I missed my train to Chennai.",
+     "My train has already left. What should I do?",
+     "Is there another train to Chennai today?"
+    ],
+    "paths": [
+     {
+      "when": [
+       "another train",
+       "next train",
+       "other train",
+       "any train"
+      ],
+      "to": "why",
+      "reply": [
+       "Yes, there are two more trains today.",
+       "ஆம், இன்று இன்னும் இரண்டு ரயில்கள் உள்ளன."
+      ]
+     },
+     {
+      "when": [
+       "miss",
+       "late",
+       "left",
+       "gone",
+       "already"
+      ],
+      "to": "why",
+      "reply": [
+       "Oh, I'm sorry to hear that.",
+       "அடடா, வருத்தமாக இருக்கிறது."
+      ]
+     },
+     {
+      "when": [
+       "ticket",
+       "chennai",
+       "book",
+       "refund",
+       "help"
+      ],
+      "to": "why",
+      "reply": [
+       "All right, let me see what we can do.",
+       "சரி, என்ன செய்யலாம் என்று பார்க்கிறேன்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "Let me check your ticket. I see, your train has gone.",
+      "உங்கள் டிக்கெட்டைப் பார்க்கிறேன். உங்கள் ரயில் போய்விட்டது."
+     ],
+     "to": "why"
+    }
+   },
+   "why": {
+    "say": [
+     "What happened? Why were you late?",
+     "என்ன ஆயிற்று? ஏன் தாமதம்?"
+    ],
+    "again": [
+     "Was it the traffic, or something else?",
+     "போக்குவரத்து நெரிசலா, வேறு காரணமா?"
+    ],
+    "ideas": [
+     "There was a lot of traffic.",
+     "My bus broke down.",
+     "I went to the wrong platform."
+    ],
+    "paths": [
+     {
+      "when": [
+       "traffic",
+       "jam",
+       "road",
+       "rain"
+      ],
+      "to": "which",
+      "reply": [
+       "Ah, the traffic is terrible today.",
+       "ஆமாம், இன்று போக்குவரத்து மோசம்."
+      ]
+     },
+     {
+      "when": [
+       "broke",
+       "bus",
+       "auto",
+       "taxi",
+       "cab",
+       "car",
+       "accident",
+       "tyre"
+      ],
+      "to": "which",
+      "reply": [
+       "That's bad luck.",
+       "அது துரதிர்ஷ்டம்."
+      ]
+     },
+     {
+      "when": [
+       "platform",
+       "wrong",
+       "confused",
+       "announcement"
+      ],
+      "to": "which",
+      "reply": [
+       "That happens a lot here. The signs aren't very clear.",
+       "இங்கே அது அடிக்கடி நடக்கிறது. அறிவிப்புப் பலகைகள் தெளிவாக இல்லை."
+      ]
+     },
+     {
+      "when": [
+       "slept",
+       "sleep",
+       "woke",
+       "alarm",
+       "forgot",
+       "wrong time",
+       "got up"
+      ],
+      "to": "which",
+      "reply": [
+       "It happens to everyone once!",
+       "எல்லோருக்கும் ஒரு முறை நடக்கும்!"
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "Never mind. Let's find you another train.",
+      "பரவாயில்லை. வேறு ரயில் பார்க்கலாம்."
+     ],
+     "to": "which"
+    },
+    "open": {
+     "reply": [
+      "I understand. These things happen.",
+      "புரிகிறது. இப்படி நடப்பதுண்டு."
+     ],
+     "to": "which"
+    }
+   },
+   "which": {
+    "say": [
+     "There's a fast train at four and a slow one at seven. Which one do you want?",
+     "நான்கு மணிக்கு வேகமான ரயில், ஏழு மணிக்கு மெதுவான ரயில். எது வேண்டும்?"
+    ],
+    "again": [
+     "The fast one at four, or the cheaper one at seven?",
+     "நான்கு மணிக்கு வேகமானதா, ஏழு மணிக்கு விலை குறைந்ததா?"
+    ],
+    "ideas": [
+     "The four o'clock train, please.",
+     "Which one is cheaper?",
+     "I'll take the seven o'clock one."
+    ],
+    "paths": [
+     {
+      "when": [
+       "cheaper",
+       "cheap",
+       "cost",
+       "how much",
+       "price",
+       "difference",
+       "fare"
+      ],
+      "to": "slow",
+      "reply": [
+       "The seven o'clock one. It's two hundred rupees less, so I'll book that.",
+       "ஏழு மணி ரயில். இருநூறு ரூபாய் குறைவு, அதையே எடுக்கிறேன்."
+      ]
+     },
+     {
+      "when": [
+       "seven",
+       "7",
+       "slow",
+       "second",
+       "later"
+      ],
+      "to": "slow",
+      "reply": [
+       "The seven o'clock train, all right.",
+       "ஏழு மணி ரயில், சரி."
+      ]
+     },
+     {
+      "when": [
+       "four",
+       "4",
+       "fast",
+       "first",
+       "early",
+       "earlier",
+       "sooner",
+       "hurry",
+       "quick",
+       "quickly"
+      ],
+      "to": "seat",
+      "reply": [
+       "The four o'clock train, all right. It reaches Chennai at ten.",
+       "நான்கு மணி ரயில், சரி. பத்து மணிக்குச் சென்னை சேரும்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "I'll book the fast one for you.",
+      "வேகமான ரயிலில் எடுக்கிறேன்."
+     ],
+     "to": "seat"
+    }
+   },
+   "slow": {
+    "say": [
+     "It reaches Chennai at five in the morning. Is that all right?",
+     "அது காலை ஐந்து மணிக்குச் சென்னை சேரும். பரவாயில்லையா?"
+    ],
+    "again": [
+     "Is five in the morning too early for you?",
+     "காலை ஐந்து மணி உங்களுக்குச் சீக்கிரமா?"
+    ],
+    "ideas": [
+     "Yes, that's fine. I can sleep on the train.",
+     "No, that's too early. I'll take the other one."
+    ],
+    "paths": [
+     {
+      "when": [
+       "too early",
+       "other one",
+       "the first one",
+       "the fast one",
+       "four",
+       "@no"
+      ],
+      "to": "seat",
+      "reply": [
+       "No problem. I'll change it to the four o'clock train.",
+       "பரவாயில்லை. நான்கு மணி ரயிலுக்கு மாற்றுகிறேன்."
+      ]
+     },
+     {
+      "when": [
+       "fine",
+       "sleep",
+       "good",
+       "all right",
+       "morning",
+       "no problem",
+       "@yes"
+      ],
+      "to": "seat",
+      "reply": [
+       "Good. You can sleep on the way.",
+       "நல்லது. வழியில் தூங்கலாம்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "I'll keep the seven o'clock train, then.",
+      "சரி, ஏழு மணி ரயிலையே வைக்கிறேன்."
+     ],
+     "to": "seat"
+    }
+   },
+   "seat": {
+    "say": [
+     "Would you like a window seat or an aisle seat?",
+     "ஜன்னல் இருக்கையா, நடைபாதை இருக்கையா?"
+    ],
+    "again": [
+     "Next to the window, or next to the walkway?",
+     "ஜன்னல் பக்கமா, நடைபாதை பக்கமா?"
+    ],
+    "ideas": [
+     "A window seat, please.",
+     "An aisle seat, because I have a big bag.",
+     "Anything is fine."
+    ],
+    "paths": [
+     {
+      "when": [
+       "window",
+       "view",
+       "outside"
+      ],
+      "to": "refund",
+      "reply": [
+       "A window seat. You'll enjoy the view.",
+       "ஜன்னல் இருக்கை. காட்சியை ரசிக்கலாம்."
+      ]
+     },
+     {
+      "when": [
+       "aisle",
+       "walkway",
+       "bag",
+       "luggage",
+       "leg",
+       "side"
+      ],
+      "to": "refund",
+      "reply": [
+       "An aisle seat. Easier with luggage.",
+       "நடைபாதை இருக்கை. சாமான்களுடன் வசதி."
+      ]
+     },
+     {
+      "when": [
+       "any",
+       "anything",
+       "either",
+       "doesn't matter",
+       "don't mind",
+       "whatever"
+      ],
+      "to": "refund",
+      "reply": [
+       "Then I'll give you a window seat.",
+       "அப்படியென்றால் ஜன்னல் இருக்கை தருகிறேன்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "I'll give you a window seat.",
+      "ஜன்னல் இருக்கை தருகிறேன்."
+     ],
+     "to": "refund"
+    }
+   },
+   "refund": {
+    "say": [
+     "Here's your new ticket. Anything else?",
+     "இதோ உங்கள் புதிய டிக்கெட். வேறு ஏதாவது?"
+    ],
+    "again": [
+     "Do you want to ask about the platform or the old ticket?",
+     "பிளாட்பாரம் அல்லது பழைய டிக்கெட் பற்றிக் கேட்க வேண்டுமா?"
+    ],
+    "ideas": [
+     "Can I get a refund for the old ticket?",
+     "Which platform is it?",
+     "No, that's all. Thank you so much."
+    ],
+    "paths": [
+     {
+      "when": [
+       "refund",
+       "money back",
+       "old ticket",
+       "return"
+      ],
+      "to": "bye",
+      "reply": [
+       "I'm afraid not, because the train has left. But you can ask online.",
+       "மன்னிக்கவும், ரயில் போய்விட்டதால் முடியாது. ஆனால் ஆன்லைனில் கேட்கலாம்."
+      ]
+     },
+     {
+      "when": [
+       "platform",
+       "where"
+      ],
+      "to": "bye",
+      "reply": [
+       "Platform four. Go up the stairs and turn left.",
+       "நான்காவது பிளாட்பாரம். படியேறி இடது பக்கம் திரும்புங்கள்."
+      ]
+     },
+     {
+      "when": [
+       "wait",
+       "waiting room",
+       "food",
+       "eat",
+       "water",
+       "toilet",
+       "restroom"
+      ],
+      "to": "bye",
+      "reply": [
+       "It's next to platform one, near the tea stall.",
+       "அது முதல் பிளாட்பாரம் அருகே, டீக்கடை பக்கம்."
+      ]
+     },
+     {
+      "when": [
+       "thank",
+       "that's all",
+       "nothing",
+       "that is all",
+       "@no"
+      ],
+      "to": "bye",
+      "reply": [
+       "You're welcome.",
+       "பரவாயில்லை."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "If you need anything, come back to this counter.",
+      "ஏதாவது வேண்டுமென்றால் இந்தக் கவுன்டருக்கு வாருங்கள்."
+     ],
+     "to": "bye"
+    }
+   },
+   "bye": {
+    "say": [
+     "Have a safe journey. And come early this time!",
+     "பத்திரமாகப் போய் வாருங்கள். இந்த முறை சீக்கிரம் வாருங்கள்!"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "scene-internet",
+  "title": "Calling about the internet",
+  "level": 2,
+  "goals": [
+   "daily",
+   "work"
+  ],
+  "partner": "Customer care",
+  "icon": "phone",
+  "place": [
+   "Your internet is not working. Call customer care.",
+   "உங்கள் இணையம் வேலை செய்யவில்லை. வாடிக்கையாளர் சேவையை அழையுங்கள்."
+  ],
+  "start": "problem",
+  "nodes": {
+   "problem": {
+    "say": [
+     "Thank you for calling. What seems to be the problem?",
+     "அழைத்ததற்கு நன்றி. என்ன பிரச்சினை?"
+    ],
+    "again": [
+     "Is the internet slow, or not working at all?",
+     "இணையம் மெதுவாக இருக்கிறதா, வேலையே செய்யவில்லையா?"
+    ],
+    "ideas": [
+     "My internet is not working.",
+     "The internet is very slow.",
+     "My bill is too high this month."
+    ],
+    "paths": [
+     {
+      "when": [
+       "bill",
+       "charge",
+       "payment",
+       "money",
+       "recharge"
+      ],
+      "to": "bill",
+      "reply": [
+       "I understand. Let me open your bill.",
+       "புரிகிறது. உங்கள் பில்லைப் பார்க்கிறேன்."
+      ]
+     },
+     {
+      "when": [
+       "slow",
+       "speed",
+       "buffering",
+       "sometimes",
+       "weak"
+      ],
+      "to": "since",
+      "reply": [
+       "I'm sorry about that. Slow internet is annoying.",
+       "மன்னிக்கவும். மெதுவான இணையம் எரிச்சலாக இருக்கும்."
+      ]
+     },
+     {
+      "when": [
+       "not working",
+       "isn't working",
+       "doesn't work",
+       "stopped",
+       "no internet",
+       "no connection",
+       "down",
+       "not connected",
+       "disconnected",
+       "no signal",
+       "cut",
+       "internet",
+       "wifi",
+       "problem"
+      ],
+      "to": "since",
+      "reply": [
+       "I'm very sorry about that.",
+       "மிகவும் மன்னிக்கவும்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "I'll check your connection while we talk.",
+      "பேசிக்கொண்டே உங்கள் இணைப்பைப் பார்க்கிறேன்."
+     ],
+     "to": "since"
+    }
+   },
+   "bill": {
+    "say": [
+     "It shows six hundred rupees more than last month. Did you change your plan?",
+     "போன மாதத்தை விட அறுநூறு ரூபாய் அதிகம் காட்டுகிறது. திட்டத்தை மாற்றினீர்களா?"
+    ],
+    "again": [
+     "Did you ask for a new plan, or not?",
+     "புதிய திட்டம் கேட்டீர்களா, இல்லையா?"
+    ],
+    "ideas": [
+     "No, I didn't change anything.",
+     "Yes, I changed to a faster plan."
+    ],
+    "paths": [
+     {
+      "when": [
+       "didn't",
+       "never",
+       "nothing",
+       "@no"
+      ],
+      "to": "else",
+      "reply": [
+       "Then it's our mistake. I'll take the extra amount off your bill.",
+       "அப்படியென்றால் எங்கள் தவறு. கூடுதல் தொகையை நீக்குகிறேன்."
+      ]
+     },
+     {
+      "when": [
+       "changed",
+       "change",
+       "faster",
+       "new plan",
+       "upgrade",
+       "@yes"
+      ],
+      "to": "else",
+      "reply": [
+       "I see. The first month also has a one-time fee. Next month will be lower.",
+       "புரிகிறது. முதல் மாதம் ஒருமுறைக் கட்டணம் உண்டு. அடுத்த மாதம் குறையும்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "I'll ask the billing team to check it.",
+      "பில்லிங் குழுவைப் பார்க்கச் சொல்கிறேன்."
+     ],
+     "to": "else"
+    }
+   },
+   "since": {
+    "say": [
+     "When did it start?",
+     "எப்போது தொடங்கியது?"
+    ],
+    "again": [
+     "Did it start today, or before that?",
+     "இன்று தொடங்கியதா, அதற்கு முன்பா?"
+    ],
+    "ideas": [
+     "It started this morning.",
+     "Since last night.",
+     "It has been like this for a week."
+    ],
+    "paths": [
+     {
+      "when": [
+       "week",
+       "month",
+       "many days",
+       "long time",
+       "few days",
+       "days",
+       "always"
+      ],
+      "to": "restart",
+      "reply": [
+       "That's too long. I'm sorry nobody fixed it earlier.",
+       "அது மிக அதிகம். முன்பே சரிசெய்யாததற்கு மன்னிக்கவும்."
+      ]
+     },
+     {
+      "when": [
+       "today",
+       "morning",
+       "yesterday",
+       "night",
+       "evening",
+       "hour",
+       "afternoon",
+       "just now",
+       "minute"
+      ],
+      "to": "restart",
+      "reply": [
+       "Thank you, that helps.",
+       "நன்றி, அது உதவியாக இருக்கும்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "All right, I'll note it as today.",
+      "சரி, இன்று என்று குறித்துக்கொள்கிறேன்."
+     ],
+     "to": "restart"
+    }
+   },
+   "restart": {
+    "say": [
+     "Have you tried restarting the router?",
+     "ரூட்டரை ஆஃப் செய்து ஆன் செய்தீர்களா?"
+    ],
+    "again": [
+     "Did you turn the box off and on again?",
+     "பெட்டியை அணைத்து மீண்டும் போட்டீர்களா?"
+    ],
+    "ideas": [
+     "Yes, I restarted it twice, but nothing changed.",
+     "No, how do I do that?",
+     "Not yet. I'll try it now."
+    ],
+    "paths": [
+     {
+      "when": [
+       "how",
+       "which button",
+       "where is"
+      ],
+      "to": "light",
+      "reply": [
+       "Turn off the switch, wait ten seconds, and turn it on again.",
+       "சுவிட்சை அணைத்து, பத்து வினாடி காத்திருந்து, மீண்டும் போடுங்கள்."
+      ]
+     },
+     {
+      "when": [
+       "not yet",
+       "now",
+       "try",
+       "haven't",
+       "didn't",
+       "@no"
+      ],
+      "to": "light",
+      "reply": [
+       "Please try it now. I'll wait.",
+       "இப்போது முயற்சி செய்யுங்கள். நான் காத்திருக்கிறேன்."
+      ]
+     },
+     {
+      "when": [
+       "restarted",
+       "twice",
+       "already",
+       "many times",
+       "tried",
+       "nothing changed",
+       "same",
+       "still",
+       "@yes"
+      ],
+      "to": "visit",
+      "reply": [
+       "Thank you for trying that already.",
+       "ஏற்கனவே முயற்சி செய்ததற்கு நன்றி."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "Let's try something else.",
+      "வேறு ஒன்றை முயற்சி செய்யலாம்."
+     ],
+     "to": "light"
+    }
+   },
+   "light": {
+    "say": [
+     "Now, is the light on the box green or red?",
+     "இப்போது பெட்டியில் விளக்கு பச்சையா, சிவப்பா?"
+    ],
+    "again": [
+     "Which colour is the small light?",
+     "சின்ன விளக்கு என்ன நிறம்?"
+    ],
+    "ideas": [
+     "It's green now.",
+     "It's still red.",
+     "There is no light at all."
+    ],
+    "paths": [
+     {
+      "when": [
+       "no light",
+       "not on",
+       "off",
+       "dead",
+       "nothing"
+      ],
+      "to": "visit",
+      "reply": [
+       "Then the box may have a power problem.",
+       "அப்படியென்றால் பெட்டியில் மின் பிரச்சினை இருக்கலாம்."
+      ]
+     },
+     {
+      "when": [
+       "red",
+       "orange",
+       "blinking",
+       "yellow"
+      ],
+      "to": "visit",
+      "reply": [
+       "That means the line has a problem.",
+       "அதற்கு அர்த்தம் லைனில் பிரச்சினை."
+      ]
+     },
+     {
+      "when": [
+       "green",
+       "blue",
+       "working",
+       "works",
+       "fine",
+       "okay"
+      ],
+      "to": "else",
+      "reply": [
+       "Wonderful! Your internet should work now.",
+       "அருமை! இப்போது உங்கள் இணையம் வேலை செய்யும்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "Let me check the line from here. Yes, there's a fault.",
+      "இங்கிருந்து லைனைப் பார்க்கிறேன். ஆம், கோளாறு இருக்கிறது."
+     ],
+     "to": "visit"
+    }
+   },
+   "visit": {
+    "say": [
+     "I'll send someone to your house. Is tomorrow morning all right?",
+     "உங்கள் வீட்டுக்கு ஒருவரை அனுப்புகிறேன். நாளை காலை சரியா?"
+    ],
+    "again": [
+     "Will you be at home tomorrow morning?",
+     "நாளை காலை வீட்டில் இருப்பீர்களா?"
+    ],
+    "ideas": [
+     "Yes, tomorrow morning is fine.",
+     "Can you send someone today? It's urgent.",
+     "I'm at work in the morning. Can they come after five?"
+    ],
+    "paths": [
+     {
+      "when": [
+       "today",
+       "urgent",
+       "now",
+       "soon",
+       "immediately",
+       "work from home",
+       "as soon as"
+      ],
+      "to": "else",
+      "reply": [
+       "I understand. I'll mark it urgent, and they'll try to come today.",
+       "புரிகிறது. அவசரம் என்று குறிக்கிறேன், இன்றே வர முயற்சிப்பார்கள்."
+      ]
+     },
+     {
+      "when": [
+       "evening",
+       "after five",
+       "after 5",
+       "afternoon",
+       "at work",
+       "office",
+       "weekend",
+       "sunday",
+       "saturday",
+       "after",
+       "not at home",
+       "later",
+       "@no"
+      ],
+      "to": "else",
+      "reply": [
+       "No problem. I'll ask them to come after five.",
+       "பரவாயில்லை. ஐந்து மணிக்குப் பிறகு வரச் சொல்கிறேன்."
+      ]
+     },
+     {
+      "when": [
+       "tomorrow",
+       "morning",
+       "fine",
+       "good",
+       "home",
+       "@yes"
+      ],
+      "to": "else",
+      "reply": [
+       "Done. They'll call you before they come.",
+       "சரி. வருவதற்கு முன் உங்களை அழைப்பார்கள்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "They'll call you first to fix a time.",
+      "நேரம் முடிவு செய்ய முதலில் உங்களை அழைப்பார்கள்."
+     ],
+     "to": "else"
+    }
+   },
+   "else": {
+    "say": [
+     "Is there anything else I can help you with?",
+     "வேறு ஏதாவது உதவி வேண்டுமா?"
+    ],
+    "again": [
+     "Do you have another question, or is that all?",
+     "வேறு கேள்வி இருக்கிறதா, அவ்வளவுதானா?"
+    ],
+    "ideas": [
+     "No, that's all. Thank you.",
+     "Yes, can I have a complaint number?",
+     "Will I have to pay for this?"
+    ],
+    "paths": [
+     {
+      "when": [
+       "complaint number",
+       "number",
+       "reference"
+      ],
+      "to": "bye",
+      "reply": [
+       "Yes, I'll send the complaint number to your phone now.",
+       "ஆம், புகார் எண்ணை உங்கள் போனுக்கு அனுப்புகிறேன்."
+      ]
+     },
+     {
+      "when": [
+       "pay",
+       "free",
+       "cost",
+       "charge",
+       "refund",
+       "how much"
+      ],
+      "to": "bye",
+      "reply": [
+       "No, you don't have to pay anything for this.",
+       "இல்லை, இதற்கு நீங்கள் எதுவும் கட்ட வேண்டாம்."
+      ]
+     },
+     {
+      "when": [
+       "that's all",
+       "that is all",
+       "thank",
+       "nothing",
+       "@no"
+      ],
+      "to": "bye",
+      "reply": [
+       "You're welcome.",
+       "பரவாயில்லை."
+      ]
+     },
+     {
+      "when": [
+       "@yes"
+      ],
+      "to": "bye",
+      "reply": [
+       "I'll ask a senior person to call you back today.",
+       "மூத்த அதிகாரி இன்று உங்களை அழைக்கச் சொல்கிறேன்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "You can call us any time, day or night.",
+      "இரவு பகல் எப்போது வேண்டுமானாலும் அழைக்கலாம்."
+     ],
+     "to": "bye"
+    }
+   },
+   "bye": {
+    "say": [
+     "Thank you for your patience. Have a good day!",
+     "பொறுமைக்கு நன்றி. நல்ல நாளாக அமையட்டும்!"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "scene-ask-leave",
+  "title": "Asking your manager for leave",
+  "level": 2,
+  "goals": [
+   "work"
+  ],
+  "partner": "Mr Kumar",
+  "icon": "work",
+  "place": [
+   "You need some days off. Ask your manager, Mr Kumar.",
+   "உங்களுக்குச் சில நாள் விடுப்பு வேண்டும். உங்கள் மேலாளர் குமாரிடம் கேளுங்கள்."
+  ],
+  "start": "ask",
+  "nodes": {
+   "ask": {
+    "say": [
+     "Come in. You wanted to talk to me?",
+     "உள்ளே வாருங்கள். என்னிடம் பேச வேண்டுமா?"
+    ],
+    "again": [
+     "Is it about your work, or do you need leave?",
+     "வேலை பற்றியா, விடுப்பு வேண்டுமா?"
+    ],
+    "ideas": [
+     "Yes, I'd like to take two days off next week.",
+     "Could I have some leave, please?",
+     "Yes. Do you have a minute?"
+    ],
+    "paths": [
+     {
+      "when": [
+       "leave",
+       "day off",
+       "days off",
+       "time off",
+       "off",
+       "holiday",
+       "permission"
+      ],
+      "to": "why",
+      "reply": [
+       "All right. Thank you for asking early.",
+       "சரி. முன்கூட்டியே கேட்டதற்கு நன்றி."
+      ]
+     },
+     {
+      "when": [
+       "minute",
+       "moment",
+       "time",
+       "talk",
+       "free",
+       "ask you",
+       "@yes"
+      ],
+      "to": "why",
+      "reply": [
+       "Of course, sit down. You need some leave, I think?",
+       "கண்டிப்பாக, உட்காருங்கள். உங்களுக்கு விடுப்பு வேண்டும் போல?"
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "You look like you need a few days off.",
+      "உங்களுக்குச் சில நாள் விடுப்பு தேவை போலத் தெரிகிறது."
+     ],
+     "to": "why"
+    }
+   },
+   "why": {
+    "say": [
+     "May I ask what it's for?",
+     "எதற்காக என்று கேட்கலாமா?"
+    ],
+    "again": [
+     "Is it for your family, your health or a trip?",
+     "குடும்பத்துக்கா, உடல்நலமா, பயணமா?"
+    ],
+    "ideas": [
+     "My sister is getting married.",
+     "My mother is not well.",
+     "I have to go to my home town.",
+     "It's personal, if you don't mind."
+    ],
+    "paths": [
+     {
+      "when": [
+       "personal",
+       "private",
+       "rather not"
+      ],
+      "to": "when",
+      "reply": [
+       "That's fine. You don't have to tell me.",
+       "பரவாயில்லை. சொல்ல வேண்டியதில்லை."
+      ]
+     },
+     {
+      "when": [
+       "not well",
+       "sick",
+       "hospital",
+       "ill",
+       "operation",
+       "fever",
+       "surgery",
+       "unwell",
+       "health",
+       "doctor"
+      ],
+      "to": "when",
+      "reply": [
+       "I'm sorry to hear that. I hope everything is all right.",
+       "வருத்தமாக இருக்கிறது. எல்லாம் சரியாகட்டும்."
+      ]
+     },
+     {
+      "when": [
+       "wedding",
+       "married",
+       "marriage",
+       "engagement",
+       "function",
+       "festival",
+       "birthday",
+       "pongal",
+       "temple",
+       "housewarming"
+      ],
+      "to": "when",
+      "reply": [
+       "Congratulations! That's happy news.",
+       "வாழ்த்துக்கள்! மகிழ்ச்சியான செய்தி."
+      ]
+     },
+     {
+      "when": [
+       "town",
+       "village",
+       "family",
+       "trip",
+       "travel",
+       "visit",
+       "parent",
+       "native",
+       "tour",
+       "exam"
+      ],
+      "to": "when",
+      "reply": [
+       "That's a good reason to take a break.",
+       "விடுப்பு எடுக்க நல்ல காரணம்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "That's all right, no need to explain.",
+      "பரவாயில்லை, விளக்கத் தேவையில்லை."
+     ],
+     "to": "when"
+    },
+    "open": {
+     "reply": [
+      "I understand.",
+      "புரிகிறது."
+     ],
+     "to": "when"
+    }
+   },
+   "when": {
+    "say": [
+     "Which days do you need?",
+     "எந்த நாட்கள் வேண்டும்?"
+    ],
+    "again": [
+     "How many days, and from when?",
+     "எத்தனை நாள், எப்போதிலிருந்து?"
+    ],
+    "ideas": [
+     "Thursday and Friday next week.",
+     "From Monday, for three days.",
+     "Just one day, this Friday.",
+     "I need two weeks."
+    ],
+    "paths": [
+     {
+      "when": [
+       "two weeks",
+       "2 weeks",
+       "a week",
+       "one week",
+       "1 week",
+       "full week",
+       "whole week",
+       "three weeks",
+       "ten days",
+       "10 days",
+       "month",
+       "15 days"
+      ],
+      "to": "long",
+      "reply": [
+       "That's quite long. We have the Chennai order that week.",
+       "அது நீண்ட நாள். அந்த வாரம் சென்னை ஆர்டர் இருக்கிறது."
+      ]
+     },
+     {
+      "when": [
+       "one day",
+       "1 day",
+       "only one",
+       "just one",
+       "half day",
+       "tomorrow"
+      ],
+      "to": "cover",
+      "reply": [
+       "One day is no problem at all.",
+       "ஒரு நாள் என்றால் பிரச்சினையே இல்லை."
+      ]
+     },
+     {
+      "when": [
+       "two",
+       "2",
+       "three",
+       "3",
+       "four",
+       "4",
+       "monday",
+       "tuesday",
+       "wednesday",
+       "thursday",
+       "friday",
+       "saturday",
+       "days",
+       "from",
+       "next week"
+      ],
+      "to": "cover",
+      "reply": [
+       "Let me check the calendar. Yes, that looks possible.",
+       "நாட்காட்டியைப் பார்க்கிறேன். ஆம், முடியும் என்று தோன்றுகிறது."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "Let's say two days for now.",
+      "இப்போதைக்கு இரண்டு நாள் என்று வைத்துக்கொள்வோம்."
+     ],
+     "to": "cover"
+    }
+   },
+   "long": {
+    "say": [
+     "Could you make it shorter, or work from home for some of it?",
+     "கொஞ்சம் குறைக்க முடியுமா, அல்லது சில நாள் வீட்டிலிருந்து வேலை செய்ய முடியுமா?"
+    ],
+    "again": [
+     "Can you work from home for a few days?",
+     "சில நாள் வீட்டிலிருந்து வேலை செய்ய முடியுமா?"
+    ],
+    "ideas": [
+     "Yes, I can work from home for the second week.",
+     "I could take just one week.",
+     "I'm sorry, but I really need all the days."
+    ],
+    "paths": [
+     {
+      "when": [
+       "need all",
+       "really need",
+       "sorry",
+       "can't",
+       "cannot",
+       "difficult",
+       "@no"
+      ],
+      "to": "cover",
+      "reply": [
+       "I understand. Let me talk to the team and find a way.",
+       "புரிகிறது. குழுவிடம் பேசி வழி பார்க்கிறேன்."
+      ]
+     },
+     {
+      "when": [
+       "one week",
+       "shorter",
+       "less",
+       "few days",
+       "five days",
+       "5 days",
+       "reduce"
+      ],
+      "to": "cover",
+      "reply": [
+       "That makes it much easier. Thank you.",
+       "அது மிகவும் எளிதாக்குகிறது. நன்றி."
+      ]
+     },
+     {
+      "when": [
+       "from home",
+       "home",
+       "online",
+       "laptop",
+       "@yes"
+      ],
+      "to": "cover",
+      "reply": [
+       "That would help a lot. Thank you.",
+       "அது மிகவும் உதவும். நன்றி."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "Let's start with one week, then.",
+      "சரி, ஒரு வாரத்தில் தொடங்கலாம்."
+     ],
+     "to": "cover"
+    }
+   },
+   "cover": {
+    "say": [
+     "Who will look after your work while you're away?",
+     "நீங்கள் இல்லாதபோது உங்கள் வேலையை யார் பார்ப்பார்கள்?"
+    ],
+    "again": [
+     "Can someone help, or will you finish it before you go?",
+     "யாராவது உதவுவார்களா, போகும் முன் முடிப்பீர்களா?"
+    ],
+    "ideas": [
+     "Priya will look after my work.",
+     "I'll finish everything before I go.",
+     "I can answer calls if it's urgent."
+    ],
+    "paths": [
+     {
+      "when": [
+       "finish",
+       "complete",
+       "before i go",
+       "before that"
+      ],
+      "to": "form",
+      "reply": [
+       "Very good. That's the best way.",
+       "மிக நல்லது. அதுதான் சிறந்த வழி."
+      ]
+     },
+     {
+      "when": [
+       "call",
+       "phone",
+       "urgent",
+       "available",
+       "online",
+       "message"
+      ],
+      "to": "form",
+      "reply": [
+       "Thank you, but try to rest too.",
+       "நன்றி, ஆனால் ஓய்வும் எடுங்கள்."
+      ]
+     },
+     {
+      "when": [
+       "will",
+       "can",
+       "colleague",
+       "team",
+       "friend",
+       "help",
+       "look after",
+       "take care",
+       "cover",
+       "handle",
+       "manage"
+      ],
+      "to": "form",
+      "reply": [
+       "Good. Please tell them about the Chennai order.",
+       "நல்லது. சென்னை ஆர்டர் பற்றி அவர்களிடம் சொல்லுங்கள்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "I'll ask Priya to help.",
+      "பிரியாவை உதவச் சொல்கிறேன்."
+     ],
+     "to": "form"
+    }
+   },
+   "form": {
+    "say": [
+     "Your leave is approved. Will you send me an email about it?",
+     "உங்கள் விடுப்பு ஏற்கப்பட்டது. அதைப் பற்றி மின்னஞ்சல் அனுப்புகிறீர்களா?"
+    ],
+    "again": [
+     "Can you send the email today?",
+     "இன்று மின்னஞ்சல் அனுப்ப முடியுமா?"
+    ],
+    "ideas": [
+     "Yes, I'll send it right away. Thank you, sir.",
+     "Sure. Should I copy HR too?"
+    ],
+    "paths": [
+     {
+      "when": [
+       "hr",
+       "copy",
+       "who should",
+       "cc",
+       "whom"
+      ],
+      "to": "bye",
+      "reply": [
+       "Yes, please copy HR too.",
+       "ஆம், HR-க்கும் நகல் அனுப்புங்கள்."
+      ]
+     },
+     {
+      "when": [
+       "send",
+       "today",
+       "right away",
+       "now",
+       "sure",
+       "thank",
+       "email",
+       "mail",
+       "@yes"
+      ],
+      "to": "bye",
+      "reply": [
+       "Perfect. Thank you.",
+       "சரியாக இருக்கிறது. நன்றி."
+      ]
+     },
+     {
+      "when": [
+       "tomorrow",
+       "later",
+       "@no"
+      ],
+      "to": "bye",
+      "reply": [
+       "Tomorrow is fine too.",
+       "நாளையும் பரவாயில்லை."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "Just send it when you can.",
+      "முடியும்போது அனுப்புங்கள்."
+     ],
+     "to": "bye"
+    }
+   },
+   "bye": {
+    "say": [
+     "Enjoy your time off. See you when you're back!",
+     "விடுப்பை மகிழ்ச்சியாகக் கழியுங்கள். திரும்பி வந்ததும் பார்க்கலாம்!"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "scene-interview",
+  "title": "A job interview",
+  "level": 3,
+  "goals": [
+   "interview",
+   "work"
+  ],
+  "partner": "Ms Rao",
+  "icon": "interview",
+  "place": [
+   "You have a job interview with Ms Rao. Take your time and answer.",
+   "திருமதி ராவுடன் உங்களுக்கு வேலை நேர்காணல். நிதானமாகப் பதில் சொல்லுங்கள்."
+  ],
+  "start": "about",
+  "nodes": {
+   "about": {
+    "say": [
+     "Good morning, and thank you for coming. Could you tell me a little about yourself?",
+     "காலை வணக்கம், வந்ததற்கு நன்றி. உங்களைப் பற்றிக் கொஞ்சம் சொல்ல முடியுமா?"
+    ],
+    "again": [
+     "For example, what did you study, and where have you worked?",
+     "உதாரணமாக, என்ன படித்தீர்கள், எங்கே வேலை செய்தீர்கள்?"
+    ],
+    "ideas": [
+     "I'm an accountant with five years of experience in a textile company.",
+     "I've just finished my degree, and I'm looking for my first job.",
+     "I'm from Salem, and I work in sales."
+    ],
+    "paths": [
+     {
+      "when": [
+       "fresher",
+       "don't have experience",
+       "don't have any experience",
+       "just finished",
+       "just completed",
+       "first job",
+       "recently graduated",
+       "graduated this year",
+       "no experience",
+       "final year",
+       "just graduated"
+      ],
+      "to": "fresher",
+      "reply": [
+       "So this would be your first job. That's exciting.",
+       "ஆக இது உங்கள் முதல் வேலை. உற்சாகமாக இருக்கிறது."
+      ]
+     },
+     {
+      "when": [
+       "experience",
+       "work",
+       "worked",
+       "years",
+       "company",
+       "manager",
+       "engineer",
+       "accountant",
+       "sales",
+       "teacher",
+       "developer"
+      ],
+      "to": "leave",
+      "reply": [
+       "Thank you. Your experience sounds useful for us.",
+       "நன்றி. உங்கள் அனுபவம் எங்களுக்குப் பயன்படும்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "No problem, we can come back to that.",
+      "பரவாயில்லை, அதற்குப் பிறகு வரலாம்."
+     ],
+     "to": "strength"
+    },
+    "open": {
+     "reply": [
+      "Thank you for telling me that.",
+      "சொன்னதற்கு நன்றி."
+     ],
+     "to": "strength"
+    }
+   },
+   "fresher": {
+    "say": [
+     "What did you learn at college that will help you here?",
+     "கல்லூரியில் கற்ற எது இங்கே உங்களுக்கு உதவும்?"
+    ],
+    "again": [
+     "Tell me about one project or subject you enjoyed.",
+     "நீங்கள் ரசித்த ஒரு புராஜெக்ட் அல்லது பாடத்தைப் பற்றிச் சொல்லுங்கள்."
+    ],
+    "ideas": [
+     "I learned how to work in a team.",
+     "I did a project on billing software.",
+     "I learned to manage my time well."
+    ],
+    "paths": [
+     {
+      "when": [
+       "team",
+       "group",
+       "together",
+       "friends"
+      ],
+      "to": "strength",
+      "reply": [
+       "Teamwork is very important here.",
+       "குழுப்பணி இங்கே மிக முக்கியம்."
+      ]
+     },
+     {
+      "when": [
+       "project",
+       "software",
+       "computer",
+       "design",
+       "app",
+       "excel",
+       "program",
+       "programming"
+      ],
+      "to": "strength",
+      "reply": [
+       "I'd like to see that project some day.",
+       "அந்தப் புராஜெக்ட்டை ஒரு நாள் பார்க்க விரும்புகிறேன்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "That's all right. College teaches us many small things.",
+      "பரவாயில்லை. கல்லூரி பல சிறிய விஷயங்களைக் கற்றுத் தருகிறது."
+     ],
+     "to": "strength"
+    },
+    "open": {
+     "reply": [
+      "That will certainly help you.",
+      "அது கண்டிப்பாக உங்களுக்கு உதவும்."
+     ],
+     "to": "strength"
+    }
+   },
+   "leave": {
+    "say": [
+     "Why do you want to leave your present job?",
+     "இப்போதைய வேலையை ஏன் விட விரும்புகிறீர்கள்?"
+    ],
+    "again": [
+     "Are you looking for new work, a better place or something else?",
+     "புதிய வேலையா, நல்ல இடமா, வேறு காரணமா?"
+    ],
+    "ideas": [
+     "I want to learn new things and grow.",
+     "I'd like to work closer to home.",
+     "I'm looking for a better salary."
+    ],
+    "paths": [
+     {
+      "when": [
+       "salary",
+       "money",
+       "pay",
+       "better package",
+       "hike",
+       "income"
+      ],
+      "to": "strength",
+      "reply": [
+       "Thank you for being honest. We'll talk about salary at the end.",
+       "நேர்மையாகச் சொன்னதற்கு நன்றி. சம்பளம் பற்றிக் கடைசியில் பேசலாம்."
+      ]
+     },
+     {
+      "when": [
+       "home",
+       "family",
+       "distance",
+       "travel",
+       "closer",
+       "near",
+       "shift",
+       "move"
+      ],
+      "to": "strength",
+      "reply": [
+       "I understand. Our office is easy to reach.",
+       "புரிகிறது. எங்கள் அலுவலகத்துக்கு வருவது எளிது."
+      ]
+     },
+     {
+      "when": [
+       "learn",
+       "grow",
+       "growth",
+       "new",
+       "challenge",
+       "better",
+       "career",
+       "opportunity",
+       "bigger"
+      ],
+      "to": "strength",
+      "reply": [
+       "That's what we like to hear.",
+       "நாங்கள் கேட்க விரும்புவது அதுதான்."
+      ]
+     },
+     {
+      "when": [
+       "closed",
+       "shut",
+       "lost",
+       "laid off",
+       "contract",
+       "ended",
+       "boss",
+       "manager",
+       "problem",
+       "stress"
+      ],
+      "to": "strength",
+      "reply": [
+       "That sounds difficult. I'm glad you're here now.",
+       "கஷ்டமாக இருந்திருக்கும். இப்போது நீங்கள் இங்கே வந்ததில் மகிழ்ச்சி."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "That's fine. Let's move on.",
+      "சரி. அடுத்ததற்குப் போகலாம்."
+     ],
+     "to": "strength"
+    },
+    "open": {
+     "reply": [
+      "I see. Thank you for explaining.",
+      "புரிகிறது. விளக்கியதற்கு நன்றி."
+     ],
+     "to": "strength"
+    }
+   },
+   "strength": {
+    "say": [
+     "What would you say is your biggest strength?",
+     "உங்கள் மிகப் பெரிய பலம் என்ன?"
+    ],
+    "again": [
+     "What are you really good at?",
+     "நீங்கள் எதில் மிகவும் திறமையானவர்?"
+    ],
+    "ideas": [
+     "I'm a fast learner.",
+     "I'm good at talking to customers.",
+     "I always finish my work on time."
+    ],
+    "paths": [
+     {
+      "when": [
+       "learn",
+       "learner",
+       "quick",
+       "adapt",
+       "curious"
+      ],
+      "to": "difficult",
+      "reply": [
+       "Good. Things change fast here.",
+       "நல்லது. இங்கே எல்லாம் வேகமாக மாறும்."
+      ]
+     },
+     {
+      "when": [
+       "customer",
+       "people",
+       "talk",
+       "communication",
+       "communicate",
+       "team",
+       "listen",
+       "listener",
+       "friendly"
+      ],
+      "to": "difficult",
+      "reply": [
+       "People skills are hard to teach, so that's a real plus.",
+       "மனிதர்களுடன் பழகும் திறமையைக் கற்றுத் தருவது கடினம், அது பெரிய பலம்."
+      ]
+     },
+     {
+      "when": [
+       "time",
+       "hard work",
+       "hardworking",
+       "hard working",
+       "honest",
+       "punctual",
+       "finish",
+       "discipline",
+       "patient",
+       "patience",
+       "responsible",
+       "sincere"
+      ],
+      "to": "difficult",
+      "reply": [
+       "Our manager will be happy to hear that.",
+       "எங்கள் மேலாளர் அதைக் கேட்டு மகிழ்வார்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "Many people find that question hard. That's all right.",
+      "பலருக்கு அந்தக் கேள்வி கடினம். பரவாயில்லை."
+     ],
+     "to": "difficult"
+    },
+    "open": {
+     "reply": [
+      "That's good to know.",
+      "தெரிந்துகொண்டது நல்லது."
+     ],
+     "to": "difficult"
+    }
+   },
+   "difficult": {
+    "say": [
+     "Tell me about a difficult day at work or college. What did you do?",
+     "வேலையிலோ கல்லூரியிலோ ஒரு கடினமான நாளைப் பற்றிச் சொல்லுங்கள். என்ன செய்தீர்கள்?"
+    ],
+    "again": [
+     "Think of one problem. How did you solve it?",
+     "ஒரு பிரச்சினையை நினையுங்கள். அதை எப்படித் தீர்த்தீர்கள்?"
+    ],
+    "ideas": [
+     "A customer was angry, so I listened and said sorry.",
+     "We were late with a project, so I worked on the weekend.",
+     "I made a mistake, and I told my manager immediately."
+    ],
+    "paths": [
+     {
+      "when": [
+       "customer",
+       "angry",
+       "client",
+       "shouted",
+       "complaint",
+       "complained"
+      ],
+      "to": "ask",
+      "reply": [
+       "Staying calm with an angry customer isn't easy. Well done.",
+       "கோபமான வாடிக்கையாளரிடம் அமைதியாக இருப்பது எளிதல்ல. நன்று."
+      ]
+     },
+     {
+      "when": [
+       "mistake",
+       "wrong",
+       "error",
+       "forgot"
+      ],
+      "to": "ask",
+      "reply": [
+       "I like that you were honest about it.",
+       "நீங்கள் அதை நேர்மையாகச் சொன்னது எனக்குப் பிடித்திருக்கிறது."
+      ]
+     },
+     {
+      "when": [
+       "late",
+       "deadline",
+       "weekend",
+       "extra",
+       "busy",
+       "time",
+       "exam"
+      ],
+      "to": "ask",
+      "reply": [
+       "You took responsibility. That's important.",
+       "நீங்கள் பொறுப்பேற்றுக்கொண்டீர்கள். அது முக்கியம்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "That's fine. Nobody likes to remember difficult days!",
+      "பரவாயில்லை. கடினமான நாட்களை நினைக்க யாருக்கும் பிடிக்காது!"
+     ],
+     "to": "ask"
+    },
+    "open": {
+     "reply": [
+      "Thank you, that's a good example.",
+      "நன்றி, அது நல்ல உதாரணம்."
+     ],
+     "to": "ask"
+    }
+   },
+   "ask": {
+    "say": [
+     "We're nearly done. Do you have any questions for me?",
+     "கிட்டத்தட்ட முடிந்தது. என்னிடம் கேட்க ஏதாவது இருக்கிறதா?"
+    ],
+    "again": [
+     "You can ask about the work, the team or the salary.",
+     "வேலை, குழு, சம்பளம் பற்றிக் கேட்கலாம்."
+    ],
+    "ideas": [
+     "What would I do on a normal day?",
+     "How big is the team?",
+     "Could you tell me about the salary?",
+     "No, you've explained everything well."
+    ],
+    "paths": [
+     {
+      "when": [
+       "salary",
+       "pay",
+       "package",
+       "money",
+       "ctc"
+      ],
+      "to": "start",
+      "reply": [
+       "It depends on your experience. HR will call you about it this week.",
+       "அது உங்கள் அனுபவத்தைப் பொறுத்தது. HR இந்த வாரம் உங்களை அழைப்பார்கள்."
+      ]
+     },
+     {
+      "when": [
+       "team",
+       "people",
+       "manager",
+       "work with",
+       "report to"
+      ],
+      "to": "start",
+      "reply": [
+       "It's a team of eight, and they're very friendly.",
+       "எட்டு பேர் கொண்ட குழு, மிகவும் நட்பானவர்கள்."
+      ]
+     },
+     {
+      "when": [
+       "normal day",
+       "typical day",
+       "work",
+       "role",
+       "job",
+       "duties",
+       "responsibility",
+       "responsibilities",
+       "training",
+       "what would",
+       "timing",
+       "timings",
+       "hours"
+      ],
+      "to": "start",
+      "reply": [
+       "You'd start with two weeks of training, and then join a project.",
+       "முதலில் இரண்டு வாரப் பயிற்சி, பிறகு ஒரு புராஜெக்ட்டில் சேர்வீர்கள்."
+      ]
+     },
+     {
+      "when": [
+       "explained",
+       "nothing",
+       "thank",
+       "clear",
+       "that's all",
+       "@no"
+      ],
+      "to": "start",
+      "reply": [
+       "Good, then I was clear.",
+       "நல்லது, நான் தெளிவாகச் சொன்னேன்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "You can also email us your questions.",
+      "உங்கள் கேள்விகளை மின்னஞ்சலிலும் அனுப்பலாம்."
+     ],
+     "to": "start"
+    },
+    "open": {
+     "reply": [
+      "That's a good question. HR will explain it when they call you.",
+      "நல்ல கேள்வி. HR அழைக்கும்போது விளக்குவார்கள்."
+     ],
+     "to": "start"
+    }
+   },
+   "start": {
+    "say": [
+     "One last thing. When could you start?",
+     "கடைசியாக ஒன்று. எப்போது சேர முடியும்?"
+    ],
+    "again": [
+     "Could you start now, or do you need some time?",
+     "இப்போதே சேர முடியுமா, நேரம் வேண்டுமா?"
+    ],
+    "ideas": [
+     "I can start immediately.",
+     "I need to give one month's notice.",
+     "I could start from next Monday."
+    ],
+    "paths": [
+     {
+      "when": [
+       "notice",
+       "month",
+       "weeks",
+       "need time",
+       "30 days",
+       "60 days",
+       "days"
+      ],
+      "to": "bye",
+      "reply": [
+       "That's normal. We can wait.",
+       "அது வழக்கம்தான். நாங்கள் காத்திருக்கலாம்."
+      ]
+     },
+     {
+      "when": [
+       "immediately",
+       "now",
+       "tomorrow",
+       "monday",
+       "any time",
+       "anytime",
+       "next week",
+       "right away",
+       "soon",
+       "today",
+       "week"
+      ],
+      "to": "bye",
+      "reply": [
+       "That's very helpful for us.",
+       "அது எங்களுக்கு மிகவும் உதவும்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "We can decide that later.",
+      "அதைப் பிறகு முடிவு செய்யலாம்."
+     ],
+     "to": "bye"
+    },
+    "open": {
+     "reply": [
+      "Thank you, I'll note that down.",
+      "நன்றி, குறித்துக்கொள்கிறேன்."
+     ],
+     "to": "bye"
+    }
+   },
+   "bye": {
+    "say": [
+     "Thank you for your time. You spoke very well, and we'll call you soon.",
+     "உங்கள் நேரத்துக்கு நன்றி. நன்றாகப் பேசினீர்கள், விரைவில் அழைப்போம்."
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "scene-project-late",
+  "title": "Telling a client the work is late",
+  "level": 3,
+  "goals": [
+   "work",
+   "interview"
+  ],
+  "partner": "Sarah",
+  "icon": "meeting",
+  "place": [
+   "Your project is late. Explain it to your client, Sarah, on a call.",
+   "உங்கள் புராஜெக்ட் தாமதமாகிறது. அழைப்பில் உங்கள் வாடிக்கையாளர் சாராவிடம் விளக்குங்கள்."
+  ],
+  "start": "update",
+  "nodes": {
+   "update": {
+    "say": [
+     "Hi, thanks for joining. So, is everything ready for Friday?",
+     "ஹாய், இணைந்ததற்கு நன்றி. வெள்ளிக்கிழமைக்கு எல்லாம் தயாரா?"
+    ],
+    "again": [
+     "Will it be finished by Friday, or do you need more time?",
+     "வெள்ளிக்குள் முடியுமா, இன்னும் நேரம் வேண்டுமா?"
+    ],
+    "ideas": [
+     "I'm afraid we need a few more days.",
+     "Not yet. We're running late.",
+     "Most of it is ready, but the reports are not."
+    ],
+    "paths": [
+     {
+      "when": [
+       "most",
+       "almost",
+       "nearly",
+       "half",
+       "some of",
+       "part",
+       "percent"
+      ],
+      "to": "why",
+      "reply": [
+       "All right, so it's partly done.",
+       "சரி, ஒரு பகுதி முடிந்திருக்கிறது."
+      ]
+     },
+     {
+      "when": [
+       "afraid",
+       "sorry",
+       "more days",
+       "more time",
+       "late",
+       "delay",
+       "delayed",
+       "behind",
+       "not ready",
+       "unfortunately",
+       "@no"
+      ],
+      "to": "why",
+      "reply": [
+       "Oh. I was hoping to show it to my team on Friday.",
+       "ஓ. வெள்ளிக்கிழமை என் குழுவுக்குக் காட்டலாம் என்று நினைத்தேன்."
+      ]
+     },
+     {
+      "when": [
+       "ready",
+       "finished",
+       "done",
+       "complete",
+       "completed",
+       "@yes"
+      ],
+      "to": "why",
+      "reply": [
+       "Really? Your colleague told me there was a small delay.",
+       "உண்மையாகவா? சிறிய தாமதம் என்று உங்கள் சக ஊழியர் சொன்னார்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "I've heard there may be a small delay.",
+      "சிறிய தாமதம் இருக்கலாம் என்று கேள்விப்பட்டேன்."
+     ],
+     "to": "why"
+    }
+   },
+   "why": {
+    "say": [
+     "What caused the delay?",
+     "தாமதத்துக்கு என்ன காரணம்?"
+    ],
+    "again": [
+     "Was it a technical problem, or a problem with people?",
+     "தொழில்நுட்பப் பிரச்சினையா, ஆட்கள் பிரச்சினையா?"
+    ],
+    "ideas": [
+     "Two people on the team were sick.",
+     "We found a serious bug on Monday.",
+     "The requirements changed last week."
+    ],
+    "paths": [
+     {
+      "when": [
+       "requirement",
+       "requirements",
+       "changed",
+       "change",
+       "you asked",
+       "new feature",
+       "scope"
+      ],
+      "to": "newdate",
+      "reply": [
+       "That's fair. We did add some things late.",
+       "அது நியாயம். நாங்கள் சிலவற்றைத் தாமதமாகச் சேர்த்தோம்."
+      ]
+     },
+     {
+      "when": [
+       "sick",
+       "ill",
+       "leave",
+       "left",
+       "people",
+       "team member",
+       "resigned",
+       "staff",
+       "hospital"
+      ],
+      "to": "newdate",
+      "reply": [
+       "I'm sorry to hear that. I hope they're better now.",
+       "வருத்தமாக இருக்கிறது. இப்போது நலமாக இருப்பார்கள் என்று நம்புகிறேன்."
+      ]
+     },
+     {
+      "when": [
+       "bug",
+       "technical",
+       "server",
+       "error",
+       "issue",
+       "problem",
+       "testing",
+       "test",
+       "data",
+       "network",
+       "system"
+      ],
+      "to": "newdate",
+      "reply": [
+       "Thank you for telling me. Better now than after the launch.",
+       "சொன்னதற்கு நன்றி. வெளியிட்ட பிறகு தெரிவதை விட இப்போது நல்லது."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "We can talk about the reason later.",
+      "காரணத்தைப் பிறகு பேசலாம்."
+     ],
+     "to": "newdate"
+    },
+    "open": {
+     "reply": [
+      "I see. Thank you for being open about it.",
+      "புரிகிறது. வெளிப்படையாகச் சொன்னதற்கு நன்றி."
+     ],
+     "to": "newdate"
+    }
+   },
+   "newdate": {
+    "say": [
+     "So when can you deliver it?",
+     "அப்படியென்றால் எப்போது தர முடியும்?"
+    ],
+    "again": [
+     "Can you give me a new date?",
+     "ஒரு புதிய தேதி சொல்ல முடியுமா?"
+    ],
+    "ideas": [
+     "We can deliver it next Wednesday.",
+     "We need two more weeks.",
+     "I'll confirm the date by tomorrow."
+    ],
+    "paths": [
+     {
+      "when": [
+       "confirm",
+       "check",
+       "get back",
+       "let you know",
+       "not sure",
+       "don't know",
+       "ask my"
+      ],
+      "to": "help",
+      "reply": [
+       "All right, but I need a firm date by tomorrow.",
+       "சரி, ஆனால் நாளைக்குள் உறுதியான தேதி வேண்டும்."
+      ]
+     },
+     {
+      "when": [
+       "two weeks",
+       "two more weeks",
+       "2 weeks",
+       "2 more weeks",
+       "three weeks",
+       "month",
+       "weeks"
+      ],
+      "to": "toolate",
+      "reply": [
+       "That's too late for us. We have an event on the fifteenth.",
+       "அது எங்களுக்கு மிகத் தாமதம். பதினைந்தாம் தேதி ஒரு நிகழ்ச்சி இருக்கிறது."
+      ]
+     },
+     {
+      "when": [
+       "monday",
+       "tuesday",
+       "wednesday",
+       "thursday",
+       "friday",
+       "next week",
+       "days",
+       "tomorrow",
+       "weekend",
+       "one week",
+       "a week"
+      ],
+      "to": "help",
+      "reply": [
+       "I can work with that.",
+       "அது எனக்குச் சரிவரும்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "Let's say the middle of next week.",
+      "அடுத்த வாரம் நடுவில் என்று வைத்துக்கொள்வோம்."
+     ],
+     "to": "help"
+    }
+   },
+   "toolate": {
+    "say": [
+     "Is there any way to do it faster?",
+     "வேகமாகச் செய்ய வழி இருக்கிறதா?"
+    ],
+    "again": [
+     "Could you deliver one part first?",
+     "முதலில் ஒரு பகுதியைத் தர முடியுமா?"
+    ],
+    "ideas": [
+     "We could deliver the main part first.",
+     "We can add one more person to the team.",
+     "I'm afraid not. We need time to test it."
+    ],
+    "paths": [
+     {
+      "when": [
+       "afraid not",
+       "test",
+       "quality",
+       "risk",
+       "impossible",
+       "can't",
+       "cannot",
+       "@no"
+      ],
+      "to": "help",
+      "reply": [
+       "I respect that. A broken product would be worse.",
+       "அதை மதிக்கிறேன். பழுதான தயாரிப்பு இன்னும் மோசம்."
+      ]
+     },
+     {
+      "when": [
+       "part",
+       "first",
+       "main",
+       "phase",
+       "step",
+       "important",
+       "half",
+       "partly"
+      ],
+      "to": "help",
+      "reply": [
+       "That's a smart idea. The main part is enough for the event.",
+       "அது புத்திசாலித்தனமான யோசனை. நிகழ்ச்சிக்கு முக்கியப் பகுதி போதும்."
+      ]
+     },
+     {
+      "when": [
+       "person",
+       "people",
+       "team",
+       "weekend",
+       "extra",
+       "overtime",
+       "@yes"
+      ],
+      "to": "help",
+      "reply": [
+       "Thank you. I know that isn't easy.",
+       "நன்றி. அது எளிதல்ல என்று எனக்குத் தெரியும்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "Let's look at the main part first.",
+      "முதலில் முக்கியப் பகுதியைப் பார்க்கலாம்."
+     ],
+     "to": "help"
+    },
+    "open": {
+     "reply": [
+      "That could work. Let's try it.",
+      "அது சரிவரலாம். முயற்சி செய்வோம்."
+     ],
+     "to": "help"
+    }
+   },
+   "help": {
+    "say": [
+     "Is there anything you need from our side?",
+     "எங்கள் பக்கம் இருந்து ஏதாவது வேண்டுமா?"
+    ],
+    "again": [
+     "Do you need any files, people or decisions from us?",
+     "கோப்புகள், ஆட்கள், முடிவுகள் ஏதாவது எங்களிடமிருந்து வேண்டுமா?"
+    ],
+    "ideas": [
+     "Yes, could you send us the final logo?",
+     "It would help if your team could test it early.",
+     "No, we have everything we need."
+    ],
+    "paths": [
+     {
+      "when": [
+       "logo",
+       "file",
+       "content",
+       "document",
+       "data",
+       "photo",
+       "picture",
+       "text",
+       "access",
+       "password",
+       "details"
+      ],
+      "to": "trust",
+      "reply": [
+       "I'll send it this afternoon.",
+       "இன்று மதியம் அனுப்புகிறேன்."
+      ]
+     },
+     {
+      "when": [
+       "test",
+       "feedback",
+       "review",
+       "check",
+       "approve",
+       "approval",
+       "decision",
+       "answer",
+       "reply"
+      ],
+      "to": "trust",
+      "reply": [
+       "Of course. My team can look at it on Monday.",
+       "கண்டிப்பாக. என் குழு திங்கட்கிழமை பார்க்கும்."
+      ]
+     },
+     {
+      "when": [
+       "have everything",
+       "nothing",
+       "fine",
+       "all good",
+       "@no"
+      ],
+      "to": "trust",
+      "reply": [
+       "Good. Just tell me if that changes.",
+       "நல்லது. மாறினால் சொல்லுங்கள்."
+      ]
+     },
+     {
+      "when": [
+       "time",
+       "patience",
+       "understand",
+       "understanding",
+       "support",
+       "@yes"
+      ],
+      "to": "trust",
+      "reply": [
+       "You have my support.",
+       "என் ஆதரவு உங்களுக்கு உண்டு."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "Just send me a message if you need something.",
+      "ஏதாவது வேண்டுமென்றால் மெசேஜ் அனுப்புங்கள்."
+     ],
+     "to": "trust"
+    },
+    "open": {
+     "reply": [
+      "Yes, we can help with that.",
+      "ஆம், அதில் உதவ முடியும்."
+     ],
+     "to": "trust"
+    }
+   },
+   "trust": {
+    "say": [
+     "How will you make sure this doesn't happen again?",
+     "இது மீண்டும் நடக்காமல் எப்படிப் பார்த்துக்கொள்வீர்கள்?"
+    ],
+    "again": [
+     "What will you do differently next time?",
+     "அடுத்த முறை என்ன மாற்றிச் செய்வீர்கள்?"
+    ],
+    "ideas": [
+     "I'll send you an update every Monday.",
+     "We'll start testing earlier.",
+     "I'll tell you as soon as there is a problem."
+    ],
+    "paths": [
+     {
+      "when": [
+       "update",
+       "report",
+       "email",
+       "every",
+       "weekly",
+       "daily",
+       "call",
+       "meeting"
+      ],
+      "to": "bye",
+      "reply": [
+       "A regular update would be great.",
+       "தொடர்ந்து தகவல் தந்தால் நன்றாக இருக்கும்."
+      ]
+     },
+     {
+      "when": [
+       "test",
+       "testing",
+       "earlier",
+       "early",
+       "plan",
+       "planning",
+       "extra time",
+       "buffer",
+       "check"
+      ],
+      "to": "bye",
+      "reply": [
+       "That sounds like a good plan.",
+       "நல்ல திட்டமாகத் தெரிகிறது."
+      ]
+     },
+     {
+      "when": [
+       "tell you",
+       "inform",
+       "let you know",
+       "as soon as",
+       "immediately",
+       "warn",
+       "communicate"
+      ],
+      "to": "bye",
+      "reply": [
+       "That's all I ask. Early news is good news.",
+       "நான் கேட்பது அதுதான். முன்கூட்டியே சொன்னால் போதும்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "Let's talk about that next week.",
+      "அதைப் பற்றி அடுத்த வாரம் பேசலாம்."
+     ],
+     "to": "bye"
+    },
+    "open": {
+     "reply": [
+      "All right, I trust you on that.",
+      "சரி, அதில் உங்களை நம்புகிறேன்."
+     ],
+     "to": "bye"
+    }
+   },
+   "bye": {
+    "say": [
+     "Thank you for being honest with me. Let's talk again on Monday.",
+     "நேர்மையாகப் பேசியதற்கு நன்றி. திங்கட்கிழமை மீண்டும் பேசலாம்."
+    ],
+    "end": true
+   }
+  }
+ }
+]

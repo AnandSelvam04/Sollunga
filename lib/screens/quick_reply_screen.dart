@@ -13,6 +13,7 @@ import '../services/speaker.dart';
 import '../state/progress_controller.dart';
 import '../theme/app_theme.dart';
 import '../widgets/mic_button.dart';
+import '../widgets/slip_notes.dart';
 import 'result_screen.dart';
 
 /// Builds the prompts for one quick-reply round.
@@ -366,6 +367,7 @@ class _QuickReplyScreenState extends State<QuickReplyScreen> {
             text: _feedbackText(),
             textKey: const Key('quick-feedback'),
           ),
+          SlipNotes([_heard]),
           const SizedBox(height: 18),
           Text('GOOD WAYS TO ANSWER',
               style: TextStyle(

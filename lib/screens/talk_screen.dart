@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import '../data/slip_check.dart';
 import '../data/speaking_feedback.dart';
 import '../data/speech_check.dart';
 import '../data/talk_topics.dart';
@@ -12,6 +13,7 @@ import '../services/listener.dart';
 import '../services/speaker.dart';
 import '../state/progress_controller.dart';
 import '../theme/app_theme.dart';
+import '../widgets/slip_notes.dart';
 import '../widgets/tamil_hint.dart';
 import '../widgets/tap_to_hear.dart';
 
@@ -103,6 +105,9 @@ class _TalkTopicScreenState extends State<TalkTopicScreen> {
   /// minute is over.
   String _before = '';
   String _now = '';
+
+  /// Each stretch of talk on its own, for the mistake spotter.
+  final List<String> _parts = [];
   int _turn = 0;
   int _score = 0;
   int _earned = 0;
@@ -147,6 +152,7 @@ class _TalkTopicScreenState extends State<TalkTopicScreen> {
     final turn = ++_turn;
     setState(() {
       _stage = _Stage.talking;
+      _parts.clear();
       _before = '';
       _now = '';
       _left = widget.seconds;
@@ -168,6 +174,7 @@ class _TalkTopicScreenState extends State<TalkTopicScreen> {
       if (!mounted || turn != _turn || _stage != _Stage.talking) return;
       setState(() => _now = words);
       if (isFinal) {
+        if (words.trim().isNotEmpty) _parts.add(words);
         _before = _heard;
         _now = '';
         // Keep listening after a pause, until the minute is over.
@@ -184,6 +191,7 @@ class _TalkTopicScreenState extends State<TalkTopicScreen> {
     if (_stage != _Stage.talking) return;
     _ticker?.cancel();
     final heard = _heard;
+    if (_now.trim().isNotEmpty) _parts.add(_now);
     _turn++;
     setState(() {
       _stage = _Stage.done;
@@ -405,6 +413,10 @@ class _TalkTopicScreenState extends State<TalkTopicScreen> {
             ),
           );
         }),
+        if (SlipCheck.checkAll(_parts).isNotEmpty) ...[
+          _heading('SAY IT BETTER'),
+          SlipNotes(_parts),
+        ],
         _heading('WHAT I HEARD'),
         Text(_heard.isEmpty ? '…' : _heard,
             style: const TextStyle(fontSize: 15, height: 1.4)),

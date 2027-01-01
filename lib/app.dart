@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 import 'data/word_of_day.dart';
-import 'screens/home_screen.dart';
+import 'screens/welcome_screen.dart';
 import 'services/cloud_backup.dart';
 import 'services/listener.dart';
 import 'services/reminders.dart';
@@ -83,7 +83,7 @@ class SollungaApp extends StatelessWidget {
           theme: AppTheme.light(),
           darkTheme: AppTheme.dark(),
           themeMode: ThemeMode.system,
-          home: const HomeScreen(),
+          home: const WelcomeGate(),
         ),
       ),
     );

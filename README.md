@@ -25,6 +25,23 @@ sense.
   become words you actually say. Uses the phone's speech recognition
   ([speech_to_text](https://pub.dev/packages/speech_to_text)); other forms
   count too (*made* a mistake, *looks* after).
+- **Conversations that follow you** — 10 conversations (a tea shop, a new
+  neighbour, the doctor, asking for leave, a job interview and more) where
+  the app asks and you answer out loud in your own words. What you say
+  decides what happens next. They follow prepared paths kept in the app, so
+  there is no AI and no cost. If an answer isn't understood, the other person
+  asks again more simply and shows ideas, and after a second try the talk
+  moves on. You can type instead of speaking.
+- **Mistake spotter** — in conversations, quick replies, patterns, Speak It
+  and Talk for a minute, common slips like *he don't*, *didn't went* or
+  *discuss about* are shown said right, with the reason in English and Tamil
+  and a link to the lesson. It knows 34 kinds of slip and stays quiet when a
+  sentence could be right. Phones sometimes tidy up speech as they write it
+  down, so a slip can go unnoticed.
+- **Welcome** — new learners pick a goal (daily life, work, a job or the
+  basics) and take the level check first. The goal puts its conversations
+  first and adds work lessons to the daily path. People who already have
+  progress go straight to it, and can set a goal under *Your level*.
 - **Sentence patterns: stop translating word by word** — 32 ready-made
   sentence starts in 7 groups (plans, asking politely, opinions, feelings,
   explaining, past experiences, suggestions), like *I'm planning to…*,
@@ -185,6 +202,9 @@ lib/
 │   ├── progress_controller.dart  # XP / level / day streak / daily goal
 │   └── srs_controller.dart       # Review scheduling & persistence
 ├── screens/
+│   ├── welcome_screen.dart       # First start: goal, then the level check
+│   ├── conversations_screen.dart # The list of conversations
+│   ├── conversation_screen.dart  # One conversation, spoken or typed
 │   ├── home_screen.dart          # The Today, Practice and Progress tabs
 │   ├── game_screen.dart          # Gameplay for all modes
 │   ├── backup_screen.dart        # Copy and restore progress
@@ -209,6 +229,9 @@ test/
 ├── screens_test.dart             # Widget tests: tabs, game, plan, backup, large text
 ├── backup_test.dart              # Unit tests: progress backup
 ├── content_test.dart             # Checks every lesson file loads
+├── conversations_test.dart      # Paths, understanding answers, the screen
+├── slip_check_test.dart         # Slips caught, and no right sentence marked
+├── welcome_test.dart            # Who sees the welcome, and what it changes
 ├── fake_speaker.dart             # Records speech in tests instead of playing it
 └── fake_listener.dart            # Pretends to hear speech in tests
 ```

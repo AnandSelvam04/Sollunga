@@ -1,0 +1,1526 @@
+{
+ "wrong": [
+  {
+   "note": "doesnt",
+   "said": "he don't like coffee",
+   "right": "He doesn't like coffee"
+  },
+  {
+   "note": "doesnt",
+   "said": "I think she don't know the answer",
+   "right": "I think she doesn't know the answer"
+  },
+  {
+   "note": "doesnt",
+   "said": "She do not eat meat.",
+   "right": "She doesn't eat meat."
+  },
+  {
+   "note": "doesnt",
+   "said": "it don't work",
+   "right": "It doesn't work"
+  },
+  {
+   "note": "doesnt",
+   "said": "I tried but it don't open",
+   "right": "I tried but it doesn't open"
+  },
+  {
+   "note": "doesnt",
+   "said": "my father don't speak English",
+   "right": "My father doesn't speak English"
+  },
+  {
+   "note": "doesnt",
+   "said": "No, my wife don't work",
+   "right": "No, my wife doesn't work"
+  },
+  {
+   "note": "didnt-base",
+   "said": "I didn't went to office yesterday",
+   "right": "I didn't go to office yesterday"
+  },
+  {
+   "note": "didnt-base",
+   "said": "He did not told me",
+   "right": "He did not tell me"
+  },
+  {
+   "note": "didnt-base",
+   "said": "we didn't finished the work",
+   "right": "We didn't finish the work"
+  },
+  {
+   "note": "didnt-base",
+   "said": "Did you went to Chennai?",
+   "right": "Did you go to Chennai?"
+  },
+  {
+   "note": "didnt-base",
+   "said": "what did he said",
+   "right": "What did he say"
+  },
+  {
+   "note": "didnt-base",
+   "said": "where did you bought this",
+   "right": "Where did you buy this"
+  },
+  {
+   "note": "didnt-base",
+   "said": "She doesn't likes tea",
+   "right": "She doesn't like tea"
+  },
+  {
+   "note": "didnt-base",
+   "said": "he doesn't has a bike",
+   "right": "He doesn't have a bike"
+  },
+  {
+   "note": "didnt-base",
+   "said": "He don't knows me",
+   "right": "He doesn't know me"
+  },
+  {
+   "note": "didnt-base",
+   "said": "I don't has time",
+   "right": "I don't have time"
+  },
+  {
+   "note": "didnt-base",
+   "said": "I don't knows him",
+   "right": "I don't know him"
+  },
+  {
+   "note": "didnt-base",
+   "said": "Does she likes music?",
+   "right": "Does she like music?"
+  },
+  {
+   "note": "didnt-base",
+   "said": "where does he works",
+   "right": "Where does he work"
+  },
+  {
+   "note": "didnt-base",
+   "said": "he can speaks English",
+   "right": "He can speak English"
+  },
+  {
+   "note": "didnt-base",
+   "said": "I will goes there",
+   "right": "I will go there"
+  },
+  {
+   "note": "didnt-base",
+   "said": "I will went tomorrow",
+   "right": "I will go tomorrow"
+  },
+  {
+   "note": "didnt-base",
+   "said": "she can't came today",
+   "right": "She can't come today"
+  },
+  {
+   "note": "didnt-base",
+   "said": "I have to went now",
+   "right": "I have to go now"
+  },
+  {
+   "note": "didnt-base",
+   "said": "he wanted to bought a car",
+   "right": "He wanted to buy a car"
+  },
+  {
+   "note": "i-not",
+   "said": "I not know him",
+   "right": "I don't know him"
+  },
+  {
+   "note": "i-not",
+   "said": "sorry I not understand",
+   "right": "Sorry I don't understand"
+  },
+  {
+   "note": "i-not",
+   "said": "He not like fish",
+   "right": "He doesn't like fish"
+  },
+  {
+   "note": "i-not",
+   "said": "I not went there",
+   "right": "I didn't go there"
+  },
+  {
+   "note": "i-not",
+   "said": "she not came to school",
+   "right": "She didn't come to school"
+  },
+  {
+   "note": "double-no",
+   "said": "I don't know nothing about it",
+   "right": "I don't know anything about it"
+  },
+  {
+   "note": "double-no",
+   "said": "She didn't say nothing",
+   "right": "She didn't say anything"
+  },
+  {
+   "note": "double-no",
+   "said": "I didn't see nobody",
+   "right": "I didn't see anyone"
+  },
+  {
+   "note": "double-no",
+   "said": "I don't know no one here",
+   "right": "I don't know anyone here"
+  },
+  {
+   "note": "double-no",
+   "said": "I don't have no money",
+   "right": "I don't have any money"
+  },
+  {
+   "note": "he-has",
+   "said": "he have a big house",
+   "right": "He has a big house"
+  },
+  {
+   "note": "he-has",
+   "said": "I like her because she have a good voice",
+   "right": "I like her because she has a good voice"
+  },
+  {
+   "note": "he-has",
+   "said": "My brother have two cars",
+   "right": "My brother has two cars"
+  },
+  {
+   "note": "adds-s",
+   "said": "she work in a bank",
+   "right": "She works in a bank"
+  },
+  {
+   "note": "adds-s",
+   "said": "He go to school by bus",
+   "right": "He goes to school by bus"
+  },
+  {
+   "note": "adds-s",
+   "said": "I'm happy when he come home",
+   "right": "I'm happy when he comes home"
+  },
+  {
+   "note": "adds-s",
+   "said": "he like to play cricket",
+   "right": "He likes to play cricket"
+  },
+  {
+   "note": "adds-s",
+   "said": "She need to rest",
+   "right": "She needs to rest"
+  },
+  {
+   "note": "adds-s",
+   "said": "my father go to work at eight",
+   "right": "My father goes to work at eight"
+  },
+  {
+   "note": "adds-s",
+   "said": "My sister live in Salem",
+   "right": "My sister lives in Salem"
+  },
+  {
+   "note": "adds-s",
+   "said": "My husband work in a hospital",
+   "right": "My husband works in a hospital"
+  },
+  {
+   "note": "adds-s",
+   "said": "it depend on the traffic",
+   "right": "It depends on the traffic"
+  },
+  {
+   "note": "adds-s",
+   "said": "no it take one hour",
+   "right": "No it takes one hour"
+  },
+  {
+   "note": "adds-s",
+   "said": "it is depends on the price",
+   "right": "It depends on the price"
+  },
+  {
+   "note": "drops-s",
+   "said": "I likes music",
+   "right": "I like music"
+  },
+  {
+   "note": "drops-s",
+   "said": "they goes to the temple",
+   "right": "They go to the temple"
+  },
+  {
+   "note": "drops-s",
+   "said": "we has two children",
+   "right": "We have two children"
+  },
+  {
+   "note": "is-are",
+   "said": "they is my friends",
+   "right": "They are my friends"
+  },
+  {
+   "note": "is-are",
+   "said": "yes we was late",
+   "right": "Yes we were late"
+  },
+  {
+   "note": "is-are",
+   "said": "she are my sister",
+   "right": "She is my sister"
+  },
+  {
+   "note": "is-are",
+   "said": "I is a student",
+   "right": "I am a student"
+  },
+  {
+   "note": "is-are",
+   "said": "there is many people in the bus",
+   "right": "There are many people in the bus"
+  },
+  {
+   "note": "is-are",
+   "said": "There is two bedrooms.",
+   "right": "There are two bedrooms."
+  },
+  {
+   "note": "is-are",
+   "said": "people is very kind here",
+   "right": "People are very kind here"
+  },
+  {
+   "note": "is-are",
+   "said": "Many people was there",
+   "right": "Many people were there"
+  },
+  {
+   "note": "everyone",
+   "said": "everyone are happy",
+   "right": "Everyone is happy"
+  },
+  {
+   "note": "everyone",
+   "said": "nobody were there",
+   "right": "Nobody was there"
+  },
+  {
+   "note": "everyone",
+   "said": "everybody know him",
+   "right": "Everybody knows him"
+  },
+  {
+   "note": "am-verb",
+   "said": "I am go to office by bus",
+   "right": "I go to office by bus"
+  },
+  {
+   "note": "am-verb",
+   "said": "I'm want one coffee",
+   "right": "I want one coffee"
+  },
+  {
+   "note": "am-verb",
+   "said": "I am work in a shop",
+   "right": "I work in a shop"
+  },
+  {
+   "note": "am-verb",
+   "said": "I am knowing him for ten years",
+   "right": "I have known him for ten years"
+  },
+  {
+   "note": "am-verb",
+   "said": "I am needing your help",
+   "right": "I need your help"
+  },
+  {
+   "note": "am-verb",
+   "said": "I am went to Madurai",
+   "right": "I went to Madurai"
+  },
+  {
+   "note": "am-verb",
+   "said": "I was went to the temple",
+   "right": "I went to the temple"
+  },
+  {
+   "note": "agree",
+   "said": "I am not agree with you",
+   "right": "I don't agree with you"
+  },
+  {
+   "note": "agree",
+   "said": "yes I am agree with him",
+   "right": "Yes I agree with him"
+  },
+  {
+   "note": "agree",
+   "said": "Are you agree with me?",
+   "right": "Do you agree with me?"
+  },
+  {
+   "note": "have-done",
+   "said": "I have went there before",
+   "right": "I have gone there before"
+  },
+  {
+   "note": "have-done",
+   "said": "she has ate lunch",
+   "right": "She has eaten lunch"
+  },
+  {
+   "note": "have-done",
+   "said": "I haven't saw that film",
+   "right": "I haven't seen that film"
+  },
+  {
+   "note": "past-time",
+   "said": "I have seen him yesterday",
+   "right": "I saw him yesterday"
+  },
+  {
+   "note": "past-time",
+   "said": "we have gone to Madurai last week",
+   "right": "We went to Madurai last week"
+  },
+  {
+   "note": "past-time",
+   "said": "I've finished it two days ago.",
+   "right": "I finished it two days ago."
+  },
+  {
+   "note": "past-time",
+   "said": "yesterday I go to the market",
+   "right": "Yesterday I went to the market"
+  },
+  {
+   "note": "past-time",
+   "said": "Yesterday we meet my uncle",
+   "right": "Yesterday we met my uncle"
+  },
+  {
+   "note": "past-time",
+   "said": "I go to the bank yesterday",
+   "right": "I went to the bank yesterday"
+  },
+  {
+   "note": "since-for",
+   "said": "I am living here since 2019",
+   "right": "I have been living here since 2019"
+  },
+  {
+   "note": "since-for",
+   "said": "I'm working in this company since five years",
+   "right": "I've been working in this company for five years"
+  },
+  {
+   "note": "since-for",
+   "said": "She is waiting since morning",
+   "right": "She has been waiting since morning"
+  },
+  {
+   "note": "since-for",
+   "said": "I have lived here since two years",
+   "right": "I have lived here for two years"
+  },
+  {
+   "note": "since-for",
+   "said": "we have been waiting since ten minutes",
+   "right": "We have been waiting for ten minutes"
+  },
+  {
+   "note": "since-for",
+   "said": "I have not met him since long time",
+   "right": "I have not met him for a long time"
+  },
+  {
+   "note": "since-for",
+   "said": "I have not seen her since long",
+   "right": "I have not seen her for a long time"
+  },
+  {
+   "note": "since-for",
+   "said": "I know him since long time",
+   "right": "I have known him for a long time"
+  },
+  {
+   "note": "since-for",
+   "said": "I am waiting from morning",
+   "right": "I have been waiting since morning"
+  },
+  {
+   "note": "extra-about",
+   "said": "let's discuss about the budget",
+   "right": "Let's discuss the budget"
+  },
+  {
+   "note": "extra-about",
+   "said": "We discussed about the problem yesterday",
+   "right": "We discussed the problem yesterday"
+  },
+  {
+   "note": "extra-about",
+   "said": "I will return back on Monday",
+   "right": "I will return on Monday"
+  },
+  {
+   "note": "extra-about",
+   "said": "He returned back the money",
+   "right": "He returned the money"
+  },
+  {
+   "note": "extra-about",
+   "said": "I will revert back to you tomorrow",
+   "right": "I will get back to you tomorrow"
+  },
+  {
+   "note": "extra-about",
+   "said": "Can you repeat again?",
+   "right": "Can you repeat that?"
+  },
+  {
+   "note": "extra-about",
+   "said": "please repeat again sir",
+   "right": "Please repeat that sir"
+  },
+  {
+   "note": "extra-about",
+   "said": "I can't cope up with the work",
+   "right": "I can't cope with the work"
+  },
+  {
+   "note": "extra-about",
+   "said": "Please explain about the rule",
+   "right": "Please explain the rule"
+  },
+  {
+   "note": "extra-about",
+   "said": "He entered into the room",
+   "right": "He entered the room"
+  },
+  {
+   "note": "explain-to-me",
+   "said": "can you explain me this",
+   "right": "Can you explain this to me"
+  },
+  {
+   "note": "explain-to-me",
+   "said": "Can you explain me the rule?",
+   "right": "Can you explain the rule to me?"
+  },
+  {
+   "note": "explain-to-me",
+   "said": "please explain me how it works",
+   "right": "Please explain to me how it works"
+  },
+  {
+   "note": "explain-to-me",
+   "said": "Can you suggest me a good hotel?",
+   "right": "Can you suggest a good hotel?"
+  },
+  {
+   "note": "explain-to-me",
+   "said": "the doctor suggested me to take rest",
+   "right": "The doctor suggested that I take rest"
+  },
+  {
+   "note": "explain-to-me",
+   "said": "He said me that he is busy",
+   "right": "He told me that he is busy"
+  },
+  {
+   "note": "explain-to-me",
+   "said": "please say me your name",
+   "right": "Please tell me your name"
+  },
+  {
+   "note": "have-ing",
+   "said": "I am having a car",
+   "right": "I have a car"
+  },
+  {
+   "note": "have-ing",
+   "said": "she is having two brothers",
+   "right": "She has two brothers"
+  },
+  {
+   "note": "have-ing",
+   "said": "Sir I'm having a doubt about this",
+   "right": "Sir I have a doubt about this"
+  },
+  {
+   "note": "have-ing",
+   "said": "I am not having time today",
+   "right": "I don't have time today"
+  },
+  {
+   "note": "this-morning",
+   "said": "I met him today morning",
+   "right": "I met him this morning"
+  },
+  {
+   "note": "this-morning",
+   "said": "we are leaving today night",
+   "right": "We are leaving tonight"
+  },
+  {
+   "note": "this-morning",
+   "said": "I slept late yesterday night",
+   "right": "I slept late last night"
+  },
+  {
+   "note": "indian-words",
+   "said": "He is my cousin brother",
+   "right": "He is my cousin"
+  },
+  {
+   "note": "indian-words",
+   "said": "I have two cousin sisters",
+   "right": "I have two cousins"
+  },
+  {
+   "note": "indian-words",
+   "said": "He is out of station this week",
+   "right": "He is out of town this week"
+  },
+  {
+   "note": "indian-words",
+   "said": "I passed out in 2015",
+   "right": "I graduated in 2015"
+  },
+  {
+   "note": "indian-words",
+   "said": "She passed out from engineering college",
+   "right": "She graduated from engineering college"
+  },
+  {
+   "note": "indian-words",
+   "said": "What is your good name?",
+   "right": "What is your name?"
+  },
+  {
+   "note": "indian-words",
+   "said": "Please do the needful",
+   "right": "Please do what is needed"
+  },
+  {
+   "note": "myself",
+   "said": "Myself Ravi",
+   "right": "I'm Ravi"
+  },
+  {
+   "note": "myself",
+   "said": "Hello sir myself Priya from Salem",
+   "right": "Hello sir I'm Priya from Salem"
+  },
+  {
+   "note": "myself",
+   "said": "Me and my wife went to Ooty",
+   "right": "My wife and I went to Ooty"
+  },
+  {
+   "note": "no-plural",
+   "said": "these informations are wrong",
+   "right": "This information is wrong"
+  },
+  {
+   "note": "no-plural",
+   "said": "she gave me many advices",
+   "right": "She gave me a lot of advice"
+  },
+  {
+   "note": "no-plural",
+   "said": "Thanks for the informations",
+   "right": "Thanks for the information"
+  },
+  {
+   "note": "no-plural",
+   "said": "we bought new furnitures",
+   "right": "We bought new furniture"
+  },
+  {
+   "note": "no-plural",
+   "said": "I need an information about the course",
+   "right": "I need some information about the course"
+  },
+  {
+   "note": "no-plural",
+   "said": "Can you give me an advice?",
+   "right": "Can you give me some advice?"
+  },
+  {
+   "note": "one-of",
+   "said": "one of my friend lives in Pune",
+   "right": "One of my friends lives in Pune"
+  },
+  {
+   "note": "one-of",
+   "said": "He is one of my colleague.",
+   "right": "He is one of my colleagues."
+  },
+  {
+   "note": "one-of",
+   "said": "it costs two thousands rupees",
+   "right": "It costs two thousand rupees"
+  },
+  {
+   "note": "much-many",
+   "said": "there are too much people here",
+   "right": "There are too many people here"
+  },
+  {
+   "note": "much-many",
+   "said": "I have so many work to do",
+   "right": "I have so much work to do"
+  },
+  {
+   "note": "much-many",
+   "said": "how many money do you need",
+   "right": "How much money do you need"
+  },
+  {
+   "note": "question-order",
+   "said": "Where you are going?",
+   "right": "Where are you going?"
+  },
+  {
+   "note": "question-order",
+   "said": "what you are doing now",
+   "right": "What are you doing now"
+  },
+  {
+   "note": "question-order",
+   "said": "Why you didn't call me?",
+   "right": "Why didn't you call me?"
+  },
+  {
+   "note": "question-order",
+   "said": "Why you are late today?",
+   "right": "Why are you late today?"
+  },
+  {
+   "note": "question-order",
+   "said": "What you want?",
+   "right": "What do you want?"
+  },
+  {
+   "note": "question-order",
+   "said": "Where you live",
+   "right": "Where do you live"
+  },
+  {
+   "note": "question-order",
+   "said": "Can you tell me where is the station?",
+   "right": "Can you tell me where the station is?"
+  },
+  {
+   "note": "question-order",
+   "said": "What is mean by budget?",
+   "right": "What is meant by budget?"
+  },
+  {
+   "note": "double-er",
+   "said": "this phone is more better than that",
+   "right": "This phone is better than that"
+  },
+  {
+   "note": "double-er",
+   "said": "The bus is more cheaper.",
+   "right": "The bus is cheaper."
+  },
+  {
+   "note": "double-er",
+   "said": "she is the most best student",
+   "right": "She is the best student"
+  },
+  {
+   "note": "double-er",
+   "said": "He is elder than me",
+   "right": "He is older than me"
+  },
+  {
+   "note": "ed-ing",
+   "said": "I am very interesting in music",
+   "right": "I am very interested in music"
+  },
+  {
+   "note": "ed-ing",
+   "said": "I'm so exciting about the trip",
+   "right": "I'm so excited about the trip"
+  },
+  {
+   "note": "ed-ing",
+   "said": "I am boring at home",
+   "right": "I am bored at home"
+  },
+  {
+   "note": "prepositions",
+   "said": "She is married with a doctor",
+   "right": "She is married to a doctor"
+  },
+  {
+   "note": "prepositions",
+   "said": "I reached to home at nine",
+   "right": "I reached home at nine"
+  },
+  {
+   "note": "prepositions",
+   "said": "when did you reach at office",
+   "right": "When did you reach office"
+  },
+  {
+   "note": "prepositions",
+   "said": "I will go to home now",
+   "right": "I will go home now"
+  },
+  {
+   "note": "prepositions",
+   "said": "he went to abroad last year",
+   "right": "He went abroad last year"
+  },
+  {
+   "note": "prepositions",
+   "said": "He is very good in maths",
+   "right": "He is very good at maths"
+  },
+  {
+   "note": "prepositions",
+   "said": "My father is angry on me",
+   "right": "My father is angry with me"
+  },
+  {
+   "note": "prepositions",
+   "said": "I like to listen music",
+   "right": "I like to listen to music"
+  },
+  {
+   "note": "prepositions",
+   "said": "I am waiting you outside",
+   "right": "I am waiting for you outside"
+  },
+  {
+   "note": "prepositions",
+   "said": "it depends of the price",
+   "right": "It depends on the price"
+  },
+  {
+   "note": "prepositions",
+   "said": "I go to school by walk",
+   "right": "I go to school on foot"
+  },
+  {
+   "note": "time-words",
+   "said": "I will come on next Monday",
+   "right": "I will come next Monday"
+  },
+  {
+   "note": "time-words",
+   "said": "we go there on every Sunday",
+   "right": "We go there every Sunday"
+  },
+  {
+   "note": "time-words",
+   "said": "the meeting is in Monday",
+   "right": "The meeting is on Monday"
+  },
+  {
+   "note": "time-words",
+   "said": "I study at morning",
+   "right": "I study in the morning"
+  },
+  {
+   "note": "a-an",
+   "said": "I am engineer",
+   "right": "I am an engineer"
+  },
+  {
+   "note": "a-an",
+   "said": "my father is farmer in Theni",
+   "right": "My father is a farmer in Theni"
+  },
+  {
+   "note": "a-an",
+   "said": "She's software engineer at a bank.",
+   "right": "She's a software engineer at a bank."
+  },
+  {
+   "note": "a-an",
+   "said": "we waited for a hour",
+   "right": "We waited for an hour"
+  },
+  {
+   "note": "a-an",
+   "said": "It is a easy question",
+   "right": "It is an easy question"
+  },
+  {
+   "note": "a-an",
+   "said": "He studies at an university",
+   "right": "He studies at a university"
+  },
+  {
+   "note": "able-to",
+   "said": "I can able to speak English",
+   "right": "I can speak English"
+  },
+  {
+   "note": "able-to",
+   "said": "I will able to come",
+   "right": "I will be able to come"
+  },
+  {
+   "note": "able-to",
+   "said": "I not able to hear you",
+   "right": "I am not able to hear you"
+  },
+  {
+   "note": "able-to",
+   "said": "you must to go there",
+   "right": "You must go there"
+  },
+  {
+   "note": "let-me",
+   "said": "Let me to check",
+   "right": "Let me check"
+  },
+  {
+   "note": "let-me",
+   "said": "He made me to wait",
+   "right": "He made me wait"
+  },
+  {
+   "note": "ing-after",
+   "said": "I enjoy to cook",
+   "right": "I enjoy cooking"
+  },
+  {
+   "note": "ing-after",
+   "said": "I'm looking forward to meet you",
+   "right": "I'm looking forward to meeting you"
+  },
+  {
+   "note": "born",
+   "said": "I born in Madurai",
+   "right": "I was born in Madurai"
+  },
+  {
+   "note": "born",
+   "said": "I am born in 1990",
+   "right": "I was born in 1990"
+  },
+  {
+   "note": "born",
+   "said": "I am belongs to Madurai",
+   "right": "I belong to Madurai"
+  },
+  {
+   "note": "born",
+   "said": "I have 25 years old",
+   "right": "I am 25 years old"
+  },
+  {
+   "note": "turn-on",
+   "said": "please open the fan",
+   "right": "Please turn on the fan"
+  },
+  {
+   "note": "turn-on",
+   "said": "Close the light before you sleep",
+   "right": "Turn off the light before you sleep"
+  }
+ ],
+ "right": [
+  "I like it don't you",
+  "He and she don't talk much",
+  "Ravi and he don't agree",
+  "Does he have a car",
+  "Did she have lunch",
+  "Should he have called me",
+  "I suggest that he have some rest",
+  "The people who like it don't care about the price",
+  "The students who know my father don't live here",
+  "I didn't found the company my uncle did",
+  "Yes I did you told me to",
+  "My mother did she told me yesterday",
+  "He did everything I asked",
+  "I had a lot to discuss about the project",
+  "We have many things to discuss about the wedding",
+  "We discussed about ten options yesterday",
+  "On my return back pain troubled me",
+  "The information desk is closed",
+  "I need an information technology course",
+  "An advice column is fun to read",
+  "I'm having a baby in June",
+  "I'm having lunch now",
+  "We're having a party on Sunday",
+  "I'm having a cold drink",
+  "I'm having a great time",
+  "I'm having the car repaired",
+  "I'm having a house built in Madurai",
+  "She's having a phone conversation",
+  "I'm having two friends over for dinner",
+  "Everything I had went wrong",
+  "The car we had broke down",
+  "The job I have gave me confidence",
+  "All the money I have went to the hospital",
+  "If he were here he would help",
+  "If it were possible I would come",
+  "I wish she were here",
+  "I have met the man who came yesterday",
+  "I've seen everything since yesterday",
+  "I've called him twice since last week",
+  "I have eaten the leftovers from yesterday",
+  "I have been here since 2019",
+  "I have lived here since I was five",
+  "I'm staying at home since Monday is a holiday",
+  "Two years is a long time",
+  "It has been two years since we met",
+  "He has changed since ten years ago",
+  "I'm working here for two weeks",
+  "Everyone have a seat please",
+  "Everybody have a good day",
+  "Everyone who knows him likes him",
+  "I know everyone who works here",
+  "One of the people is my uncle",
+  "The best thing about the people is their kindness",
+  "The number of people is growing",
+  "One of my favourite people is my grandmother",
+  "I'm like my father",
+  "She like her mother is tall",
+  "He need not come",
+  "I know how much people love this song",
+  "How much children eat depends on their age",
+  "Thank you so much friends",
+  "How many money problems do you have",
+  "There are many water bottles on the table",
+  "I can't do nothing while he suffers",
+  "I don't know nothing worked",
+  "I don't know no one told me",
+  "We need more better teachers in schools",
+  "I want more cheaper options",
+  "We need more older people in the team",
+  "The more the better",
+  "The film is interesting in parts",
+  "The film was boring",
+  "I'm boring because I talk only about work",
+  "My job is exciting to me",
+  "He is married with two kids",
+  "She got married with a simple ceremony",
+  "Her hair reaches to her waist",
+  "I reached out to him yesterday",
+  "We reached at least ten people",
+  "They entered into an agreement",
+  "He went to home science college",
+  "He went to his home town",
+  "I go home at six",
+  "The match is on next Monday",
+  "What is going on next Monday",
+  "We can carry on next Monday",
+  "Come on Sunday if you can",
+  "It was quiet in Monday morning traffic",
+  "I met her on Monday morning",
+  "It depends of course",
+  "I'll listen to music",
+  "Listen the music is too loud",
+  "I was waiting you know",
+  "He looked angry on her birthday",
+  "The food is good in Chennai",
+  "This book is good in English",
+  "She's good in a crisis",
+  "He is manager of the sales team",
+  "I am Doctor Kumar",
+  "She is doctor in charge today",
+  "I was told to wait",
+  "He was left alone",
+  "She was made manager",
+  "As soon as I can to be honest I will call",
+  "It's a must to see",
+  "Do what you should to win",
+  "What he can does matter",
+  "I will be able to come",
+  "I'm not able to come",
+  "I want you to go",
+  "He let me go to the shop",
+  "He made it to the top",
+  "They made us feel at home",
+  "I enjoy it to be honest",
+  "Stop to rest when you are tired",
+  "I'm looking forward to work",
+  "I'm looking forward to seeing you",
+  "A lot of people like it",
+  "Hundreds of people came",
+  "Two hundred rupees please",
+  "Thousands of people were there",
+  "Myself included",
+  "Myself and my wife live here",
+  "I did it myself",
+  "I made this cake myself",
+  "My cousin sister in law and I went",
+  "He walked out of station number two",
+  "He got out of station road quickly",
+  "He passed out from the heat",
+  "She passed out in the hospital",
+  "I was born in May",
+  "I came back yesterday night shift was tiring",
+  "I work the today morning shift",
+  "I don't know where you are going",
+  "What you are doing is wrong",
+  "Where you live is important",
+  "What you want is not easy",
+  "Why you didn't come is a mystery",
+  "Tell me what you think",
+  "I know why you are late",
+  "When you are ready call me",
+  "I don't know where is my phone",
+  "He doesn't work on Sundays",
+  "She doesn't have to come",
+  "Do they know",
+  "Did you have a good time",
+  "I did have a doubt",
+  "I don't have any money",
+  "I have nothing to say",
+  "Nothing happened",
+  "I said nothing",
+  "I said me and my brother were coming",
+  "He said the news was good",
+  "She told me that",
+  "Can you explain it to me",
+  "Can you explain the rule to me",
+  "Explain to me how it works",
+  "Can you suggest a good hotel",
+  "He suggested me for the job",
+  "The doctor suggested that I rest",
+  "I agree with you",
+  "We agreed on a price",
+  "The plan was agreed",
+  "Nobody was there",
+  "People are kind",
+  "People have different ideas",
+  "There is a lot of traffic",
+  "There is five minutes left",
+  "There are two bedrooms",
+  "There's a pen and two books on the table",
+  "An hour ago",
+  "A university student",
+  "A one-day trip",
+  "I have a headache",
+  "I am an accountant",
+  "He is a teacher at my school",
+  "She is a nurse and I am a clerk",
+  "My father is a farmer",
+  "I go to office by bus",
+  "We go there every Sunday",
+  "See you next Monday",
+  "I study in the morning",
+  "I work at night",
+  "Every morning I go for a walk",
+  "I am going home",
+  "I am going to go home",
+  "I'm coming tomorrow",
+  "I come from Madurai",
+  "I'm need-based scholar at the college",
+  "I'm used to working late",
+  "It takes an hour",
+  "It depends on the traffic",
+  "It looks nice",
+  "He looks tired",
+  "He works hard",
+  "She goes to the gym",
+  "They live in Salem",
+  "We have two children",
+  "You have a nice house",
+  "They were late",
+  "I was late",
+  "You were right",
+  "We were at home",
+  "My father doesn't drink",
+  "My sister has a shop",
+  "My brother works in Dubai",
+  "My wife and my mother don't agree",
+  "Let my father go first",
+  "I saw my brother go inside",
+  "Help my mother cook dinner",
+  "Did my father say that",
+  "Does my brother know",
+  "I made my son eat",
+  "Can he come",
+  "May she go now",
+  "Should they know",
+  "Will he know",
+  "When does he come home",
+  "Why did he say that",
+  "Where did she go",
+  "What did they want",
+  "How did it go",
+  "Didn't you know",
+  "I didn't know that",
+  "I didn't see anyone",
+  "I didn't put sugar",
+  "I didn't read it",
+  "He didn't let me in",
+  "She never said anything",
+  "I never knew that",
+  "I've never been there",
+  "I have gone there twice",
+  "I have just eaten",
+  "Yesterday I went to the market",
+  "Yesterday I had a fever",
+  "Yesterday I put it on the table",
+  "I went to the bank yesterday",
+  "I come to work by bus",
+  "I had to go",
+  "I want to learn English",
+  "He needs to rest",
+  "Going to work is tiring",
+  "He moved from right to left",
+  "I want to saw this wood",
+  "Close the door please",
+  "Open the window",
+  "Open the TV app please",
+  "Close the light blue box",
+  "The light is on",
+  "Turn on the fan",
+  "I walk to work",
+  "He stood by walking slowly",
+  "I can speak English",
+  "I could go",
+  "He must come",
+  "I should go",
+  "Let me check",
+  "Let's go",
+  "Let's discuss the budget",
+  "I will return on Monday",
+  "I returned the book",
+  "Can you repeat that please",
+  "Please don't repeat the mistake again",
+  "I can't cope with this",
+  "I met him this morning",
+  "We are leaving tonight",
+  "I slept late last night",
+  "Today I have a morning meeting",
+  "He is my cousin",
+  "My cousin brother and sister came",
+  "I'm out of town",
+  "I graduated in 2015",
+  "What is your name",
+  "Hi I'm Ravi",
+  "Hello my name is Priya",
+  "Thanks for the information",
+  "He advises me well",
+  "She gave me some advice",
+  "One of my friends lives here",
+  "One of my friend's cars broke down",
+  "This is better than that",
+  "She is the best student",
+  "At most best friends share secrets",
+  "My elder brother is here",
+  "He is older than me",
+  "I'm interested in music",
+  "I'm excited about the trip",
+  "I'm confused about this",
+  "I'm bored",
+  "She is married to a doctor",
+  "I reached home",
+  "I arrived at the office",
+  "He went abroad",
+  "I went there",
+  "Come here",
+  "I'm good at maths",
+  "He is angry with me",
+  "I love listening to songs",
+  "I'm waiting for you",
+  "It depends on you",
+  "I came on foot",
+  "I was born in 1990",
+  "I belong to Madurai",
+  "I am 25 years old",
+  "I know him well",
+  "I need help",
+  "I understand",
+  "I'm understanding that it takes time is the key",
+  "I think so",
+  "I have a doubt",
+  "I have two brothers",
+  "I don't have time",
+  "I'm not having a party",
+  "I'm not having any of it",
+  "Some people were late",
+  "Most people have phones",
+  "The police are here",
+  "Everyone is here",
+  "Everybody knows him",
+  "It doesn't work",
+  "It works",
+  "No it doesn't",
+  "He doesn't",
+  "She didn't",
+  "I don't",
+  "They do",
+  "No I have not",
+  "Yes I am",
+  "So am I",
+  "So do I",
+  "Neither do I",
+  "He has gone home",
+  "She had eaten",
+  "We had had enough",
+  "What does he do",
+  "Who knows",
+  "He asked what I wanted to do",
+  "I'd like a coffee please",
+  "I'd rather stay",
+  "Could I have the bill please",
+  "I've got a fever since yesterday",
+  "I've been waiting for twenty minutes",
+  "I've worked here for five years",
+  "I have been living here since 2019",
+  "She has been waiting since morning",
+  "We've been married for ten years",
+  "my name is Anand and I work in a textile company I have two children and my wife is a teacher",
+  "I woke up at six today then I had tea and went for a walk with my brother",
+  "on Sunday we usually visit my parents and they cook fish curry for us",
+  "my boss said the report was late so I stayed in the office until nine",
+  "the bus was late and I missed the meeting",
+  "when I was a child my father worked in Mumbai and my mother took care of us",
+  "she likes cooking and he likes eating so they are a perfect couple",
+  "I told him I would come but then it started raining",
+  "if I have time I will call you and if I don't I will send a message",
+  "the doctor said I should rest for two days and drink a lot of water",
+  "what I like about my job is the people",
+  "the thing is I didn't get enough time to finish it",
+  "I think he knows but he doesn't want to say it",
+  "actually I have a problem with my phone it doesn't charge",
+  "no I haven't decided yet maybe next week",
+  "yes I did I sent it last night",
+  "he said he had a meeting so he left early",
+  "I can come on Monday or Tuesday whichever suits you",
+  "every Sunday I play cricket with my neighbours",
+  "I studied at a government school and then I did my degree in Madurai",
+  "it was my first time on a plane so I was very nervous",
+  "we had a good time the food was nice and the people were friendly",
+  "could you tell me what time the train leaves",
+  "do you know where the nearest bank is",
+  "can you tell me where I can buy a ticket",
+  "I want to know how much it costs",
+  "I'd like to change this shirt it doesn't fit me",
+  "the internet has been down since yesterday evening",
+  "I already restarted the router twice but nothing changed",
+  "it says no connection",
+  "I need two days off because my sister is getting married",
+  "I can finish my work before I go",
+  "my colleague can take care of my calls",
+  "I missed my train because of the traffic",
+  "is there another train today",
+  "I need to reach Madurai before night",
+  "I have three years of experience in sales",
+  "my strength is that I learn quickly and I like working with people",
+  "I left my last job because I wanted to learn something new",
+  "we are two days behind because one developer fell sick",
+  "I suggest we move the deadline to Friday",
+  "we could drop one feature and finish the rest on time",
+  "I'm having some trouble with the new software",
+  "I'm having trouble sleeping these days",
+  "they have two sons one is a doctor and the other works abroad",
+  "people like us have to work hard",
+  "nobody told me about it",
+  "everyone was happy with the result",
+  "none of them have replied",
+  "one of my brothers lives in Canada",
+  "my friend has a car but he doesn't drive to work",
+  "my mother has been a teacher for twenty years",
+  "he has worked there since he finished college",
+  "I've known her since childhood",
+  "since then I have never eaten there again",
+  "since it was raining we stayed at home",
+  "since he has a car he can take us",
+  "I am at home since my office is closed today",
+  "it's cheaper than the other one but the quality isn't as good",
+  "I feel more confident now than before",
+  "this is the cheapest one in the shop",
+  "I want something cheaper please",
+  "do you have a bigger size",
+  "I'd like the blue one not the red one",
+  "not really I'm just looking",
+  "no thanks that's all",
+  "I don't think so",
+  "I don't think he will come today",
+  "I don't mind waiting",
+  "I don't know what to say",
+  "I don't know anyone here",
+  "I have no idea",
+  "he never listens to me",
+  "she asked me to wait outside",
+  "I asked him where he was going",
+  "I'll explain it to you later",
+  "let me explain the problem",
+  "she explained everything clearly",
+  "my teacher suggested this app",
+  "I was going to call you but I forgot",
+  "I forgot to bring my wallet",
+  "I used to live in Salem",
+  "I'm used to the noise now",
+  "I got married in 2012",
+  "we have been married for twelve years",
+  "my son is good at drawing and my daughter loves singing",
+  "he is good with children",
+  "I am not good at speaking in front of people",
+  "I was angry with him for a while",
+  "I usually go to work by bus but today I came by auto",
+  "I got home late last night",
+  "I get to the office at nine",
+  "I arrived at the station just in time",
+  "I am from Coimbatore but I live in Chennai now",
+  "I like both tea and coffee but I don't drink them at night",
+  "coffee please with less sugar",
+  "could I have a masala dosa and a filter coffee",
+  "can I pay by card",
+  "how much is it",
+  "that's too expensive can you give me a discount",
+  "I had a fever yesterday and I still have a headache",
+  "it started two days ago",
+  "I have had this cough for a week",
+  "I took a tablet but it didn't help",
+  "no I am not allergic to anything",
+  "I am allergic to dust",
+  "I'm taking medicine for blood pressure",
+  "I work as an accountant",
+  "I'm an accountant in a textile company",
+  "I am a software engineer at a small company",
+  "she is an English teacher",
+  "my daughter wants to be a doctor",
+  "he wants to become an engineer",
+  "I'm working on a new project now",
+  "we are waiting for the manager's approval",
+  "I am looking for a job in Chennai",
+  "I'm planning to start my own business",
+  "I hope to see you soon",
+  "it was nice talking to you",
+  "see you tomorrow morning",
+  "call me tonight if you are free",
+  "I was not at home last night",
+  "last week I went to Ooty with my family",
+  "we stayed there for three days and came back on Sunday",
+  "next month we are moving to a new house",
+  "in the evening I help my children with their homework",
+  "I have a lot of homework tonight",
+  "I need some information about the course",
+  "can I give you some advice",
+  "the furniture is new but the luggage is old",
+  "thank you for your help",
+  "thank you so much it means a lot to me",
+  "I did the work myself",
+  "my friend and I started the company",
+  "he gave it to my friend and me",
+  "I live near the bus stand",
+  "the shop is opposite the temple",
+  "turn left at the signal and go straight",
+  "it takes about ten minutes on foot",
+  "what are you doing this weekend",
+  "where are you from",
+  "how long have you been working here",
+  "why don't we meet at five",
+  "shall we go to a film",
+  "I'd love to but I'm busy",
+  "sounds good let's meet at six",
+  "I can't make it on Saturday how about Sunday",
+  "did you hear about the accident",
+  "have you ever been to Kerala",
+  "I have been to Kerala twice",
+  "I have never been abroad",
+  "he has gone to the market he will be back soon",
+  "I had already eaten when she called",
+  "if I had known I would have helped",
+  "I wish I had more time",
+  "I should have called you earlier",
+  "you could have told me",
+  "he must have forgotten",
+  "it might rain this evening",
+  "we may have to cancel the trip",
+  "I had to cancel the trip",
+  "you don't have to come",
+  "I had my hair cut yesterday",
+  "I made him wait",
+  "she made me laugh",
+  "they let us stay for free",
+  "he enjoys playing chess",
+  "I stopped eating sweets",
+  "I'm trying to lose weight",
+  "I want to speak English without fear",
+  "I understand English but I can't speak it well",
+  "when people speak fast I don't understand",
+  "please speak slowly",
+  "could you say that again please",
+  "sorry I didn't catch that",
+  "I didn't get your message",
+  "I got your message but I didn't have time to reply",
+  "he goes there every day",
+  "it happens every year",
+  "it depends",
+  "of course it does",
+  "I do like it",
+  "he does work hard",
+  "she did call me",
+  "I did finish it",
+  "that is what I did last year",
+  "that is how it works",
+  "he is the one who knows me",
+  "those who work here get free lunch",
+  "a friend of mine works there",
+  "both of my parents are retired",
+  "my parents live with us",
+  "my parents don't speak English",
+  "my brothers work in Dubai",
+  "my sister and her husband live in Trichy",
+  "the children are playing outside",
+  "my children go to a government school",
+  "the two of them have gone home",
+  "we went home and they stayed",
+  "I saw it on TV last night",
+  "open the door and switch off the light",
+  "close the window please it's cold",
+  "the TV doesn't work",
+  "the light in the hall is not working",
+  "the news is good",
+  "mathematics is hard for me",
+  "ten years is a long time",
+  "five hundred rupees is enough",
+  "a lot of my friends are teachers",
+  "there is a doctor and two nurses in the clinic",
+  "is there any milk left",
+  "there isn't any milk left",
+  "there are no seats",
+  "I am very interested in cricket",
+  "the match was very exciting",
+  "I am excited to start",
+  "I'm tired today because I worked late",
+  "it was a tiring day",
+  "he is boring when he talks about politics",
+  "I'm the elder son",
+  "my elder sister got married last year",
+  "it is better to start early",
+  "more and more people are learning English",
+  "the sooner the better",
+  "I like this more than that",
+  "I go to the temple on Fridays",
+  "we met on the fifth of June",
+  "I was born on a Monday",
+  "the office is closed on Sunday",
+  "on the last Monday of every month we have a meeting",
+  "I have a meeting at three today",
+  "this morning I had idli and coffee",
+  "I eat rice at night",
+  "my father drinks coffee in the morning"
+ ]
+}

@@ -10,6 +10,7 @@ import '../services/speaker.dart';
 import '../state/progress_controller.dart';
 import '../state/srs_controller.dart';
 import '../theme/app_theme.dart';
+import '../widgets/slip_notes.dart';
 import '../widgets/tamil_hint.dart';
 import 'result_screen.dart';
 
@@ -306,6 +307,7 @@ class _SpeakScreenState extends State<SpeakScreen> {
             passed: _passed,
             text: _feedbackText(),
           ),
+          if (_step != _Step.readAloud) SlipNotes([_heard]),
           const SizedBox(height: 14),
           Row(
             children: [

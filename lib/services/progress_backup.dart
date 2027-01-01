@@ -34,6 +34,7 @@ class ProgressBackup {
     'speed_best',
     'weekly_challenges_done',
     'voice_speed',
+    'learning_goal',
     'lesson_slips_v1',
     'srs_memories_v1',
     'plan_day',

@@ -2,11 +2,13 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../data/learning_goal.dart';
 import '../data/level_test.dart';
 import '../state/lesson_mistakes.dart';
 import '../state/progress_controller.dart';
 import '../theme/app_theme.dart';
 import '../widgets/mic_button.dart';
+import 'welcome_screen.dart';
 
 /// Your level: a level check that suggests where to start, and a test at
 /// the end of each level.
@@ -37,6 +39,39 @@ class _LevelScreenState extends State<LevelScreen> {
     await Navigator.of(context)
         .push(MaterialPageRoute<void>(builder: (_) => screen));
     await _load();
+  }
+
+  /// Lets the learner pick or change their goal. It counts from the next
+  /// day's path, and puts its conversations first straight away.
+  Future<void> _pickGoal(BuildContext context, SharedPreferences prefs) async {
+    final goal = await showModalBottomSheet<LearningGoal>(
+      context: context,
+      isScrollControlled: true,
+      showDragHandle: true,
+      builder: (sheet) => SafeArea(
+        child: ListView(
+          shrinkWrap: true,
+          padding: const EdgeInsets.fromLTRB(20, 0, 20, 20),
+          children: [
+            const Text('What do you want English for?',
+                style: TextStyle(fontSize: 18, fontWeight: FontWeight.w700)),
+            const SizedBox(height: 12),
+            for (final g in LearningGoal.values)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 10),
+                child: GoalTile(
+                  goal: g,
+                  selected: g == SavedGoal.read(prefs),
+                  onTap: () => Navigator.of(sheet).pop(g),
+                ),
+              ),
+          ],
+        ),
+      ),
+    );
+    if (goal == null) return;
+    await SavedGoal.save(prefs, goal);
+    if (mounted) setState(() {});
   }
 
   @override
@@ -82,6 +117,24 @@ class _LevelScreenState extends State<LevelScreen> {
           label: Text(placed == null
               ? 'Take the level check ($checkCount questions)'
               : 'Take the level check again'),
+        ),
+        const SizedBox(height: 12),
+        Material(
+          color: AppTheme.card(context),
+          borderRadius: BorderRadius.circular(AppTheme.radius),
+          child: ListTile(
+            key: const Key('level-goal'),
+            shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(AppTheme.radius)),
+            leading: const Icon(Icons.flag_circle_rounded,
+                color: AppTheme.primary),
+            title: const Text('My goal',
+                style: TextStyle(fontWeight: FontWeight.w700)),
+            subtitle: Text(SavedGoal.read(prefs)?.title ??
+                'Pick why you want to speak English'),
+            trailing: const Icon(Icons.chevron_right_rounded),
+            onTap: () => _pickGoal(context, prefs),
+          ),
         ),
         const SizedBox(height: 24),
         Text('END-OF-LEVEL TESTS',

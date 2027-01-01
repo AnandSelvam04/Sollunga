@@ -3,14 +3,18 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../data/dialogues.dart';
 import '../data/grammar_lessons.dart';
+import '../data/learning_goal.dart';
 import '../data/level_test.dart';
 import '../data/linking_lessons.dart';
 import '../data/mistake_lessons.dart';
+import '../data/scenes.dart';
 import '../data/sentence_patterns.dart';
 import '../data/sound_lessons.dart';
 import '../data/verb_lessons.dart';
+import '../data/work_lessons.dart';
 import '../models/dialogue.dart';
 import '../models/grammar_lesson.dart';
+import '../models/scene.dart';
 import '../models/sentence_pattern.dart';
 import '../models/sound_lesson.dart';
 import '../services/reminders.dart';
@@ -42,7 +46,7 @@ extension PlanStepInfo on PlanStep {
 
 /// The ways of using English that take turns as the last step of the path,
 /// one a day.
-enum PracticeKind { reply, listen, pattern, speak, rolePlay }
+enum PracticeKind { reply, listen, pattern, speak, rolePlay, conversation }
 
 extension PracticeKindInfo on PracticeKind {
   String get title {
@@ -57,6 +61,8 @@ extension PracticeKindInfo on PracticeKind {
         return 'Speak It';
       case PracticeKind.rolePlay:
         return 'Speak your part';
+      case PracticeKind.conversation:
+        return 'Conversation';
     }
   }
 }
@@ -71,6 +77,7 @@ class DailyPlan {
     required this.practice,
     this.dialogue,
     this.pattern,
+    this.scene,
   });
 
   /// The steps for today, in order.
@@ -86,6 +93,10 @@ class DailyPlan {
 
   /// The pattern, when [practice] is a sentence pattern.
   final SentencePattern? pattern;
+
+  /// The conversation that changes with the answers, when [practice] is
+  /// one.
+  final Scene? scene;
 }
 
 /// Keeps today's 5-minute plan (one lesson, one sound, a word review and
@@ -151,8 +162,13 @@ class PlanController extends ChangeNotifier {
 
   /// Lessons in the order the plan offers them: grammar, verbs, common
   /// mistakes and connecting words, taking turns so each day feels different.
-  static List<GrammarLesson> get lessonOrder {
+  static List<GrammarLesson> get lessonOrder => lessonsFor(null);
+
+  /// The same for someone learning for [goal]: the lessons on English at
+  /// work take turns too when the goal is a job or work.
+  static List<GrammarLesson> lessonsFor(LearningGoal? goal) {
     final groups = [
+      if (goal?.addsWorkLessons ?? false) WorkLessons.all,
       GrammarLessons.all,
       VerbLessons.all,
       MistakeLessons.all,
@@ -241,13 +257,14 @@ class PlanController extends ChangeNotifier {
     if (_day != _today) {
       _startDay(progress, trickyCount: trickyCount, mistakesDue: mistakesDue);
     }
-    final lessons = lessonOrder;
+    final lessons = lessonsFor(goal);
     final lesson = lessons.firstWhere((l) => l.id == _lessonId,
         orElse: () => lessons.first);
     final sound = SoundLessons.all.firstWhere((s) => s.id == _soundId,
         orElse: () => SoundLessons.all.first);
     Dialogue? dialogue;
     SentencePattern? pattern;
+    Scene? scene;
     var practice = _practice;
     if (practice == PracticeKind.listen || practice == PracticeKind.rolePlay) {
       dialogue = _byId(Dialogues.all, (d) => d.id);
@@ -255,6 +272,9 @@ class PlanController extends ChangeNotifier {
     } else if (practice == PracticeKind.pattern) {
       pattern = _byId(SentencePatterns.all, (p) => p.id);
       if (pattern == null) practice = PracticeKind.reply;
+    } else if (practice == PracticeKind.conversation) {
+      scene = _byId(Scenes.all, (s) => s.id);
+      if (scene == null) practice = PracticeKind.reply;
     }
     return DailyPlan(
       steps: _steps,
@@ -263,6 +283,7 @@ class PlanController extends ChangeNotifier {
       practice: practice,
       dialogue: dialogue,
       pattern: pattern,
+      scene: scene,
     );
   }
 
@@ -292,7 +313,7 @@ class PlanController extends ChangeNotifier {
       PlanStep.sound,
       PlanStep.practice,
     ];
-    final lessons = lessonOrder;
+    final lessons = lessonsFor(goal);
     final day = _dayNumber;
     bool notPassed(GrammarLesson l) =>
         progress.grammarBest(l.id) < l.questions.length;
@@ -337,8 +358,31 @@ class PlanController extends ChangeNotifier {
           .firstWhere((p) => progress.patternBest(p.id) < p.prompts.length,
               orElse: () => all[day % all.length])
           .id;
+    } else if (_practice == PracticeKind.conversation &&
+        Scenes.all.isNotEmpty) {
+      // One for the learner's goal and level, not done yet where there is
+      // one.
+      bool fits(Scene s) => s.level <= startLevel;
+      final forGoal = Scenes.forGoal(goal).where(fits).toList();
+      final others = Scenes.all.where(fits).toList();
+      final pool = [
+        ...forGoal,
+        ...others.where((s) => !forGoal.contains(s)),
+      ];
+      final from = pool.isEmpty ? Scenes.all : pool;
+      _practiceItem = from
+          .firstWhere((s) => progress.grammarBest(s.id) == 0,
+              orElse: () => from[day % from.length])
+          .id;
     }
     _save();
+  }
+
+  /// The goal picked on the welcome screen, or null for someone who never
+  /// picked one.
+  LearningGoal? get goal {
+    final p = _prefs;
+    return p == null ? null : SavedGoal.read(p);
   }
 
   /// The level the plan's lessons start at, from 1 to 3: the one the level

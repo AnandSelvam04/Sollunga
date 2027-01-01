@@ -1,0 +1,764 @@
+[
+ {
+  "scene": "scene-tea-shop",
+  "node": "order",
+  "said": "one tea",
+  "reply": "One tea"
+ },
+ {
+  "scene": "scene-tea-shop",
+  "node": "order",
+  "said": "I don't like tea give me coffee",
+  "reply": "One coffee"
+ },
+ {
+  "scene": "scene-tea-shop",
+  "node": "order",
+  "said": "give me one strong coffee",
+  "reply": "One coffee"
+ },
+ {
+  "scene": "scene-tea-shop",
+  "node": "order",
+  "said": "what do you have to eat",
+  "reply": "The vadas"
+ },
+ {
+  "scene": "scene-tea-shop",
+  "node": "order",
+  "said": "cold water please",
+  "reply": "Good choice"
+ },
+ {
+  "scene": "scene-tea-shop",
+  "node": "order",
+  "said": "my uncle is a policeman",
+  "reply": "-missed"
+ },
+ {
+  "scene": "scene-tea-shop",
+  "node": "order",
+  "said": "can you repeat please",
+  "reply": "-repeat"
+ },
+ {
+  "scene": "scene-tea-shop",
+  "node": "order",
+  "said": "I don't know",
+  "reply": "-unsure"
+ },
+ {
+  "scene": "scene-tea-shop",
+  "node": "sugar",
+  "said": "no",
+  "reply": "No sugar"
+ },
+ {
+  "scene": "scene-tea-shop",
+  "node": "sugar",
+  "said": "yes",
+  "reply": "Nice and sweet"
+ },
+ {
+  "scene": "scene-tea-shop",
+  "node": "sugar",
+  "said": "I don't want sugar",
+  "reply": "No sugar"
+ },
+ {
+  "scene": "scene-tea-shop",
+  "node": "sugar",
+  "said": "I have diabetes so no sugar",
+  "reply": "No sugar"
+ },
+ {
+  "scene": "scene-tea-shop",
+  "node": "sugar",
+  "said": "normal sugar",
+  "reply": "Nice and sweet"
+ },
+ {
+  "scene": "scene-tea-shop",
+  "node": "sugar",
+  "said": "not too sweet",
+  "reply": "Just a little"
+ },
+ {
+  "scene": "scene-tea-shop",
+  "node": "sugar",
+  "said": "half spoon",
+  "reply": "Just a little"
+ },
+ {
+  "scene": "scene-tea-shop",
+  "node": "strong",
+  "said": "not too strong",
+  "reply": "Smooth"
+ },
+ {
+  "scene": "scene-tea-shop",
+  "node": "strong",
+  "said": "very strong",
+  "reply": "One strong"
+ },
+ {
+  "scene": "scene-tea-shop",
+  "node": "strong",
+  "said": "I don't like it strong",
+  "reply": "-missed"
+ },
+ {
+  "scene": "scene-tea-shop",
+  "node": "ice",
+  "said": "no thanks",
+  "reply": "No ice"
+ },
+ {
+  "scene": "scene-tea-shop",
+  "node": "ice",
+  "said": "don't put ice",
+  "reply": "No ice"
+ },
+ {
+  "scene": "scene-tea-shop",
+  "node": "ice",
+  "said": "okay",
+  "reply": "Nice and cold"
+ },
+ {
+  "scene": "scene-tea-shop",
+  "node": "snack",
+  "said": "no I'm full",
+  "reply": "No problem"
+ },
+ {
+  "scene": "scene-tea-shop",
+  "node": "snack",
+  "said": "two samosas",
+  "reply": "You'll like it"
+ },
+ {
+  "scene": "scene-tea-shop",
+  "node": "snack",
+  "said": "yes please",
+  "reply": "You'll like it"
+ },
+ {
+  "scene": "scene-tea-shop",
+  "node": "snack",
+  "said": "I don't want vada",
+  "reply": "No problem"
+ },
+ {
+  "scene": "scene-tea-shop",
+  "node": "here",
+  "said": "I will sit here",
+  "reply": "Sit anywhere"
+ },
+ {
+  "scene": "scene-tea-shop",
+  "node": "here",
+  "said": "parcel please",
+  "reply": "I'll pack"
+ },
+ {
+  "scene": "scene-tea-shop",
+  "node": "here",
+  "said": "I want to take it to my office",
+  "reply": "I'll pack"
+ },
+ {
+  "scene": "scene-tea-shop",
+  "node": "pay",
+  "said": "can I use google pay",
+  "reply": "Scan"
+ },
+ {
+  "scene": "scene-tea-shop",
+  "node": "pay",
+  "said": "here is fifty rupees",
+  "reply": "Thank you"
+ },
+ {
+  "scene": "scene-tea-shop",
+  "node": "pay",
+  "said": "why so much it is too expensive",
+  "reply": "It's fresh milk"
+ },
+ {
+  "scene": "scene-new-neighbour",
+  "node": "name",
+  "said": "Arun",
+  "reply": "Nice to meet"
+ },
+ {
+  "scene": "scene-new-neighbour",
+  "node": "name",
+  "said": "hello my name is Selvam",
+  "reply": "Nice to meet"
+ },
+ {
+  "scene": "scene-new-neighbour",
+  "node": "from",
+  "said": "Madurai",
+  "reply": "I see"
+ },
+ {
+  "scene": "scene-new-neighbour",
+  "node": "from",
+  "said": "I am native of Trichy",
+  "reply": "Oh, I've heard"
+ },
+ {
+  "scene": "scene-new-neighbour",
+  "node": "from",
+  "said": "no I came from Kerala two years back",
+  "reply": "Oh, I've heard"
+ },
+ {
+  "scene": "scene-new-neighbour",
+  "node": "work",
+  "said": "I am working in a textile shop",
+  "reply": "That sounds"
+ },
+ {
+  "scene": "scene-new-neighbour",
+  "node": "work",
+  "said": "I don't work I take care of my kids",
+  "reply": "That's the busiest"
+ },
+ {
+  "scene": "scene-new-neighbour",
+  "node": "work",
+  "said": "I am doing my own business",
+  "reply": "That sounds"
+ },
+ {
+  "scene": "scene-new-neighbour",
+  "node": "family",
+  "said": "me my wife and two kids",
+  "reply": "My son"
+ },
+ {
+  "scene": "scene-new-neighbour",
+  "node": "family",
+  "said": "we are four people",
+  "reply": "-missed"
+ },
+ {
+  "scene": "scene-new-neighbour",
+  "node": "visit",
+  "said": "sure I will come",
+  "reply": "Wonderful"
+ },
+ {
+  "scene": "scene-new-neighbour",
+  "node": "visit",
+  "said": "no sorry I can't come today",
+  "reply": "No problem at all"
+ },
+ {
+  "scene": "scene-new-neighbour",
+  "node": "visit",
+  "said": "why not",
+  "reply": "Wonderful"
+ },
+ {
+  "scene": "scene-clothes-shop",
+  "node": "what",
+  "said": "show me some jeans",
+  "reply": "Yes, we have"
+ },
+ {
+  "scene": "scene-clothes-shop",
+  "node": "colour",
+  "said": "I don't like red I want green",
+  "reply": "Good taste"
+ },
+ {
+  "scene": "scene-clothes-shop",
+  "node": "size",
+  "said": "size forty",
+  "reply": "Here you are"
+ },
+ {
+  "scene": "scene-clothes-shop",
+  "node": "fit",
+  "said": "no it is not good",
+  "reply": "No problem"
+ },
+ {
+  "scene": "scene-clothes-shop",
+  "node": "fit",
+  "said": "it is too big for me",
+  "reply": "Here's one size smaller"
+ },
+ {
+  "scene": "scene-clothes-shop",
+  "node": "fit",
+  "said": "super it is perfect",
+  "reply": "It really suits"
+ },
+ {
+  "scene": "scene-clothes-shop",
+  "node": "price",
+  "said": "too costly reduce the price",
+  "reply": "For you"
+ },
+ {
+  "scene": "scene-clothes-shop",
+  "node": "price",
+  "said": "ok pack it",
+  "reply": "Thank you"
+ },
+ {
+  "scene": "scene-clothes-shop",
+  "node": "deal",
+  "said": "okay fine",
+  "reply": "Here's your bag"
+ },
+ {
+  "scene": "scene-clothes-shop",
+  "node": "deal",
+  "said": "no it's still too much",
+  "reply": "No problem"
+ },
+ {
+  "scene": "scene-doctor",
+  "node": "what",
+  "said": "I am having fever and body pain",
+  "reply": "Let me check"
+ },
+ {
+  "scene": "scene-doctor",
+  "node": "what",
+  "said": "my leg is paining",
+  "reply": "I see. That"
+ },
+ {
+  "scene": "scene-doctor",
+  "node": "since",
+  "said": "from yesterday",
+  "reply": "Good that"
+ },
+ {
+  "scene": "scene-doctor",
+  "node": "since",
+  "said": "last ten days",
+  "reply": "That's quite long"
+ },
+ {
+  "scene": "scene-doctor",
+  "node": "medicine",
+  "said": "I took dolo 650",
+  "reply": "All right"
+ },
+ {
+  "scene": "scene-doctor",
+  "node": "medicine",
+  "said": "no medicine",
+  "reply": "That's fine"
+ },
+ {
+  "scene": "scene-doctor",
+  "node": "allergy",
+  "said": "no",
+  "reply": "Good. Take"
+ },
+ {
+  "scene": "scene-doctor",
+  "node": "allergy",
+  "said": "yes I get a rash",
+  "reply": "Thank you"
+ },
+ {
+  "scene": "scene-doctor",
+  "node": "question",
+  "said": "can I eat rice",
+  "reply": "Eat light"
+ },
+ {
+  "scene": "scene-doctor",
+  "node": "question",
+  "said": "how many days should I take it",
+  "reply": "Come back"
+ },
+ {
+  "scene": "scene-doctor",
+  "node": "question",
+  "said": "no doctor thank you",
+  "reply": "You're welcome"
+ },
+ {
+  "scene": "scene-weekend",
+  "node": "free",
+  "said": "I am free tell me",
+  "reply": "Great"
+ },
+ {
+  "scene": "scene-weekend",
+  "node": "free",
+  "said": "no I am busy",
+  "reply": "What about"
+ },
+ {
+  "scene": "scene-weekend",
+  "node": "free",
+  "said": "not free on Saturday",
+  "reply": "What about"
+ },
+ {
+  "scene": "scene-weekend",
+  "node": "what",
+  "said": "beach is good",
+  "reply": "Perfect"
+ },
+ {
+  "scene": "scene-weekend",
+  "node": "what",
+  "said": "I don't like the beach let's see a movie",
+  "reply": "Nice"
+ },
+ {
+  "scene": "scene-weekend",
+  "node": "what",
+  "said": "let's go shopping",
+  "reply": "I like that idea"
+ },
+ {
+  "scene": "scene-weekend",
+  "node": "travel",
+  "said": "no I will come myself",
+  "reply": "All right"
+ },
+ {
+  "scene": "scene-weekend",
+  "node": "travel",
+  "said": "ok pick me up",
+  "reply": "Done"
+ },
+ {
+  "scene": "scene-weekend",
+  "node": "friend",
+  "said": "ok bring him",
+  "reply": "Thanks"
+ },
+ {
+  "scene": "scene-weekend",
+  "node": "friend",
+  "said": "no not this time",
+  "reply": "I understand"
+ },
+ {
+  "scene": "scene-missed-train",
+  "node": "problem",
+  "said": "I missed the train what can I do",
+  "reply": "Oh, I'm sorry"
+ },
+ {
+  "scene": "scene-missed-train",
+  "node": "why",
+  "said": "heavy rain and traffic",
+  "reply": "Ah, the traffic"
+ },
+ {
+  "scene": "scene-missed-train",
+  "node": "why",
+  "said": "I woke up late",
+  "reply": "It happens to everyone"
+ },
+ {
+  "scene": "scene-missed-train",
+  "node": "which",
+  "said": "I want to go early",
+  "reply": "The four"
+ },
+ {
+  "scene": "scene-missed-train",
+  "node": "which",
+  "said": "four",
+  "reply": "The four"
+ },
+ {
+  "scene": "scene-missed-train",
+  "node": "seat",
+  "said": "near the window",
+  "reply": "A window"
+ },
+ {
+  "scene": "scene-missed-train",
+  "node": "refund",
+  "said": "will I get my money back",
+  "reply": "I'm afraid not"
+ },
+ {
+  "scene": "scene-missed-train",
+  "node": "refund",
+  "said": "nothing thank you",
+  "reply": "You're welcome"
+ },
+ {
+  "scene": "scene-internet",
+  "node": "problem",
+  "said": "my wifi is not connecting",
+  "reply": "I'm very sorry"
+ },
+ {
+  "scene": "scene-internet",
+  "node": "problem",
+  "said": "internet speed is low",
+  "reply": "I'm sorry about that"
+ },
+ {
+  "scene": "scene-internet",
+  "node": "since",
+  "said": "from morning",
+  "reply": "Thank you"
+ },
+ {
+  "scene": "scene-internet",
+  "node": "restart",
+  "said": "yes I did",
+  "reply": "Thank you for trying"
+ },
+ {
+  "scene": "scene-internet",
+  "node": "restart",
+  "said": "no",
+  "reply": "Please try"
+ },
+ {
+  "scene": "scene-internet",
+  "node": "light",
+  "said": "red light is blinking",
+  "reply": "That means"
+ },
+ {
+  "scene": "scene-internet",
+  "node": "light",
+  "said": "green",
+  "reply": "Wonderful"
+ },
+ {
+  "scene": "scene-internet",
+  "node": "light",
+  "said": "it is not green",
+  "reply": "-missed"
+ },
+ {
+  "scene": "scene-internet",
+  "node": "visit",
+  "said": "no I have office",
+  "reply": "No problem"
+ },
+ {
+  "scene": "scene-internet",
+  "node": "visit",
+  "said": "ok no problem",
+  "reply": "Done"
+ },
+ {
+  "scene": "scene-internet",
+  "node": "else",
+  "said": "no thank you",
+  "reply": "You're welcome"
+ },
+ {
+  "scene": "scene-ask-leave",
+  "node": "ask",
+  "said": "I need leave sir",
+  "reply": "All right"
+ },
+ {
+  "scene": "scene-ask-leave",
+  "node": "why",
+  "said": "there is a function in my village",
+  "reply": "Congratulations"
+ },
+ {
+  "scene": "scene-ask-leave",
+  "node": "why",
+  "said": "I want to take my father to the hospital",
+  "reply": "I'm sorry"
+ },
+ {
+  "scene": "scene-ask-leave",
+  "node": "when",
+  "said": "next Monday and Tuesday",
+  "reply": "Let me check"
+ },
+ {
+  "scene": "scene-ask-leave",
+  "node": "when",
+  "said": "I need ten days",
+  "reply": "That's quite long"
+ },
+ {
+  "scene": "scene-ask-leave",
+  "node": "long",
+  "said": "no sir it is difficult",
+  "reply": "I understand"
+ },
+ {
+  "scene": "scene-ask-leave",
+  "node": "long",
+  "said": "okay I will work from home",
+  "reply": "That would help"
+ },
+ {
+  "scene": "scene-ask-leave",
+  "node": "cover",
+  "said": "my colleague Ramesh will do it",
+  "reply": "Good"
+ },
+ {
+  "scene": "scene-ask-leave",
+  "node": "form",
+  "said": "okay sir",
+  "reply": "Perfect"
+ },
+ {
+  "scene": "scene-interview",
+  "node": "about",
+  "said": "I am a fresher I completed BCom this year",
+  "reply": "So this"
+ },
+ {
+  "scene": "scene-interview",
+  "node": "about",
+  "said": "I have worked as a cashier for three years",
+  "reply": "Thank you. Your"
+ },
+ {
+  "scene": "scene-interview",
+  "node": "leave",
+  "said": "my old company closed",
+  "reply": "That sounds difficult"
+ },
+ {
+  "scene": "scene-interview",
+  "node": "strength",
+  "said": "hard work",
+  "reply": "Our manager"
+ },
+ {
+  "scene": "scene-interview",
+  "node": "strength",
+  "said": "I have good communication skills",
+  "reply": "People skills"
+ },
+ {
+  "scene": "scene-interview",
+  "node": "difficult",
+  "said": "one day my computer crashed and I lost my file",
+  "reply": "Thank you, that's"
+ },
+ {
+  "scene": "scene-interview",
+  "node": "ask",
+  "said": "what is the working time",
+  "reply": "You'd start"
+ },
+ {
+  "scene": "scene-interview",
+  "node": "ask",
+  "said": "no questions",
+  "reply": "Good, then"
+ },
+ {
+  "scene": "scene-interview",
+  "node": "start",
+  "said": "after thirty days",
+  "reply": "That's normal"
+ },
+ {
+  "scene": "scene-interview",
+  "node": "start",
+  "said": "any time",
+  "reply": "That's very helpful"
+ },
+ {
+  "scene": "scene-project-late",
+  "node": "update",
+  "said": "no it's not finished yet",
+  "reply": "Oh."
+ },
+ {
+  "scene": "scene-project-late",
+  "node": "update",
+  "said": "yes it's ready",
+  "reply": "Really"
+ },
+ {
+  "scene": "scene-project-late",
+  "node": "why",
+  "said": "our developer left the company",
+  "reply": "I'm sorry"
+ },
+ {
+  "scene": "scene-project-late",
+  "node": "why",
+  "said": "the server was down",
+  "reply": "Thank you"
+ },
+ {
+  "scene": "scene-project-late",
+  "node": "newdate",
+  "said": "by next Friday",
+  "reply": "I can work"
+ },
+ {
+  "scene": "scene-project-late",
+  "node": "newdate",
+  "said": "I am not sure",
+  "reply": "All right, but"
+ },
+ {
+  "scene": "scene-project-late",
+  "node": "toolate",
+  "said": "we can work on weekends",
+  "reply": "Thank you"
+ },
+ {
+  "scene": "scene-project-late",
+  "node": "toolate",
+  "said": "no it's not possible",
+  "reply": "I respect"
+ },
+ {
+  "scene": "scene-project-late",
+  "node": "help",
+  "said": "nothing we are fine",
+  "reply": "Good. Just"
+ },
+ {
+  "scene": "scene-project-late",
+  "node": "help",
+  "said": "we need your approval on the design",
+  "reply": "Of course"
+ },
+ {
+  "scene": "scene-project-late",
+  "node": "trust",
+  "said": "we will plan better",
+  "reply": "That sounds"
+ },
+ {
+  "scene": "scene-project-late",
+  "node": "trust",
+  "said": "we will give weekly reports",
+  "reply": "A regular"
+ },
+ {
+  "scene": "scene-new-neighbour",
+  "node": "work",
+  "said": "I am not working now",
+  "reply": "That's fine"
+ },
+ {
+  "scene": "scene-internet",
+  "node": "restart",
+  "said": "I don't know how to do it",
+  "reply": "Turn off"
+ }
+]

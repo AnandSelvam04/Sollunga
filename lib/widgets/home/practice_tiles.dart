@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../models/topic.dart';
+import '../../screens/conversations_screen.dart';
 import '../../screens/fluency_screen.dart';
 import '../../screens/grammar_screen.dart';
 import '../../screens/level_screen.dart';
@@ -87,6 +88,15 @@ class PracticeTiles extends StatelessWidget {
         ),
         const SizedBox(height: 24),
         const SectionTitle(title: 'Speak'),
+        const SizedBox(height: 12),
+        WideTile(
+          key: const Key('home-conversations'),
+          icon: Icons.forum_rounded,
+          title: 'Conversations',
+          subtitle: 'Answer in your own words, and the talk follows you',
+          colors: ConversationsScreen.colors,
+          onTap: () => open(const ConversationsScreen()),
+        ),
         const SizedBox(height: 12),
         CardGrid(children: [
           card(
