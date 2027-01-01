@@ -172,7 +172,9 @@ void main() {
     await _tap(tester, 'welcome-beginner');
     expect(find.byKey(const Key('welcome-ready')), findsOneWidget);
     // A beginner is pointed to a conversation they can manage.
-    expect(find.textContaining('Meeting a new neighbour'), findsOneWidget);
+    await tester.scrollUntilVisible(
+        find.textContaining('Meeting a new neighbour'), 100,
+        scrollable: find.byType(Scrollable).first);
     expect(tester.takeException(), isNull);
   });
 
