@@ -26,9 +26,15 @@ class Scenes {
     return null;
   }
 
-  /// The conversations that help with [goal], easiest first. Empty when no
-  /// goal has been picked.
-  static List<Scene> forGoal(LearningGoal? goal) => goal == null
-      ? const []
-      : all.where((s) => s.goals.contains(goal.name)).toList();
+  /// The conversations that help with [goal]: the ones made for it, then
+  /// the others, easiest first in each. Empty when no goal has been picked.
+  static List<Scene> forGoal(LearningGoal? goal) {
+    if (goal == null) return const [];
+    final helps = all.where((s) => s.goals.contains(goal.name));
+    bool madeFor(Scene s) => s.goals.first == goal.name;
+    return [
+      ...helps.where(madeFor),
+      ...helps.where((s) => !madeFor(s)),
+    ];
+  }
 }

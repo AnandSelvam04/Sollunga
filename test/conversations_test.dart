@@ -146,6 +146,11 @@ void main() {
         expect(Scenes.forGoal(goal), isNotEmpty, reason: goal.name);
       }
       expect(Scenes.forGoal(null), isEmpty);
+      // The ones made for the goal come before the ones that also help.
+      expect(Scenes.forGoal(LearningGoal.work).first.id, 'scene-ask-leave');
+      expect(Scenes.forGoal(LearningGoal.interview).first.id,
+          'scene-interview');
+      expect(Scenes.forGoal(LearningGoal.daily).first.id, 'scene-tea-shop');
       final names = LearningGoal.values.map((g) => g.name).toSet();
       for (final s in Scenes.all) {
         expect(names, containsAll(s.goals), reason: s.id);

@@ -4,8 +4,8 @@
   "title": "At the tea shop",
   "level": 1,
   "goals": [
-   "basics",
-   "daily"
+   "daily",
+   "basics"
   ],
   "partner": "Kumar",
   "icon": "cafe",
@@ -619,8 +619,8 @@
   "title": "Meeting a new neighbour",
   "level": 1,
   "goals": [
-   "basics",
    "daily",
+   "basics",
    "interview"
   ],
   "partner": "Meena",
@@ -1077,8 +1077,8 @@
   "title": "Buying clothes",
   "level": 1,
   "goals": [
-   "basics",
-   "daily"
+   "daily",
+   "basics"
   ],
   "partner": "Latha",
   "icon": "shirt",

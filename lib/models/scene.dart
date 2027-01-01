@@ -122,7 +122,8 @@ class Scene {
   /// 1 = beginner, 2 = intermediate, 3 = advanced.
   final int level;
 
-  /// The names of the learning goals this conversation helps with.
+  /// The names of the learning goals this conversation helps with, the one
+  /// it helps most first.
   final List<String> goals;
 
   /// Who the learner talks to.

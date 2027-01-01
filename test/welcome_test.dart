@@ -171,6 +171,8 @@ void main() {
     await _tap(tester, 'goal-interview');
     await _tap(tester, 'welcome-beginner');
     expect(find.byKey(const Key('welcome-ready')), findsOneWidget);
+    // A beginner is pointed to a conversation they can manage.
+    expect(find.textContaining('Meeting a new neighbour'), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
 

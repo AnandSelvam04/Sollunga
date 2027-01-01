@@ -260,6 +260,9 @@ class _WelcomeScreenState extends State<WelcomeScreen> {
     final level = LevelTest.placed(widget.prefs) ?? 1;
     final goal = _goal ?? LearningGoal.daily;
     final scenes = Scenes.forGoal(goal);
+    // One they can manage now, where the goal has one.
+    final first = scenes.where((s) => s.level <= level).firstOrNull ??
+        scenes.firstOrNull;
     Widget line(IconData icon, String text) => Padding(
           padding: const EdgeInsets.only(bottom: 14),
           child: Row(
@@ -283,11 +286,11 @@ class _WelcomeScreenState extends State<WelcomeScreen> {
       const SizedBox(height: 22),
       line(Icons.route_rounded,
           "Today's path gives you a few short steps each day, at your level."),
-      if (scenes.isNotEmpty)
+      if (first != null)
         line(
             Icons.forum_rounded,
             'For "${goal.title}", try the conversation '
-            '"${scenes.first.title}". You answer in your own words.'),
+            '"${first.title}". You answer in your own words.'),
       line(Icons.explore_rounded,
           'You can change your goal or level any time in Practice, under '
           'Your level.'),
