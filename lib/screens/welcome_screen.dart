@@ -19,11 +19,11 @@ class WelcomeGate extends StatefulWidget {
   const WelcomeGate({super.key});
 
   /// True once the welcome is finished, false once it has started.
-  static const String key = 'welcome_done';
+  static const String doneKey = 'welcome_done';
 
   /// Whether [prefs] belongs to someone who should see the welcome.
   static bool isNeeded(SharedPreferences prefs) {
-    final done = prefs.getBool(key);
+    final done = prefs.getBool(doneKey);
     if (done != null) return !done;
     return !hasProgress(prefs);
   }
@@ -50,7 +50,7 @@ class _WelcomeGateState extends State<WelcomeGate> {
     final needed = WelcomeGate.isNeeded(prefs);
     // Saved before anything else, so someone who closes the app halfway
     // comes back to the welcome, and someone with progress never sees it.
-    await prefs.setBool(WelcomeGate.key, !needed);
+    await prefs.setBool(WelcomeGate.doneKey, !needed);
     if (!mounted) return;
     setState(() {
       _prefs = prefs;
@@ -59,7 +59,7 @@ class _WelcomeGateState extends State<WelcomeGate> {
   }
 
   Future<void> _done() async {
-    await _prefs!.setBool(WelcomeGate.key, true);
+    await _prefs!.setBool(WelcomeGate.doneKey, true);
     if (mounted) setState(() => _needed = false);
   }
 

@@ -75,7 +75,7 @@ void main() {
         findsOneWidget);
     await _tap(tester, 'welcome-start');
     expect(_home, findsOneWidget);
-    expect(prefs.getBool(WelcomeGate.key), isTrue);
+    expect(prefs.getBool(WelcomeGate.doneKey), isTrue);
 
     // It is not shown again.
     await _pump(tester);
@@ -122,7 +122,7 @@ void main() {
       final prefs = await _open(tester, prefs: old);
       expect(_welcome, findsNothing);
       expect(_home, findsOneWidget);
-      expect(prefs.getBool(WelcomeGate.key), isTrue);
+      expect(prefs.getBool(WelcomeGate.doneKey), isTrue);
       expect(prefs.getInt('xp'), old['xp']);
       expect(prefs.getInt('day_streak'), old['day_streak']);
     }
@@ -171,7 +171,7 @@ void main() {
 
   test('the goal is part of a backup, the welcome itself is not', () {
     expect(ProgressBackup.isProgressKey(SavedGoal.key), isTrue);
-    expect(ProgressBackup.isProgressKey(WelcomeGate.key), isFalse);
+    expect(ProgressBackup.isProgressKey(WelcomeGate.doneKey), isFalse);
   });
 
   group('the daily path follows the goal', () {

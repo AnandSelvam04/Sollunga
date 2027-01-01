@@ -37,7 +37,7 @@ List<String> _rightSentences() {
     out.addAll(d.lines.map((l) => l.text));
   }
   for (final c in Story.all) {
-    out.addAll(c.lines.map((l) => l.text));
+    out.addAll(c.dialogue.lines.map((l) => l.text));
   }
   for (final l in [
     ...GrammarLessons.all,
