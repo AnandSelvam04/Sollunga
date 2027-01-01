@@ -58,6 +58,11 @@ Future<_App> _show(
 }
 
 Future<void> _tap(WidgetTester tester, String key) async {
+  if (find.byKey(Key(key)).evaluate().isEmpty) {
+    // Further down a list on a small screen.
+    await tester.scrollUntilVisible(find.byKey(Key(key)), 200,
+        scrollable: find.byType(Scrollable).first);
+  }
   await tester.ensureVisible(find.byKey(Key(key)));
   await tester.pumpAndSettle();
   await tester.tap(find.byKey(Key(key)));

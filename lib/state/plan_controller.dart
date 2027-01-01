@@ -258,7 +258,9 @@ class PlanController extends ChangeNotifier {
       _startDay(progress, trickyCount: trickyCount, mistakesDue: mistakesDue);
     }
     final lessons = lessonsFor(goal);
-    final lesson = lessons.firstWhere((l) => l.id == _lessonId,
+    // Today's lesson stays the same even if the goal was changed today.
+    final lesson = [...lessons, ...WorkLessons.all].firstWhere(
+        (l) => l.id == _lessonId,
         orElse: () => lessons.first);
     final sound = SoundLessons.all.firstWhere((s) => s.id == _soundId,
         orElse: () => SoundLessons.all.first);
