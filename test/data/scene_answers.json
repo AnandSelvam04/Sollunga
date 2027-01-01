@@ -760,5 +760,29 @@
   "node": "restart",
   "said": "I don't know how to do it",
   "reply": "Turn off"
+ },
+ {
+  "scene": "scene-clothes-shop",
+  "node": "what",
+  "said": "I want a silk saree for my sister",
+  "reply": "How nice"
+ },
+ {
+  "scene": "scene-clothes-shop",
+  "node": "saree",
+  "said": "dark green",
+  "reply": "A lovely"
+ },
+ {
+  "scene": "scene-clothes-shop",
+  "node": "blouse",
+  "said": "yes matching blouse",
+  "reply": "They look"
+ },
+ {
+  "scene": "scene-clothes-shop",
+  "node": "blouse",
+  "said": "no need",
+  "reply": "No problem"
  }
 ]

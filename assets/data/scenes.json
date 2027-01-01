@@ -1126,10 +1126,10 @@
        "festival",
        "silk"
       ],
-      "to": "colour",
+      "to": "saree",
       "reply": [
-       "How nice, a special day! These silk ones are new.",
-       "நல்லது, சிறப்பு நாள்! இந்தப் பட்டுகள் புதிது."
+       "How nice! These silk sarees are new.",
+       "நல்லது! இந்தப் பட்டுப் புடவைகள் புதிது."
       ]
      },
      {
@@ -1244,6 +1244,136 @@
       "இந்த நீல நிறத்தைக் காட்டுகிறேன்."
      ],
      "to": "size"
+    }
+   },
+   "saree": {
+    "say": [
+     "Which colour are you thinking of?",
+     "எந்த நிறம் நினைக்கிறீர்கள்?"
+    ],
+    "again": [
+     "Do you like bright colours or dark colours?",
+     "பளிச்சென்ற நிறங்களா, அடர் நிறங்களா?"
+    ],
+    "ideas": [
+     "Something red or maroon.",
+     "A light colour, please.",
+     "What do you suggest?"
+    ],
+    "paths": [
+     {
+      "when": [
+       "suggest",
+       "any",
+       "anything",
+       "no idea",
+       "not sure",
+       "you choose",
+       "up to you",
+       "show me"
+      ],
+      "to": "blouse",
+      "reply": [
+       "This green one with a gold border is my favourite.",
+       "தங்கக் கரையுள்ள இந்தப் பச்சைப் புடவை எனக்கு மிகவும் பிடித்தது."
+      ]
+     },
+     {
+      "when": [
+       "light",
+       "white",
+       "cream",
+       "yellow",
+       "pink",
+       "orange",
+       "bright",
+       "gold",
+       "golden",
+       "simple"
+      ],
+      "to": "blouse",
+      "reply": [
+       "This one is light and very soft. Feel it.",
+       "இது மென்மையான நிறம், மிகவும் மிருதுவானது. தொட்டுப் பாருங்கள்."
+      ]
+     },
+     {
+      "when": [
+       "red",
+       "maroon",
+       "green",
+       "blue",
+       "black",
+       "purple",
+       "violet",
+       "brown",
+       "dark",
+       "grey",
+       "gray",
+       "navy"
+      ],
+      "to": "blouse",
+      "reply": [
+       "A lovely choice. Look at this border.",
+       "அழகான தேர்வு. இந்தக் கரையைப் பாருங்கள்."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "Let me show you this green one.",
+      "இந்தப் பச்சைப் புடவையைக் காட்டுகிறேன்."
+     ],
+     "to": "blouse"
+    }
+   },
+   "blouse": {
+    "say": [
+     "Would you like a matching blouse piece with it?",
+     "அதற்குப் பொருத்தமான ஜாக்கெட் துணியும் வேண்டுமா?"
+    ],
+    "again": [
+     "With a blouse piece, or only the saree?",
+     "ஜாக்கெட் துணியுடனா, புடவை மட்டுமா?"
+    ],
+    "ideas": [
+     "Yes, please. That would be nice.",
+     "No, just the saree."
+    ],
+    "paths": [
+     {
+      "when": [
+       "only",
+       "just",
+       "@no"
+      ],
+      "to": "price",
+      "reply": [
+       "No problem, just the saree.",
+       "பரவாயில்லை, புடவை மட்டும்."
+      ]
+     },
+     {
+      "when": [
+       "blouse",
+       "matching",
+       "with it",
+       "both",
+       "@yes"
+      ],
+      "to": "price",
+      "reply": [
+       "They look beautiful together.",
+       "இரண்டும் சேர்ந்து அழகாக இருக்கின்றன."
+      ]
+     }
+    ],
+    "else": {
+     "reply": [
+      "I'll show you one, and you can decide.",
+      "ஒன்றைக் காட்டுகிறேன், நீங்கள் முடிவு செய்யுங்கள்."
+     ],
+     "to": "price"
     }
    },
    "size": {
