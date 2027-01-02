@@ -289,6 +289,15 @@ class PlanController extends ChangeNotifier {
     );
   }
 
+  /// The lesson on today's path, or null before today's path is picked.
+  GrammarLesson? get todayLesson {
+    if (_day != _today) return null;
+    for (final l in [...lessonOrder, ...WorkLessons.all]) {
+      if (l.id == _lessonId) return l;
+    }
+    return null;
+  }
+
   T? _byId<T>(List<T> all, String Function(T) id) {
     for (final item in all) {
       if (id(item) == _practiceItem) return item;
@@ -392,12 +401,7 @@ class PlanController extends ChangeNotifier {
   /// whichever is higher.
   int get startLevel {
     final p = _prefs;
-    if (p == null) return 1;
-    final placed = LevelTest.placed(p) ?? 1;
-    final passed = LevelTest.highestPassed(p);
-    final next = passed >= 3 ? 3 : passed + 1;
-    final level = placed > next ? placed : next;
-    return level.clamp(1, 3);
+    return p == null ? 1 : LevelTest.startLevel(p);
   }
 
   /// Whether [step] is done today.

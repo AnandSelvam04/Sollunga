@@ -126,6 +126,16 @@ class LevelTest {
   static Future<void> savePassed(SharedPreferences prefs, int level) =>
       prefs.setBool('$_kPassedPrefix$level', true);
 
+  /// Whether the learner has taken the level check or passed a level test,
+  /// so their level is more than a guess.
+  static bool isKnown(SharedPreferences prefs) =>
+      placed(prefs) != null || highestPassed(prefs) > 0;
+
+  /// The level to work at, from 1 to 3: the one the level check suggested,
+  /// or the one after the highest level test passed, whichever is higher.
+  static int startLevel(SharedPreferences prefs) =>
+      max(placed(prefs) ?? 1, highestPassed(prefs) + 1).clamp(1, 3);
+
   /// The highest level passed, or 0 when none is.
   static int highestPassed(SharedPreferences prefs) {
     var best = 0;

@@ -186,7 +186,7 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('EXAMPLES'), findsOneWidget);
 
-    await tester.tap(find.textContaining('Practise'));
+    await tester.tap(find.byKey(const Key('lesson-practise')));
     await tester.pumpAndSettle();
     expect(find.text('Question 1 of 6'), findsOneWidget);
     // Tap the first option; either way an explanation appears.
@@ -370,7 +370,7 @@ void main() {
     await tester.tap(item);
     await tester.pumpAndSettle();
     expect(find.text('EXAMPLES'), findsOneWidget);
-    await tester.tap(find.textContaining('Practise'));
+    await tester.tap(find.byKey(const Key('lesson-practise')));
     await tester.pumpAndSettle();
     expect(find.text('Question 1 of 6'), findsOneWidget);
   });
@@ -392,7 +392,7 @@ void main() {
     await tester.tap(item);
     await tester.pumpAndSettle();
     expect(find.textContaining('discuss about'), findsWidgets);
-    await tester.tap(find.textContaining('Practise'));
+    await tester.tap(find.byKey(const Key('lesson-practise')));
     await tester.pumpAndSettle();
     // Answer every question with its right option and finish the round.
     for (var i = 0; i < 6; i++) {

@@ -32,6 +32,13 @@ sense.
   there is no AI and no cost. If an answer isn't understood, the other person
   asks again more simply and shows ideas, and after a second try the talk
   moves on. You can type instead of speaking.
+- **Practise with Claude** — a button on lessons, after a conversation and
+  on the Practice tab. It copies a ready message (the lesson or topic, your
+  level, your goal and a request for Tamil help) and opens the Claude app,
+  where you paste it and have a real conversation. Claude is a separate app
+  with its own account: Sollunga has no Claude sign-in or key, sends nothing
+  to it and can't see the chat. The message never has your name or scores.
+  If the app isn't on the phone, it offers the Play Store or the browser.
 - **Mistake spotter** — in conversations, quick replies, patterns, Speak It
   and Talk for a minute, common slips like *he don't*, *didn't went* or
   *discuss about* are shown said right, with the reason in English and Tamil
@@ -181,6 +188,7 @@ lib/
 ├── data/
 │   ├── content.dart              # Loads the lesson files in assets/data/ at start-up
 │   ├── word_bank.dart            # Offline vocabulary by topic (easy → hard)
+│   ├── claude_message.dart       # Writes the message to paste into Claude
 │   ├── question_generator.dart   # Builds single-mode & mixed review rounds
 │   ├── grammar_lessons.dart      # The 12 grammar lessons
 │   ├── dialogues.dart            # The 20 listening conversations
@@ -196,12 +204,14 @@ lib/
 │   └── speech_check.dart         # Scores reading aloud; checks own sentences
 ├── services/
 │   ├── speaker.dart              # Offline text-to-speech (swappable in tests)
+│   ├── claude_app.dart           # Opens the Claude app (swappable in tests)
 │   ├── progress_backup.dart      # Copies progress as text and restores it
 │   └── listener.dart             # Speech recognition (swappable in tests)
 ├── state/
 │   ├── progress_controller.dart  # XP / level / day streak / daily goal
 │   └── srs_controller.dart       # Review scheduling & persistence
 ├── screens/
+│   ├── claude_screen.dart        # Copies the message and opens Claude
 │   ├── welcome_screen.dart       # First start: goal, then the level check
 │   ├── conversations_screen.dart # The list of conversations
 │   ├── conversation_screen.dart  # One conversation, spoken or typed
@@ -231,6 +241,7 @@ test/
 ├── content_test.dart             # Checks every lesson file loads
 ├── conversations_test.dart      # Paths, understanding answers, the screen
 ├── slip_check_test.dart         # Slips caught, and no right sentence marked
+├── claude_test.dart             # The message for Claude, and opening the app
 ├── welcome_test.dart            # Who sees the welcome, and what it changes
 ├── fake_speaker.dart             # Records speech in tests instead of playing it
 └── fake_listener.dart            # Pretends to hear speech in tests
