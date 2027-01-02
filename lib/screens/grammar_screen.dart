@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import '../data/claude_message.dart';
 import '../data/grammar_lessons.dart';
 import '../data/tamil.dart';
 import '../models/game_mode.dart';
@@ -12,6 +13,7 @@ import '../theme/app_theme.dart';
 import '../widgets/lesson_book.dart';
 import '../widgets/tap_to_hear.dart';
 import '../widgets/tamil_hint.dart';
+import 'claude_screen.dart';
 import 'result_screen.dart';
 
 const List<Color> _grammarColors = [Color(0xFF3D8BFF), Color(0xFF6D5EF6)];
@@ -310,6 +312,8 @@ class _GrammarLessonScreenState extends State<GrammarLessonScreen> {
             ),
           ),
         if (lesson.isWriting) ..._writingTask(context, lesson, speaker),
+        const SizedBox(height: 16),
+        ClaudeButton(topic: ClaudeTopic.lesson(lesson)),
         const SizedBox(height: 12),
       ],
     );

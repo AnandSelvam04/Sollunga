@@ -72,5 +72,8 @@
         <intent>
             <action android:name="android.speech.RecognitionService"/>
         </intent>
+        <!-- Lets "Practise with Claude" find and open the Claude app on
+             Android 11+. -->
+        <package android:name="com.anthropic.claude"/>
     </queries>
 </manifest>

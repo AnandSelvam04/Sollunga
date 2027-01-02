@@ -3,6 +3,7 @@ import 'package:provider/provider.dart';
 
 import 'data/word_of_day.dart';
 import 'screens/welcome_screen.dart';
+import 'services/claude_app.dart';
 import 'services/cloud_backup.dart';
 import 'services/listener.dart';
 import 'services/reminders.dart';
@@ -24,6 +25,7 @@ class SollungaApp extends StatelessWidget {
     this.reminders,
     this.cloudBackup,
     this.recorder,
+    this.claude,
   });
 
   /// Reads words aloud. Defaults to the device's text-to-speech engine; tests
@@ -45,6 +47,9 @@ class SollungaApp extends StatelessWidget {
   /// Records the learner's voice. Defaults to the phone's microphone; tests
   /// pass a fake.
   final VoiceRecorder? recorder;
+
+  /// Opens the Claude app. Defaults to asking the phone; tests pass a fake.
+  final ClaudeApp? claude;
 
   @override
   Widget build(BuildContext context) {
@@ -71,6 +76,7 @@ class SollungaApp extends StatelessWidget {
           create: (_) => recorder ?? DeviceVoiceRecorder(),
           dispose: (_, r) => r.dispose(),
         ),
+        Provider<ClaudeApp>(create: (_) => claude ?? const DeviceClaudeApp()),
         ChangeNotifierProvider(
           lazy: false,
           create: (_) => CloudSync(backup: cloudBackup ?? GoogleDriveBackup()),

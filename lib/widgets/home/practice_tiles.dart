@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
 
+import '../../data/claude_message.dart';
 import '../../models/topic.dart';
+import '../../screens/claude_screen.dart';
 import '../../screens/conversations_screen.dart';
 import '../../screens/fluency_screen.dart';
 import '../../screens/grammar_screen.dart';
@@ -21,6 +24,7 @@ import '../../screens/talk_screen.dart';
 import '../../screens/verbs_screen.dart';
 import '../../screens/work_screen.dart';
 import '../../screens/writing_screen.dart';
+import '../../state/plan_controller.dart';
 import '../../theme/app_theme.dart';
 import 'practice_card.dart';
 import 'section_title.dart';
@@ -41,6 +45,14 @@ class PracticeTiles extends StatelessWidget {
   static const Color speakColor = Color(0xFFF97316);
   static const Color listenColor = Color(0xFF0EA5A4);
   static const Color lessonsColor = AppTheme.primary;
+
+  /// The topic that is picked, or else the lesson on today's path.
+  ClaudeTopic _claudeTopic(BuildContext context) {
+    final topic = this.topic;
+    if (topic != null) return ClaudeTopic.words(topic);
+    final lesson = context.read<PlanController>().todayLesson;
+    return lesson == null ? ClaudeTopic.anything : ClaudeTopic.lesson(lesson);
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -96,6 +108,17 @@ class PracticeTiles extends StatelessWidget {
           subtitle: 'Answer in your own words, and the talk follows you',
           colors: ConversationsScreen.colors,
           onTap: () => open(const ConversationsScreen()),
+        ),
+        const SizedBox(height: 12),
+        WideTile(
+          key: const Key('home-claude'),
+          icon: ClaudeScreen.icon,
+          title: ClaudeScreen.label,
+          subtitle: topic == null
+              ? "Talk freely about today's lesson in the Claude app"
+              : 'Talk freely about ${topic.title} in the Claude app',
+          colors: ClaudeScreen.colors,
+          onTap: () => ClaudeScreen.show(context, _claudeTopic(context)),
         ),
         const SizedBox(height: 12),
         CardGrid(children: [

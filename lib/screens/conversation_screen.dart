@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import '../data/claude_message.dart';
 import '../data/scene_talk.dart';
 import '../data/slip_check.dart';
 import '../models/scene.dart';
@@ -12,6 +13,7 @@ import '../state/progress_controller.dart';
 import '../theme/app_theme.dart';
 import '../widgets/mic_button.dart';
 import '../widgets/slip_notes.dart';
+import 'claude_screen.dart';
 import 'conversations_screen.dart';
 
 /// One conversation: the phone asks, the learner answers aloud in their own
@@ -571,6 +573,8 @@ class _ConversationScreenState extends State<ConversationScreen> {
           onPressed: _start,
           child: const Text('Talk again, another way'),
         ),
+        const SizedBox(height: 10),
+        ClaudeButton(topic: ClaudeTopic.scene(widget.scene)),
         const SizedBox(height: 10),
         OutlinedButton(
           key: const Key('talk-done'),
