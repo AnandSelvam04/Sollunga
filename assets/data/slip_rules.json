@@ -1,0 +1,1230 @@
+{
+ "maps": {
+  "base": {
+   "went": "go",
+   "came": "come",
+   "took": "take",
+   "ate": "eat",
+   "gave": "give",
+   "bought": "buy",
+   "brought": "bring",
+   "knew": "know",
+   "thought": "think",
+   "said": "say",
+   "made": "make",
+   "met": "meet",
+   "told": "tell",
+   "did": "do",
+   "had": "have",
+   "slept": "sleep",
+   "spoke": "speak",
+   "wrote": "write",
+   "drank": "drink",
+   "forgot": "forget",
+   "understood": "understand",
+   "paid": "pay",
+   "felt": "feel",
+   "kept": "keep",
+   "lost": "lose",
+   "sent": "send",
+   "spent": "spend",
+   "heard": "hear",
+   "saw": "see",
+   "ran": "run",
+   "got": "get",
+   "found": "find",
+   "sat": "sit",
+   "drove": "drive",
+   "chose": "choose",
+   "caught": "catch",
+   "taught": "teach",
+   "finished": "finish",
+   "called": "call",
+   "worked": "work",
+   "liked": "like",
+   "wanted": "want",
+   "asked": "ask",
+   "started": "start",
+   "completed": "complete",
+   "received": "receive",
+   "attended": "attend",
+   "reached": "reach",
+   "played": "play",
+   "watched": "watch",
+   "talked": "talk",
+   "cooked": "cook",
+   "studied": "study",
+   "tried": "try",
+   "decided": "decide",
+   "joined": "join",
+   "learned": "learn",
+   "moved": "move",
+   "stayed": "stay",
+   "needed": "need",
+   "looked": "look",
+   "helped": "help",
+   "opened": "open",
+   "closed": "close",
+   "checked": "check",
+   "noticed": "notice",
+   "visited": "visit",
+   "walked": "walk",
+   "waited": "wait",
+   "answered": "answer",
+   "replied": "reply",
+   "cleaned": "clean"
+  },
+  "drop": {
+   "goes": "go",
+   "likes": "like",
+   "knows": "know",
+   "wants": "want",
+   "has": "have",
+   "does": "do",
+   "works": "work",
+   "eats": "eat",
+   "comes": "come",
+   "says": "say",
+   "takes": "take",
+   "makes": "make",
+   "needs": "need",
+   "lives": "live",
+   "speaks": "speak",
+   "thinks": "think",
+   "gets": "get",
+   "looks": "look",
+   "feels": "feel",
+   "understands": "understand",
+   "watches": "watch",
+   "cooks": "cook",
+   "helps": "help",
+   "talks": "talk",
+   "sleeps": "sleep",
+   "studies": "study",
+   "loves": "love",
+   "plays": "play",
+   "drinks": "drink"
+  },
+  "adds": {
+   "go": "goes",
+   "want": "wants",
+   "know": "knows",
+   "work": "works",
+   "live": "lives",
+   "come": "comes",
+   "speak": "speaks",
+   "think": "thinks",
+   "say": "says",
+   "take": "takes",
+   "make": "makes",
+   "eat": "eats",
+   "sleep": "sleeps",
+   "cook": "cooks",
+   "teach": "teaches",
+   "study": "studies",
+   "watch": "watches",
+   "have": "has",
+   "drink": "drinks",
+   "play": "plays",
+   "love": "loves",
+   "help": "helps"
+  },
+  "past": {
+   "go": "went",
+   "come": "came",
+   "eat": "ate",
+   "see": "saw",
+   "meet": "met",
+   "buy": "bought",
+   "take": "took",
+   "cook": "cooked",
+   "watch": "watched",
+   "play": "played",
+   "work": "worked",
+   "call": "called",
+   "visit": "visited",
+   "finish": "finished",
+   "start": "started",
+   "have": "had",
+   "get": "got",
+   "speak": "spoke"
+  },
+  "purepast": {
+   "went": "went",
+   "came": "came",
+   "saw": "saw",
+   "took": "took",
+   "ate": "ate",
+   "gave": "gave",
+   "forgot": "forgot"
+  },
+  "done": {
+   "went": "gone",
+   "came": "come",
+   "saw": "seen",
+   "took": "taken",
+   "ate": "eaten",
+   "gave": "given",
+   "knew": "known",
+   "spoke": "spoken",
+   "wrote": "written",
+   "drank": "drunk",
+   "forgot": "forgotten",
+   "did": "done",
+   "began": "begun"
+  },
+  "simple": {
+   "seen": "saw",
+   "gone": "went",
+   "met": "met",
+   "finished": "finished",
+   "completed": "completed",
+   "bought": "bought",
+   "come": "came",
+   "eaten": "ate",
+   "sent": "sent",
+   "done": "did",
+   "told": "told",
+   "called": "called",
+   "visited": "visited",
+   "received": "received",
+   "joined": "joined",
+   "spoken": "spoke"
+  },
+  "ing": {
+   "cook": "cooking",
+   "play": "playing",
+   "read": "reading",
+   "watch": "watching",
+   "travel": "travelling",
+   "sing": "singing",
+   "dance": "dancing",
+   "swim": "swimming",
+   "listen": "listening",
+   "work": "working",
+   "learn": "learning",
+   "eat": "eating",
+   "meet": "meeting",
+   "see": "seeing",
+   "hear": "hearing",
+   "join": "joining",
+   "speak": "speaking"
+  },
+  "have": {
+   "i am": "I have",
+   "i'm": "I have",
+   "we are": "we have",
+   "we're": "we have",
+   "they are": "they have",
+   "they're": "they have",
+   "he is": "he has",
+   "he's": "he has",
+   "she is": "she has",
+   "she's": "she has"
+  },
+  "havebeen": {
+   "i am": "I have been",
+   "i'm": "I've been",
+   "we are": "we have been",
+   "we're": "we've been",
+   "they are": "they have been",
+   "they're": "they've been",
+   "he is": "he has been",
+   "he's": "he has been",
+   "she is": "she has been",
+   "she's": "she has been"
+  },
+  "who": {
+   "i am": "I",
+   "i'm": "I",
+   "we are": "we",
+   "we're": "we",
+   "they are": "they",
+   "they're": "they"
+  },
+  "single": {
+   "informations": "information",
+   "advices": "advice",
+   "furnitures": "furniture",
+   "luggages": "luggage",
+   "equipments": "equipment",
+   "homeworks": "homework",
+   "feedbacks": "feedback"
+  },
+  "plural": {
+   "friend": "friends",
+   "brother": "brothers",
+   "sister": "sisters",
+   "cousin": "cousins",
+   "colleague": "colleagues",
+   "student": "students",
+   "neighbour": "neighbours",
+   "neighbor": "neighbors",
+   "uncle": "uncles",
+   "aunt": "aunts",
+   "teacher": "teachers",
+   "classmate": "classmates"
+  },
+  "job": {
+   "engineer": "an engineer",
+   "doctor": "a doctor",
+   "teacher": "a teacher",
+   "student": "a student",
+   "nurse": "a nurse",
+   "driver": "a driver",
+   "accountant": "an accountant",
+   "housewife": "a housewife",
+   "farmer": "a farmer",
+   "lawyer": "a lawyer",
+   "tailor": "a tailor",
+   "businessman": "a businessman",
+   "software engineer": "a software engineer",
+   "civil engineer": "a civil engineer",
+   "mechanic": "a mechanic",
+   "electrician": "an electrician",
+   "shopkeeper": "a shopkeeper",
+   "salesman": "a salesman",
+   "clerk": "a clerk",
+   "designer": "a designer",
+   "developer": "a developer",
+   "software developer": "a software developer",
+   "police officer": "a police officer",
+   "carpenter": "a carpenter",
+   "plumber": "a plumber",
+   "homemaker": "a homemaker",
+   "bank clerk": "a bank clerk"
+  },
+  "feel": {
+   "exciting": "excited",
+   "confusing": "confused",
+   "interesting": "interested",
+   "boring": "bored"
+  },
+  "bare": {
+   "hundreds": "hundred",
+   "thousands": "thousand",
+   "millions": "million"
+  },
+  "are": {
+   "is": "are",
+   "was": "were",
+   "has": "have"
+  },
+  "not": {
+   "i": "don't",
+   "we": "don't",
+   "you": "don't",
+   "they": "don't",
+   "he": "doesn't",
+   "she": "doesn't",
+   "it": "doesn't"
+  },
+  "switch": {
+   "open": "turn on",
+   "close": "turn off",
+   "opened": "turned on",
+   "closed": "turned off"
+  },
+  "stem": {
+   "knowing": "know",
+   "needing": "need",
+   "understanding": "understand"
+  }
+ },
+ "lists": {
+  "start": "(?<=^|[,;:]\\s*|\\b(?:because|but|so|yes|no|ok|okay|yeah|actually|then|now|sorry|if|when|since|although|hello|hi|sir|madam|well)\\s+)",
+  "kin": "(?:father|mother|brother|sister|wife|husband|son|daughter|friend|boss|manager|uncle|aunt|cousin|grandmother|grandfather|teacher|neighbour|neighbor)",
+  "num": "(?:\\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty|thirty|forty|fifty)",
+  "day": "(?:monday|tuesday|wednesday|thursday|friday|saturday|sunday)",
+  "verb": "(?:go|come|do|know|see|speak|talk|explain|tell|ask|think|work|sleep|eat|finish|check|help|take|make|give|buy|pay|wait|study|learn|meet|write|call|use|stay|leave|try|say|be|have|get|find|drive|cook)",
+  "end": "(?=\\s*(?:please|sir|madam|now|today)?\\s*[.?!]*\\s*$)"
+ },
+ "notes": [
+  {
+   "id": "doesnt",
+   "title": "He doesn't, not he don't",
+   "why": "With he, she and it, use doesn't.",
+   "tamil": "He, she, it உடன் don't வராது, doesn't வரும்: He doesn't know.",
+   "lesson": "mistake-agreement"
+  },
+  {
+   "id": "didnt-base",
+   "title": "Didn't go, not didn't went",
+   "why": "After did, didn't, doesn't and don't, the verb stays in its base form.",
+   "tamil": "Did, didn't, doesn't, don't க்குப் பிறகு வினைச்சொல் அடிப்படை வடிவில் வரும்: I didn't go.",
+   "lesson": "verb-base-verb"
+  },
+  {
+   "id": "i-not",
+   "title": "I don't know, not I not know",
+   "why": "To say no, put don't, doesn't or didn't before the verb.",
+   "tamil": "எதிர்மறைக்கு வெறும் not போதாது; don't, doesn't அல்லது didn't சேர்க்க வேண்டும்: I don't know.",
+   "lesson": "mistake-negatives"
+  },
+  {
+   "id": "double-no",
+   "title": "I don't know anything, not nothing",
+   "why": "Use only one negative word in a sentence.",
+   "tamil": "ஒரு வாக்கியத்தில் ஒரு எதிர்மறைச் சொல் போதும்: I don't know anything.",
+   "lesson": "mistake-negatives"
+  },
+  {
+   "id": "he-has",
+   "title": "He has, not he have",
+   "why": "With he, she and it, use has.",
+   "tamil": "He, she, it உடன் have வராது, has வரும்: She has a car.",
+   "lesson": "mistake-agreement"
+  },
+  {
+   "id": "adds-s",
+   "title": "She works, not she work",
+   "why": "With he, she and it, the verb takes s: she works, he goes.",
+   "tamil": "He, she, it உடன் வினைச்சொல்லில் s சேர்க்க வேண்டும்: She works. He goes.",
+   "lesson": "present-simple"
+  },
+  {
+   "id": "drops-s",
+   "title": "I like, not I likes",
+   "why": "With I, you, we and they, the verb has no s: I like, they go.",
+   "tamil": "I, you, we, they உடன் வினைச்சொல்லில் s வராது: I like. They go.",
+   "lesson": "present-simple"
+  },
+  {
+   "id": "is-are",
+   "title": "They are, not they is",
+   "why": "Use are and were with we, you, they and with more than one.",
+   "tamil": "We, you, they மற்றும் பன்மையுடன் are, were வரும்: They are here.",
+   "lesson": "verb-am-is-are-was-were"
+  },
+  {
+   "id": "everyone",
+   "title": "Everyone is, not everyone are",
+   "why": "Everyone, everybody, nobody and someone take is, was and has.",
+   "tamil": "Everyone, nobody, someone போன்றவை ஒருமை: Everyone is here.",
+   "lesson": "mistake-agreement"
+  },
+  {
+   "id": "am-verb",
+   "title": "I go, not I am go",
+   "why": "Don't put am before a plain verb. Say I go, I know, or I am going.",
+   "tamil": "சாதாரண வினைச்சொல்லுக்கு முன் am வராது: I go, I know. (அல்லது I am going.)",
+   "lesson": "verb-simple-or-continuous"
+  },
+  {
+   "id": "agree",
+   "title": "I agree, not I am agree",
+   "why": "Agree is a verb, so say I agree, I don't agree and do you agree?",
+   "tamil": "Agree என்பதே வினைச்சொல்; am தேவையில்லை: I agree. I don't agree.",
+   "lesson": "mistake-advanced-verbs"
+  },
+  {
+   "id": "have-done",
+   "title": "I have gone, not I have went",
+   "why": "After have, has and had, use the third form: gone, seen, eaten, done.",
+   "tamil": "Have, has, had உடன் மூன்றாம் வடிவம் வரும்: gone, seen, eaten, done.",
+   "lesson": "verb-verb-forms"
+  },
+  {
+   "id": "past-time",
+   "title": "I saw him yesterday, not I have seen him yesterday",
+   "why": "With yesterday, last week and ago, use the simple past: I saw, I went.",
+   "tamil": "Yesterday, last week, ago உடன் கடந்த காலம் (past simple) வரும்: I saw him yesterday.",
+   "lesson": "verb-past-or-perfect"
+  },
+  {
+   "id": "since-for",
+   "title": "For five years, not since five years",
+   "why": "Use for with a length of time: for five years. Use since with a starting point: since 2019.",
+   "tamil": "கால அளவுக்கு for: for five years. தொடங்கிய நேரத்துக்கு since: since 2019.",
+   "lesson": "mistake-since-for-ago"
+  },
+  {
+   "id": "extra-about",
+   "title": "Discuss it, not discuss about it",
+   "why": "Discuss, explain, return and enter need no extra word after them.",
+   "tamil": "Discuss, explain, return, enter க்குப் பிறகு about, back, into தேவையில்லை: Let's discuss the plan.",
+   "lesson": "mistake-extra-words"
+  },
+  {
+   "id": "explain-to-me",
+   "title": "Explain it to me, not explain me",
+   "why": "Say explain something to me, and suggest something, with no me after suggest.",
+   "tamil": "Explain me, suggest me என்று வராது: Explain it to me. Suggest a hotel.",
+   "lesson": "mistake-advanced-verbs"
+  },
+  {
+   "id": "have-ing",
+   "title": "I have a car, not I am having a car",
+   "why": "For things you own, family and doubts, use have, not having.",
+   "tamil": "சொந்தமான பொருள், உறவு, சந்தேகம் இவற்றுக்கு having வராது: I have a car.",
+   "lesson": "mistake-indian-phrases"
+  },
+  {
+   "id": "this-morning",
+   "title": "This morning, not today morning",
+   "why": "Say this morning, this evening, tonight and last night.",
+   "tamil": "Today morning, yesterday night என்று வராது: this morning, last night.",
+   "lesson": "mistake-indian-phrases"
+  },
+  {
+   "id": "indian-words",
+   "title": "Common in India, odd elsewhere",
+   "why": "People in India understand this, but it sounds strange in other countries.",
+   "tamil": "இந்தியாவில் புரியும், ஆனால் வெளிநாட்டவருக்குப் புதிதாக இருக்கும். உலகம் முழுவதும் புரியும் வடிவத்தைப் பயன்படுத்துங்கள்.",
+   "lesson": "mistake-indian-phrases-2"
+  },
+  {
+   "id": "myself",
+   "title": "I'm Ravi, not myself Ravi",
+   "why": "To introduce yourself, say I'm Ravi or My name is Ravi.",
+   "tamil": "அறிமுகம் செய்ய Myself வராது: I'm Ravi. My name is Ravi.",
+   "lesson": "mistake-me-and-i"
+  },
+  {
+   "id": "no-plural",
+   "title": "Information, not informations",
+   "why": "Information, advice, furniture, luggage, equipment and homework have no plural.",
+   "tamil": "Information, advice, furniture, luggage, equipment, homework க்குப் பன்மை இல்லை; s சேர்க்கக் கூடாது.",
+   "lesson": "mistake-plurals"
+  },
+  {
+   "id": "one-of",
+   "title": "One of my friends, not one of my friend",
+   "why": "After one of, use more than one: one of my friends.",
+   "tamil": "One of க்குப் பிறகு பன்மை வரும்: one of my friends.",
+   "lesson": "mistake-plurals"
+  },
+  {
+   "id": "much-many",
+   "title": "Many people, much money",
+   "why": "Use many for things you can count, and much for things you can't.",
+   "tamil": "எண்ணக்கூடியவற்றுக்கு many: many people. எண்ண முடியாதவற்றுக்கு much: much money.",
+   "lesson": "countable"
+  },
+  {
+   "id": "question-order",
+   "title": "Where are you going? not Where you are going?",
+   "why": "In a question, put are, is, do or did before the person.",
+   "tamil": "கேள்வியில் are, is, do, did ஆகியவை நபருக்கு முன் வரும்: Where are you going?",
+   "lesson": "mistake-question-order"
+  },
+  {
+   "id": "double-er",
+   "title": "Better, not more better",
+   "why": "Don't use more with -er words or most with -est words.",
+   "tamil": "Better, cheaper உடன் more வராது; best, cheapest உடன் most வராது: This is better.",
+   "lesson": "mistake-comparing-mistakes"
+  },
+  {
+   "id": "ed-ing",
+   "title": "I'm excited, not I'm exciting",
+   "why": "The -ed word is how you feel. The -ing word is what makes you feel it.",
+   "tamil": "நீங்கள் உணர்வதற்கு -ed: I'm excited. உணர வைப்பதற்கு -ing: The trip is exciting.",
+   "lesson": "mistake-ed-ing"
+  },
+  {
+   "id": "prepositions",
+   "title": "Small words: married to, good at, reach home",
+   "why": "Some words always go with the same small word: married to, good at, listen to, depend on. Reach needs none.",
+   "tamil": "சில சொற்களுடன் எப்போதும் ஒரே சிறு சொல்தான் வரும்: married to, good at, listen to. Reach உடன் எதுவும் வராது: reach home.",
+   "lesson": "mistake-prepositions-common"
+  },
+  {
+   "id": "time-words",
+   "title": "On Monday, but next Monday",
+   "why": "Use on with a day. Use nothing before next, last and every. In the morning, at night.",
+   "tamil": "நாளுக்கு on: on Monday. Next, last, every க்கு முன் எதுவும் வராது: next Monday.",
+   "lesson": "mistake-time-words"
+  },
+  {
+   "id": "a-an",
+   "title": "I'm an engineer, not I'm engineer",
+   "why": "Jobs need a or an: I'm a teacher. She's an accountant.",
+   "tamil": "தொழிலுக்கு முன் a அல்லது an வரும்: I'm a teacher. She's an engineer.",
+   "lesson": "mistake-articles"
+  },
+  {
+   "id": "able-to",
+   "title": "I can, or I am able to",
+   "why": "Use can or able to, not both: I can swim. I am able to swim.",
+   "tamil": "Can, able to இரண்டில் ஒன்று போதும்: I can swim. அல்லது I am able to swim.",
+   "lesson": "be-able-to"
+  },
+  {
+   "id": "let-me",
+   "title": "Let me go, not let me to go",
+   "why": "After let and make someone, use the plain verb with no to.",
+   "tamil": "Let, make க்குப் பிறகு to வராது: Let me go. He made me wait.",
+   "lesson": "verb-let"
+  },
+  {
+   "id": "ing-after",
+   "title": "I enjoy cooking, not I enjoy to cook",
+   "why": "After enjoy and look forward to, use the -ing form.",
+   "tamil": "Enjoy, look forward to க்குப் பிறகு -ing வரும்: I enjoy cooking.",
+   "lesson": "verb-ing-or-to"
+  },
+  {
+   "id": "born",
+   "title": "I was born in 1990",
+   "why": "Say I was born. Belong to needs no am: I belong to.",
+   "tamil": "பிறந்ததைச் சொல்ல: I was born in 1990. Belong உடன் am வராது.",
+   "lesson": "verb-passive"
+  },
+  {
+   "id": "turn-on",
+   "title": "Turn on the fan, not open the fan",
+   "why": "Turn on and turn off lights, fans and the TV. Open and close doors.",
+   "tamil": "Fan, light, TV க்கு turn on, turn off. Open, close என்பது கதவுக்கு.",
+   "lesson": "verb-phrasal-everyday"
+  }
+ ],
+ "rules": [
+  {
+   "note": "doesnt",
+   "find": "(?<!\\b(?:and|or|nor|than|like)\\s)\\b(he|she) (?:don't|do not)\\b(?!\\s+(?:you|we|they|i)\\b)",
+   "fix": "$1 doesn't"
+  },
+  {
+   "note": "doesnt",
+   "find": "{start}it (?:don't|do not)\\b(?!\\s+(?:you|we|they|i)\\b)",
+   "fix": "it doesn't"
+  },
+  {
+   "note": "doesnt",
+   "find": "{start}my ({kin}) (?:don't|do not)\\b",
+   "fix": "my $1 doesn't"
+  },
+  {
+   "note": "didnt-base",
+   "find": "\\b(didn't|did not) ({map:base})\\b(?!\\s+(?:(?:the|this|a|that)\\s+(?:company|business|school|organi[sz]ation|club|party|charity)|wood)\\b)",
+   "fix": "$1 {2:base}"
+  },
+  {
+   "note": "didnt-base",
+   "find": "(?<=^|\\b(?:what|where|when|why|how|who|which|much|many|long|time)\\s+)(did|didn't) (i|you|he|she|we|they) ({map:base})\\b(?!\\s+(?:the|this|a|that)\\s+(?:company|business|school))",
+   "fix": "$1 $2 {3:base}"
+  },
+  {
+   "note": "didnt-base",
+   "find": "\\b(doesn't|does not) ({map:drop})\\b",
+   "fix": "$1 {2:drop}"
+  },
+  {
+   "note": "didnt-base",
+   "find": "\\b(don't|do not) (has|knows|goes|wants|likes)\\b",
+   "fix": "$1 {2:drop}"
+  },
+  {
+   "note": "didnt-base",
+   "find": "(?<=^|\\b(?:what|where|when|why|how|who|which|much|many)\\s+)(does) (he|she|it) ({map:drop})\\b",
+   "fix": "$1 $2 {3:drop}"
+  },
+  {
+   "note": "didnt-base",
+   "find": "{start}(i|you|he|she|we|they) (can|will|should|must|could|would|can't|won't|couldn't|shouldn't) ({map:drop})\\b",
+   "fix": "$1 $2 {3:drop}"
+  },
+  {
+   "note": "didnt-base",
+   "find": "{start}(i|you|he|she|we|they) (can|will|should|must|could|would|can't|won't|couldn't|shouldn't) ((?!found\\b|felt\\b){map:base})\\b",
+   "fix": "$1 $2 {3:base}"
+  },
+  {
+   "note": "didnt-base",
+   "find": "\\b(have|has|had|want|wants|wanted|need|needs|going) to ((?!found\\b|saw\\b|left\\b){map:base})\\b",
+   "fix": "$1 to {2:base}"
+  },
+  {
+   "note": "i-not",
+   "find": "{start}(i|we|you|they|he|she|it) not (know|like|want|understand|have|need|eat|go|think|work|speak|see|drink|remember)\\b",
+   "fix": "$1 {1:not} $2"
+  },
+  {
+   "note": "i-not",
+   "find": "{start}(i|we|you|they|he|she|it) not ({map:base})\\b",
+   "fix": "$1 didn't {2:base}"
+  },
+  {
+   "note": "double-no",
+   "find": "\\b(don't|didn't|doesn't|haven't|hasn't|never|do not|did not|does not) (know|have|see|say|said|want|need|eat|hear|get|tell|told|seen|heard|eaten|buy|bought) nothing(?=\\s*(?:[.?!,]|$)|\\s+(?:about|to|else|in|at|from|for|now|yesterday|today)\\b)",
+   "fix": "$1 $2 anything"
+  },
+  {
+   "note": "double-no",
+   "find": "\\b(don't|didn't|doesn't|haven't|hasn't|do not|did not|does not) (know|see|meet|call|tell|ask|seen|met|called|told) (?:nobody|no one)(?=\\s*(?:[.?!,]|$)|\\s+(?:here|there|in|at|yesterday)\\b)",
+   "fix": "$1 $2 anyone"
+  },
+  {
+   "note": "double-no",
+   "find": "\\b(don't|didn't|doesn't|do not|did not|does not) (have|want|need|know|see) no (money|time|idea|problem|friends|work|food|water|job|choice)\\b",
+   "fix": "$1 $2 any $3"
+  },
+  {
+   "note": "he-has",
+   "find": "{start}(he|she|it) have\\b",
+   "fix": "$1 has"
+  },
+  {
+   "note": "he-has",
+   "find": "{start}my ({kin}) have\\b",
+   "fix": "my $1 has"
+  },
+  {
+   "note": "adds-s",
+   "find": "{start}(he|she) ((?!help\\b){map:adds})\\b",
+   "fix": "$1 {2:adds}"
+  },
+  {
+   "note": "adds-s",
+   "find": "{start}(he|she) like(?=\\s+(?:to|coffee|tea|it|music|movies|cricket|playing|reading|cooking|singing|dancing|sweets|dogs|cats)\\b)",
+   "fix": "$1 likes"
+  },
+  {
+   "note": "adds-s",
+   "find": "{start}(he|she|it) need(?=\\s+(?:to|a|an|the|some|more|help|money|rest|your|my)\\b)",
+   "fix": "$1 needs"
+  },
+  {
+   "note": "adds-s",
+   "find": "{start}my ({kin}) (go|want|know|live|come|speak|think|say|take|eat|drink|teach)\\b",
+   "fix": "my $1 {2:adds}"
+  },
+  {
+   "note": "adds-s",
+   "find": "{start}my ({kin}) work(?=\\s+(?:in|at|for|as|from|with)\\b)",
+   "fix": "my $1 works"
+  },
+  {
+   "note": "adds-s",
+   "find": "{start}it (depend|take|look|happen)\\b",
+   "fix": "it $1s"
+  },
+  {
+   "note": "adds-s",
+   "find": "\\bit(?: is|'s) depends? (?=(?:on|upon)\\b)",
+   "fix": "it depends "
+  },
+  {
+   "note": "drops-s",
+   "find": "{start}(i|we|they|you) ({map:drop})\\b",
+   "fix": "$1 {2:drop}"
+  },
+  {
+   "note": "is-are",
+   "find": "{start}(they|we|you) (is|was)\\b",
+   "fix": "$1 {2:are}"
+  },
+  {
+   "note": "is-are",
+   "find": "{start}(he|she|it) are\\b",
+   "fix": "$1 is"
+  },
+  {
+   "note": "is-are",
+   "find": "{start}i (?:is|are)\\b",
+   "fix": "I am"
+  },
+  {
+   "note": "is-are",
+   "find": "\\bthere is (many|two|three|four|five|six|several) (?!\\w*(?:minute|hour|day|week|month|year|rupee|percent|kilometre|kilo|litre|mile))(\\w+s|people|children)\\b",
+   "fix": "there are $1 $2"
+  },
+  {
+   "note": "is-are",
+   "find": "{start}((?:the |these |those |many |some |most |all |other )*)people (is|was|has)\\b",
+   "fix": "$1people {2:are}"
+  },
+  {
+   "note": "everyone",
+   "find": "{start}(everyone|everybody|nobody|someone|somebody|no one) are\\b",
+   "fix": "$1 is"
+  },
+  {
+   "note": "everyone",
+   "find": "{start}(everyone|everybody|nobody|someone|somebody|no one) were\\b",
+   "fix": "$1 was"
+  },
+  {
+   "note": "everyone",
+   "find": "{start}(everyone|everybody|nobody|no one) know(?=\\s+(?:that|this|him|her|me|about|the|my)\\b)",
+   "fix": "$1 knows"
+  },
+  {
+   "note": "am-verb",
+   "find": "{start}(?:i am|i'm) (go|want|know|need|have|think|come|understand)\\b(?![-\\s]+(?:between|getter|based))",
+   "fix": "I $1"
+  },
+  {
+   "note": "am-verb",
+   "find": "{start}(?:i am|i'm) work(?=\\s+(?:in|at|for|as)\\b)",
+   "fix": "I work"
+  },
+  {
+   "note": "am-verb",
+   "find": "\\b(?:i am|i'm) knowing ((?:\\w+ ){1,3})(?=(?:since|for)\\b)",
+   "fix": "I have known $1"
+  },
+  {
+   "note": "am-verb",
+   "find": "\\b(?:i am|i'm) (knowing|needing|understanding)\\b(?!\\s+(?:me|that i|you more))",
+   "fix": "I {1:stem}"
+  },
+  {
+   "note": "am-verb",
+   "find": "{start}(?:i am|i'm) (went|came|saw|took|ate|gave|forgot)\\b",
+   "fix": "I $1"
+  },
+  {
+   "note": "am-verb",
+   "find": "{start}(i|he|she|we|they) (?:was|were) (went|came|saw|ate|forgot)\\b",
+   "fix": "$1 $2"
+  },
+  {
+   "note": "agree",
+   "find": "\\b(?:i am|i'm) not agree\\b",
+   "fix": "I don't agree"
+  },
+  {
+   "note": "agree",
+   "find": "\\b(?:i am|i'm) agree\\b",
+   "fix": "I agree"
+  },
+  {
+   "note": "agree",
+   "find": "\\bare you agree\\b",
+   "fix": "do you agree"
+  },
+  {
+   "note": "have-done",
+   "find": "{start}(i|we|you|they|he|she) (have|has|had) ({map:done})\\b",
+   "fix": "$1 $2 {3:done}"
+  },
+  {
+   "note": "have-done",
+   "find": "\\b(i've|we've|they've|haven't|hasn't|hadn't) ({map:done})\\b",
+   "fix": "$1 {2:done}"
+  },
+  {
+   "note": "past-time",
+   "find": "\\b(i|we|you|they|he|she)(?: have| has|'ve) ({map:simple})((?: (?:him|her|them|it|that|this|you|there|home)| (?:to|the|my|a|an|that|this) \\w+)?) (yesterday|last (?:night|week|month|year)|(?:{num}|a few) (?:days|weeks|months|years) ago)(?=\\s*[.?!,]*\\s*$)",
+   "fix": "$1 {2:simple}$3 $4"
+  },
+  {
+   "note": "past-time",
+   "find": "^yesterday (i|we|he|she|they) ((?!have\\b){map:past})\\b",
+   "fix": "yesterday $1 {2:past}"
+  },
+  {
+   "note": "past-time",
+   "find": "^(i|we|they) (go|come) to ((?:the |my )?\\w+) yesterday(?=\\s*[.?!]*\\s*$)",
+   "fix": "$1 {2:past} to $3 yesterday"
+  },
+  {
+   "note": "since-for",
+   "find": "(i am|i'm|we are|we're|they are|they're|he is|he's|she is|she's) (living|working|staying|learning|studying|waiting|teaching)((?: \\w+){0,4}) since (?=(?:(?:the )?(?:last|past) |{num} (?:years?|months?|weeks?|days?|hours?)\\b|yesterday|this morning|morning|childhood|(?:19|20)\\d\\d|{day}|january|february|march|april|may|june|july|august|september|october|november|december)(?!.*\\b(?:is|isn't|are|was|will|won't|has)\\b))",
+   "fix": "{1:havebeen} $2$3 since "
+  },
+  {
+   "note": "since-for",
+   "find": "\\bsince ((?:the )?(?:last |past )?(?:{num}|many|a few|several) (?:years?|months?|days?|weeks?|hours?|minutes?))\\b(?!\\s+(?:ago|back|before|is|isn't|was|are|will|won't|passed|have|has|had|would)\\b)",
+   "fix": "for $1"
+  },
+  {
+   "note": "since-for",
+   "find": "\\bsince (?:a )?long time\\b(?!\\s+(?:ago|back|before|is|was))",
+   "fix": "for a long time"
+  },
+  {
+   "note": "since-for",
+   "find": "\\bsince long(?=\\s*(?:[.?!,]|$))",
+   "fix": "for a long time"
+  },
+  {
+   "note": "since-for",
+   "find": "\\bi know (him|her|them|you) (?=(?:since|for (?:{num}|a long|many|a few|several|the (?:last|past)))\\b)",
+   "fix": "I have known $1 "
+  },
+  {
+   "note": "since-for",
+   "find": "{start}(i am|i'm|we are|we're|he is|she is) waiting(?: here)? from (?:the )?(morning|yesterday)\\b",
+   "fix": "{1:havebeen} waiting since $2"
+  },
+  {
+   "note": "extra-about",
+   "find": "(?<!\\b(?:lot|much|something|anything|nothing|things?|more|points?|topics?|issues?|what|whatever|everything|that|which|matters?|questions?)\\b.{0,30})\\b(discuss|discussed|discussing) about\\b(?!\\s+(?:{num}|half|a hundred|a dozen|the same number)\\b)",
+   "fix": "$1"
+  },
+  {
+   "note": "extra-about",
+   "find": "(?<!\\b(?:my|the|his|her|our|their|your|a|on)\\s)\\b(return|returned|returning|returns) back\\b",
+   "fix": "$1"
+  },
+  {
+   "note": "extra-about",
+   "find": "\\b(revert) back to (me|you|him|her|us|them)\\b",
+   "fix": "get back to $2"
+  },
+  {
+   "note": "extra-about",
+   "find": "\\brepeat again{end}",
+   "fix": "repeat that"
+  },
+  {
+   "note": "extra-about",
+   "find": "\\bcope up with\\b",
+   "fix": "cope with"
+  },
+  {
+   "note": "extra-about",
+   "find": "\\bexplain about\\b",
+   "fix": "explain"
+  },
+  {
+   "note": "extra-about",
+   "find": "\\b(enter|entered|entering) into the (room|house|office|building|kitchen|hall|class|classroom|shop|temple|bus)\\b(?!\\s+(?:agreement|contract))",
+   "fix": "$1 the $2"
+  },
+  {
+   "note": "explain-to-me",
+   "find": "\\bexplain me (this|that|it)\\b(?=\\s*(?:please|sir|madam|once)?\\s*[.?!]*\\s*$)",
+   "fix": "explain $1 to me"
+  },
+  {
+   "note": "explain-to-me",
+   "find": "\\bexplain me (the|this|that|your) (\\w+)(?=\\s*(?:please|sir|madam)?\\s*[.?!]*\\s*$)",
+   "fix": "explain $1 $2 to me"
+  },
+  {
+   "note": "explain-to-me",
+   "find": "\\bexplain (me|us)\\b(?=\\s+\\w)",
+   "fix": "explain to $1"
+  },
+  {
+   "note": "explain-to-me",
+   "find": "\\b(suggest|suggested) (?:me|us|him) (a|an|some|any|good|one)\\b(?!\\s+(?:as|for)\\b)",
+   "fix": "$1 $2"
+  },
+  {
+   "note": "explain-to-me",
+   "find": "\\bsuggested me to ({verb})\\b",
+   "fix": "suggested that I $1"
+  },
+  {
+   "note": "explain-to-me",
+   "find": "(?<!\\bi\\s)\\bsaid me (?=(?:that|about|he|she|it|this|everything|nothing|your|his|her)\\b)",
+   "fix": "told me "
+  },
+  {
+   "note": "explain-to-me",
+   "find": "\\bsay me (?=(?:your|the|what|how|where|why|when|about|something|a)\\b)",
+   "fix": "tell me "
+  },
+  {
+   "note": "have-ing",
+   "find": "\\b(i am|i'm|he is|he's|she is|she's|we are|we're|they are|they're) having ((?:a|an|one|two|three|four|five|some)(?: (?:small|big|new|old|good|younger|elder|older|own))?) (car|bike|house|brother|brothers|sister|sisters|dog|cat|cats|dogs|phone|laptop|job|doubt|doubts|scooter|shop)(?=\\s*(?:[.?!,]|$)|\\s+(?:and|but|so|in|at|also|now|here|about)\\b)",
+   "fix": "{1:have} $2 $3"
+  },
+  {
+   "note": "have-ing",
+   "find": "\\b(?:i am|i'm) not having (any (?:money|time|idea|work)|time|money|enough (?:time|money)|much (?:time|money)|a (?:car|bike|phone|laptop|job))(?=\\s*(?:[.?!,]|$)|\\s+(?:to|for|now|today|so|and|because|but|in|with)\\b)",
+   "fix": "I don't have $1"
+  },
+  {
+   "note": "this-morning",
+   "find": "\\btoday (morning|afternoon|evening)\\b(?!\\s+(?:shift|duty|class|classes|walk|walks|prayer))",
+   "fix": "this $1"
+  },
+  {
+   "note": "this-morning",
+   "find": "\\btoday night\\b(?!\\s+(?:shift|duty))",
+   "fix": "tonight"
+  },
+  {
+   "note": "this-morning",
+   "find": "\\byesterday night\\b(?!\\s+(?:shift|duty))",
+   "fix": "last night"
+  },
+  {
+   "note": "indian-words",
+   "find": "\\bcousin (?:brother|sister)(s|'s)?\\b(?!\\s+(?:and|in)\\b)",
+   "fix": "cousin$1"
+  },
+  {
+   "note": "indian-words",
+   "find": "(?<!\\b(?:get|got|getting|walk|walked|walking|come|came|coming|run|ran)\\s)\\bout of station\\b(?!\\s+(?:number|master|\\d))",
+   "fix": "out of town"
+  },
+  {
+   "note": "indian-words",
+   "find": "\\bpassed out (?=(?:in (?:19|20)\\d\\d\\b|from (?:(?:the|my|our|a|this|that) )?(?:\\w+ )?(?:college|school|university)\\b))",
+   "fix": "graduated "
+  },
+  {
+   "note": "indian-words",
+   "find": "\\bwhat is your good name\\b",
+   "fix": "what is your name"
+  },
+  {
+   "note": "indian-words",
+   "find": "\\bdo the needful\\b",
+   "fix": "do what is needed"
+  },
+  {
+   "note": "myself",
+   "find": "^((?:(?:hi|hello|hey|good (?:morning|evening|afternoon)),?\\s+(?:(?:sir|madam|everyone|everybody|all|friends),?\\s+)?)?)myself (?:is )?([a-z]+)\\b",
+   "fix": "$1I'm $2",
+   "capital": 2
+  },
+  {
+   "note": "myself",
+   "find": "^me and my (\\w+) (went|are|have|like|live|were|work|want|go|came|saw)\\b",
+   "fix": "my $1 and I $2"
+  },
+  {
+   "note": "no-plural",
+   "find": "\\b(?:these|those) ({map:single}) are\\b",
+   "fix": "this {1:single} is"
+  },
+  {
+   "note": "no-plural",
+   "find": "\\bmany ({map:single})\\b",
+   "fix": "a lot of {1:single}"
+  },
+  {
+   "note": "no-plural",
+   "find": "(?<!\\b(?:he|she|who|it)\\s)\\b({map:single})\\b",
+   "fix": "{1:single}"
+  },
+  {
+   "note": "no-plural",
+   "find": "\\ban (information|advice)(?=\\s*(?:[.?!,]|$)|\\s+(?:about|on|for|from|to|that)\\b)",
+   "fix": "some $1"
+  },
+  {
+   "note": "one-of",
+   "find": "\\bone of (my|his|her|our|their|the) ({map:plural})(?=\\s*(?:[.?!,]|$)|\\s+(?:is|was|has|lives|works|told|said|came|who|from|in|called|gave|will|got|went|likes|helped)\\b)",
+   "fix": "one of $1 {2:plural}"
+  },
+  {
+   "note": "one-of",
+   "find": "\\b({num}) (hundreds|thousands|millions)(?=\\s+(?:rupees|dollars|people|students|kilometres|years|rooms|tickets)\\b)",
+   "fix": "$1 {2:bare}"
+  },
+  {
+   "note": "much-many",
+   "find": "\\b(there are|there is|there were|have|had|with|because of) (too|so) much (people|friends|books|things|students|children|mistakes|questions|cars)\\b",
+   "fix": "$1 $2 many $3"
+  },
+  {
+   "note": "much-many",
+   "find": "\\b(too|so|how|very|not) many (money|water|traffic|work|information|furniture|homework|luggage|rice|sugar)(?=\\s*(?:[.?!,]|$)|\\s+(?:in|on|for|at|there|do|does|is|and|because|today|now|to|you|we|i|did|have)\\b)",
+   "fix": "$1 much $2"
+  },
+  {
+   "note": "question-order",
+   "find": "^(where|what|why) (you|they|we|he|she) (are|is) (\\w+ing)(?=\\s*(?:now|today|tomorrow|sir|madam)?\\s*[.?!]*\\s*$)",
+   "fix": "$1 $3 $2 $4"
+  },
+  {
+   "note": "question-order",
+   "find": "^why (you|they|he|she) (didn't|don't|doesn't) (\\w+)(?=(?: (?:me|him|her|it|us|them|there|home|yesterday|today))*\\s*[.?!]*\\s*$)",
+   "fix": "why $2 $1 $3"
+  },
+  {
+   "note": "question-order",
+   "find": "^why (you|they) are (late|angry|sad|here|crying|laughing|worried|upset)(?=\\s*(?:today|now)?\\s*[.?!]*\\s*$)",
+   "fix": "why are $1 $2"
+  },
+  {
+   "note": "question-order",
+   "find": "^(what|where) (you|they) (want|think|need|live|work)(?=(?: to \\w+)?\\s*[.?!]*\\s*$)",
+   "fix": "$1 do $2 $3"
+  },
+  {
+   "note": "question-order",
+   "find": "\\b((?:can|could) you (?:please )?tell me|do you know) where (is|are) ((?:the|my|your|his|her|our) (?:\\w+ ){0,2}?\\w+)(?=\\s*(?:please)?\\s*[.?!]*\\s*$)",
+   "fix": "$1 where $3 $2"
+  },
+  {
+   "note": "question-order",
+   "find": "\\bwhat is mean by\\b",
+   "fix": "what is meant by"
+  },
+  {
+   "note": "double-er",
+   "find": "\\bmore (better|worse|cheaper|bigger|smaller|taller|faster|easier|older|younger|nicer|stronger|happier|higher|lower|hotter|colder|longer|shorter|safer|closer|louder|heavier|healthier)(?=\\s*(?:[.?!,]|$)|\\s+(?:than|for|now|if|because|but|in|at|when|this|today|here|with|from)\\b)",
+   "fix": "$1"
+  },
+  {
+   "note": "double-er",
+   "find": "\\bthe most (best|worst|cheapest|biggest|smallest|tallest|fastest|easiest|oldest|youngest|nicest|strongest|happiest|highest|lowest|hottest|longest|shortest|safest|closest|nearest)\\b",
+   "fix": "the $1"
+  },
+  {
+   "note": "double-er",
+   "find": "\\belder (?:than|to)\\b",
+   "fix": "older than"
+  },
+  {
+   "note": "ed-ing",
+   "find": "\\b(i am|i'm|we are|we're|you are|you're) ((?:very |really |so |not )?)interesting in\\b",
+   "fix": "$1 $2interested in"
+  },
+  {
+   "note": "ed-ing",
+   "find": "\\b(i am|i'm|we are|we're) ((?:very |really |so )?)(exciting|confusing) (?=(?:about|to|for|with)\\b)",
+   "fix": "$1 $2{3:feel} "
+  },
+  {
+   "note": "ed-ing",
+   "find": "\\b(i am|i'm) ((?:very |really |so )?)boring(?=\\s+(?:now|today|at home)\\b)",
+   "fix": "$1 $2bored"
+  },
+  {
+   "note": "prepositions",
+   "find": "\\bmarried with (?=(?:him|her)\\s*(?:[.?!,]|$)|(?:a|an|my|his|her) (?:\\w+ )?(?:doctor|engineer|teacher|nurse|lawyer|businessman|friend|cousin|colleague|classmate|man|woman|girl|boy)\\b)",
+   "fix": "married to "
+  },
+  {
+   "note": "prepositions",
+   "find": "\\b(reach|reached|reaching|reaches) (?:to|at) (?=(?:the |my |our |his |her )?(?:home|office|station|airport|school|college|house|hotel|bus stop|hospital|railway station|chennai|madurai|coimbatore|salem|trichy|bangalore|bengaluru)\\b)",
+   "fix": "$1 "
+  },
+  {
+   "note": "prepositions",
+   "find": "\\b(go|going|went|goes|gone|come|came|coming|get|got) to home\\b(?!\\s+(?:depot|page|screen|town|base|tab|button|menu|delivery|loan|plate|science))",
+   "fix": "$1 home"
+  },
+  {
+   "note": "prepositions",
+   "find": "\\b(go|going|went|goes|gone|come|came) to (abroad|there)\\b",
+   "fix": "$1 $2"
+  },
+  {
+   "note": "prepositions",
+   "find": "\\b(i am|i'm|he is|he's|she is|she's|you are|you're|we are|i was|he was|she was) ((?:very |really |not |so )*)(good|bad|best) in (english|maths|math|cricket|cooking|singing|dancing|studies|science|sports|speaking|drawing)\\b",
+   "fix": "$1 $2$3 at $4"
+  },
+  {
+   "note": "prepositions",
+   "find": "\\bangry on (me|him|you|us|them|her(?=\\s*(?:[.?!,]|$)))",
+   "fix": "angry with $1"
+  },
+  {
+   "note": "prepositions",
+   "find": "(?<!^)\\b(listen|listening|listened) (music|songs|the radio|podcasts|the song|the music|me)\\b(?!\\s+(?:is|are))",
+   "fix": "$1 to $2"
+  },
+  {
+   "note": "prepositions",
+   "find": "\\b(waiting|waited) (you|me|him|them|us)(?=\\s*(?:[.?!,]|$)|\\s+(?:at|in|here|there|outside)\\b)",
+   "fix": "$1 for $2"
+  },
+  {
+   "note": "prepositions",
+   "find": "\\bdepend(s|ed|ing)? of\\b(?!\\s+course)",
+   "fix": "depend$1 on"
+  },
+  {
+   "note": "prepositions",
+   "find": "\\bby walk\\b(?!\\s*(?:in|way))",
+   "fix": "on foot"
+  },
+  {
+   "note": "time-words",
+   "find": "(?<!^come\\s)(?<!\\b(?:is|'s|are|was|goes|be|focus|based|depends|depend|concentrate|hold|carry|carried|move|moving|later|early|plan|count|put)\\s)(?<!\\b(?:what|what's|anything|something|nothing|everything|lot)\\b.{0,30})\\bon (next|last|every) ({day})\\b(?!')",
+   "fix": "$1 $2"
+  },
+  {
+   "note": "time-words",
+   "find": "\\bin ({day})(?=\\s*(?:[.?!,]|$)|\\s+(?:i|we|and|because|at)\\b)",
+   "fix": "on $1"
+  },
+  {
+   "note": "time-words",
+   "find": "\\bat (?:the )?morning(?=\\s*(?:[.?!,]|$))",
+   "fix": "in the morning"
+  },
+  {
+   "note": "a-an",
+   "find": "\\b(i am|i'm|he is|he's|she is|she's|my {kin} is) ({map:job})(?=\\s*(?:[.?!,]|$)|\\s+(?:and|but|in|at|from|by|working|for|who|so|now|here)\\b(?!\\s+charge))",
+   "fix": "$1 {2:job}"
+  },
+  {
+   "note": "a-an",
+   "find": "\\ba (hour|honest|egg|umbrella|idea|interview|engineer|accountant|orange|email|uncle|aunt|old|easy|interesting|important|english)\\b",
+   "fix": "an $1"
+  },
+  {
+   "note": "a-an",
+   "find": "\\ban (university|european|one)\\b",
+   "fix": "a $1"
+  },
+  {
+   "note": "able-to",
+   "find": "\\b(can|could|can't|couldn't|cannot) able to\\b",
+   "fix": "$1"
+  },
+  {
+   "note": "able-to",
+   "find": "\\b(will|won't|would|should|might|may) able to\\b",
+   "fix": "$1 be able to"
+  },
+  {
+   "note": "able-to",
+   "find": "{start}i (not )?able to\\b",
+   "fix": "I am $1able to"
+  },
+  {
+   "note": "able-to",
+   "find": "{start}(i|you|he|she|we|they) (must|should) to ({verb})\\b",
+   "fix": "$1 $2 $3"
+  },
+  {
+   "note": "let-me",
+   "find": "\\blet (me|him|her|us|them) to ({verb})\\b",
+   "fix": "let $1 $2"
+  },
+  {
+   "note": "let-me",
+   "find": "\\b(make|makes|made) (me|him|her|us|them) to ({verb})\\b",
+   "fix": "$1 $2 $3"
+  },
+  {
+   "note": "ing-after",
+   "find": "\\b(enjoy|enjoyed|enjoys) to (cook|play|read|watch|travel|sing|dance|swim|listen|learn)\\b",
+   "fix": "$1 {2:ing}"
+  },
+  {
+   "note": "ing-after",
+   "find": "\\b(looking|look) forward to (meet|see|hear|join|speak)\\b",
+   "fix": "$1 forward to {2:ing}"
+  },
+  {
+   "note": "born",
+   "find": "{start}(i|he|she) born (in|on|at)\\b",
+   "fix": "$1 was born $2"
+  },
+  {
+   "note": "born",
+   "find": "\\b(?:i am|i'm) born (in|on)\\b",
+   "fix": "I was born $1"
+  },
+  {
+   "note": "born",
+   "find": "\\b(?:i am|i'm) belongs? to\\b",
+   "fix": "I belong to"
+  },
+  {
+   "note": "born",
+   "find": "{start}(?:i have|i've) ({num}) years old\\b",
+   "fix": "I am $1 years old"
+  },
+  {
+   "note": "turn-on",
+   "find": "\\b(open|close|opened|closed) the (light|lights|fan|tv|ac)(?=\\s*(?:[.?!,]|$)|\\s+(?:please|and|when|before|because|sir)\\b)",
+   "fix": "{1:switch} the $2"
+  }
+ ]
+}

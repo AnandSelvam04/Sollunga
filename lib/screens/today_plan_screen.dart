@@ -7,6 +7,7 @@ import '../state/lesson_mistakes.dart';
 import '../state/plan_controller.dart';
 import '../state/progress_controller.dart';
 import '../state/srs_controller.dart';
+import 'conversation_screen.dart';
 import 'game_screen.dart';
 import 'grammar_screen.dart';
 import 'listen_screen.dart';
@@ -53,6 +54,9 @@ class TodayPlanScreen extends StatelessWidget {
           case PracticeKind.rolePlay:
             return 'Speak your part: '
                 '${today.dialogue?.title ?? 'a conversation'}';
+          case PracticeKind.conversation:
+            return 'Conversation: '
+                '${today.scene?.title ?? 'answer in your own words'}';
         }
     }
   }
@@ -115,6 +119,8 @@ class TodayPlanScreen extends StatelessWidget {
           return RolePlayScreen(dialogue: today.dialogue!);
         case PracticeKind.pattern:
           return PatternLessonScreen(pattern: today.pattern!);
+        case PracticeKind.conversation:
+          return ConversationScreen(scene: today.scene!);
         case PracticeKind.speak:
           return SpeakScreen(
             buildWords: () => srs.wordsForReview(

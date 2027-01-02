@@ -11,7 +11,8 @@ import 'fake_speaker.dart';
 
 Future<FakeSpeaker> _boot(WidgetTester tester,
     {Map<String, Object> prefs = const {}, FakeListener? listener}) async {
-  SharedPreferences.setMockInitialValues(prefs);
+  // Someone who has finished the welcome, so the app opens on the home page.
+  SharedPreferences.setMockInitialValues({'welcome_done': true, ...prefs});
   // A tall screen so the whole home page is built without scrolling.
   tester.view.physicalSize = const Size(800, 2400);
   tester.view.devicePixelRatio = 1;

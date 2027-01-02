@@ -13,6 +13,7 @@ import '../services/speaker.dart';
 import '../state/progress_controller.dart';
 import '../theme/app_theme.dart';
 import '../widgets/mic_button.dart';
+import '../widgets/slip_notes.dart';
 import '../widgets/tamil_hint.dart';
 import 'result_screen.dart';
 
@@ -495,6 +496,7 @@ class _PatternPracticeScreenState extends State<PatternPracticeScreen> {
             text: _feedbackText(),
             textKey: const Key('pattern-feedback'),
           ),
+          SlipNotes([_heard]),
           const SizedBox(height: 14),
           Row(
             children: [
